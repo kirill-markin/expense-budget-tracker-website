@@ -186,7 +186,7 @@ keywords:
 
 如果你本来就知道，自己的预算最容易在账单时点上开始打滑，这篇配套文章很适合一起看：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## 与其假装这是“杂项”，不如直接建一个搬家预留金
 
@@ -205,7 +205,7 @@ keywords:
 
 如果你现在更需要先把专项预留金这件事搭起来，这篇文章更适合先看：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 报销和室友分摊，要和普通支出分开
 
@@ -230,11 +230,11 @@ keywords:
 
 如果现在一团乱的，恰好也包括“钱什么时候补回来”这一层，那这篇配套文章会很对路：
 
-- [2026 年如何追踪可报销支出](https://expense-budget-tracker.com/zh/blog/how-to-track-reimbursable-expenses/)
+- [2026 年如何追踪可报销支出](https://nentaf.com/zh/blog/how-to-track-reimbursable-expenses/)
 
 如果这次搬家还涉及两个人一起管理多个账户，那这篇也值得一起看：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## 水电开通和入住第一周的补购，累加起来会很快
 
@@ -257,7 +257,7 @@ keywords:
 
 如果你想把水电这部分再看细一点，这篇文章会讲得更深：
 
-- [2026 年如何为水电煤和网络做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-utilities/)
+- [2026 年如何为水电煤和网络做预算](https://nentaf.com/zh/blog/how-to-budget-for-utilities/)
 
 这里通常还有第二层：
 
@@ -295,9 +295,9 @@ keywords:
 
 但很有用。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合这种**搬家预算应用**场景，因为搬家会同时碰到好几层问题：
+[Nentaf](https://nentaf.com/zh/) 很适合这种**搬家预算应用**场景，因为搬家会同时碰到好几层问题：
 
 - 月度 **Budget Grid**，用来看分类的计划值和实际支出
 - **Balance Tracking**，帮你看清下一笔扣款到底会落在哪个账户上
@@ -307,7 +307,7 @@ keywords:
 
 这正是那种最容易让预算散架的场景：分类在一个地方，余额在另一个地方，搬家清单却又躺在你的笔记应用里。
 
-如果是在 Expense Budget Tracker 里，我会把流程保持得很朴素：
+如果是在 Nentaf 里，我会把流程保持得很朴素：
 
 1. 建一个临时的搬家分类组或搬家预留金
 2. 把搬家成本拆成找房、搬离、搬家周和安顿四类

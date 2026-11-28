@@ -1,6 +1,6 @@
 ---
 title: Destek
-description: Expense Budget Tracker ve barındırılan MCP hizmeti için destek alma ve güvenlik sorunu bildirme rehberi.
+description: Nentaf ve barındırılan MCP hizmeti için destek alma ve güvenlik sorunu bildirme rehberi.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ Parolaları, oturum çerezlerini, OAuth kodlarını, erişim veya yenileme belir
 
 ## Güvenlik bildirimleri
 
-Olası bir güvenlik açığını herkese açık bir GitHub kaydıyla bildirmeyin. [markinkirill@gmail.com](mailto:markinkirill@gmail.com) adresine **Expense Budget Tracker security report** konusuyla e-posta gönderin. Sorunu yeniden gözlemlemek için gereken en kısa adım dizisini, hassas bilgileri çıkararak yazın. Geçerli kimlik bilgilerini veya finansal verileri paylaşmayın. Erişim bilgilerinin açığa çıkmış olabileceğini düşünüyorsanız önce **Ayarlar → Yapay zekâ ajanı ve program erişimi** bölümünden bağlantıyı iptal edin ve etkilenen diğer kimlik bilgilerini yenileyin.
+Olası bir güvenlik açığını herkese açık bir GitHub kaydıyla bildirmeyin. [markinkirill@gmail.com](mailto:markinkirill@gmail.com) adresine **Nentaf security report** konusuyla e-posta gönderin. Sorunu yeniden gözlemlemek için gereken en kısa adım dizisini, hassas bilgileri çıkararak yazın. Geçerli kimlik bilgilerini veya finansal verileri paylaşmayın. Erişim bilgilerinin açığa çıkmış olabileceğini düşünüyorsanız önce **Ayarlar → Yapay zekâ ajanı ve program erişimi** bölümünden bağlantıyı iptal edin ve etkilenen diğer kimlik bilgilerini yenileyin.
 
 ## Hatalar, kendi sunucunuzda barındırma ve topluluk soruları
 

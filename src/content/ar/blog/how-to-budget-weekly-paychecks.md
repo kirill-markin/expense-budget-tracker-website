@@ -49,7 +49,7 @@ keywords:
 
 إذا كان مبلغ دخلك نفسه غير ثابت فعلاً، فهذه المقالة المرافقة أنسب:
 
-- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
+- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
 
 ## الخطأ الأكبر هو تحويل شهر واحد إلى أربع ميزانيات صغيرة
 
@@ -139,7 +139,7 @@ keywords:
 
 إذا أردت التعمق أكثر في جانب الفئات، فهذه المقالة مناسبة مع ميزانية الرواتب الأسبوعية:
 
-- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## يجب أن تكون المراجعة الأسبوعية قصيرة ومملة قليلًا
 
@@ -187,9 +187,9 @@ keywords:
 
 إذا كنت تحتاج إلى مكان أفضل لتلك الأشهر التي تضم راتبًا إضافيًا، فهذه المقالات المرافقة مفيدة:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
-- [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
 ## يجب أن تعرف الميزانية الفرق بين الإنفاق والتحويلات
 
@@ -218,7 +218,7 @@ keywords:
 
 إذا كان تعدد الحسابات هو الجزء الأكثر توترًا لديك أصلًا، فهذه المقالة الجانبية أنسب:
 
-- [كيف تضع ميزانية مع حسابات بنكية متعددة في 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية مع حسابات بنكية متعددة في 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## الخطر الحقيقي هو أن تنفق وكأن كل يوم جمعة يعيد ضبط الشهر
 
@@ -238,8 +238,8 @@ keywords:
 
 إذا كانت بطاقات الائتمان جزءًا مما يشوّه صورة الشهر لديك، فابدأ أيضًا من هنا:
 
-- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
-- [كيف تتخلص من الاعتماد على البطاقة الائتمانية حتى موعد السداد في 2026](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/)
+- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
+- [كيف تتخلص من الاعتماد على البطاقة الائتمانية حتى موعد السداد في 2026](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/)
 
 ## يمكن للراتب الأسبوعي أن يساعدك على التقدّم شهرًا كاملًا، لكن فقط إذا بقي النظام شهريًا
 
@@ -261,11 +261,11 @@ keywords:
 
 إذا كان بناء هذا الهامش هو هدفك الأساسي، فهذه المقالة المرافقة تتعمق أكثر:
 
-- [كيف تتقدم شهرًا كاملًا في 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [كيف تتقدم شهرًا كاملًا في 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## أين يمكن أن يساعد Expense Budget Tracker
+## أين يمكن أن يساعد Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) مناسب لموضوع **كيف تضع ميزانية عندما تتقاضى راتبك أسبوعيًا** لأنه يغطي أصلًا النقاط التي تتعطل عادة في هذا النوع من الإعداد.
+[Nentaf](https://nentaf.com/) مناسب لموضوع **كيف تضع ميزانية عندما تتقاضى راتبك أسبوعيًا** لأنه يغطي أصلًا النقاط التي تتعطل عادة في هذا النوع من الإعداد.
 
 فميزانية الراتب الأسبوعي ليست مجرد إعطاء مال يوم الجمعة وظيفة. بل هي إبقاء خطة شهرية واحدة مرتبطة بالأرصدة الفعلية وحركة المال الفعلية.
 
@@ -298,4 +298,4 @@ keywords:
 
 هذه هي النسخة من **تنظيم الرواتب الأسبوعية** التي يمكن فعلًا العيش معها. فهي بسيطة بما يكفي لتستمر في شهر عادي، وصادقة بما يكفي لتظل صالحة عندما تتزاحم تواريخ الاستحقاق ويبدو يوم الجمعة فجأة أبعد مما كان يبدو يوم الثلاثاء.
 
-إذا أردت أن ترى هذا الإعداد عمليًا، فابدأ من [Expense Budget Tracker](https://expense-budget-tracker.com/)، أو ألقِ نظرة على [صفحة المزايا](https://expense-budget-tracker.com/features/)، أو [تصفح الشيفرة المصدرية على GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+إذا أردت أن ترى هذا الإعداد عمليًا، فابدأ من [Nentaf](https://nentaf.com/)، أو ألقِ نظرة على [صفحة المزايا](https://nentaf.com/features/)، أو [تصفح الشيفرة المصدرية على GitHub](https://github.com/kirill-markin/expense-budget-tracker).

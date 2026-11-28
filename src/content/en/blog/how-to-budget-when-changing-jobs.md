@@ -104,7 +104,7 @@ These are separate scenarios, not predictions. Use payroll's answers to choose t
 
 ## Keep the forecast separate from what happened
 
-Use this dated worksheet alongside your monthly budget. [Expense Budget Tracker's features](/features/) include monthly planned-versus-actual income and spending, account balances derived from recorded transactions, and transfers between your own accounts. Keep the future daily cash schedule in a separate worksheet.
+Use this dated worksheet alongside your monthly budget. [Nentaf's features](/features/) include monthly planned-versus-actual income and spending, account balances derived from recorded transactions, and transfers between your own accounts. Keep the future daily cash schedule in a separate worksheet.
 
 Record actual salary when deposited, then replace that estimate in your forecast with the actual amount and recalculate the remaining dates. Record the savings movement as a transfer. In the checking forecast, a card payment is a cash outflow; don't also subtract the underlying card purchases as checking withdrawals. In your spending records, retain the purchases without treating their repayment as a second expense.
 

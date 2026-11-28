@@ -5,9 +5,9 @@ description: مرجع تهيئة الوكلاء وواجهة SQL للوصول ا
 
 ## نظرة عامة
 
-يوفّر Expense Budget Tracker واجهة برمجة تطبيقات عامة واحدة للوصول البرمجي عبر:
+يوفّر Nentaf واجهة برمجة تطبيقات عامة واحدة للوصول البرمجي عبر:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 ويمكن استخدام هذه الواجهة بطريقتين:
 
@@ -16,13 +16,13 @@ description: مرجع تهيئة الوكلاء وواجهة SQL للوصول ا
 
 وتخضع جميع الطلبات لسياسات Postgres نفسها الخاصة بالأمان على مستوى الصفوف (`Row Level Security`) تمامًا كما في تطبيق الويب.
 
-إذا كان عميلك يدعم MCP، فاستخدم [موصّل MCP](/ar/docs/mcp-connector/) المستضاف على `https://mcp.expense-budget-tracker.com/mcp` وصرّح له بالوصول عبر OAuth في المتصفح. توثّق هذه الصفحة مسار Agent API المنفصل وعقد HTTP المباشر اللذين يستخدمان `ApiKey` طويل الأمد.
+إذا كان عميلك يدعم MCP، فاستخدم [موصّل MCP](/ar/docs/mcp-connector/) المستضاف على `https://mcp.nentaf.com/mcp` وصرّح له بالوصول عبر OAuth في المتصفح. توثّق هذه الصفحة مسار Agent API المنفصل وعقد HTTP المباشر اللذين يستخدمان `ApiKey` طويل الأمد.
 
 ## الاكتشاف والمصدر ومخطط وقت التشغيل
 
 ابدأ من هنا:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 توضّح استجابة الاكتشاف للوكلاء كيفية بدء المصادقة وما الطلبات التالية التي ينبغي إرسالها. كما تتضمن روابط إلى README ومصدر التنفيذ. وتوفّر الواجهة:
 
@@ -37,20 +37,20 @@ description: مرجع تهيئة الوكلاء وواجهة SQL للوصول ا
 
 ### مسار المصادقة
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. اقرأ الإجراء `send_code` و`bootstrapUrl` اللذين تُعيدهما الاستجابة
-3. أرسل بريد المستخدم الإلكتروني في طلب `POST` إلى `https://auth.expense-budget-tracker.com/api/agent/send-code`
+3. أرسل بريد المستخدم الإلكتروني في طلب `POST` إلى `https://auth.nentaf.com/api/agent/send-code`
 4. استلم `otpSessionToken`
 5. اطلب من المستخدم الرمز المكوّن من 8 أرقام الذي وصله عبر البريد الإلكتروني
-6. أرسل `code` و`otpSessionToken` و`label` في طلب `POST` إلى `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. أرسل `code` و`otpSessionToken` و`label` في طلب `POST` إلى `https://auth.nentaf.com/api/agent/verify-code`
 7. استلم `ApiKey` طويل الأمد
 8. احفظ هذا المفتاح خارج سياق المحادثة
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. اختياريًا: `POST https://api.expense-budget-tracker.com/v1/workspaces` لإنشاء مساحة عمل
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. اقرأ البيانات عبر `POST https://api.expense-budget-tracker.com/v1/sql/query` وأرسل عمليات الكتابة الموافق عليها عبر `POST https://api.expense-budget-tracker.com/v1/sql/execute`
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. اختياريًا: `POST https://api.nentaf.com/v1/workspaces` لإنشاء مساحة عمل
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. اقرأ البيانات عبر `POST https://api.nentaf.com/v1/sql/query` وأرسل عمليات الكتابة الموافق عليها عبر `POST https://api.nentaf.com/v1/sql/execute`
 
 ### ترويسة المصادقة
 
@@ -74,7 +74,7 @@ description: مرجع تهيئة الوكلاء وواجهة SQL للوصول ا
 أرسل المفتاح ضمن ترويسة مصادقة من نوع `ApiKey`:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

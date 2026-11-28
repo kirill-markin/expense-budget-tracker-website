@@ -44,11 +44,11 @@ export const messages = {
     humanWebApp: "Web uygulaması",
     agentTitle: "Yapay zekâ ajanları için",
     agentDescription:
-      "Yapay zekâ ajanınızı MCP üzerinden bağlayın. Expense Budget Tracker sunucusunu uyumlu bir MCP istemcisine eklediğinizde istemci finansal verilerinizi okuyabilir ve güncelleyebilir.",
+      "Yapay zekâ ajanınızı MCP üzerinden bağlayın. Nentaf sunucusunu uyumlu bir MCP istemcisine eklediğinizde istemci finansal verilerinizi okuyabilir ve güncelleyebilir.",
     showcaseEyebrow: "Uygulamadan bir ekran",
     showcaseTitle: "Bütçe çalışma alanına göz atın",
     showcaseImageAlt:
-      "Expense Budget Tracker arayüzünde yapay zekâ sohbeti, bütçe kategorileri, gerçekleşen harcamalar, bu ayın görünümü ve gelecek aylara ait planlar.",
+      "Nentaf arayüzünde yapay zekâ sohbeti, bütçe kategorileri, gerçekleşen harcamalar, bu ayın görünümü ve gelecek aylara ait planlar.",
   },
   docs: {
     title: "Belgeler",
@@ -57,7 +57,7 @@ export const messages = {
   },
   blogIndex: {
     title: "Blog",
-    description: "Expense Budget Tracker hakkında haberler, rehberler ve bilgiler.",
+    description: "Nentaf hakkında haberler, rehberler ve bilgiler.",
     empty: "Yazılar yakında yayımlanacak.",
   },
   blogPost: {
@@ -66,7 +66,7 @@ export const messages = {
     relatedHeading: "Sonraki yazılar",
   },
   blogCta: {
-    heading: "Expense Budget Tracker'ı deneyin",
+    heading: "Nentaf'ı deneyin",
     buttonLabel: "Deneyin",
   },
   legal: {

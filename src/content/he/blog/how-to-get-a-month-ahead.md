@@ -241,9 +241,9 @@ keywords:
 
 בלי זה, "לחיות מההכנסה של החודש הקודם" הופך לאחד מאותם משפטים שנשמעים נהדר במחברת ומתפרקים ב-6 לחודש.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**איך להיות חודש אחד קדימה** כי המוצר כבר מכסה את החלקים שבדרך כלל קובעים אם הכרית באמת אמיתית:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**איך להיות חודש אחד קדימה** כי המוצר כבר מכסה את החלקים שבדרך כלל קובעים אם הכרית באמת אמיתית:
 
 - תכנון תקציב חודשי עם חודשים עתידיים
 - יתרות חזויות בתצוגת התקציב
@@ -259,15 +259,15 @@ keywords:
 
 אם הבעיה הקשה יותר היא שכל חודש עדיין נפתח עם מעט מדי מקום, קראו את זה אחר כך:
 
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
 
 אם הלחץ האמיתי נובע יותר מתזמון הכרטיס מאשר ממבנה החודש כולו, זה גם יתאים:
 
-- [איך לצאת מגלגול הוצאות בכרטיס אשראי (credit card float) ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-off-the-credit-card-float/)
+- [איך לצאת מגלגול הוצאות בכרטיס אשראי (credit card float) ב-2026](https://nentaf.com/he/blog/how-to-get-off-the-credit-card-float/)
 
 ואם הוצאות לא סדירות ממשיכות לשבור לכם את ההתקדמות, התחילו כאן:
 
-- [איך לעקוב אחרי קרנות ייעודיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות ייעודיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## הכלל השימושי
 
@@ -285,7 +285,7 @@ keywords:
 
 אם זה בדיוק המצב שאתם רוצים לבנות, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [ראו את הפיצ'רים](https://expense-budget-tracker.com/he/features/)
-- [פתחו את האפליקציה](https://app.expense-budget-tracker.com/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [ראו את הפיצ'רים](https://nentaf.com/he/features/)
+- [פתחו את האפליקציה](https://app.nentaf.com/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)

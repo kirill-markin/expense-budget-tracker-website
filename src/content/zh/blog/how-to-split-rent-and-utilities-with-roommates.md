@@ -116,7 +116,7 @@ keywords:
 
 如果杂货一直是反复出问题的那一项，这篇配套文章更详细：
 
-- [2026 年如何做杂货预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-groceries/)
+- [2026 年如何做杂货预算](https://nentaf.com/zh/blog/how-to-budget-groceries/)
 
 ## 报销不该伪装成收入
 
@@ -135,7 +135,7 @@ keywords:
 
 如果你每个月最常卡住的就是报销，这篇会讲得更深：
 
-- [2026 年如何追踪可报销支出](https://expense-budget-tracker.com/zh/blog/how-to-track-reimbursable-expenses/)
+- [2026 年如何追踪可报销支出](https://nentaf.com/zh/blog/how-to-track-reimbursable-expenses/)
 
 ## 每月集中对一次账，胜过 19 次零碎结算
 
@@ -174,15 +174,15 @@ keywords:
 
 这也是为什么账单时间点很重要。房租、网络费和水电费从月度总额来看可能完全负担得起，但如果总是同一个人先从不合适的账户垫付，依然会制造压力。如果真正让你头疼的是到期日节奏，这篇也很适合一起看：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 如果问题出在资金分散在多个活期账户或银行卡里：
 
-- [2026 年如何在多个银行账户之间做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何在多个银行账户之间做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Expense Budget Tracker 为什么更适合这种室友协作方式
+## Nentaf 为什么更适合这种室友协作方式
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合这种共享合租流程，因为产品本身已经支持室友预算真正依赖的那些“枯燥但关键”的记账基础：
+[Nentaf](https://nentaf.com/zh/) 很适合这种共享合租流程，因为产品本身已经支持室友预算真正依赖的那些“枯燥但关键”的记账基础：
 
 - 共享工作区和邀请机制，方便在公寓层面查看同一份数据
 - 月度预算网格，可以看出水电、日用品或共享杂货的计划值和实际值是否开始偏离

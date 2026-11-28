@@ -46,6 +46,6 @@ Biến môi trường `AUTH_MODE` có hai chế độ.
 
 Các chương trình bắt đầu kết nối từ điểm cuối khám phá API công khai `GET /v1/`. Khi thiết lập kết nối, tác nhân dùng mã gửi qua email trên tên miền xác thực, nhận ApiKey có hiệu lực lâu dài rồi chạy SQL thông qua API trên API Gateway.
 
-Ứng dụng khách hỗ trợ MCP kết nối riêng đến `https://mcp.expense-budget-tracker.com/mcp`. HTTP API riêng trên API Gateway và MCP Lambda xử lý đường dẫn này. Người dùng cấp quyền OAuth ngay trong trình duyệt trên tên miền xác thực.
+Ứng dụng khách hỗ trợ MCP kết nối riêng đến `https://mcp.nentaf.com/mcp`. HTTP API riêng trên API Gateway và MCP Lambda xử lý đường dẫn này. Người dùng cấp quyền OAuth ngay trong trình duyệt trên tên miền xác thực.
 
 Mỗi người dùng có một không gian làm việc riêng biệt. Chính sách RLS kiểm tra quyền thành viên của không gian làm việc ở mỗi truy vấn, kể cả các yêu cầu SQL gửi từ chương trình.

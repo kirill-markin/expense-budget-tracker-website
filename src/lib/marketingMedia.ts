@@ -1,4 +1,5 @@
 import manifest from "../content/media-manifest.json";
+import { LEGACY_SITE_URL, SITE_URL } from "./site";
 
 export interface MarketingMediaAsset {
   readonly url: string;
@@ -77,7 +78,8 @@ const mediaByPublicPath = new Map(
 );
 
 export function resolveMarketingMediaUrl(value: string): string {
-  const publicPath = value.replace(/^https:\/\/expense-budget-tracker\.com(?=\/)/, "");
+  const siteOrigin = [SITE_URL, LEGACY_SITE_URL].find((origin) => value.startsWith(`${origin}/`));
+  const publicPath = siteOrigin === undefined ? value : value.slice(siteOrigin.length);
   const media = mediaByPublicPath.get(publicPath);
   if (media !== undefined) return media.url;
   if (/^\/(blog|home)\/.*\.(png|jpe?g|webp|avif|gif|tiff?)$/.test(publicPath)) {

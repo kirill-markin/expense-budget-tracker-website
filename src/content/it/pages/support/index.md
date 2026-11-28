@@ -1,6 +1,6 @@
 ---
 title: Assistenza
-description: Come ricevere assistenza e inviare segnalazioni di sicurezza per Expense Budget Tracker, compreso il servizio MCP ospitato.
+description: Come ricevere assistenza e inviare segnalazioni di sicurezza per Nentaf, compreso il servizio MCP ospitato.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ Non inviare mai password, cookie di sessione, codici OAuth, token di accesso o d
 
 ## Segnalazioni di sicurezza
 
-Segnala in privato le potenziali vulnerabilità, senza aprire una segnalazione pubblica su GitHub. Scrivi a [markinkirill@gmail.com](mailto:markinkirill@gmail.com) con oggetto **Expense Budget Tracker security report** e includi una descrizione minima di come riprodurre il problema, priva di dati sensibili. Escludi credenziali attive e dati finanziari. Se l’accesso potrebbe essere compromesso, revoca prima la connessione da **Impostazioni > Accesso per agenti e programmi** e sostituisci tutte le altre credenziali coinvolte.
+Segnala in privato le potenziali vulnerabilità, senza aprire una segnalazione pubblica su GitHub. Scrivi a [markinkirill@gmail.com](mailto:markinkirill@gmail.com) con oggetto **Nentaf security report** e includi una descrizione minima di come riprodurre il problema, priva di dati sensibili. Escludi credenziali attive e dati finanziari. Se l’accesso potrebbe essere compromesso, revoca prima la connessione da **Impostazioni > Accesso per agenti e programmi** e sostituisci tutte le altre credenziali coinvolte.
 
 ## Bug, self-hosting e domande per la community
 

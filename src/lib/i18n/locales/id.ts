@@ -44,11 +44,11 @@ export const messages: ReturnType<typeof getSiteMessages> = {
     humanWebApp: "Aplikasi web",
     agentTitle: "Untuk agen AI",
     agentDescription:
-      "Hubungkan agen AI Anda melalui MCP. Tambahkan server Expense Budget Tracker ke klien MCP yang kompatibel agar agen dapat membaca dan memperbarui data keuangan Anda.",
+      "Hubungkan agen AI Anda melalui MCP. Tambahkan server Nentaf ke klien MCP yang kompatibel agar agen dapat membaca dan memperbarui data keuangan Anda.",
     showcaseEyebrow: "Tampilan aplikasi",
     showcaseTitle: "Lihat tampilan ruang kerja untuk menyusun anggaran",
     showcaseImageAlt:
-      "Antarmuka Expense Budget Tracker yang menampilkan obrolan AI, kategori anggaran, realisasi pengeluaran, bulan berjalan, dan rencana untuk bulan-bulan mendatang.",
+      "Antarmuka Nentaf yang menampilkan obrolan AI, kategori anggaran, realisasi pengeluaran, bulan berjalan, dan rencana untuk bulan-bulan mendatang.",
   },
   docs: {
     title: "Dokumentasi",
@@ -57,7 +57,7 @@ export const messages: ReturnType<typeof getSiteMessages> = {
   },
   blogIndex: {
     title: "Blog",
-    description: "Kabar terbaru, tutorial, dan panduan seputar Expense Budget Tracker.",
+    description: "Kabar terbaru, tutorial, dan panduan seputar Nentaf.",
     empty: "Artikel akan segera hadir.",
   },
   blogPost: {
@@ -66,7 +66,7 @@ export const messages: ReturnType<typeof getSiteMessages> = {
     relatedHeading: "Baca juga",
   },
   blogCta: {
-    heading: "Coba Expense Budget Tracker",
+    heading: "Coba Nentaf",
     buttonLabel: "Coba sekarang",
   },
   legal: {

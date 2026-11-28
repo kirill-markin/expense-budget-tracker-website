@@ -232,9 +232,9 @@ Eso es importante porque la transferencia que realiza hoy suele ser en realidad 
 
 Si el sistema sólo muestra transacciones retrospectivas, la presión operativa llega más tarde de lo debido.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) es una buena opción para **presupuesto con varias cuentas bancarias** porque el producto ya cubre las piezas que normalmente se rompen primero:
+[Nentaf](https://nentaf.com/es/) es una buena opción para **presupuesto con varias cuentas bancarias** porque el producto ya cubre las piezas que normalmente se rompen primero:
 
 - saldos reales entre cuentas
 - las transferencias se manejan por separado del gasto
@@ -250,15 +250,15 @@ Se soluciona cuando las categorías, las transferencias y los saldos reales qued
 
 Si el tiempo es la parte más difícil para su hogar, este artículo complementario también le resultará útil:
 
-- [Cómo utilizar un calendario de facturas para presupuestar en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo utilizar un calendario de facturas para presupuestar en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Si el verdadero problema es que el dinero de la categoría sigue mezclándose con gastos planificados más grandes, esto ayuda:
 
-- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 Y si su configuración es lo suficientemente estricta como para que cada día de pago se sienta cargado, comience aquí:
 
-- [Cómo presupuestar sueldo a sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo presupuestar sueldo a sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## La regla útil
 
@@ -276,7 +276,7 @@ Menos confusión de equilibrio.
 
 Si esa es la configuración que desea, comience aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Ver las características](https://expense-budget-tracker.com/es/features/)
-- [Abre la aplicación](https://app.expense-budget-tracker.com/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Ver las características](https://nentaf.com/es/features/)
+- [Abre la aplicación](https://app.nentaf.com/)
 - [Ver la fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

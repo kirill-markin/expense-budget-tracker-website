@@ -259,9 +259,9 @@ Then check whether the ownership picture still matches the plan you used to buy.
 
 This is especially useful if cash is split across checking and savings. [How to Budget With Multiple Bank Accounts in 2026](/blog/how-to-budget-with-multiple-bank-accounts/) helps keep the reserve money, bill money, and normal spending from blurring together after move-in.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) fits this workflow because a home decision is not really about one mortgage calculator result. It is about seeing the full budget before you commit.
+[Nentaf](/features/) fits this workflow because a home decision is not really about one mortgage calculator result. It is about seeing the full budget before you commit.
 
 What actually helps:
 

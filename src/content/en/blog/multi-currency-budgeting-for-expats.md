@@ -174,9 +174,9 @@ Keep rates in a separate table keyed by date, source currency, and reporting cur
 
 Apply the same discipline to statement imports. Preserve the source file, preview the parsed rows, check signs and currencies, review possible duplicates, and add records only after the mapping is approved. [How to Import Bank Statements Into an Expense Tracker](/blog/how-to-import-bank-statements-into-an-expense-tracker/) lays out that review loop.
 
-## How Expense Budget Tracker implements it
+## How Nentaf implements it
 
-[Expense Budget Tracker's multi-currency features](/features/) use this ledger model:
+[Nentaf's multi-currency features](/features/) use this ledger model:
 
 - every ledger row stores a signed amount and its native currency
 - a cross-currency transfer is two transfer rows under one `event_id`, with a negative source, a positive destination, the actual amount on each side, and `category` set to `NULL`
@@ -188,7 +188,7 @@ Apply the same discipline to statement imports. Preserve the source file, previe
 
 The managed rate set has a specific boundary. It currently supports USD plus BGN, DKK, EUR, GBP, and TRY through ECB data; RUB through the Central Bank of Russia; RSD through the National Bank of Serbia; and UAH through the National Bank of Ukraine. It does not provide arbitrary-currency coverage. Check every currency you need before migrating a ledger or relying on a consolidated total.
 
-You can maintain the ledger in the managed web interface, through built-in chat, with the hosted MCP connector, or through the Agent API. A direct HTTP agent starts at `GET https://api.expense-budget-tracker.com/v1/`, reads through `/v1/sql/query`, and sends approved writes through `/v1/sql/execute`. The [getting-started guide](/docs/getting-started/) explains the available entry points, and the [API documentation](/docs/api/) covers authentication, workspace selection, and allowed operations.
+You can maintain the ledger in the managed web interface, through built-in chat, with the hosted MCP connector, or through the Agent API. A direct HTTP agent starts at `GET https://api.nentaf.com/v1/`, reads through `/v1/sql/query`, and sends approved writes through `/v1/sql/execute`. The [getting-started guide](/docs/getting-started/) explains the available entry points, and the [API documentation](/docs/api/) covers authentication, workspace selection, and allowed operations.
 
 There is no native bank sync and no native statement-upload feature. You can give statement data to an agent, review its proposed rows, and let it write the approved entries through the API or MCP connector. That is an assisted import workflow, not passive bank aggregation or a built-in upload screen.
 

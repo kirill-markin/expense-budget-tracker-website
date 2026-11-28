@@ -81,7 +81,7 @@ Create a separate account record for the new bank. Renaming the old one makes it
 
 Record the $1,370 move as a transfer between your own accounts. It isn't salary arriving at the new bank or spending leaving the old one. Record any separately charged transfer fee as an expense. The [bank-transfer guide](/blog/do-bank-transfers-count-as-expenses/) explains these distinctions.
 
-Expense Budget Tracker supports account balances derived from recorded transactions, transfers, and monthly planned-versus-actual budgets. Use those records to follow the cash in each account; keep the migration register in a separate note or spreadsheet. Changing your budget records doesn't change instructions held by payroll, a bank, or a merchant. The [getting-started guide](/docs/getting-started/) covers the app setup.
+Nentaf supports account balances derived from recorded transactions, transfers, and monthly planned-versus-actual budgets. Use those records to follow the cash in each account; keep the migration register in a separate note or spreadsheet. Changing your budget records doesn't change instructions held by payroll, a bank, or a merchant. The [getting-started guide](/docs/getting-started/) covers the app setup.
 
 While transfers are in transit, compare each account with its own statement and identify the timing difference. Don't create extra income or an unexplained expense to force the combined number to match. Use the [reconciliation workflow](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) to investigate missing or duplicate entries.
 

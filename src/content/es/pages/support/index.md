@@ -1,6 +1,6 @@
 ---
 title: Soporte
-description: Ayuda e indicaciones para informar de problemas de seguridad en Expense Budget Tracker, incluido el servicio MCP alojado.
+description: Ayuda e indicaciones para informar de problemas de seguridad en Nentaf, incluido el servicio MCP alojado.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ Nunca envíes contraseñas, cookies de sesión, códigos OAuth, tokens de acceso
 
 ## Informes de seguridad
 
-No publiques una posible vulnerabilidad en un issue público de GitHub. Escribe a [markinkirill@gmail.com](mailto:markinkirill@gmail.com) con el asunto **Expense Budget Tracker security report** y una reproducción mínima y depurada. No incluyas credenciales activas ni datos financieros. Si el acceso puede haberse expuesto, revoca primero la conexión desde **Ajustes > Acceso de agentes** y rota cualquier otra credencial afectada.
+No publiques una posible vulnerabilidad en un issue público de GitHub. Escribe a [markinkirill@gmail.com](mailto:markinkirill@gmail.com) con el asunto **Nentaf security report** y una reproducción mínima y depurada. No incluyas credenciales activas ni datos financieros. Si el acceso puede haberse expuesto, revoca primero la conexión desde **Ajustes > Acceso de agentes** y rota cualquier otra credencial afectada.
 
 ## Errores, autoalojamiento y comunidad
 

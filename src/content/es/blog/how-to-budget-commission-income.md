@@ -318,9 +318,9 @@ Si la retención parece demasiado alta o demasiado baja a lo largo del año, usa
 
 El derecho a cobrar comisiones es una cuestión distinta de las retenciones. La [descripción general de las comisiones del Departamento de Trabajo de Estados Unidos](https://www.dol.gov/general/topic/wages/commissions) define una comisión como un pago basado en la cuantía de las ventas e indica que la propia FLSA no exige el pago de comisiones. El plan de compensación, los registros de la empresa, otras normas federales y la legislación estatal pueden seguir siendo relevantes. Usa la fuente adecuada para cada pregunta concreta en vez de tratar una fórmula presupuestaria como una conclusión jurídica.
 
-## Cómo encaja Expense Budget Tracker
+## Cómo encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) puede gestionar la parte del presupuesto familiar relacionada con las comisiones sin pretender ser un sistema de comisiones o nóminas:
+[Nentaf](/es/features/) puede gestionar la parte del presupuesto familiar relacionada con las comisiones sin pretender ser un sistema de comisiones o nóminas:
 
 - introduce manualmente los ingresos cobrados y los gastos realizados
 - establece importes mensuales planificados para ingresos y gastos y compáralos después con los reales

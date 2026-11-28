@@ -199,9 +199,9 @@ IRS 常见问题也采用了这一区分：对于 FLSA 要求的 1.5 倍加班�
 
 将账本与银行余额核对，确认每笔工资和转账，不要把并不存在的结余带进下个月。[如何将预算与银行余额对账](/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)提供了完整流程。
 
-## Expense Budget Tracker 能发挥什么作用
+## Nentaf 能发挥什么作用
 
-[Expense Budget Tracker](/zh/features/)可以让加班收入的预算安排保持清楚可见，同时不会试图替你做工资或税务判断：
+[Nentaf](/zh/features/)可以让加班收入的预算安排保持清楚可见，同时不会试图替你做工资或税务判断：
 
 - 将每笔已经到账的工资手动记录为收入
 - 用备注记录基本金额、加班结余、工资周期或异常的工资扣款

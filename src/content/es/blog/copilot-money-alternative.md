@@ -1,6 +1,6 @@
 ---
 title: "Alternativa a Copilot Money: código abierto y multidivisa"
-description: "Compara Copilot Money y Expense Budget Tracker: sincronización bancaria, monedas, acceso compartido y coste. Prueba a migrar unos pocos datos CSV antes de cambiar."
+description: "Compara Copilot Money y Nentaf: sincronización bancaria, monedas, acceso compartido y coste. Prueba a migrar unos pocos datos CSV antes de cambiar."
 date: "2026-03-19"
 updated: "2026-09-20"
 image: "/blog/copilot-money-alternative-v2.png"
@@ -14,15 +14,15 @@ keywords:
 
 Una cuenta corriente en USD y una cuenta en EUR necesitan saldos separados, aunque quieras un único informe de gastos del hogar. Copilot Money solo admite USD actualmente, así que este es un motivo concreto para plantearse una **alternativa a Copilot Money**. La solución que documenta para otras monedas consiste en introducir manualmente el importe convertido. Su [guía sobre monedas](https://help.copilot.money/en/articles/10715424-international-currency) explica esta limitación.
 
-Expense Budget Tracker es una alternativa de código abierto que conserva los movimientos en su moneda original y los convierte para los informes. También permite invitar a otras personas a un espacio de trabajo y alojar la aplicación por tu cuenta. A cambio, tendrás que seguir registrando los movimientos: no hay sincronización bancaria automática ni un importador nativo de Copilot Money. Introduces las transacciones en el navegador o revisas la propuesta de importación de un agente externo.
+Nentaf es una alternativa de código abierto que conserva los movimientos en su moneda original y los convierte para los informes. También permite invitar a otras personas a un espacio de trabajo y alojar la aplicación por tu cuenta. A cambio, tendrás que seguir registrando los movimientos: no hay sincronización bancaria automática ni un importador nativo de Copilot Money. Introduces las transacciones en el navegador o revisas la propuesta de importación de un agente externo.
 
-Esta comparación se basa en la documentación publicada de ambos productos, consultada el 20 de septiembre de 2026. No describe una migración que hayamos realizado. Expense Budget Tracker es nuestro producto; lo que te ayudará a decidir es comprobar si su forma de trabajar encaja con tus cuentas.
+Esta comparación se basa en la documentación publicada de ambos productos, consultada el 20 de septiembre de 2026. No describe una migración que hayamos realizado. Nentaf es nuestro producto; lo que te ayudará a decidir es comprobar si su forma de trabajar encaja con tus cuentas.
 
 ![Una persona prueba a colocar una caja en una barca mientras otras dos esperan en el muelle](/blog/copilot-money-alternative-v2.png)
 
 ## Compara el trabajo que tendrás cada semana
 
-| Necesidad | Copilot Money | Expense Budget Tracker |
+| Necesidad | Copilot Money | Nentaf |
 |---|---|---|
 | Movimientos bancarios | Las conexiones bancarias incorporan los movimientos a la app | Registro manual o importaciones revisadas mediante un agente externo o un script |
 | Monedas | USD; sin conversión nativa de divisas | Movimientos en su moneda original, con tipos de cambio diarios disponibles para los informes |
@@ -34,9 +34,9 @@ Esta comparación se basa en la documentación publicada de ambos productos, con
 
 La [web de Copilot Money](https://www.copilot.money/) recoge las plataformas y los precios. Su [guía de inicio rápido](https://help.copilot.money/en/articles/11157550-quick-start-guide) describe la disponibilidad en Estados Unidos, las conexiones bancarias, los presupuestos, las suscripciones y las inversiones. Sí permite compartir el acceso: las [instrucciones para compartir con tu pareja](https://help.copilot.money/en/articles/4523792-sharing-your-account-with-a-partner) explican cómo hacerlo mediante una misma cuenta.
 
-En el caso de Expense Budget Tracker, consulta los [precios actuales](/es/pricing/) antes de decidir. Que sea gratuito durante la beta no significa que vaya a serlo siempre. Alojarlo por tu cuenta también significa hacerte cargo de las actualizaciones y las copias de seguridad; la [guía de autoalojamiento](/es/docs/self-hosting/) explica qué implica. Un proveedor externo de IA puede seguir procesando los datos financieros que le facilites, aunque alojes la aplicación por tu cuenta.
+En el caso de Nentaf, consulta los [precios actuales](/es/pricing/) antes de decidir. Que sea gratuito durante la beta no significa que vaya a serlo siempre. Alojarlo por tu cuenta también significa hacerte cargo de las actualizaciones y las copias de seguridad; la [guía de autoalojamiento](/es/docs/self-hosting/) explica qué implica. Un proveedor externo de IA puede seguir procesando los datos financieros que le facilites, aunque alojes la aplicación por tu cuenta.
 
-Si las actualizaciones bancarias automáticas son lo que mantiene tu presupuesto al día, tener que revisar los movimientos antes de registrarlos puede añadir un trabajo que no quieras asumir cada semana. Expense Budget Tracker tampoco sustituye la detección automática de suscripciones ni la gestión de carteras de inversión. Si te importa más conservar las monedas por separado o controlar el alojamiento, prueba a migrar unos pocos datos antes de trasladar tu historial.
+Si las actualizaciones bancarias automáticas son lo que mantiene tu presupuesto al día, tener que revisar los movimientos antes de registrarlos puede añadir un trabajo que no quieras asumir cada semana. Nentaf tampoco sustituye la detección automática de suscripciones ni la gestión de carteras de inversión. Si te importa más conservar las monedas por separado o controlar el alojamiento, prueba a migrar unos pocos datos antes de trasladar tu historial.
 
 ## Qué puedes trasladar con una exportación de Copilot Money
 
@@ -72,7 +72,7 @@ No intentes recuperar la moneda de una cuenta extranjera cambiando la etiqueta d
 
 ## Comprueba los saldos antes de comparar informes
 
-Este ejemplo de prueba utiliza los signos normalizados de Expense Budget Tracker: las salidas son negativas; los ingresos, las transferencias recibidas y los reembolsos son positivos. Estos signos describen el registro contable de destino, no el formato CSV de Copilot Money. Los importes son ficticios.
+Este ejemplo de prueba utiliza los signos normalizados de Nentaf: las salidas son negativas; los ingresos, las transferencias recibidas y los reembolsos son positivos. Estos signos describen el registro contable de destino, no el formato CSV de Copilot Money. Los importes son ficticios.
 
 | Cuenta | Saldo inicial | Movimientos contabilizados | Saldo final |
 |---|---:|---|---:|
@@ -84,7 +84,7 @@ La cuenta corriente cuadra así: `1,000 + 500 − 80 + 20 − 200 − 3 = 1,237`
 
 En esta prueba, el gasto neto en USD es de $63 y el gasto neto en EUR es de €45. No los sumes para obtener «108» de gasto del hogar. Primero, contrasta cada uno de los tres saldos finales con su propia documentación. Después, utiliza una moneda de informe y los tipos de cambio disponibles para comparar los importes.
 
-Los tipos de cambio de los informes no indican qué conversión aplicó realmente el banco. Una transferencia entre monedas necesita el importe real contabilizado en cada lado. Comprueba la cobertura de tipos de cambio para todas las monedas que necesites; Expense Budget Tracker no promete admitir cualquier moneda. La [guía de presupuestos multidivisa](/es/blog/multi-currency-budgeting-for-expats/) explica las monedas admitidas y la diferencia entre la conversión para informes y la conciliación de cuentas.
+Los tipos de cambio de los informes no indican qué conversión aplicó realmente el banco. Una transferencia entre monedas necesita el importe real contabilizado en cada lado. Comprueba la cobertura de tipos de cambio para todas las monedas que necesites; Nentaf no promete admitir cualquier moneda. La [guía de presupuestos multidivisa](/es/blog/multi-currency-budgeting-for-expats/) explica las monedas admitidas y la diferencia entre la conversión para informes y la conciliación de cuentas.
 
 ## Decide después de la prueba, antes de trasladar años de datos
 

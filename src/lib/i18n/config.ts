@@ -1,5 +1,4 @@
-export const SITE_URL = "https://expense-budget-tracker.com";
-export const SITE_NAME = "Expense Budget Tracker";
+export { SITE_NAME, SITE_URL } from "../site";
 
 // Locale keys are stable route and content directory slugs.
 export const DEFAULT_LOCALE = "en";

@@ -1,10 +1,10 @@
 ---
 title: "Claude Code、Codex 与 OpenClaw 如何接入 AI 记账工具"
-description: "介绍如何把 Claude Code、Codex 或 OpenClaw 连接到开源的 Expense Budget Tracker。只需提供一个发现 URL，确认邮箱验证码，代理就能自行完成登录、保存 ApiKey，并开始导入和查询账务数据。"
+description: "介绍如何把 Claude Code、Codex 或 OpenClaw 连接到开源的 Nentaf。只需提供一个发现 URL，确认邮箱验证码，代理就能自行完成登录、保存 ApiKey，并开始导入和查询账务数据。"
 date: "2026-03-10"
 keywords:
   - "AI 记账"
-  - "Expense Budget Tracker"
+  - "Nentaf"
   - "Claude Code"
   - "OpenAI Codex"
   - "OpenClaw"
@@ -24,9 +24,9 @@ keywords:
 
 这套流程不是不能用，只是不够适合代理。
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 现在为 [Claude Code](https://docs.anthropic.com/en/docs/claude-code)、OpenAI Codex 和 OpenClaw 这类终端代理提供了公开的发现入口：
+[Nentaf](https://nentaf.com/zh/) 现在为 [Claude Code](https://docs.anthropic.com/en/docs/claude-code)、OpenAI Codex 和 OpenClaw 这类终端代理提供了公开的发现入口：
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 用户只需要把这一条链接交给代理，然后回答两个问题：
 
@@ -47,7 +47,7 @@ keywords:
 准确地址如下：
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 这个端点会返回一份机器可读的发现文档，代理可以直接从中读出：
@@ -62,7 +62,7 @@ https://api.expense-budget-tracker.com/v1/
 ## 给 Claude Code 的示例提示词
 
 ```text
-请使用 https://api.expense-budget-tracker.com/v1/ 连接到我的 Expense Budget Tracker 账户。
+请使用 https://api.nentaf.com/v1/ 连接到我的 Nentaf 账户。
 需要登录时，先向我询问邮箱，再等待我提供收件箱里的 8 位验证码。
 完成设置后，把返回的 ApiKey 保存在聊天上下文之外，然后从 ~/Downloads/chase-march-2026.csv 导入交易，并核对最终余额是否正确。
 ```
@@ -70,7 +70,7 @@ https://api.expense-budget-tracker.com/v1/
 ## 给 Codex 的示例提示词
 
 ```text
-请通过 https://api.expense-budget-tracker.com/v1/ 连接我的 Expense Budget Tracker。
+请通过 https://api.nentaf.com/v1/ 连接我的 Nentaf。
 当你需要登录信息时，先向我询问邮箱，再询问 8 位验证码。
 连接完成后，保存 ApiKey，查看 /schema，并展示我最近 20 条交易以及本月的杂货支出总额。
 ```
@@ -78,7 +78,7 @@ https://api.expense-budget-tracker.com/v1/
 ## 给 OpenClaw 的示例提示词
 
 ```text
-请通过 https://api.expense-budget-tracker.com/v1/ 自行接入 Expense Budget Tracker。
+请通过 https://api.nentaf.com/v1/ 自行接入 Nentaf。
 登录后，把我的个人工作区保存为这个 ApiKey 的默认工作区，并导入我上传的 CSV 文件。
 能复用现有分类就优先复用；如果发现余额对不上，请明确告诉我。
 ```
@@ -92,7 +92,7 @@ https://api.expense-budget-tracker.com/v1/
 代理首先从这里开始：
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 返回结果会告诉它先执行 `send_code`，给出认证域名上的引导 URL，并指向运行时 schema 与开源实现链接。
@@ -102,7 +102,7 @@ curl https://api.expense-budget-tracker.com/v1/
 代理会把邮箱地址发送到认证服务：
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
+curl -X POST https://auth.nentaf.com/api/agent/send-code \
   -H "Content-Type: application/json" \
   -d '{"email":"user@example.com"}'
 ```
@@ -118,7 +118,7 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
 接着代理调用：
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
+curl -X POST https://auth.nentaf.com/api/agent/verify-code \
   -H "Content-Type: application/json" \
   -d '{
     "code":"12345678",
@@ -136,21 +136,21 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
 验证码校验通过后，代理会使用 `Authorization: ApiKey <key>` 读取账户信息：
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/me \
+curl https://api.nentaf.com/v1/me \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 然后列出可用工作区：
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/workspaces \
+curl https://api.nentaf.com/v1/workspaces \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 如果有需要，它还可以创建新的工作区，或者通过 `POST /v1/workspaces/{workspaceId}/select` 显式保存现有工作区：
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/select \
+curl -X POST https://api.nentaf.com/v1/workspaces/workspace_123/select \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
@@ -159,7 +159,7 @@ curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/
 完成以上步骤后，常规数据操作就通过应用域名上的接口进行：
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql \
+curl -X POST https://api.nentaf.com/v1/sql \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ" \
   -H "X-Workspace-Id: workspace_123" \
   -H "Content-Type: application/json" \
@@ -214,13 +214,13 @@ curl -X POST https://api.expense-budget-tracker.com/v1/sql \
 
 ## 支持代理接入的开源记账工具
 
-Expense Budget Tracker 采用 MIT 许可证，并已完整开源：
+Nentaf 采用 MIT 许可证，并已完整开源：
 
-- [项目网站](https://expense-budget-tracker.com/zh/)
+- [项目网站](https://nentaf.com/zh/)
 - [GitHub 仓库](https://github.com/kirill-markin/expense-budget-tracker)
 - [GitHub README](https://github.com/kirill-markin/expense-budget-tracker/blob/main/README.md)
-- [AI 代理接入文档](https://expense-budget-tracker.com/zh/docs/agent-setup/)
-- [API 参考文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [AI 代理接入文档](https://nentaf.com/zh/docs/agent-setup/)
+- [API 参考文档](https://nentaf.com/zh/docs/api/)
 
 如果你想自行部署，可以从这里开始：
 
@@ -233,7 +233,7 @@ make up
 如果你只是想直接用托管版，那就把这条地址交给你的代理：
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 这已经足够让 Claude Code、Codex 或 OpenClaw 自行发起登录流程、保存连接信息，并开始处理你的账务数据。

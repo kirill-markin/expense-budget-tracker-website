@@ -69,9 +69,9 @@ En una sola sentada, yo apuntaría:
 
 Si el propio mes sigue sintiéndose inestable, estas guías complementarias son un mejor punto de partida:
 
-- [Cómo hacer un presupuesto de mínimos en 2026](https://expense-budget-tracker.com/es/blog/how-to-make-a-bare-bones-budget/)
-- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
-- [Cómo ir un mes por delante en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo hacer un presupuesto de mínimos en 2026](https://nentaf.com/es/blog/how-to-make-a-bare-bones-budget/)
+- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo ir un mes por delante en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
 
 ## Reconstruye por capas para que la meta siga siendo útil
 
@@ -87,7 +87,7 @@ Usa tres líneas de reposición:
 
 La primera victoria es funcional, no impresionante. Si el fondo cayó de 9.000 $ a 6.200 $, el siguiente hito útil puede ser una franquicia del seguro, un mes de gastos esenciales o la cifra que haga menos caro el próximo imprevisto. Si el fondo cayó casi a cero, ese primer colchón importa todavía más.
 
-Si todavía no has fijado bien la meta a largo plazo, lee después [Cuánto fondo de emergencia debería tener en 2026](https://expense-budget-tracker.com/es/blog/how-much-emergency-fund-should-i-have/).
+Si todavía no has fijado bien la meta a largo plazo, lee después [Cuánto fondo de emergencia debería tener en 2026](https://nentaf.com/es/blog/how-much-emergency-fund-should-i-have/).
 
 ## Separa la reconstrucción de emergencias reales de los gastos futuros previsibles
 
@@ -112,8 +112,8 @@ Si no, el fondo de emergencia acaba cargando con la culpa de no crecer cuando el
 
 Estos artículos relacionados ayudan si ese desenfoque es el problema principal:
 
-- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## Elige un método de reposición que puedas repetir
 
@@ -162,7 +162,7 @@ Ejemplos:
 
 Eso hace que la reconstrucción siga avanzando incluso en los meses más flojos.
 
-Si la volatilidad de ingresos es el problema principal, [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-irregular-income/) entra más a fondo.
+Si la volatilidad de ingresos es el problema principal, [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/es/blog/how-to-budget-with-irregular-income/) entra más a fondo.
 
 ## El dinero tiene que salir de algún sitio concreto
 
@@ -210,7 +210,7 @@ Eso significa:
 - no recortar de forma irreal la compra, los suministros o el transporte para alcanzar una meta de ahorro
 - si hace falta, usar una aportación de reconstrucción más pequeña que de verdad pueda quedarse en su sitio
 
-Si la tensión está entre deuda y ahorro, [Pagar deudas o crear primero un fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/pay-off-debt-or-build-emergency-fund-first/) es el mejor artículo complementario.
+Si la tensión está entre deuda y ahorro, [Pagar deudas o crear primero un fondo de emergencia en 2026](https://nentaf.com/es/blog/pay-off-debt-or-build-emergency-fund-first/) es el mejor artículo complementario.
 
 ## Si el fondo cubrió facturas normales, trátalo como una señal del presupuesto
 
@@ -235,7 +235,7 @@ Eso puede implicar:
 - mover costes anuales a fondos para gastos previstos
 - reorganizar el calendario de facturas entre cobros
 
-Si esto vino de una interrupción laboral, [Cómo hacer un presupuesto después de un despido en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-after-a-layoff/) probablemente sea el artículo más relevante para leer primero.
+Si esto vino de una interrupción laboral, [Cómo hacer un presupuesto después de un despido en 2026](https://nentaf.com/es/blog/how-to-budget-after-a-layoff/) probablemente sea el artículo más relevante para leer primero.
 
 ## Dale al plan de reconstrucción una línea de meta clara
 
@@ -270,9 +270,9 @@ Una vez al mes, revisa:
 
 Cinco minutos bastan si las categorías y los saldos ya están reunidos en un mismo sitio.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien para **cómo reconstruir tu fondo de emergencia** porque esto no es solo una pregunta sobre una cuenta de ahorro. Es una pregunta de visibilidad del presupuesto completo.
+[Nentaf](https://nentaf.com/es/) encaja bien para **cómo reconstruir tu fondo de emergencia** porque esto no es solo una pregunta sobre una cuenta de ahorro. Es una pregunta de visibilidad del presupuesto completo.
 
 Las partes útiles son muy prácticas:
 
@@ -285,12 +285,12 @@ Las partes útiles son muy prácticas:
 
 Si los datos de origen están desordenados, empieza por importar bien las cuentas:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Si quieres la configuración general del producto, aquí están también las páginas principales:
 
-- [Funciones](https://expense-budget-tracker.com/es/features/)
-- [Primeros pasos](https://expense-budget-tracker.com/es/docs/getting-started/)
+- [Funciones](https://nentaf.com/es/features/)
+- [Primeros pasos](https://nentaf.com/es/docs/getting-started/)
 
 ## La mejor regla
 

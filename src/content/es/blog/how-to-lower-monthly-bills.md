@@ -194,11 +194,11 @@ Si quieres la versión más simple, mueve el importe exacto que ahorraste en cua
 
 Así es como las pequeñas victorias dejan de evaporarse.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
 Este flujo de trabajo es más fácil cuando los cargos recurrentes viven en el mismo sistema que el resto del presupuesto.
 
-[Expense Budget Tracker](/es/features/) encaja en este flujo de trabajo porque te permite revisar transacciones importadas, detectar comercios recurrentes, comparar los totales por categoría antes y después, y mandar el dinero liberado a un objetivo visible en vez de dejarlo suelto dentro del mes.
+[Nentaf](/es/features/) encaja en este flujo de trabajo porque te permite revisar transacciones importadas, detectar comercios recurrentes, comparar los totales por categoría antes y después, y mandar el dinero liberado a un objetivo visible en vez de dejarlo suelto dentro del mes.
 
 El valor práctico es simple. Puedes ver si el plan de teléfono más barato realmente se mantuvo, si el seguro de verdad bajó después de la renovación y si el dinero que liberaste está construyendo un colchón de emergencia o financiando discretamente gastos aleatorios del fin de semana.
 

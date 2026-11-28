@@ -186,9 +186,9 @@ Este es uno de esos casos en los que el software ayuda porque el trabajo aburrid
 
 Si tus datos están desperdigados, empieza por [Cómo importar extractos bancarios a un rastreador de gastos en 2026](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) y [Cómo conciliar tu presupuesto con tu saldo bancario en 2026](/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/).
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/) resulta útil para un presupuesto después de un despido porque la parte difícil no es escribir "gasta menos" en un papel. La parte difícil es mantener el efectivo, las categorías y el calendario conectados con movimientos reales.
+[Nentaf](/es/) resulta útil para un presupuesto después de un despido porque la parte difícil no es escribir "gasta menos" en un papel. La parte difícil es mantener el efectivo, las categorías y el calendario conectados con movimientos reales.
 
 El producto ya encaja bien con ese flujo:
 

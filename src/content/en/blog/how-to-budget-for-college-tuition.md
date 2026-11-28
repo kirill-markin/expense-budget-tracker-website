@@ -43,7 +43,7 @@ Then turn that into a term-level cash view:
 
 That is the core of a practical **college cost of attendance budget**.
 
-Keep loans visually separate. Loans can close a gap, but they do not make the year cheaper. They just move part of the cost into a future budget, which is why it helps to keep them distinct from the rest of your plan and later from [student loan payments](https://expense-budget-tracker.com/blog/how-to-budget-for-student-loan-payments/).
+Keep loans visually separate. Loans can close a gap, but they do not make the year cheaper. They just move part of the cost into a future budget, which is why it helps to keep them distinct from the rest of your plan and later from [student loan payments](https://nentaf.com/blog/how-to-budget-for-student-loan-payments/).
 
 Here is a plain example:
 
@@ -75,7 +75,7 @@ Put every college cash event on one timeline:
 - book-buying window
 - travel dates
 
-That is the same logic behind [using a bill calendar for budgeting](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/). College is not one giant bill. It is a cluster of dates.
+That is the same logic behind [using a bill calendar for budgeting](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/). College is not one giant bill. It is a cluster of dates.
 
 Example:
 
@@ -110,7 +110,7 @@ Compare the options in plain language:
 
 If the plan starts in June, then June belongs in the college budget whether you feel ready or not.
 
-This is also where account structure matters. If tuition money sits in one account, living expenses sit in another, and parents are moving money between them, keep that flow explicit. The same habits from [budgeting with multiple bank accounts](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) work well here too: decide where tuition cash waits, which account pays the school, and which transfer dates need to happen before the portal deadline.
+This is also where account structure matters. If tuition money sits in one account, living expenses sit in another, and parents are moving money between them, keep that flow explicit. The same habits from [budgeting with multiple bank accounts](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) work well here too: decide where tuition cash waits, which account pays the school, and which transfer dates need to happen before the portal deadline.
 
 ## Separate tuition from the costs that never hit the portal
 
@@ -133,7 +133,7 @@ That split matters because it answers two separate questions:
 1. how much is due to the school
 2. how much the semester costs outside the school bill
 
-Some of those categories overlap with [back-to-school budgeting](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/), but college is a bigger version of the problem. The costs are spread across more months, often more accounts, and sometimes a second household.
+Some of those categories overlap with [back-to-school budgeting](https://nentaf.com/blog/how-to-budget-for-back-to-school/), but college is a bigger version of the problem. The costs are spread across more months, often more accounts, and sometimes a second household.
 
 ## Time 529 money to real qualified expenses
 
@@ -225,11 +225,11 @@ Then give that buffer a monthly saving target:
 
 If the fall buffer target is $1,100 and you have five months to save, that is $220 per month. Annoying in March, maybe. Still much better than scrambling for the same $1,100 in August.
 
-That is exactly what [sinking funds](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) are for. They turn predictable semester costs into manageable monthly work.
+That is exactly what [sinking funds](https://nentaf.com/blog/how-to-track-sinking-funds/) are for. They turn predictable semester costs into manageable monthly work.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because college money behaves like a real cash-flow project, not like one annual number you glance at and forget.
+[Nentaf](https://nentaf.com/features/) fits this workflow because college money behaves like a real cash-flow project, not like one annual number you glance at and forget.
 
 The useful setup is straightforward:
 

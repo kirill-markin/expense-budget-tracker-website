@@ -234,9 +234,9 @@ Con eso basta para seguir cuerdo.
 
 No necesitas una hoja de cálculo con 14 pestañas. Necesitas un sitio donde los reembolsos aplazados dejen de ser una historia confusa.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja en este flujo por la parte del dinero, no por la parte del archivo documental.
+[Nentaf](/es/features/) encaja en este flujo por la parte del dinero, no por la parte del archivo documental.
 
 Esa diferencia importa.
 
@@ -251,7 +251,7 @@ La app te ayuda a mantener honestas estas piezas:
 
 Eso la convierte en una buena base para la parte de flujo de caja del seguimiento de la HSA.
 
-Tus recibos, PDFs de EOB y documentos del proveedor pueden quedarse en tu sistema de archivos normal. Expense Budget Tracker no necesita fingir que es tu caja fuerte documental fiscal para ser útil aquí.
+Tus recibos, PDFs de EOB y documentos del proveedor pueden quedarse en tu sistema de archivos normal. Nentaf no necesita fingir que es tu caja fuerte documental fiscal para ser útil aquí.
 
 Si tu gasto médico ya está repartido entre varias tarjetas y cuentas, [Cómo importar extractos bancarios a un rastreador de gastos en 2026](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) es la guía complementaria adecuada. Si estás configurando el producto desde cero, empieza con la [guía de introducción](/es/docs/getting-started/).
 

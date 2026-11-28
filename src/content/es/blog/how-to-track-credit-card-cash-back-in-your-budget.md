@@ -160,9 +160,9 @@ Usa el extracto del emisor como fuente de los importes contabilizados. Los panel
 
 Para un proceso más amplio de fin de mes, consulta [Cómo hacer una revisión mensual del presupuesto en 2026](/es/blog/how-to-do-a-monthly-budget-review/) y [Cómo conciliar tu presupuesto con el saldo bancario en 2026](/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/).
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Las funciones de Expense Budget Tracker](/es/features/) facilitan la contabilidad de un **presupuesto con cash back de tarjetas de crédito**:
+[Las funciones de Nentaf](/es/features/) facilitan la contabilidad de un **presupuesto con cash back de tarjetas de crédito**:
 
 - registrar manualmente ingresos, gastos y transferencias en la cuenta donde se contabiliza cada evento
 - comparar los valores mensuales planificados y reales sin eliminar las compras originales
@@ -171,7 +171,7 @@ Para un proceso más amplio de fin de mes, consulta [Cómo hacer una revisión m
 - utilizar un espacio de trabajo compartido cuando más de una persona revise las tarjetas y las recompensas
 - ejecutar flujos opcionales mediante agentes o la API, dirigidos por el usuario, para revisar e introducir datos
 
-Expense Budget Tracker no se conecta a un emisor, no canjea recompensas, no sincroniza de forma pasiva la actividad de la tarjeta, no detecta abonos en el extracto, no los categoriza ni concilia automáticamente, no almacena recibos, no paga la tarjeta ni envía recordatorios de recompensas y pagos. Tú introduces los datos o indicas que se ejecute cada acción. La persona que revisa el extracto sigue decidiendo si un abono es una recompensa general, una oferta vinculada a una compra o un reembolso real.
+Nentaf no se conecta a un emisor, no canjea recompensas, no sincroniza de forma pasiva la actividad de la tarjeta, no detecta abonos en el extracto, no los categoriza ni concilia automáticamente, no almacena recibos, no paga la tarjeta ni envía recordatorios de recompensas y pagos. Tú introduces los datos o indicas que se ejecute cada acción. La persona que revisa el extracto sigue decidiendo si un abono es una recompensa general, una oferta vinculada a una compra o un reembolso real.
 
 ## Preguntas frecuentes sobre el cash back de las tarjetas de crédito
 

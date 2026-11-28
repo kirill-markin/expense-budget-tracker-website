@@ -21,7 +21,7 @@ AUTH_MODE=none make up
 
 Ese pequeño detalle dice mucho sobre lo que supone autoalojar software de finanzas personales. Ejecutar los contenedores es fácil. El verdadero trabajo consiste en decidir quién puede acceder a ellos, dónde residirán las copias de seguridad y qué servicios opcionales pueden recibir datos financieros.
 
-[Expense Budget Tracker](https://github.com/kirill-markin/expense-budget-tracker) es un gestor de presupuestos de código abierto con licencia MIT, construido con Next.js y Postgres. Esta guía refleja el funcionamiento actual del repositorio: un despliegue local con Docker para un solo usuario técnico, una vía documentada para producción con AWS/CDK y endpoints gestionados independientes para la interfaz alojada, MCP y Agent API.
+[Nentaf](https://github.com/kirill-markin/expense-budget-tracker) es un gestor de presupuestos de código abierto con licencia MIT, construido con Next.js y Postgres. Esta guía refleja el funcionamiento actual del repositorio: un despliegue local con Docker para un solo usuario técnico, una vía documentada para producción con AWS/CDK y endpoints gestionados independientes para la interfaz alojada, MCP y Agent API.
 
 ![Persona que revisa un sistema autónomo de recogida de agua de lluvia junto a un depósito de reserva y una manguera desconectada](/blog/self-hosted-open-source-budget-tracker-for-developers-v2.png)
 
@@ -33,11 +33,11 @@ Ese pequeño detalle dice mucho sobre lo que supone autoalojar software de finan
 | --- | --- | --- | --- |
 | Docker Compose local | Postgres en un volumen de Docker en tu máquina | Contenedores, actualizaciones, acceso local y copias de seguridad | Un usuario técnico que quiere principalmente la interfaz web en una sola máquina |
 | Tu cuenta de AWS con la pila CDK documentada | RDS y los servicios de la aplicación en tu cuenta de AWS | AWS, Cloudflare, dominios, certificados, entrega de correo, secretos, monitorización y copias de seguridad | Un despliegue público o multiusuario en el que aceptas el trabajo de infraestructura |
-| Aplicación web gestionada | El entorno alojado de Expense Budget Tracker | Tu cuenta y tu flujo de introducción de datos | Quien quiere la interfaz sin administrar servidores |
+| Aplicación web gestionada | El entorno alojado de Nentaf | Tu cuenta y tu flujo de introducción de datos | Quien quiere la interfaz sin administrar servidores |
 | Conector MCP alojado | El espacio de trabajo alojado, al que se accede mediante el servicio MCP | El consentimiento OAuth y la conexión del cliente | Un agente compatible con MCP que necesita acceso de lectura o escritura con permisos limitados |
 | Agent API alojada | El espacio de trabajo alojado, al que se accede mediante el servicio API | Una ApiKey de larga duración, la selección del espacio de trabajo y sentencias SQL revisadas | Scripts y agentes de terminal que pueden hacer llamadas HTTP directamente |
 
-El comando local de Compose **no** crea `api.your-domain.com` ni `mcp.your-domain.com`. Esas interfaces de acceso automatizado pertenecen a la arquitectura de AWS y al servicio gestionado. Conectar un cliente a `https://mcp.expense-budget-tracker.com/mcp` significa usar el espacio de trabajo alojado, no acceder al contenedor de Postgres de tu portátil.
+El comando local de Compose **no** crea `api.your-domain.com` ni `mcp.your-domain.com`. Esas interfaces de acceso automatizado pertenecen a la arquitectura de AWS y al servicio gestionado. Conectar un cliente a `https://mcp.nentaf.com/mcp` significa usar el espacio de trabajo alojado, no acceder al contenedor de Postgres de tu portátil.
 
 Esta distinción es la primera decisión que debes tomar con cualquier gestor de presupuesto autoalojado: ¿quieres control local sobre la aplicación web y la base de datos, o integraciones remotas que requieren un despliegue más amplio?
 
@@ -156,12 +156,12 @@ La pila CDK incluye infraestructura gestionada para las copias de seguridad de l
 
 ### Interfaz gestionada, MCP alojado y Agent API alojada
 
-La interfaz gestionada empieza en [app.expense-budget-tracker.com](https://app.expense-budget-tracker.com). Es la opción que exige menos trabajo operativo, pero el operador del servicio y los proveedores de alojamiento forman parte del perímetro de confianza de tus datos. Lee la [política de privacidad](/es/privacy/) antes de introducir allí datos financieros reales.
+La interfaz gestionada empieza en [app.nentaf.com](https://app.nentaf.com). Es la opción que exige menos trabajo operativo, pero el operador del servicio y los proveedores de alojamiento forman parte del perímetro de confianza de tus datos. Lee la [política de privacidad](/es/privacy/) antes de introducir allí datos financieros reales.
 
 Un cliente compatible con MCP puede conectarse a:
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 El conector MCP alojado usa OAuth en el navegador. El ámbito obligatorio `expenses:read` permite descubrir espacios de trabajo, inspeccionar el esquema y ejecutar consultas de lectura. `expenses:write` es independiente y se necesita para `sql_execute`. Empieza con acceso de solo lectura, a menos que el cliente necesite realmente crear, cambiar o eliminar registros financieros. El cliente MCP también puede recibir los datos que devuelven las herramientas, por lo que su propia política de privacidad importa. Consulta la [guía del conector MCP](/es/docs/mcp-connector/) para ver el proceso completo.
@@ -170,7 +170,7 @@ La Agent API alojada es una interfaz distinta con una credencial diferente. Empi
 
 ```bash
 curl --fail --silent --show-error \
-  https://api.expense-budget-tracker.com/v1/
+  https://api.nentaf.com/v1/
 ```
 
 Después de que el flujo de alta mediante un código enviado por correo devuelva una clave de larga duración, las solicitudes directas usan:

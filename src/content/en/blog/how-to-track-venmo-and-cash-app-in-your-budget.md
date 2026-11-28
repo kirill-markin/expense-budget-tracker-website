@@ -190,9 +190,9 @@ A simple household rule works well:
 
 That reduces two problems at once: hidden cash and messy category drift.
 
-## Where Expense Budget Tracker fits well
+## Where Nentaf fits well
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a good fit for this workflow because P2P cleanup is really a ledger problem:
+[Nentaf](https://nentaf.com/) is a good fit for this workflow because P2P cleanup is really a ledger problem:
 
 - separate accounts when a wallet balance exists
 - transfers that stay transfers

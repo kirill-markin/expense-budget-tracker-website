@@ -177,11 +177,11 @@ Puede que el problema no sea la comida en absoluto. Puede que sea la cobertura d
 
 Un presupuesto ayuda porque enseña cuánto está costando ese horario, categoría por categoría, sin convertir cada día de oficina en un debate moral.
 
-## Cómo haría el seguimiento de esto en Expense Budget Tracker
+## Cómo haría el seguimiento de esto en Nentaf
 
 Este tipo de gasto es difícil de gestionar cuando categorías, saldos y planificación mensual viven en sitios distintos.
 
-[Expense Budget Tracker](/es/features/) encaja bien aquí porque el producto ya te da:
+[Nentaf](/es/features/) encaja bien aquí porque el producto ya te da:
 
 - una cuadrícula de presupuesto mensual para comparar el gasto planificado frente al real
 - seguimiento de saldos de cuentas para que los costes de los días de oficina sigan conectados con el efectivo disponible real

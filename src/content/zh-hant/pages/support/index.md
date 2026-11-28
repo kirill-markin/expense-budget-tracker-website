@@ -1,6 +1,6 @@
 ---
 title: 支援
-description: Expense Budget Tracker 的支援和安全通報指引，包含託管 MCP 服務。
+description: Nentaf 的支援和安全通報指引，包含託管 MCP 服務。
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ sections:
 
 ## 安全通報
 
-請勿在公開的 GitHub 議題揭露疑似漏洞。請寄信至 [markinkirill@gmail.com](mailto:markinkirill@gmail.com)，主旨使用 **Expense Budget Tracker security report**，附上最精簡、已去除敏感資訊的重現步驟。請勿附上仍有效的憑證或財務資料。如果懷疑存取憑證外洩，請先在 **設定 > 代理程式與其他程式的存取權限**（Settings > Agent and Program Access）撤銷該連線，再更換其他受影響的憑證。
+請勿在公開的 GitHub 議題揭露疑似漏洞。請寄信至 [markinkirill@gmail.com](mailto:markinkirill@gmail.com)，主旨使用 **Nentaf security report**，附上最精簡、已去除敏感資訊的重現步驟。請勿附上仍有效的憑證或財務資料。如果懷疑存取憑證外洩，請先在 **設定 > 代理程式與其他程式的存取權限**（Settings > Agent and Program Access）撤銷該連線，再更換其他受影響的憑證。
 
 ## 錯誤回報、自行架設和社群提問
 

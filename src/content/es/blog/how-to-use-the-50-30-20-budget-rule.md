@@ -132,9 +132,9 @@ Mantén esa separación con honestidad.
 
 Si ahora mismo el trabajo principal es amortizar deuda, estos artículos relacionados profundizan más:
 
-- [Cómo seguir el pago de la deuda de tu tarjeta de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-credit-card-debt-payoff/)
-- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-credit-cards/)
-- [Cómo salir del desfase de caja con la tarjeta de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-off-the-credit-card-float/)
+- [Cómo seguir el pago de la deuda de tu tarjeta de crédito en 2026](https://nentaf.com/es/blog/how-to-track-credit-card-debt-payoff/)
+- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-budget-with-credit-cards/)
+- [Cómo salir del desfase de caja con la tarjeta de crédito en 2026](https://nentaf.com/es/blog/how-to-get-off-the-credit-card-float/)
 
 ## Los costes altos de vivienda no rompen la regla. Cambian la forma de usarla.
 
@@ -227,9 +227,9 @@ Si tu bloque de necesidades no deja de subir, ayuda separar entre:
 
 Si ese es el problema de fondo, estos artículos complementarios encajan bien:
 
-- [Cómo presupuestar los gastos variables en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-variable-expenses/)
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
-- [Cómo hacer un presupuesto con saldo acumulado en 2026](https://expense-budget-tracker.com/es/blog/how-to-do-rollover-budgeting/)
+- [Cómo presupuestar los gastos variables en 2026](https://nentaf.com/es/blog/how-to-budget-variable-expenses/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo hacer un presupuesto con saldo acumulado en 2026](https://nentaf.com/es/blog/how-to-do-rollover-budgeting/)
 
 ## Un flujo mensual práctico para la regla de presupuesto 50/30/20
 
@@ -264,11 +264,11 @@ Por eso yo no usaría una **app de presupuesto 50/30/20** ni una hoja de cálcul
 
 Si la estructura de cuentas forma parte del desorden, este artículo ayuda:
 
-- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien en un flujo práctico de **regla de presupuesto 50/30/20** porque el producto ya cubre las piezas que normalmente hacen que este método se sostenga:
+[Nentaf](https://nentaf.com/es/) encaja bien en un flujo práctico de **regla de presupuesto 50/30/20** porque el producto ya cubre las piezas que normalmente hacen que este método se sostenga:
 
 - presupuesto mensual por categorías con visibilidad de lo planificado frente a lo real
 - saldos reales por cuenta, para que los porcentajes sigan vinculados al efectivo disponible de verdad
@@ -281,7 +281,7 @@ Esa combinación importa porque la parte difícil de la **regla de presupuesto 5
 
 Si tu prioridad dentro del bloque del 20 % es primero crear colchón de efectivo en lugar de amortizar deuda, empieza también por aquí:
 
-- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
 
 ## La regla útil
 

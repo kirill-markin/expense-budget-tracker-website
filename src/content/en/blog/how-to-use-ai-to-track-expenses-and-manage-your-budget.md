@@ -12,7 +12,7 @@ There's a more useful way to use AI for expense tracking. Instead of asking the 
 
 ## What "AI expense tracking" actually looks like in practice
 
-Kirill Markin, the creator of [Expense Budget Tracker](https://expense-budget-tracker.com/), has been categorizing every single personal transaction for over five years. He started doing it by hand — then started building tools to make it faster. The current system uses an AI agent that connects directly to the database through a SQL API.
+Kirill Markin, the creator of [Nentaf](https://nentaf.com/), has been categorizing every single personal transaction for over five years. He started doing it by hand — then started building tools to make it faster. The current system uses an AI agent that connects directly to the database through a SQL API.
 
 His weekly routine looks like this: download bank statements (CSV or PDF), drop them into an AI agent, let the agent parse each transaction and record it. The agent already knows his expense categories from previous entries, so it matches most transactions correctly on its own. Kirill reviews what the AI did, fixes the few mistakes, and moves on. The whole process takes about 10 minutes, down from an hour when he was entering everything manually.
 
@@ -20,15 +20,15 @@ The same approach works with many AI tools, including [Claude Code](https://docs
 
 ## How to connect your AI agent to your finances
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is an open-source personal finance system built on Postgres. It supports two complementary connection paths:
+[Nentaf](https://nentaf.com/) is an open-source personal finance system built on Postgres. It supports two complementary connection paths:
 
-1. **Hosted MCP connector.** In an MCP-capable client, add `https://mcp.expense-budget-tracker.com/mcp` and authorize access in your browser through OAuth. The client then uses scoped OAuth access tokens for read and approved-write tools. The server is hosted, so there is no local MCP process to install or keep running. See the [MCP connector guide](/docs/mcp-connector/).
-2. **Direct Agent API.** For terminal agents, scripts, and direct HTTP clients, start at `GET https://api.expense-budget-tracker.com/v1/`. The discovery response guides the agent through email OTP onboarding and returns a long-lived `ApiKey`, sent as `Authorization: ApiKey <key>`. Reads use `POST /v1/sql/query`; approved writes use `POST /v1/sql/execute`. Compatibility `POST /v1/sql` remains available only for atomic multi-statement scripts. See the [API reference](/docs/api/).
+1. **Hosted MCP connector.** In an MCP-capable client, add `https://mcp.nentaf.com/mcp` and authorize access in your browser through OAuth. The client then uses scoped OAuth access tokens for read and approved-write tools. The server is hosted, so there is no local MCP process to install or keep running. See the [MCP connector guide](/docs/mcp-connector/).
+2. **Direct Agent API.** For terminal agents, scripts, and direct HTTP clients, start at `GET https://api.nentaf.com/v1/`. The discovery response guides the agent through email OTP onboarding and returns a long-lived `ApiKey`, sent as `Authorization: ApiKey <key>`. Reads use `POST /v1/sql/query`; approved writes use `POST /v1/sql/execute`. Compatibility `POST /v1/sql` remains available only for atomic multi-statement scripts. See the [API reference](/docs/api/).
 
 With either route, the agent can query your expense data and send approved changes through the dedicated write surface. The direct HTTP route looks like this for a read:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \
@@ -55,7 +55,7 @@ The schema is intentionally flat and simple. Seven tables, clear column names, n
 
 ## Built-in AI chat for quick tasks
 
-Expense Budget Tracker also has an AI assistant built into the web interface. You connect your OpenAI or Anthropic API key in Settings, and the chat gets a `query_database` tool — the same SQL access, but from inside the app.
+Nentaf also has an AI assistant built into the web interface. You connect your OpenAI or Anthropic API key in Settings, and the chat gets a `query_database` tool — the same SQL access, but from inside the app.
 
 This is convenient for quick things: upload a screenshot of a receipt, ask the AI to add it as an expense, confirm, done. The built-in AI follows a strict protocol — it checks your existing categories, looks for duplicate transactions, verifies balances, and only writes to the database after you approve.
 
@@ -63,7 +63,7 @@ For bigger tasks — batch processing multiple bank statements, building automat
 
 ## Why hosted MCP and direct SQL are complementary
 
-The hosted MCP server is the connector-friendly path for clients that speak the protocol. You add one HTTPS endpoint, authorize in the browser through OAuth, and use separate read and write tools. Expense Budget Tracker runs the remote service, so MCP does not require a process on your computer.
+The hosted MCP server is the connector-friendly path for clients that speak the protocol. You add one HTTPS endpoint, authorize in the browser through OAuth, and use separate read and write tools. Nentaf runs the remote service, so MCP does not require a process on your computer.
 
 The direct Agent API is the broad HTTP path for terminal agents, scripts, cron jobs, dashboards, and custom applications. Its discovery and OTP flow yields a long-lived `ApiKey`, while the split SQL endpoints make the read/write boundary explicit.
 
@@ -71,7 +71,7 @@ These are two transports over the same constrained, workspace-scoped data surfac
 
 ## Is it safe to give AI direct database access?
 
-Yes, within the right constraints. The SQL API in Expense Budget Tracker enforces several layers of protection:
+Yes, within the right constraints. The SQL API in Nentaf enforces several layers of protection:
 
 Every query runs through Postgres Row Level Security. The API key is tied to your user and workspace — the AI can only see and modify your expense data, nobody else's.
 
@@ -97,9 +97,9 @@ A few things that make the AI expense tracking workflow smoother, based on real 
 
 ## Getting started
 
-1. Sign up at [expense-budget-tracker.com](https://expense-budget-tracker.com/) (free, open source) or [self-host](https://github.com/kirill-markin/expense-budget-tracker) the app on your own server
-2. For MCP, add `https://mcp.expense-budget-tracker.com/mcp` in a compatible client and authorize through browser OAuth
-3. For direct HTTP, give your agent `GET https://api.expense-budget-tracker.com/v1/` and complete the email OTP flow when asked
+1. Sign up at [nentaf.com](https://nentaf.com/) (free, open source) or [self-host](https://github.com/kirill-markin/expense-budget-tracker) the app on your own server
+2. For MCP, add `https://mcp.nentaf.com/mcp` in a compatible client and authorize through browser OAuth
+3. For direct HTTP, give your agent `GET https://api.nentaf.com/v1/` and complete the email OTP flow when asked
 4. Drop a bank statement into the connected agent and ask it to parse and record your expenses
 
 The AI will discover your database schema, match your expense categories, and start writing transactions. Review what it recorded, fix anything off, and you've got an AI-managed budget running.

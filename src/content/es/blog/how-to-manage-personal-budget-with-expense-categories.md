@@ -81,7 +81,7 @@ Es en esa revisión mensual donde aparece la información útil de verdad. Ahí 
 
 ## Un ejemplo real
 
-Kirill Markin, responsable de Expense Budget Tracker, lleva más de cinco años usando exactamente este método, tanto para sus empresas como para sus finanzas personales. Lo explicó con detalle en este artículo: [Cómo uso la IA para gestionar mis gastos, mis cuentas bancarias y mi presupuesto](https://kirill-markin.com/articles/ai-expense-tracking-bank-accounts-budget/).
+Kirill Markin, responsable de Nentaf, lleva más de cinco años usando exactamente este método, tanto para sus empresas como para sus finanzas personales. Lo explicó con detalle en este artículo: [Cómo uso la IA para gestionar mis gastos, mis cuentas bancarias y mi presupuesto](https://kirill-markin.com/articles/ai-expense-tracking-bank-accounts-budget/).
 
 La versión corta es esta: una vez por semana sube extractos bancarios a un agente de IA, el agente categoriza todo y comprueba los saldos, y él mantiene una previsión móvil a 12 meses que usa para tomar decisiones financieras reales. El método empezó cuando un asesor financiero le enseñó cómo hacen presupuestos las empresas y él aplicó ese mismo enfoque a su dinero personal.
 
@@ -89,6 +89,6 @@ La versión corta es esta: una vez por semana sube extractos bancarios a un agen
 
 Puedes empezar con una hoja de cálculo. Crea las filas (categorías), las columnas (meses) y empieza a rellenar números. Solo eso ya cambia la forma en que piensas sobre tu dinero.
 
-Si quieres tener desde el principio integración con IA y soporte multidivisa, [Expense Budget Tracker](https://expense-budget-tracker.com/es/) es gratuito y de código abierto. Puedes usar la versión alojada o [autoalojarlo](https://github.com/kirill-markin/expense-budget-tracker) en tus propios servidores.
+Si quieres tener desde el principio integración con IA y soporte multidivisa, [Nentaf](https://nentaf.com/es/) es gratuito y de código abierto. Puedes usar la versión alojada o [autoalojarlo](https://github.com/kirill-markin/expense-budget-tracker) en tus propios servidores.
 
 La herramienta importa menos que el hábito. Elige una, categoriza cada movimiento, mantén una previsión y revísala cada mes. Ese es todo el sistema.

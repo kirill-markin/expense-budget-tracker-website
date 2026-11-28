@@ -136,7 +136,7 @@ Trim upgrades, merchandise, or trip length when needed. Keep food, water, ear pr
 
 ## Keep the reserve and the purchases separate
 
-Expense Budget Tracker supports monthly category plans, actual spending, accounts, and transfers. Start with the [getting-started guide](/docs/getting-started/).
+Nentaf supports monthly category plans, actual spending, accounts, and transfers. Start with the [getting-started guide](/docs/getting-started/).
 
 Put expected purchases in the months you will pay them. Keep the festival reserve, group shares, and payment deadlines in a separate worksheet or note you update as money moves.
 

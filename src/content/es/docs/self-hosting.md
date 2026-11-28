@@ -1,6 +1,6 @@
 ---
 title: "Guía de autoalojamiento"
-description: "Ejecuta Expense Budget Tracker en tu propio servidor con Docker Compose y Postgres."
+description: "Ejecuta Nentaf en tu propio servidor con Docker Compose y Postgres."
 ---
 
 ## Requisitos

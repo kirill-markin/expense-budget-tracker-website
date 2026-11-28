@@ -35,12 +35,12 @@ export const FEATURES_PAGE_CONTENT_KO = {
         {
           title: "에이전트 API",
           description:
-            "CLI에서 실행하거나 HTTP를 직접 호출하는 에이전트를 위한 별도 경로입니다. GET https://api.expense-budget-tracker.com/v1/ 요청으로 시작한 뒤 ApiKey로 인증해 제한된 SQL을 실행합니다. 이 경로에도 행 수준 보안(RLS)이 적용됩니다. 워크스페이스를 선택할 수 있고, 요청 횟수 제한과 감사 기능이 제공됩니다.",
+            "CLI에서 실행하거나 HTTP를 직접 호출하는 에이전트를 위한 별도 경로입니다. GET https://api.nentaf.com/v1/ 요청으로 시작한 뒤 ApiKey로 인증해 제한된 SQL을 실행합니다. 이 경로에도 행 수준 보안(RLS)이 적용됩니다. 워크스페이스를 선택할 수 있고, 요청 횟수 제한과 감사 기능이 제공됩니다.",
         },
         {
           title: "호스팅형 MCP 서버",
           description:
-            "OAuth를 지원하는 원격 MCP 클라이언트는 https://mcp.expense-budget-tracker.com/mcp 주소에 연결해 필수 권한인 expenses:read로 재무 데이터를 조회할 수 있습니다. 클라이언트는 선택 권한인 expenses:write도 요청할 수 있습니다. 이 권한은 OAuth 동의 화면에 표시되며 데이터를 추가, 수정 또는 삭제할 때 필요합니다.",
+            "OAuth를 지원하는 원격 MCP 클라이언트는 https://mcp.nentaf.com/mcp 주소에 연결해 필수 권한인 expenses:read로 재무 데이터를 조회할 수 있습니다. 클라이언트는 선택 권한인 expenses:write도 요청할 수 있습니다. 이 권한은 OAuth 동의 화면에 표시되며 데이터를 추가, 수정 또는 삭제할 때 필요합니다.",
         },
         {
           title: "AI 채팅",

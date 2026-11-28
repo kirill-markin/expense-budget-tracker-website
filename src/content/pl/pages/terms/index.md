@@ -1,6 +1,6 @@
 ---
 title: Regulamin
-description: Regulamin korzystania z Expense Budget Tracker.
+description: Regulamin korzystania z Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## Usługa
 
-Expense Budget Tracker to narzędzie do zarządzania finansami osobistymi z otwartym kodem źródłowym. W okresie beta udostępniamy witrynę, aplikację, API i usługę MCP w chmurze bezpłatnie i w takim stanie, w jakim są.
+Nentaf to narzędzie do zarządzania finansami osobistymi z otwartym kodem źródłowym. W okresie beta udostępniamy witrynę, aplikację, API i usługę MCP w chmurze bezpłatnie i w takim stanie, w jakim są.
 
 ## Usługodawca
 
-Usługę Expense Budget Tracker w chmurze świadczy SAMO DANNI EOOD (VAT: BG207395566). Expense Budget Tracker stworzył Kirill Markin. [kirill-markin.com](https://kirill-markin.com/) to jego osobista strona związana z projektem Expense Budget Tracker i powiązanymi narzędziami.
+Usługę Nentaf w chmurze świadczy SAMO DANNI EOOD (VAT: BG207395566). Nentaf stworzył Kirill Markin. [kirill-markin.com](https://kirill-markin.com/) to jego osobista strona związana z projektem Nentaf i powiązanymi narzędziami.
 
 ## Twoje dane
 

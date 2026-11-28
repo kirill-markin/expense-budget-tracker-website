@@ -17,9 +17,9 @@ The usual flow looks like this:
 
 That is workable, but it is not agent-native.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) now exposes a public discovery endpoint for terminal agents such as [Claude Code](https://docs.anthropic.com/en/docs/claude-code), OpenAI Codex, or OpenClaw:
+[Nentaf](https://nentaf.com/) now exposes a public discovery endpoint for terminal agents such as [Claude Code](https://docs.anthropic.com/en/docs/claude-code), OpenAI Codex, or OpenClaw:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 The user gives the agent that one link, then answers two questions:
 
@@ -40,7 +40,7 @@ The project is open source on GitHub:
 This is the exact URL:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 That endpoint returns a machine-readable discovery document. The agent can read:
@@ -55,7 +55,7 @@ This is the core idea: instead of hardcoding onboarding instructions in a prompt
 ## Example prompt for Claude Code
 
 ```text
-Connect to Expense Budget Tracker using https://api.expense-budget-tracker.com/v1/.
+Connect to Nentaf using https://api.nentaf.com/v1/.
 Ask me for the account email, wait for the 8-digit code from my inbox, finish the setup,
 save the returned ApiKey outside chat memory, then import transactions from ~/Downloads/chase-march-2026.csv and verify the final balance.
 ```
@@ -63,7 +63,7 @@ save the returned ApiKey outside chat memory, then import transactions from ~/Do
 ## Example prompt for Codex
 
 ```text
-Use https://api.expense-budget-tracker.com/v1/ to connect to my Expense Budget Tracker account.
+Use https://api.nentaf.com/v1/ to connect to my Nentaf account.
 When you need login information, ask me for the email and then the 8-digit code.
 After setup, save the key, inspect /schema, and show me my latest 20 transactions and total grocery spend this month.
 ```
@@ -71,7 +71,7 @@ After setup, save the key, inspect /schema, and show me my latest 20 transaction
 ## Example prompt for OpenClaw
 
 ```text
-Connect yourself to Expense Budget Tracker through https://api.expense-budget-tracker.com/v1/.
+Connect yourself to Nentaf through https://api.nentaf.com/v1/.
 After login, save my personal workspace as the default for this key and import the CSV file I uploaded.
 Use existing categories when possible, and tell me if any balance does not match.
 ```
@@ -85,7 +85,7 @@ Here is the full HTTP flow behind that setup.
 The agent starts here:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 The response tells it to begin with `send_code`, includes the bootstrap URL on the auth domain, and points to the runtime schema and open-source implementation links.
@@ -95,7 +95,7 @@ The response tells it to begin with `send_code`, includes the bootstrap URL on t
 The agent sends the email address to the auth service:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
+curl -X POST https://auth.nentaf.com/api/agent/send-code \
   -H "Content-Type: application/json" \
   -d '{"email":"user@example.com"}'
 ```
@@ -111,7 +111,7 @@ The user checks the inbox and sends the code back to the agent.
 The agent then calls:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
+curl -X POST https://auth.nentaf.com/api/agent/verify-code \
   -H "Content-Type: application/json" \
   -d '{
     "code":"12345678",
@@ -129,21 +129,21 @@ This is the main improvement over the old manual flow: the user does not need to
 After verification, the agent uses `Authorization: ApiKey <key>` and loads the account:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/me \
+curl https://api.nentaf.com/v1/me \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 Then it lists workspaces:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/workspaces \
+curl https://api.nentaf.com/v1/workspaces \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 If needed, it can create a new workspace or explicitly save an existing one with `POST /v1/workspaces/{workspaceId}/select`.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/select \
+curl -X POST https://api.nentaf.com/v1/workspaces/workspace_123/select \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
@@ -152,7 +152,7 @@ curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/
 After that, normal data work happens through the app domain:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql \
+curl -X POST https://api.nentaf.com/v1/sql \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ" \
   -H "X-Workspace-Id: workspace_123" \
   -H "Content-Type: application/json" \
@@ -207,13 +207,13 @@ If you are building an AI expense tracking workflow, that matters. It removes a 
 
 ## Open-source expense tracker with agent setup
 
-Expense Budget Tracker is MIT licensed and fully open source:
+Nentaf is MIT licensed and fully open source:
 
-- [Project website](https://expense-budget-tracker.com/)
+- [Project website](https://nentaf.com/)
 - [GitHub repository](https://github.com/kirill-markin/expense-budget-tracker)
 - [README on GitHub](https://github.com/kirill-markin/expense-budget-tracker/blob/main/README.md)
-- [AI Agent Setup docs](https://expense-budget-tracker.com/docs/agent-setup/)
-- [API Reference](https://expense-budget-tracker.com/docs/api/)
+- [AI Agent Setup docs](https://nentaf.com/docs/agent-setup/)
+- [API Reference](https://nentaf.com/docs/api/)
 
 If you want to self-host it, start with:
 
@@ -226,7 +226,7 @@ make up
 If you want to use the hosted version, give your agent this URL:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 That is enough for Claude Code, Codex, or OpenClaw to start the login flow on their own.

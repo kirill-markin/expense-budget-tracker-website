@@ -186,9 +186,9 @@ This is one place where software helps because the boring bookkeeping work matte
 
 If your data is scattered, start with [How to Import Bank Statements Into an Expense Tracker in 2026](/blog/how-to-import-bank-statements-into-an-expense-tracker) and [How to Reconcile Your Budget With Your Bank Balance in 2026](/blog/how-to-reconcile-your-budget-with-your-bank-balance).
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/) is useful for a layoff budget because the hard part is not writing "spend less" on paper. The hard part is keeping cash, categories, and timing tied to real transactions.
+[Nentaf](/) is useful for a layoff budget because the hard part is not writing "spend less" on paper. The hard part is keeping cash, categories, and timing tied to real transactions.
 
 The product already matches that workflow well:
 

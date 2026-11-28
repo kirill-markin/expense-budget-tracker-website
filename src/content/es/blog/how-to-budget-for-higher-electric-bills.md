@@ -241,9 +241,9 @@ Busca estas cosas antes de llamar "normal" a la cifra nueva:
 
 Si la factura se sigue pagando desde varias cuentas, o una persona paga la luz mientras otra se ocupa del alquiler y la compra, [Cómo presupuestar con varias cuentas bancarias en 2026](/es/blog/how-to-budget-with-multiple-bank-accounts/) es la guía adecuada para ordenar eso. Si la categoría y los saldos de las cuentas ya no cuadran, lee [Cómo conciliar tu presupuesto con el saldo bancario en 2026](/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/).
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) ayuda aquí porque una factura de luz alta casi nunca se reduce a una sola cifra.
+[Nentaf](/es/features/) ayuda aquí porque una factura de luz alta casi nunca se reduce a una sola cifra.
 
 La tarea práctica consiste en mantener visibles cuatro cosas a la vez:
 

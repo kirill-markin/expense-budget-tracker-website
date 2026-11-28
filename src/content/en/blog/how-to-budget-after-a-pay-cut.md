@@ -286,9 +286,9 @@ That means:
 
 If the situation turns into full job loss later, then move to the more defensive workflow in [How to Budget After a Layoff in 2026](/blog/how-to-budget-after-a-layoff/). But while you are still employed, the first job is to make the smaller income version of the month work cleanly.
 
-## Where Expense Budget Tracker helps
+## Where Nentaf helps
 
-[Expense Budget Tracker](/) is useful here because a pay cut is not only a math problem. It is a timing problem and a category problem at the same time.
+[Nentaf](/) is useful here because a pay cut is not only a math problem. It is a timing problem and a category problem at the same time.
 
 The practical workflow is simple:
 

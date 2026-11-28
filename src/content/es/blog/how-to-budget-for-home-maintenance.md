@@ -65,8 +65,8 @@ Eso no significa que cada reparación deba quedar totalmente cubierta por el fon
 
 Si esa línea ya está borrosa en tu presupuesto, estos artículos relacionados ayudan:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
-- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
 
 ## La regla del 1% es un punto de partida, no una garantía
 
@@ -210,7 +210,7 @@ Eso es especialmente importante si guardas las reservas de la vivienda en una cu
 
 Si tu presupuesto ya mueve varias cuentas a la vez, este artículo complementario es relevante:
 
-- [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Qué hacer con las reparaciones grandes
 
@@ -234,7 +234,7 @@ Así mantienes la honestidad de la categoría de mantenimiento sin fingir que to
 
 Si ya sabes que se acerca un proyecto grande, pertenece al plan anual, no a la sección de "ya lo resolveremos luego" de tu cabeza:
 
-- [Cómo hacer un presupuesto anual en 2026](https://expense-budget-tracker.com/es/blog/how-to-make-an-annual-budget/)
+- [Cómo hacer un presupuesto anual en 2026](https://nentaf.com/es/blog/how-to-make-an-annual-budget/)
 
 ## Dónde encajan el seguro, la HOA y los gastos ligados a los suministros
 
@@ -264,9 +264,9 @@ Algunos conceptos están pegados a los suministros sin ser suministros:
 
 Yo normalmente mantendría eso dentro del mantenimiento del hogar y no en la categoría de la factura de suministros. Forma parte del mantenimiento de los sistemas, no del consumo del servicio.
 
-## Cómo encaja Expense Budget Tracker en este flujo de trabajo
+## Cómo encaja Nentaf en este flujo de trabajo
 
-Si quieres gestionar esto en software, [Expense Budget Tracker](https://expense-budget-tracker.com/es/) cubre las partes que suelen hacer incómodo el presupuesto de mantenimiento del hogar en herramientas más simples:
+Si quieres gestionar esto en software, [Nentaf](https://nentaf.com/es/) cubre las partes que suelen hacer incómodo el presupuesto de mantenimiento del hogar en herramientas más simples:
 
 - planificación mensual por categorías para una línea dedicada al mantenimiento del hogar
 - transacciones importadas desde extractos y exportaciones, para que puedas estimar la cifra inicial con historial real

@@ -172,9 +172,9 @@ Esto se vuelve mucho más sencillo cuando las dos personas pueden ver:
 - la cuenta de la que saldrá el cargo
 - el objetivo de ahorro separado para la franquicia
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja bien en este flujo porque el seguro del coche no es solo una transacción. Es una categoría, una fecha futura, una comprobación de flujo de caja a nivel de cuenta y, a veces, un problema de coordinación dentro del hogar.
+[Nentaf](/es/features/) encaja bien en este flujo porque el seguro del coche no es solo una transacción. Es una categoría, una fecha futura, una comprobación de flujo de caja a nivel de cuenta y, a veces, un problema de coordinación dentro del hogar.
 
 Lo que importa aquí no es una lógica sofisticada de seguros. Es tener visibilidad operativa:
 

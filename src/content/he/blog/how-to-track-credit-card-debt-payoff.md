@@ -140,7 +140,7 @@ keywords:
 
 אם סידור דפי החשבון הוא כרגע החלק המתיש, התחילו גם כאן:
 
-- [איך לייבא דפי חשבון בנקאיים ל-Expense Budget Tracker ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנקאיים ל-Nentaf ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## החזר חוב נעשה קשה יותר כשהחודשים הבאים נשארים ריקים
 
@@ -161,7 +161,7 @@ keywords:
 
 זה חשוב עוד יותר אם ההכנסה שלכם לא סדירה. אם גם זה חלק מהבעיה, המאמר המשלים הזה מתאים יותר:
 
-- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-irregular-income/)
+- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://nentaf.com/he/blog/how-to-budget-with-irregular-income/)
 
 ## אפליקציית תקציב להחזר חובות צריכה לענות בבירור על כמה שאלות משעממות
 
@@ -179,9 +179,9 @@ keywords:
 
 אני רוצה מערכת שמתנהגת כמו פנקס חשבונות ישר, עם שכבת תכנון מחוברת.
 
-## למה Expense Budget Tracker מתאים לזה יותר מרוב אפליקציות התקציב לצרכנים
+## למה Nentaf מתאים לזה יותר מרוב אפליקציות התקציב לצרכנים
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים היטב ל-**איך לעקוב אחרי החזר חוב בכרטיסי אשראי** כי במוצר כבר יש את החלקים שתהליך העבודה הזה צריך:
+[Nentaf](https://nentaf.com/he/) מתאים היטב ל-**איך לעקוב אחרי החזר חוב בכרטיסי אשראי** כי במוצר כבר יש את החלקים שתהליך העבודה הזה צריך:
 
 - יתרות שוטפות לכל חשבון
 - תכנון תקציב חודשי לאורך החודש הנוכחי והחודשים הבאים
@@ -205,9 +205,9 @@ keywords:
 
 אם זה מה שאתם רוצים, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [קראו את מדריך האירוח העצמי](https://expense-budget-tracker.com/he/docs/self-hosting/)
-- [קראו את תיעוד ה-API](https://expense-budget-tracker.com/he/docs/api/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [קראו את מדריך האירוח העצמי](https://nentaf.com/he/docs/self-hosting/)
+- [קראו את תיעוד ה-API](https://nentaf.com/he/docs/api/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 גם שיטת כדור השלג וגם שיטת המפולת יכולות לעבוד.

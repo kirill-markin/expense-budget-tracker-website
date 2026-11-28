@@ -298,9 +298,9 @@ The key is that you move money out only after the operating balance is honest.
 
 Sweeping the account down to a nearly empty number because "money should earn more somewhere else" sounds efficient right until one credit card payment and two pending charges land together.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits this question because **how much should I keep in checking** is not really a single-number problem. It sits at the intersection of category plans, account balances, transfers, and the next few weeks on the calendar.
+[Nentaf](https://nentaf.com/) fits this question because **how much should I keep in checking** is not really a single-number problem. It sits at the intersection of category plans, account balances, transfers, and the next few weeks on the calendar.
 
 The product already matches that workflow well:
 

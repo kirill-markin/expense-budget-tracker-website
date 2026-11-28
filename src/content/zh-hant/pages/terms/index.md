@@ -1,6 +1,6 @@
 ---
 title: 服務條款
-description: Expense Budget Tracker 的服務條款。
+description: Nentaf 的服務條款。
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## 服務
 
-Expense Budget Tracker 是開源的個人理財工具。託管網站、應用程式、API 和 MCP 服務在 Beta 測試期間按現狀免費提供。
+Nentaf 是開源的個人理財工具。託管網站、應用程式、API 和 MCP 服務在 Beta 測試期間按現狀免費提供。
 
 ## 服務提供者
 
-Expense Budget Tracker 的託管服務由 SAMO DANNI EOOD（VAT：BG207395566）提供。Expense Budget Tracker 由 Kirill Markin 開發，[kirill-markin.com](https://kirill-markin.com/) 是他的個人網站，與此產品相關。
+Nentaf 的託管服務由 SAMO DANNI EOOD（VAT：BG207395566）提供。Nentaf 由 Kirill Markin 開發，[kirill-markin.com](https://kirill-markin.com/) 是他的個人網站，與此產品相關。
 
 ## 你的資料
 

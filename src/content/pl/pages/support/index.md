@@ -1,6 +1,6 @@
 ---
 title: Pomoc
-description: Jak uzyskać pomoc i zgłosić problem z bezpieczeństwem w Expense Budget Tracker, także w usłudze MCP w chmurze.
+description: Jak uzyskać pomoc i zgłosić problem z bezpieczeństwem w Nentaf, także w usłudze MCP w chmurze.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ Nie wysyłaj haseł, plików cookie sesji, kodów OAuth, tokenów dostępu ani o
 
 ## Zgłoszenia dotyczące bezpieczeństwa
 
-Jeśli podejrzewasz lukę w zabezpieczeniach, zgłoś ją prywatnie pod adresem [markinkirill@gmail.com](mailto:markinkirill@gmail.com). W temacie wpisz **Expense Budget Tracker security report** i podaj tylko kroki potrzebne do odtworzenia problemu. Z opisu usuń poufne informacje. Nie dołączaj aktywnych danych uwierzytelniających ani danych finansowych. Nie opisuj podejrzewanej luki w publicznym zgłoszeniu na GitHubie. Jeśli ktoś mógł uzyskać nieautoryzowany dostęp, najpierw unieważnij połączenie w sekcji **Ustawienia > Dostęp dla agentów i programów** i wymień pozostałe dane uwierzytelniające objęte problemem.
+Jeśli podejrzewasz lukę w zabezpieczeniach, zgłoś ją prywatnie pod adresem [markinkirill@gmail.com](mailto:markinkirill@gmail.com). W temacie wpisz **Nentaf security report** i podaj tylko kroki potrzebne do odtworzenia problemu. Z opisu usuń poufne informacje. Nie dołączaj aktywnych danych uwierzytelniających ani danych finansowych. Nie opisuj podejrzewanej luki w publicznym zgłoszeniu na GitHubie. Jeśli ktoś mógł uzyskać nieautoryzowany dostęp, najpierw unieważnij połączenie w sekcji **Ustawienia > Dostęp dla agentów i programów** i wymień pozostałe dane uwierzytelniające objęte problemem.
 
 ## Błędy, własny hosting i pytania do społeczności
 

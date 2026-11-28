@@ -140,7 +140,7 @@ keywords:
 
 Если сейчас утомляет именно разбор выписок, начните отсюда:
 
-- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://nentaf.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Выплата долгов становится сложнее, когда будущие месяцы остаются пустыми
 
@@ -161,7 +161,7 @@ keywords:
 
 Это еще важнее, если доход неровный. Если это тоже часть вашей проблемы, лучше подойдет соседний материал:
 
-- [Как вести бюджет при нерегулярном доходе в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-with-irregular-income/)
+- [Как вести бюджет при нерегулярном доходе в 2026 году](https://nentaf.com/ru/blog/how-to-budget-with-irregular-income/)
 
 ## Приложение для бюджета и долгов должно очень ясно отвечать на несколько скучных вопросов
 
@@ -179,9 +179,9 @@ keywords:
 
 Мне нужна система, которая ведет себя как честная книга учета с прикрученным сверху планированием.
 
-## Почему Expense Budget Tracker подходит для этого лучше большинства потребительских бюджетных приложений
+## Почему Nentaf подходит для этого лучше большинства потребительских бюджетных приложений
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/) хорошо подходит для запроса **как отслеживать погашение долга по кредитным картам**, потому что в продукте уже есть нужные для этого процесса части:
+[Nentaf](https://nentaf.com/ru/) хорошо подходит для запроса **как отслеживать погашение долга по кредитным картам**, потому что в продукте уже есть нужные для этого процесса части:
 
 - текущие балансы по каждому счету
 - месячное планирование бюджета в текущем и будущих месяцах
@@ -205,9 +205,9 @@ keywords:
 
 Если вам нужен именно такой подход, начните отсюда:
 
-- [Открыть Expense Budget Tracker](https://expense-budget-tracker.com/ru/)
-- [Прочитать руководство по self-hosting](https://expense-budget-tracker.com/ru/docs/self-hosting/)
-- [Прочитать API-документацию](https://expense-budget-tracker.com/ru/docs/api/)
+- [Открыть Nentaf](https://nentaf.com/ru/)
+- [Прочитать руководство по self-hosting](https://nentaf.com/ru/docs/self-hosting/)
+- [Прочитать API-документацию](https://nentaf.com/ru/docs/api/)
 - [Посмотреть исходный код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 И снежный ком, и лавина могут работать.

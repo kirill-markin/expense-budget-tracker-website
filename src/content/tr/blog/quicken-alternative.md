@@ -1,6 +1,6 @@
 ---
 title: "2026'da ihtiyacınıza göre 5 Quicken alternatifi"
-description: "Moneydance, Monarch Money, GnuCash, Actual Budget ve Expense Budget Tracker'ı banka eşitlemesi, yatırımlar, masaüstü kullanımı, gizlilik ve veri taşıma seçenekleri açısından karşılaştırın."
+description: "Moneydance, Monarch Money, GnuCash, Actual Budget ve Nentaf'ı banka eşitlemesi, yatırımlar, masaüstü kullanımı, gizlilik ve veri taşıma seçenekleri açısından karşılaştırın."
 date: "2026-03-17"
 updated: "2026-09-12"
 image: "/blog/quicken-alternatives-migration-readers.png"
@@ -21,7 +21,7 @@ Bu beş **Quicken alternatifi** farklı ihtiyaçlara hitap ediyor.
 - **Monarch Money**, bağlı hesapları bakımını üstlenmek zorunda kalmadıkları modern bir gösterge panelinde görmek isteyen ailelere uygun.
 - **GnuCash**, çift taraflı muhasebeyle çalışmaya hazır, ücretsiz ve açık kaynak masaüstü muhasebe yazılımı arayanlara uygun.
 - **Actual Budget**, veriyi öncelikle yerelde tutan zarf usulü bütçeleme için uygun. Çeşitli işlem dosyalarını içe aktarabiliyor ve istenirse üçüncü taraf sağlayıcılarla banka verilerini eşitleyebiliyor.
-- **Expense Budget Tracker**, kayıtları kendi para biriminde saklayan, denetlenebilir bir hesap defteri, ortak çalışma alanları ve ajan erişimi isteyenlere uygun. Otomatik banka eşitlemesi yerine hangi verilerin içe aktarılacağına siz karar verirsiniz.
+- **Nentaf**, kayıtları kendi para biriminde saklayan, denetlenebilir bir hesap defteri, ortak çalışma alanları ve ajan erişimi isteyenlere uygun. Otomatik banka eşitlemesi yerine hangi verilerin içe aktarılacağına siz karar verirsiniz.
 
 Her ihtiyacı karşılayan tek bir Quicken alternatifi yok. Önce kullanım tablosunda ihtiyacınıza uyan araçları bulun. Verileri taşımadan önce dışa aktarma seçeneklerini karşılaştırın.
 
@@ -35,7 +35,7 @@ Her ihtiyacı karşılayan tek bir Quicken alternatifi yok. Önce kullanım tabl
 | [Monarch Money](https://help.monarch.com/hc/en-us/articles/360048393352-Connection-issues) | Finans kuruluşlarına bağlanan ve masaüstünde daha az bakım gerektiren, yönetilen aile finans paneli | Aracı sağlayıcılar üzerinden bağlı hesaplar. İşlemler ve bakiye geçmişi için ayrı CSV içe aktarma adımları. | Bağlı hesaplardaki yatırım varlıkları. Bağlantı eksikse varlıkları veya bakiyeleri elle takip edebilirsiniz. | Yönetilen web ve mobil hizmet | Gerekli geçmişi işlem ve bakiye CSV dosyalarına dönüştürün. Yatırım varlıklarını ayrı olarak ekleyin. |
 | [GnuCash](https://www.gnucash.org/features.phtml) | Mutabakat, raporlama, yatırımlar ve birden çok para birimi için ücretsiz, açık kaynak masaüstü muhasebesi | QIF, OFX/QFX ve CSV dosyalarından içe aktarma. İnternet bankacılığı kurulumu ayrı. | Hisse senedi ve yatırım fonu hesapları, portföy raporları ve fiyat sorgulama | Windows, macOS ve Linux'ta yerel masaüstü uygulaması | Quicken'ın QIF çıktısını GnuCash'in QIF içe aktarma yardımcısıyla alın, yatırım verilerini ayrıca doğrulayın |
 | [Actual Budget](https://actualbudget.org/) | Veriyi öncelikle yerelde tutan, açık kaynak zarf usulü bütçeleme | QIF, OFX, QFX, CSV ve CAMT içe aktarma. İsteğe bağlı sağlayıcı eşitlemesi `actual-server` üzerinde elle başlatılır. | Quicken benzeri kapsamlı yatırım araçları yok | Yerel uygulama, isteğe bağlı olarak bir Actual sunucusuyla eşitlenebilir | QIF işlem geçmişini içe aktarın veya her hesap için ayrı bir güncel OFX/QFX dosyası kullanın |
-| [Expense Budget Tracker](/tr/features/) | Kayıtları kendi para biriminde tutan programlanabilir hesap defteri, ortak çalışma alanları, yönetilen hizmet veya kendi sunucunuzda barındırma | Elle veri girişi veya ajanla ekstre içe aktarma. Otomatik banka eşitlemesi yok. | Yatırım veya emeklilik planlama araçları yok | Yönetilen web uygulaması veya kendi sunucunuzda çalıştırabileceğiniz açık kaynak kurulum | Bir Quicken raporunu ya da güncel banka veya kart ekstresini inceleyip girdi olarak kullanın. Quicken dosyalarını doğrudan içe aktarma özelliği yok. |
+| [Nentaf](/tr/features/) | Kayıtları kendi para biriminde tutan programlanabilir hesap defteri, ortak çalışma alanları, yönetilen hizmet veya kendi sunucunuzda barındırma | Elle veri girişi veya ajanla ekstre içe aktarma. Otomatik banka eşitlemesi yok. | Yatırım veya emeklilik planlama araçları yok | Yönetilen web uygulaması veya kendi sunucunuzda çalıştırabileceğiniz açık kaynak kurulum | Bir Quicken raporunu ya da güncel banka veya kart ekstresini inceleyip girdi olarak kullanın. Quicken dosyalarını doğrudan içe aktarma özelliği yok. |
 
 Tablo araçları kullanım amacına göre karşılaştırıyor. Masaüstü muhasebe yazılımı ve yönetilen aile finans paneli, her ikisi de vadesiz hesap bakiyesini gösterebilse de farklı ihtiyaçları karşılıyor.
 
@@ -92,13 +92,13 @@ Actual, [QIF, OFX, QFX, CSV ve CAMT](https://actualbudget.org/docs/transactions/
 
 Veriyi yerelde tutan zarf usulü bütçeleme ve esnek ekstre içe aktarma, Quicken'ın yatırım, vergi ve fatura yönetimi araçlarından daha önemliyse Actual'ı seçin.
 
-### Expense Budget Tracker ile hesap defterini inceleyin
+### Nentaf ile hesap defterini inceleyin
 
-Expense Budget Tracker, her hesap kaydını kendi para biriminde saklıyor. Veriler okunurken tutarları raporlama para birimine çeviriyor. Kendi hesaplarınız arasındaki transferler ayrı bir işlem türü olarak kaydediliyor. Ortak çalışma alanları, barındırılan [MCP bağlayıcısı](/tr/docs/mcp-connector/), doğrudan erişim için Ajan API'si ve kendi sunucunuzda çalıştırabileceğiniz açık kaynak bir sürüm sunuyor.
+Nentaf, her hesap kaydını kendi para biriminde saklıyor. Veriler okunurken tutarları raporlama para birimine çeviriyor. Kendi hesaplarınız arasındaki transferler ayrı bir işlem türü olarak kaydediliyor. Ortak çalışma alanları, barındırılan [MCP bağlayıcısı](/tr/docs/mcp-connector/), doğrudan erişim için Ajan API'si ve kendi sunucunuzda çalıştırabileceğiniz açık kaynak bir sürüm sunuyor.
 
 Otomatik banka eşitlemesi, yatırım araçları ve doğrudan QDF, QXF veya QIF içe aktarma desteği yok. İşlemleri elle girebilir veya dışa aktardığınız banka ya da kart ekstresini bir ajana verip önerilen satırları inceleyebilir ve yazma işlemini onaylayabilirsiniz. [Ekstre içe aktarma rehberi](/blog/how-to-import-bank-statements-into-an-expense-tracker/) (İngilizce) bu inceleme ve mutabakat sürecini açıklıyor. [Banka bağlantısı olmadan bütçe takibi yazısı](/blog/budget-app-without-bank-linking/) (İngilizce) gizlilik ve bakım açısından bu yöntemin artılarını ve eksilerini ele alıyor.
 
-Kayıtların izini sürmek, tutarları kendi para biriminde saklamak, çalışma alanlarını paylaşmak, ajanlarla çalışmak veya uygulamayı kendi sunucunuzda barındırmak istiyorsanız Expense Budget Tracker'ı seçin. İşletim sorumluluğunu üstlenmeden önce [geliştiriciler için kendi sunucunuzda barındırma rehberini](/blog/self-hosted-open-source-budget-tracker-for-developers/) (İngilizce) okuyun.
+Kayıtların izini sürmek, tutarları kendi para biriminde saklamak, çalışma alanlarını paylaşmak, ajanlarla çalışmak veya uygulamayı kendi sunucunuzda barındırmak istiyorsanız Nentaf'ı seçin. İşletim sorumluluğunu üstlenmeden önce [geliştiriciler için kendi sunucunuzda barındırma rehberini](/blog/self-hosted-open-source-budget-tracker-for-developers/) (İngilizce) okuyun.
 
 ## Quicken çıktıları hangi uygulamalara aktarılabilir?
 
@@ -108,7 +108,7 @@ Bu beş alternatifin incelenen resmî içe aktarma belgelerinde, Quicken'da kull
 
 Bu dışa aktarma kuralları Windows'taki Quicken Classic'e ait. Mac sürümünün menüleri ve desteklediği biçimler farklı. Taşıma yöntemini seçmeden önce kurulu sürümün neleri dışa aktarabildiğini kontrol edin.
 
-| Quicken veya finans kuruluşundan alınan kaynak | Moneydance | Monarch Money | GnuCash | Actual Budget | Expense Budget Tracker |
+| Quicken veya finans kuruluşundan alınan kaynak | Moneydance | Monarch Money | GnuCash | Actual Budget | Nentaf |
 |---|---|---|---|---|---|
 | Quicken'da kullanılan `.QDF` dosyası | [Moneydance Quicken'ın kendi dosya biçimini okuyamıyor](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif). Önce Quicken'dan dışa aktarın. | Belgelenmiş doğrudan içe aktarma yolu yok | Belgelenmiş doğrudan içe aktarma yolu yok | Belgelenmiş doğrudan içe aktarma yolu yok | Doğrudan içe aktarma yok |
 | `.QXF` aktarım dosyası | [Moneydance QXF'yi okuyamadığını belirtiyor](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif). Varsa bir QIF çıktısı kullanın. | Belgelenmiş doğrudan aktarım yok. Gerekli geçmişi CSV ile yeniden oluşturun. | Belgelenmiş doğrudan aktarım yok. QIF veya işlem dosyalarını kullanın. | Belgelenmiş doğrudan aktarım yok. QIF veya işlem dosyalarını kullanın. | Doğrudan içe aktarma yok |
@@ -128,7 +128,7 @@ Hedef uygulama içe aktarma işlemini geri alamasa bile denemeyi mevcut kurulumu
 2. **Hesap defteriyle bağlantılı işlerin listesini çıkarın.** Bağlı hesapları, yatırımları, planlı işlemleri, fatura işlerini, ekleri, vergi raporlarını, özel raporları, para birimlerini ve işletme veya kira verilerini listeleyin. Her biri için bir hedef belirleyin veya Quicken'da kalmasına karar verin.
 3. **Ekstre dönemi kapanmış tek bir yatırım dışı hesap seçin.** İade ve transfer içeren bir vadesiz hesap veya kredi kartı, hatasız görünen basit bir örnekten daha fazla bilgi verir.
 4. **Tek bir kaynak seçin.** Bir ekstre dönemi için Quicken çıktısını veya finans kuruluşundan yeni alınan çıktıyı kullanın. Açılış bakiyesini, kapanış bakiyesini ve işlem sayısını kaydedin.
-5. **Denemeye özel bir alan kullanın.** Yeni bir Moneydance veya GnuCash dosyası, test hesabı, ayrı bir Actual bütçesi, geçici bir elle yönetilen Monarch hesabı ya da yeni bir Expense Budget Tracker çalışma alanı oluşturun. Hâlihazırda kullandığınız dosya veya hesapta denemeyin.
+5. **Denemeye özel bir alan kullanın.** Yeni bir Moneydance veya GnuCash dosyası, test hesabı, ayrı bir Actual bütçesi, geçici bir elle yönetilen Monarch hesabı ya da yeni bir Nentaf çalışma alanı oluşturun. Hâlihazırda kullandığınız dosya veya hesapta denemeyin.
 6. **Önce küçük bir grubu içe aktarın.** Çeşitli türlerde 10–20 işlem, ters işaretleri, hatalı tarihleri, eksik ödeme alıcılarını, kategori sorunlarını ve yinelenen kayıtların nasıl ele alındığını görmeye yeter.
 7. **İşlemlerin anlamını ve toplamı kontrol edin.** İşaretleri, tarihleri, para birimlerini, bölünmüş işlemleri, iadeleri ve transferleri doğrulayın. İki yanlış satır birbirini dengeleyebilir ve kapanış bakiyesi doğru görünebilir.
 8. **Tüm dönemin mutabakatını yapın.** Yeni uygulamadaki kapanış bakiyesini seçtiğiniz kaynakla karşılaştırın ve her farkı açıklayın. Ardından kullanacağınız raporları veya bütçe görünümlerini karşılaştırın.
@@ -140,6 +140,6 @@ Birden çok para birimi kullanıyorsanız denemeye farklı para birimleri arası
 
 Quicken'a en yakın masaüstü deneyimi ve belgelenmiş QIF aktarımı için Moneydance'i seçin. Finans kuruluşlarına yönetilen bağlantılar ve bir aile finans paneli için Monarch'ı değerlendirin. Açık kaynak masaüstü muhasebesi ve iyi belgelenmiş QIF aktarımı için GnuCash'i seçin. Veriyi yerelde tutan zarf usulü bütçeleme ve esnek işlem içe aktarma için Actual'a bakın.
 
-İncelenebilir bir hesap defteri, kendi para biriminde tutulan kayıtlar, ortak çalışma alanları ve programatik erişim istiyorsanız Expense Budget Tracker'ı seçin. Kullanıcılar [yönetilen uygulamayla](https://app.expense-budget-tracker.com/) başlayabilir. Terminal veya yapay zekâ ajanı ise [`https://app.expense-budget-tracker.com/api/agent`](https://app.expense-budget-tracker.com/api/agent) adresinden başlamalı. Keşif yanıtı güncel Ajan API'si taban adresini, kimlik doğrulama yolunu, MCP uç noktasını ve desteklenen eylemleri verir.
+İncelenebilir bir hesap defteri, kendi para biriminde tutulan kayıtlar, ortak çalışma alanları ve programatik erişim istiyorsanız Nentaf'ı seçin. Kullanıcılar [yönetilen uygulamayla](https://app.nentaf.com/) başlayabilir. Terminal veya yapay zekâ ajanı ise [`https://app.nentaf.com/api/agent`](https://app.nentaf.com/api/agent) adresinden başlamalı. Keşif yanıtı güncel Ajan API'si taban adresini, kimlik doğrulama yolunu, MCP uç noktasını ve desteklenen eylemleri verir.
 
 Uygun alternatif, günlük işlerinizi olabildiğince eksiksiz sürdürebildiğiniz uygulamadır. Yeni araçtaki kayıtları kapanmış bir dönemle karşılaştırıp mutabakatı tamamlayana ve hesap defteri dışındaki işlerin her biri için bir çözüm bulana kadar asıl Quicken dosyanızı saklayın.

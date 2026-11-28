@@ -216,9 +216,9 @@ One busy month should not raise the income floor. Recalculate after enough new w
 
 Withholding can also change the payroll deposit even when work patterns do not. If you submit a new Form W-4 or payroll corrects an earlier report, budget from the first real deposit after the change. [How to Budget After Changing Your W-4](/blog/how-to-budget-after-changing-your-w-4/) explains why a withholding change is not the same as a raise.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can hold the household side of this workflow without deciding what counts as a tip or how it should be taxed:
+[Nentaf](/features/) can hold the household side of this workflow without deciding what counts as a tip or how it should be taxed:
 
 - enter net payroll deposits and retained cash tips manually
 - keep cash, checking, and savings as separate accounts with ledger-derived running balances

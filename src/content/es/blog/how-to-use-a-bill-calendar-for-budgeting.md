@@ -193,7 +193,7 @@ Eso funciona mejor que fingir que el gasto ha aparecido de la nada.
 
 Si quieres profundizar en esa parte, empieza aquí:
 
-- [Cómo hacer seguimiento de los fondos para gastos futuros en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo hacer seguimiento de los fondos para gastos futuros en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## El calendario debería ayudarte a mover dinero antes, no a rescatar el mes en el último minuto
 
@@ -251,9 +251,9 @@ Con eso basta.
 
 Gran parte de la **planificación con calendario de pagos** se complica de más porque la gente intenta diseñar un sistema operativo de finanzas personales cuando lo que de verdad necesita es ver mejor el orden real de cobros y pagos.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien en un flujo de trabajo de **calendario de presupuesto** sin necesidad de convertir el producto en una app de recordatorios, porque las piezas importantes ya están ahí:
+[Nentaf](https://nentaf.com/es/) encaja muy bien en un flujo de trabajo de **calendario de presupuesto** sin necesidad de convertir el producto en una app de recordatorios, porque las piezas importantes ya están ahí:
 
 - planificación mensual con meses futuros
 - saldos previstos en la vista de presupuesto, no solo totales mirando hacia atrás
@@ -269,9 +269,9 @@ La parte difícil es mantener esas fechas conectadas con los saldos reales y con
 
 Si este mes vas más justo de lo que te gustaría, estos artículos complementarios también encajan bien:
 
-- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
-- [Cómo hacer un presupuesto con cobros quincenales en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-biweekly-paychecks/)
-- [Cómo hacer seguimiento de tus suscripciones en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-subscriptions/)
+- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo hacer un presupuesto con cobros quincenales en 2026](https://nentaf.com/es/blog/how-to-budget-biweekly-paychecks/)
+- [Cómo hacer seguimiento de tus suscripciones en 2026](https://nentaf.com/es/blog/how-to-track-subscriptions/)
 
 ## La regla útil
 
@@ -287,7 +287,7 @@ Solo ver en el mismo sistema los próximos pagos, los próximos cobros y los sal
 
 Si ese es el problema que estás intentando resolver, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Ver las funcionalidades](https://expense-budget-tracker.com/es/features/)
-- [Abrir la aplicación](https://app.expense-budget-tracker.com/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Ver las funcionalidades](https://nentaf.com/es/features/)
+- [Abrir la aplicación](https://app.nentaf.com/)
 - [Ver el código fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

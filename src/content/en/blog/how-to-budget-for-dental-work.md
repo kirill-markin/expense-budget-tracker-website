@@ -221,9 +221,9 @@ KFF's 2026 affordability reporting says many households are already carrying deb
 
 If the bill is likely to push the month into fragility, [How to Rebuild Your Emergency Fund in 2026](/blog/how-to-rebuild-your-emergency-fund/) and [How to Track Your Emergency Fund in 2026](/blog/how-to-track-your-emergency-fund/) are useful follow-ups once the immediate treatment is handled.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) is useful here because budgeting for dental work is not only a category question. It is also a timing and balance question.
+[Nentaf](/features/) is useful here because budgeting for dental work is not only a category question. It is also a timing and balance question.
 
 The practical workflow is straightforward:
 

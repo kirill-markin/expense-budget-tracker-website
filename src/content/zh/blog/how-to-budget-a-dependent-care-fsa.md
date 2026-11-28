@@ -175,7 +175,7 @@ image: "/blog/how-to-budget-a-dependent-care-fsa-v2.png"
 
 工资代扣、向服务提供者付款和报销属于同一个福利流程，但在银行总账中，它们是三个独立事实。
 
-在 Expense Budget Tracker 中使用下面的模型：
+在 Nentaf 中使用下面的模型：
 
 | 事件 | 总账记录 |
 | --- | --- |
@@ -208,7 +208,7 @@ image: "/blog/how-to-budget-a-dependent-care-fsa-v2.png"
 - 已批准但尚未支付的金额
 - 申请截止日期和证明文件状态
 
-Expense Budget Tracker 只管理现金总账。它不判断支出是否合格、不提交报销申请、不存储申请文件，也不会自动核对计划管理机构记录的申请余额。[2026 年如何追踪可报销支出](/zh/blog/how-to-track-reimbursable-expenses/) 介绍了同样适用于其他报销的总账记录方式。
+Nentaf 只管理现金总账。它不判断支出是否合格、不提交报销申请、不存储申请文件，也不会自动核对计划管理机构记录的申请余额。[2026 年如何追踪可报销支出](/zh/blog/how-to-track-reimbursable-expenses/) 介绍了同样适用于其他报销的总账记录方式。
 
 ## 全家只用一张协调表
 
@@ -262,9 +262,9 @@ Expense Budget Tracker 只管理现金总账。它不判断支出是否合格、
 
 常规的[月度预算复盘](/zh/blog/how-to-do-a-monthly-budget-review/) 可以涵盖余额和分类总额。在所有缴存、申请、报销和截止日期都处理完毕前，这项福利核对工作还不能结束。
 
-## Expense Budget Tracker 在哪里发挥作用
+## Nentaf 在哪里发挥作用
 
-[Expense Budget Tracker](/zh/features/) 可以把现金流这一侧记录清楚，方便核查：
+[Nentaf](/zh/features/) 可以把现金流这一侧记录清楚，方便核查：
 
 - 将实际净工资、服务提供者付款和报销分别记为独立的总账记录
 - 始终在同一个分类中记录受抚养人照护

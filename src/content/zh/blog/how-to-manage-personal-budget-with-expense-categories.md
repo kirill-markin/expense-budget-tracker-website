@@ -91,7 +91,7 @@ keywords:
 
 ## 一个真实例子
 
-Expense Budget Tracker 的维护者 Kirill Markin，已经用这套方法管理自己的公司财务和个人财务超过五年。他也专门写过一篇文章，详细介绍自己的做法：[How I Use AI to Handle My Expenses from Bank Accounts and Budget](https://kirill-markin.com/articles/ai-expense-tracking-bank-accounts-budget/)。
+Nentaf 的维护者 Kirill Markin，已经用这套方法管理自己的公司财务和个人财务超过五年。他也专门写过一篇文章，详细介绍自己的做法：[How I Use AI to Handle My Expenses from Bank Accounts and Budget](https://kirill-markin.com/articles/ai-expense-tracking-bank-accounts-budget/)。
 
 简短来说：他每周把银行账单交给 AI 代理，代理负责分类和余额核对，而他自己维护一份滚动 12 个月预测，并据此做实际的财务决策。这套方法最初来自一位财务顾问对企业预算方式的演示，而他只是把同样的思路用到了个人财务里。
 
@@ -99,6 +99,6 @@ Expense Budget Tracker 的维护者 Kirill Markin，已经用这套方法管理�
 
 你完全可以先从一张表格开始。先建好行分类和列月份，然后把数字填进去。仅仅这一步，就会改变你看待金钱的方式。
 
-如果你希望开箱就能用 AI 集成和多币种支持，[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 是一个免费开源的选择。你可以直接使用托管版本，也可以在自己的服务器上 [自行部署](https://github.com/kirill-markin/expense-budget-tracker)。
+如果你希望开箱就能用 AI 集成和多币种支持，[Nentaf](https://nentaf.com/zh/) 是一个免费开源的选择。你可以直接使用托管版本，也可以在自己的服务器上 [自行部署](https://github.com/kirill-markin/expense-budget-tracker)。
 
 工具本身没有习惯重要。选一个你愿意长期使用的工具，给每笔交易分类，持续维护预测，再按月复盘。整套方法其实就是这么简单。

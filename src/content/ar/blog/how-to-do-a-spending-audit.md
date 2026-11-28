@@ -60,7 +60,7 @@ keywords:
 
 إذا كانت بياناتك مبعثرة، فاستورد الكشوف أولًا. هذه المقالة تتعمق أكثر في جانب الاستيراد:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 أما في التدقيق نفسه، فالقاعدة بسيطة: لا تخمّن شيئًا يمكنك استيراده.
 
@@ -121,7 +121,7 @@ keywords:
 
 إذا كان نظام الفئات هو نقطة الضعف الأساسية لديك، فهذه المقالة المرافقة تشرح الإعداد بتفصيل أكبر:
 
-- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات](https://expense-budget-tracker.com/ar/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات](https://nentaf.com/ar/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 في التدقيق، ابقَ عمليًا. أفضل قائمة فئات هي التي تجعل القرار التالي واضحًا.
 
@@ -207,8 +207,8 @@ keywords:
 
 إذا كانت التعويضات أو المال المشترك جزءًا كبيرًا من الضجيج، فهذه متابعات مفيدة:
 
-- [كيف تتتبع المصروفات القابلة للتعويض في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-reimbursable-expenses/)
-- [كيف تقسّم المصروفات مع شريكك في 2026](https://expense-budget-tracker.com/ar/blog/how-to-split-expenses-with-your-partner/)
+- [كيف تتتبع المصروفات القابلة للتعويض في 2026](https://nentaf.com/ar/blog/how-to-track-reimbursable-expenses/)
+- [كيف تقسّم المصروفات مع شريكك في 2026](https://nentaf.com/ar/blog/how-to-split-expenses-with-your-partner/)
 
 يجب أن يخبرك التدقيق بنوع المشكلة قبل أن تحاول حلها.
 
@@ -277,13 +277,13 @@ keywords:
 
 إذا كنت تريد ربط وكيل بالمتتبع، فابدأ من هنا:
 
-- [كيف تستخدم الذكاء الاصطناعي لتتبع المصروفات وإدارة ميزانيتك](https://expense-budget-tracker.com/ar/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
-- [إعداد متتبع نفقات بالذكاء الاصطناعي لـ Claude Code وCodex وOpenClaw](https://expense-budget-tracker.com/ar/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
-- [توثيق إعداد وكلاء الذكاء الاصطناعي](https://expense-budget-tracker.com/ar/docs/agent-setup/)
+- [كيف تستخدم الذكاء الاصطناعي لتتبع المصروفات وإدارة ميزانيتك](https://nentaf.com/ar/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
+- [إعداد متتبع نفقات بالذكاء الاصطناعي لـ Claude Code وCodex وOpenClaw](https://nentaf.com/ar/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
+- [توثيق إعداد وكلاء الذكاء الاصطناعي](https://nentaf.com/ar/docs/agent-setup/)
 
-## كيف يناسب Expense Budget Tracker تدقيق الإنفاق
+## كيف يناسب Nentaf تدقيق الإنفاق
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مفيد هنا لأن بيانات التدقيق لا تبقى حبيسة جدول منفصل.
+[Nentaf](https://nentaf.com/ar/) مفيد هنا لأن بيانات التدقيق لا تبقى حبيسة جدول منفصل.
 
 يمكن للنظام نفسه أن يحتوي على:
 
@@ -308,7 +308,7 @@ keywords:
 
 لا حلقة تنظيف جداول. ولا ملف تدقيق منفصل يصبح قديمًا غدًا. فقط دفتر الأستاذ نفسه، والفئات، والأرصدة، وخطة الميزانية تبقى متصلة.
 
-إذا أردت تجربة هذا المسار، فابدأ مع [Expense Budget Tracker](https://expense-budget-tracker.com/ar/)، أو اقرأ [دليل البدء](https://expense-budget-tracker.com/ar/docs/getting-started/)، أو افحص المشروع مفتوح المصدر على [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+إذا أردت تجربة هذا المسار، فابدأ مع [Nentaf](https://nentaf.com/ar/)، أو اقرأ [دليل البدء](https://nentaf.com/ar/docs/getting-started/)، أو افحص المشروع مفتوح المصدر على [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
 
 ## ينجح التدقيق عندما يصبح الشهر التالي أوضح
 

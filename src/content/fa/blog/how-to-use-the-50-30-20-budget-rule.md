@@ -132,9 +132,9 @@ keywords:
 
 اگر الان بازپرداخت بدهی مهم‌ترین کار داخل این ۲۰٪ است، این مقاله‌های مرتبط عمیق‌تر وارد موضوع می‌شوند:
 
-- [چطور در ۲۰۲۶ بازپرداخت بدهی کارت اعتباری را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-credit-card-debt-payoff/)
-- [چطور در ۲۰۲۶ با کارت‌های اعتباری بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-credit-cards/)
-- [چطور در ۲۰۲۶ از شناوریِ بدهی کارت اعتباری خارج شویم](https://expense-budget-tracker.com/fa/blog/how-to-get-off-the-credit-card-float/)
+- [چطور در ۲۰۲۶ بازپرداخت بدهی کارت اعتباری را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-credit-card-debt-payoff/)
+- [چطور در ۲۰۲۶ با کارت‌های اعتباری بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-credit-cards/)
+- [چطور در ۲۰۲۶ از شناوریِ بدهی کارت اعتباری خارج شویم](https://nentaf.com/fa/blog/how-to-get-off-the-credit-card-float/)
 
 ## هزینهٔ بالای مسکن قانون را خراب نمی‌کند؛ فقط شکل استفادهٔ شما از آن را عوض می‌کند
 
@@ -227,9 +227,9 @@ keywords:
 
 اگر مسئلهٔ واقعی همین است، این مقاله‌های همراه خوب کنار این بحث می‌نشینند:
 
-- [چطور در ۲۰۲۶ هزینه‌های متغیر را بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-variable-expenses/)
-- [چطور در ۲۰۲۶ پس‌اندازهای هدف‌دار را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
-- [چطور در ۲۰۲۶ بودجه‌ریزی رول‌اوور انجام بدهیم](https://expense-budget-tracker.com/fa/blog/how-to-do-rollover-budgeting/)
+- [چطور در ۲۰۲۶ هزینه‌های متغیر را بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-variable-expenses/)
+- [چطور در ۲۰۲۶ پس‌اندازهای هدف‌دار را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در ۲۰۲۶ بودجه‌ریزی رول‌اوور انجام بدهیم](https://nentaf.com/fa/blog/how-to-do-rollover-budgeting/)
 
 ## یک گردش‌کار ماهانهٔ عملی برای قانون بودجه‌بندی 50/30/20
 
@@ -264,11 +264,11 @@ keywords:
 
 اگر ساختار حساب‌ها خودش بخشی از آشفتگی است، این مقاله کمک می‌کند:
 
-- [چطور در ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-multiple-bank-accounts/)
+- [چطور در ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Expense Budget Tracker دقیقاً کجای این ماجرا قرار می‌گیرد
+## Nentaf دقیقاً کجای این ماجرا قرار می‌گیرد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای یک گردش‌کار عملیِ **قانون بودجه‌بندی 50/30/20** انتخاب خوبی است، چون محصول از قبل بخش‌هایی را پشتیبانی می‌کند که معمولاً باعث می‌شوند این روش در عمل دوام بیاورد:
+[Nentaf](https://nentaf.com/fa/) برای یک گردش‌کار عملیِ **قانون بودجه‌بندی 50/30/20** انتخاب خوبی است، چون محصول از قبل بخش‌هایی را پشتیبانی می‌کند که معمولاً باعث می‌شوند این روش در عمل دوام بیاورد:
 
 - بودجه‌بندی ماهانهٔ دسته‌بندی‌ها با دیدِ روشن از برنامه در برابر واقعیت
 - مانده‌حساب‌های واقعی در حساب‌های مختلف، تا درصدها به پولِ واقعی وصل بمانند
@@ -281,7 +281,7 @@ keywords:
 
 اگر اولویت اول شما در بخش ۲۰٪ به‌جای بازپرداخت بدهی، ساختن ذخیرهٔ نقدی است، از اینجا هم شروع کنید:
 
-- [چطور در ۲۰۲۶ صندوق اضطراری‌تان را پیگیری کنید](https://expense-budget-tracker.com/fa/blog/how-to-track-your-emergency-fund/)
+- [چطور در ۲۰۲۶ صندوق اضطراری‌تان را پیگیری کنید](https://nentaf.com/fa/blog/how-to-track-your-emergency-fund/)
 
 ## قانونِ مفید
 

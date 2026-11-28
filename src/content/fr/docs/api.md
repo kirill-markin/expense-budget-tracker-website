@@ -5,9 +5,9 @@ description: Configuration des agents et référence de l’API SQL pour accéde
 
 ## Présentation
 
-Expense Budget Tracker expose une API publique pour les agents et les programmes à l’adresse suivante.
+Nentaf expose une API publique pour les agents et les programmes à l’adresse suivante.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Cette API s’utilise de deux façons.
 
@@ -16,13 +16,13 @@ Cette API s’utilise de deux façons.
 
 Toutes les requêtes sont soumises aux mêmes règles Postgres de sécurité au niveau des lignes (RLS) que l’application web.
 
-Si votre client prend en charge MCP, utilisez le [connecteur MCP hébergé](/fr/docs/mcp-connector/) à l’adresse `https://mcp.expense-budget-tracker.com/mcp` et autorisez-le via OAuth dans le navigateur. Cette page décrit la configuration de l’API pour agents et les requêtes HTTP directes. Les deux modes utilisent une clé `ApiKey` de longue durée.
+Si votre client prend en charge MCP, utilisez le [connecteur MCP hébergé](/fr/docs/mcp-connector/) à l’adresse `https://mcp.nentaf.com/mcp` et autorisez-le via OAuth dans le navigateur. Cette page décrit la configuration de l’API pour agents et les requêtes HTTP directes. Les deux modes utilisent une clé `ApiKey` de longue durée.
 
 ## Découverte, code source et schéma exposé
 
 Commencez à cette adresse.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 La réponse de découverte indique aux agents comment lancer l’authentification et quels points d’accès appeler ensuite. Elle contient aussi des liens vers le README et le code source. L’API expose les points d’accès suivants.
 
@@ -37,20 +37,20 @@ Pour que Claude Code, Codex, OpenClaw ou un autre agent configure sa propre conn
 
 ### Processus d’authentification
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Lire l’action `send_code` et le champ `bootstrapUrl` renvoyés.
-3. Envoyer l’adresse e-mail de l’utilisateur via `POST` à `https://auth.expense-budget-tracker.com/api/agent/send-code`.
+3. Envoyer l’adresse e-mail de l’utilisateur via `POST` à `https://auth.nentaf.com/api/agent/send-code`.
 4. Recevoir `otpSessionToken`.
 5. Demander à l’utilisateur le code de vérification à 8 chiffres reçu par e-mail.
-6. Envoyer `code`, `otpSessionToken` et `label` via `POST` à `https://auth.expense-budget-tracker.com/api/agent/verify-code`.
+6. Envoyer `code`, `otpSessionToken` et `label` via `POST` à `https://auth.nentaf.com/api/agent/verify-code`.
 7. Recevoir une clé `ApiKey` de longue durée.
 8. Enregistrer la clé en dehors de la mémoire du chat.
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. Au besoin, créer un espace de travail avec `POST https://api.expense-budget-tracker.com/v1/workspaces`.
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. Lire les données avec `POST https://api.expense-budget-tracker.com/v1/sql/query` et envoyer les opérations d’écriture approuvées avec `POST https://api.expense-budget-tracker.com/v1/sql/execute`.
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. Au besoin, créer un espace de travail avec `POST https://api.nentaf.com/v1/workspaces`.
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. Lire les données avec `POST https://api.nentaf.com/v1/sql/query` et envoyer les opérations d’écriture approuvées avec `POST https://api.nentaf.com/v1/sql/execute`.
 
 ### En-tête d’authentification
 
@@ -74,7 +74,7 @@ Les scripts, tâches cron, tableaux de bord et applications personnalisées peuv
 Transmettez la clé API dans l’en-tête d’authentification avec le schéma ApiKey, comme dans cet exemple.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

@@ -106,8 +106,8 @@ keywords:
 
 הגישה הזאת עובדת טוב במיוחד לצד:
 
-- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
-- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
+- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 אחד מטפל בלוגיקה של החיסכון. השני דואג שתאריך היעד לא יתפוס אתכם עם הכסף בחשבון הלא נכון.
 
@@ -135,8 +135,8 @@ keywords:
 
 לצד הרחב יותר של תקציב בעלי בתים, אלה משתלבים טוב:
 
-- [איך לתקצב ביטוח דירה לבעלי בתים ב-2026: פרמיות, חשבון נאמנות והשתתפות עצמית בלי הלם תשלום](https://expense-budget-tracker.com/he/blog/how-to-budget-for-homeowners-insurance/)
-- [איך לתקצב תחזוקת בית ב-2026: לבנות קרן תיקונים חודשית בלי לרוקן את קרן החירום](https://expense-budget-tracker.com/he/blog/how-to-budget-for-home-maintenance/)
+- [איך לתקצב ביטוח דירה לבעלי בתים ב-2026: פרמיות, חשבון נאמנות והשתתפות עצמית בלי הלם תשלום](https://nentaf.com/he/blog/how-to-budget-for-homeowners-insurance/)
+- [איך לתקצב תחזוקת בית ב-2026: לבנות קרן תיקונים חודשית בלי לרוקן את קרן החירום](https://nentaf.com/he/blog/how-to-budget-for-home-maintenance/)
 
 ## תקראו את ההודעה לפני שהתשלום משתנה
 
@@ -165,7 +165,7 @@ keywords:
 
 בעיית התזמון האחרונה הזאת חשובה במיוחד אם אתם מפזרים חיובים שנתיים בין עו"ש לחיסכון. אם התזמון מתחיל להסתבך, המדריך הזה יעזור:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## אל תערבבו מס רכוש עם קרן החירום
 
@@ -185,11 +185,11 @@ keywords:
 
 המאמר הזה שימושי אם הקו הזה כבר התחיל להתלכלך:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/features/) מתאים לתהליך הזה כי מס רכוש הוא לא רק תשלום אחד. הוא יעד קטגוריה, בעיית יתרת חשבון, ולפעמים גם עניין של תיאום בין כמה מבוגרים שמנהלים יחד את תקציב הבית.
+[Nentaf](https://nentaf.com/he/features/) מתאים לתהליך הזה כי מס רכוש הוא לא רק תשלום אחד. הוא יעד קטגוריה, בעיית יתרת חשבון, ולפעמים גם עניין של תיאום בין כמה מבוגרים שמנהלים יחד את תקציב הבית.
 
 מה שבאמת עוזר כאן:
 
@@ -203,7 +203,7 @@ keywords:
 
 אם אתם בונים את כל השנה ולא רק קטגוריה אחת, גם זה רלוונטי:
 
-- [איך לבנות תקציב שנתי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-make-an-annual-budget/)
+- [איך לבנות תקציב שנתי ב-2026](https://nentaf.com/he/blog/how-to-make-an-annual-budget/)
 
 ## זו המסגרת שאני באמת הייתי משתמש בה
 

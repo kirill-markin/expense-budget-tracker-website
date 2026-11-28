@@ -201,9 +201,9 @@ Keep funding labels clear too. A relative's contribution is not employment incom
 
 If several relatives are paying, choose one shared record of the plan while each person still tracks the actual transactions in their own accounts. Do not enter one person's $1,200 cemetery payment as another person's spending unless money actually moved between them.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker's features](/features/) support the bookkeeping and cash-flow parts of this process:
+[Nentaf's features](/features/) support the bookkeeping and cash-flow parts of this process:
 
 - categories keep funeral-home, cemetery, gathering, document, and travel costs separate
 - the monthly budget grid compares planned amounts with actual spending

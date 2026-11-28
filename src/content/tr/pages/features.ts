@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_TR = {
         {
           title: "Ajan API'si",
           description:
-            "Terminal ve doğrudan HTTP kullanan ajanlar için ayrı bir erişim yolu. GET https://api.expense-budget-tracker.com/v1/ ile başlayın. Ardından Ajan API'sine ApiKey ile bağlanıp izin verilen SQL deyimlerini çalıştırın. Satır düzeyinde güvenlik (RLS) tüm sorgularda uygulanır. Çalışma alanını seçebilirsiniz. İstek sayısı sınırlıdır ve işlemler denetlenebilir.",
+            "Terminal ve doğrudan HTTP kullanan ajanlar için ayrı bir erişim yolu. GET https://api.nentaf.com/v1/ ile başlayın. Ardından Ajan API'sine ApiKey ile bağlanıp izin verilen SQL deyimlerini çalıştırın. Satır düzeyinde güvenlik (RLS) tüm sorgularda uygulanır. Çalışma alanını seçebilirsiniz. İstek sayısı sınırlıdır ve işlemler denetlenebilir.",
         },
         {
           title: "Barındırılan MCP sunucusu",
           description:
-            "OAuth destekli uzak MCP istemcileri https://mcp.expense-budget-tracker.com/mcp adresine bağlanıp zorunlu expenses:read kapsamıyla finansal verilerinizi sorgulayabilir. İstemci isteğe bağlı expenses:write kapsamını da talep edebilir. Bu kapsam OAuth onay ekranında gösterilir ve veri değişiklikleri için gereklidir.",
+            "OAuth destekli uzak MCP istemcileri https://mcp.nentaf.com/mcp adresine bağlanıp zorunlu expenses:read kapsamıyla finansal verilerinizi sorgulayabilir. İstemci isteğe bağlı expenses:write kapsamını da talep edebilir. Bu kapsam OAuth onay ekranında gösterilir ve veri değişiklikleri için gereklidir.",
         },
         {
           title: "Yapay zekâ sohbeti",

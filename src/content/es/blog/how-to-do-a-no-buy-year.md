@@ -143,7 +143,7 @@ Esa limpieza suele ser más fácil que luchar una por una contra cada pequeña c
 
 Si los cargos recurrentes son el mayor problema, comience aquí también:
 
-- [Cómo realizar un seguimiento de las suscripciones en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-subscriptions/)
+- [Cómo realizar un seguimiento de las suscripciones en 2026](https://nentaf.com/es/blog/how-to-track-subscriptions/)
 
 ## Los fondos de amortización hacen que todo sea menos tonto
 
@@ -167,7 +167,7 @@ Si ya sabe que se avecinan algunos gastos, no debería tener que colarse por la 
 
 Este artículo complementario profundiza en esa parte:
 
-- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## Los hogares compartidos complican la redacción de normas
 
@@ -210,9 +210,9 @@ No se trata sólo de resistirse a las compras. La cuestión es ver qué cambió 
 
 Si no puedes ver eso, el desafío sigue siendo emocionalmente intenso y financieramente confuso.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja perfectamente en este tipo de desafío porque mantiene las reglas de no compra vinculadas al comportamiento financiero real:
+[Nentaf](https://nentaf.com/es/) encaja perfectamente en este tipo de desafío porque mantiene las reglas de no compra vinculadas al comportamiento financiero real:
 
 - categorías que hacen visibles los gastos prohibidos versus los permitidos
 - saldos de cuentas que muestran si el desafío está ayudando
@@ -224,7 +224,7 @@ Eso es importante porque un **rastreador de no compra** no debería vivir aislad
 
 Si desea una configuración que dé prioridad a la privacidad mientras hace esto, este artículo también es adecuado:
 
-- [Aplicación de presupuesto sin vinculación bancaria en 2026](https://expense-budget-tracker.com/es/blog/budget-app-without-bank-linking/)
+- [Aplicación de presupuesto sin vinculación bancaria en 2026](https://nentaf.com/es/blog/budget-app-without-bank-linking/)
 
 ## La mejor regla para un año sin compras
 
@@ -234,4 +234,4 @@ Convertirlo en un período presupuestario más claro con reglas más estrictas.
 
 Esa es la versión de **año sin compras** que creo que realmente ayuda: definir lo que cuenta, hacer un seguimiento de lo que sucedió, revisar la tendencia y mantener todo basado en equilibrios reales en lugar del teatro moral de Internet.
 
-Si eso es lo que desea, [Expense Budget Tracker](https://expense-budget-tracker.com/es/) le brinda la estructura práctica: categorías, transacciones, saldos y suficiente visibilidad para saber si su año sin compras está cambiando sus finanzas o solo le brinda cosas nuevas sobre las cuales discutir consigo mismo.
+Si eso es lo que desea, [Nentaf](https://nentaf.com/es/) le brinda la estructura práctica: categorías, transacciones, saldos y suficiente visibilidad para saber si su año sin compras está cambiando sus finanzas o solo le brinda cosas nuevas sobre las cuales discutir consigo mismo.

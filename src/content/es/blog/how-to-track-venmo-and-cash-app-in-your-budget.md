@@ -190,9 +190,9 @@ Una regla sencilla en casa funciona bien:
 
 Eso reduce dos problemas a la vez: efectivo escondido y deriva desordenada en las categorías.
 
-## Dónde encaja bien Expense Budget Tracker
+## Dónde encaja bien Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja bien en este flujo porque ordenar pagos P2P es, en realidad, un problema de libro mayor:
+[Nentaf](/es/features/) encaja bien en este flujo porque ordenar pagos P2P es, en realidad, un problema de libro mayor:
 
 - cuentas separadas cuando existe un saldo dentro de la app
 - transferencias que siguen siendo transferencias

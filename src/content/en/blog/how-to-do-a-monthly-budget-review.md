@@ -38,7 +38,7 @@ It should answer five plain questions:
 
 That is it.
 
-If your transaction history is still a mess, do a deeper cleanup first. This guide assumes your system mostly works and now needs a steady month-close loop. If you need the diagnostic step first, start with [How to Do a Spending Audit in 2026](https://expense-budget-tracker.com/blog/how-to-do-a-spending-audit/).
+If your transaction history is still a mess, do a deeper cleanup first. This guide assumes your system mostly works and now needs a steady month-close loop. If you need the diagnostic step first, start with [How to Do a Spending Audit in 2026](https://nentaf.com/blog/how-to-do-a-spending-audit/).
 
 ## What to open before you start
 
@@ -65,7 +65,7 @@ Those notes save you from making permanent category changes because of one tempo
 
 If your data is scattered across bank apps, PDFs, and CSVs, consolidate it first. That part gets much easier when you use a statement import workflow instead of reconstructing the month from memory:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## The monthly budget review checklist
 
@@ -92,9 +92,9 @@ If income came in late, short, or in a different cadence than planned, that chan
 
 If paycheck timing keeps distorting the month, use the guide that matches your pay rhythm:
 
-- [How to Budget Biweekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-biweekly-paychecks/)
-- [How to Budget Weekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-weekly-paychecks/)
-- [How to Budget Monthly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-monthly-paychecks/)
+- [How to Budget Biweekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-biweekly-paychecks/)
+- [How to Budget Weekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-weekly-paychecks/)
+- [How to Budget Monthly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-monthly-paychecks/)
 
 ### 3. Reconcile balances before you trust category totals
 
@@ -112,7 +112,7 @@ If you skip reconciliation, you can spend half an hour studying category numbers
 
 If the mismatch itself is the problem, use the full walkthrough here:
 
-- [How to Reconcile Your Budget With Your Bank Balance in 2026](https://expense-budget-tracker.com/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [How to Reconcile Your Budget With Your Bank Balance in 2026](https://nentaf.com/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 ### 4. Strip out the fake spending
 
@@ -131,8 +131,8 @@ These are boring fixes, but they stop next month's budget from inheriting distor
 
 Related guides:
 
-- [How to Track Refunds in Your Budget in 2026](https://expense-budget-tracker.com/blog/how-to-track-refunds-in-your-budget/)
-- [How to Track Reimbursable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-track-reimbursable-expenses/)
+- [How to Track Refunds in Your Budget in 2026](https://nentaf.com/blog/how-to-track-refunds-in-your-budget/)
+- [How to Track Reimbursable Expenses in 2026](https://nentaf.com/blog/how-to-track-reimbursable-expenses/)
 
 ### 5. Compare planned versus actual by category
 
@@ -158,7 +158,7 @@ This table is a good example of how I would read the month:
 
 If your categories are too vague to explain behavior, fix the category system before you start chasing habits:
 
-- [How to Manage Personal Budget With Expense Categories in 2026](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [How to Manage Personal Budget With Expense Categories in 2026](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ### 6. Separate one-time misses from repeating patterns
 
@@ -196,9 +196,9 @@ These are the categories that make next month feel unfair even when the warning 
 
 Useful follow-ups:
 
-- [How to Track Subscriptions in 2026](https://expense-budget-tracker.com/blog/how-to-track-subscriptions/)
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Track Subscriptions in 2026](https://nentaf.com/blog/how-to-track-subscriptions/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ### 8. Set next month's numbers before you close the tab
 
@@ -215,7 +215,7 @@ Try to leave the review with:
 
 If the month went badly enough that you need a reset, use this next:
 
-- [How to Reset Your Budget After Overspending in 2026](https://expense-budget-tracker.com/blog/how-to-reset-your-budget-after-overspending/)
+- [How to Reset Your Budget After Overspending in 2026](https://nentaf.com/blog/how-to-reset-your-budget-after-overspending/)
 
 ### 9. Write down three decisions and stop there
 
@@ -280,9 +280,9 @@ I would avoid these:
 
 If one of those sounds familiar, good. That is normal. The fix is usually small.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is especially useful for this kind of **monthly budget review** because the month-close work lives in one place instead of four:
+[Nentaf](https://nentaf.com/) is especially useful for this kind of **monthly budget review** because the month-close work lives in one place instead of four:
 
 - categories and actual spending
 - account balances
@@ -292,7 +292,7 @@ If one of those sounds familiar, good. That is normal. The fix is usually small.
 
 That combination matters because monthly reviews get messy when spending, balances, and future planning live in separate tools.
 
-It is also a nice fit if you do not want to hand your banking data to a closed black box. Expense Budget Tracker is open source, supports self-hosting, and works well for people who prefer imports and explicit reconciliation over automatic bank linking that guesses what happened.
+It is also a nice fit if you do not want to hand your banking data to a closed black box. Nentaf is open source, supports self-hosting, and works well for people who prefer imports and explicit reconciliation over automatic bank linking that guesses what happened.
 
 In practice, that means you can review the month, clean the noise, and set up the next month without switching between a bank app, a spreadsheet, and a notes file just to explain why your cash looks off.
 

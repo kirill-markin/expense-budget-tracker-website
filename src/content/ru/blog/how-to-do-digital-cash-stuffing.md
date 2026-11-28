@@ -208,7 +208,7 @@ keywords:
 
 Если хотите подробнее разобрать именно этот слой, сюда хорошо подходит связанный материал:
 
-- [Как отслеживать накопительные категории в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-sinking-funds/)
+- [Как отслеживать накопительные категории в 2026 году](https://nentaf.com/ru/blog/how-to-track-sinking-funds/)
 
 ## Цифровой метод конвертов не требует привязки банка
 
@@ -227,7 +227,7 @@ keywords:
 
 Если именно забота о приватности привела вас к этому методу, начните и с этого материала:
 
-- [Приложение для бюджета без привязки банка в 2026 году](https://expense-budget-tracker.com/ru/blog/budget-app-without-bank-linking/)
+- [Приложение для бюджета без привязки банка в 2026 году](https://nentaf.com/ru/blog/budget-app-without-bank-linking/)
 
 ## Физический и цифровой метод конвертов
 
@@ -239,9 +239,9 @@ keywords:
 
 Именно поэтому, как мне кажется, запросы вроде **приложение для конвертного бюджета** продолжают расти. Люди хотят получить психологическую силу конвертов без необходимости носить с собой наличные так, будто снова 2004 год.
 
-## Где здесь место Expense Budget Tracker
+## Где здесь место Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/) хорошо подходит для **безналичного бюджета по конвертам**, потому что в продукте уже есть все ключевые элементы, которые нужны этой системе:
+[Nentaf](https://nentaf.com/ru/) хорошо подходит для **безналичного бюджета по конвертам**, потому что в продукте уже есть все ключевые элементы, которые нужны этой системе:
 
 - ежемесячное бюджетирование по категориям
 - реальные остатки по счетам
@@ -254,7 +254,7 @@ keywords:
 
 Если для вас важнее всего возвращать транзакции в бюджет через импорт, здесь тема разобрана подробнее:
 
-- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://nentaf.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Как полезнее всего смотреть на этот метод
 
@@ -278,7 +278,7 @@ keywords:
 
 Если вам нужно именно это, начните здесь:
 
-- [Открыть Expense Budget Tracker](https://expense-budget-tracker.com/ru/)
-- [Прочитать руководство по самостоятельному развертыванию](https://expense-budget-tracker.com/ru/docs/self-hosting/)
-- [Прочитать документацию API](https://expense-budget-tracker.com/ru/docs/api/)
+- [Открыть Nentaf](https://nentaf.com/ru/)
+- [Прочитать руководство по самостоятельному развертыванию](https://nentaf.com/ru/docs/self-hosting/)
+- [Прочитать документацию API](https://nentaf.com/ru/docs/api/)
 - [Посмотреть исходный код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

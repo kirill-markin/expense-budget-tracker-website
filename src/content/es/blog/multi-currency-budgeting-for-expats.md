@@ -174,9 +174,9 @@ Mantén los tipos de cambio en una tabla separada, indexada por fecha, moneda de
 
 Aplica el mismo rigor al importar extractos. Conserva el archivo de origen, revisa una vista previa de las filas procesadas, comprueba los signos y las monedas, busca posibles duplicados y añade los registros solo después de aprobar la correspondencia. [Cómo importar extractos bancarios en un gestor de gastos](/blog/how-to-import-bank-statements-into-an-expense-tracker/) explica este ciclo de revisión.
 
-## Cómo lo implementa Expense Budget Tracker
+## Cómo lo implementa Nentaf
 
-Las [funciones multidivisa de Expense Budget Tracker](/features/) siguen este modelo de registro:
+Las [funciones multidivisa de Nentaf](/features/) siguen este modelo de registro:
 
 - cada fila del registro guarda un importe con signo y la moneda original
 - una transferencia entre monedas consta de dos filas de tipo transferencia bajo un mismo `event_id`: un origen negativo, un destino positivo, el importe real de cada lado y `category` establecido como `NULL`
@@ -188,9 +188,9 @@ Las [funciones multidivisa de Expense Budget Tracker](/features/) siguen este mo
 
 El conjunto de tipos de cambio gestionado tiene límites concretos. Actualmente admite USD junto con BGN, DKK, EUR, GBP y TRY mediante datos del BCE; RUB mediante el Banco Central de Rusia; RSD mediante el Banco Nacional de Serbia; y UAH mediante el Banco Nacional de Ucrania. No ofrece cobertura universal. Comprueba todas las monedas que vayas a necesitar antes de migrar un registro o confiar en un total consolidado.
 
-Puedes mantener el registro desde la interfaz web gestionada, el chat integrado, el conector MCP alojado o la API para agentes. Si conectas un agente directamente por HTTP, el punto de entrada es `GET https://api.expense-budget-tracker.com/v1/`; las lecturas pasan por `/v1/sql/query` y las escrituras aprobadas, por `/v1/sql/execute`. La [guía de primeros pasos](/docs/getting-started/) explica los puntos de entrada disponibles, y la [documentación de la API](/docs/api/) cubre la autenticación, la selección del espacio de trabajo y las operaciones permitidas.
+Puedes mantener el registro desde la interfaz web gestionada, el chat integrado, el conector MCP alojado o la API para agentes. Si conectas un agente directamente por HTTP, el punto de entrada es `GET https://api.nentaf.com/v1/`; las lecturas pasan por `/v1/sql/query` y las escrituras aprobadas, por `/v1/sql/execute`. La [guía de primeros pasos](/docs/getting-started/) explica los puntos de entrada disponibles, y la [documentación de la API](/docs/api/) cubre la autenticación, la selección del espacio de trabajo y las operaciones permitidas.
 
-Expense Budget Tracker no ofrece sincronización bancaria integrada ni una función propia para subir extractos. Puedes proporcionar los datos de un extracto a un agente, revisar las filas que proponga y permitirle escribir los registros aprobados mediante la API o el conector MCP. Es un proceso de importación asistida, no una agregación bancaria pasiva ni una pantalla integrada para subir archivos.
+Nentaf no ofrece sincronización bancaria integrada ni una función propia para subir extractos. Puedes proporcionar los datos de un extracto a un agente, revisar las filas que proponga y permitirle escribir los registros aprobados mediante la API o el conector MCP. Es un proceso de importación asistida, no una agregación bancaria pasiva ni una pantalla integrada para subir archivos.
 
 ## Cierra el mes solo cuando cada diferencia tenga nombre
 

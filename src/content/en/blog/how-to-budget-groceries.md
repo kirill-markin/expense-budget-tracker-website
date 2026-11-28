@@ -68,7 +68,7 @@ And I would keep these out unless you intentionally budget them together:
 
 If your grocery line has to carry half the house, it becomes much harder to trust. This companion guide helps if the category setup is still blurry:
 
-- [How to Manage a Personal Budget with Expense Categories](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [How to Manage a Personal Budget with Expense Categories](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 Once the category is clean, do the simplest possible math.
 
@@ -276,9 +276,9 @@ The useful conclusion is not "we cannot stick to a grocery budget."
 
 It is "the monthly plan needs to respect the weekly rhythm."
 
-## What Expense Budget Tracker does well for grocery budgeting
+## What Nentaf does well for grocery budgeting
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits this workflow well because the product already describes the pieces grocery budgeting needs:
+[Nentaf](https://nentaf.com/) fits this workflow well because the product already describes the pieces grocery budgeting needs:
 
 - a monthly budget grid with spending categories
 - planned versus actual category visibility

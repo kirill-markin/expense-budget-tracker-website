@@ -1,6 +1,6 @@
 ---
 title: 지원
-description: 호스팅형 MCP 서비스를 포함한 Expense Budget Tracker의 지원 및 보안 문제 신고 안내입니다.
+description: 호스팅형 MCP 서비스를 포함한 Nentaf의 지원 및 보안 문제 신고 안내입니다.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ sections:
 
 ## 보안 문제 신고
 
-취약점이 의심되면 공개 GitHub 이슈에 올리지 마세요. 제목을 **Expense Budget Tracker security report**로 하여 [markinkirill@gmail.com](mailto:markinkirill@gmail.com)으로 신고하세요. 민감한 정보를 제거하고 재현에 필요한 최소한의 정보만 포함하세요. 실제 인증 정보나 재무 데이터는 포함하지 마세요. 접근 권한이 유출됐을 가능성이 있다면 먼저 **설정 > 에이전트 및 프로그램 접근 권한**에서 연결을 해제하고 영향을 받은 다른 인증 정보도 교체하세요.
+취약점이 의심되면 공개 GitHub 이슈에 올리지 마세요. 제목을 **Nentaf security report**로 하여 [markinkirill@gmail.com](mailto:markinkirill@gmail.com)으로 신고하세요. 민감한 정보를 제거하고 재현에 필요한 최소한의 정보만 포함하세요. 실제 인증 정보나 재무 데이터는 포함하지 마세요. 접근 권한이 유출됐을 가능성이 있다면 먼저 **설정 > 에이전트 및 프로그램 접근 권한**에서 연결을 해제하고 영향을 받은 다른 인증 정보도 교체하세요.
 
 ## 버그, 자체 호스팅 및 커뮤니티 질문
 

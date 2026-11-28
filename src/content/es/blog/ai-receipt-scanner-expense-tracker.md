@@ -1,6 +1,6 @@
 ---
 title: "Escáner de recibos con IA para controlar gastos: flujo con Claude y Codex"
-description: "Usa Claude o Codex para escanear recibos con IA en Expense Budget Tracker: extrae el total, revisa la operación exacta, apruébala y comprueba el asiento."
+description: "Usa Claude o Codex para escanear recibos con IA en Nentaf: extrae el total, revisa la operación exacta, apruébala y comprueba el asiento."
 date: "2026-09-01"
 image: "/blog/ai-receipt-scanner-expense-tracker.png"
 keywords:
@@ -16,7 +16,7 @@ Un recibo de una cafetería marca `$27.82`, la notificación de la tarjeta sigue
 
 Claude o Codex pueden convertir esa foto en un borrador mientras aún tienes el recibo delante. El agente lee los datos visibles, compara la transacción propuesta con las cuentas, las categorías y los asientos recientes del libro mayor, y muestra la operación exacta para que la revises. Nada cambia hasta que apruebas esa operación concreta.
 
-Conviene dejar claro dónde termina el producto. **Expense Budget Tracker no incluye cámara ni escáner de recibos y tampoco almacena la imagen del recibo.** Claude, Codex o el proveedor del modelo que hayas configurado interpretan la imagen que les facilitas. El gestor solo guarda los datos estructurados del libro mayor que hayas aprobado.
+Conviene dejar claro dónde termina el producto. **Nentaf no incluye cámara ni escáner de recibos y tampoco almacena la imagen del recibo.** Claude, Codex o el proveedor del modelo que hayas configurado interpretan la imagen que les facilitas. El gestor solo guarda los datos estructurados del libro mayor que hayas aprobado.
 
 La capacidad para leer imágenes depende de la configuración de IA elegida. [Anthropic documenta que Claude puede procesar y analizar contenido visual](https://platform.claude.com/docs/en/intro), mientras que la [API Responses de OpenAI admite entradas de texto, imagen o archivo](https://developers.openai.com/api/reference/cli/resources/responses/methods/create). Eso no significa que cualquier cliente de Claude o Codex pueda abrir una foto local por su cuenta. El cliente necesita un archivo adjunto compatible o una ruta accesible, además de tu permiso. Entender la imagen ayuda, pero las cifras siguen necesitando revisión humana.
 
@@ -26,13 +26,13 @@ La capacidad para leer imágenes depende de la configuración de IA elegida. [An
 
 Este es un flujo asistido por IA para pasar un recibo al libro mayor, no una cámara integrada en el producto.
 
-El proceso funciona como un traspaso entre el recibo y el gestor de gastos: el modelo se ocupa de la imagen que le das y Expense Budget Tracker, de los datos aprobados del libro mayor.
+El proceso funciona como un traspaso entre el recibo y el gestor de gastos: el modelo se ocupa de la imagen que le das y Nentaf, de los datos aprobados del libro mayor.
 
 | Etapa | Qué ocurre |
 |---|---|
 | Captura | Haces una foto o guardas un escaneo en un lugar al que Claude o Codex puedan acceder. |
 | Interpretación | El modelo lee los campos visibles: comercio, fecha, subtotal, descuento, impuestos, propina, total, moneda y pistas sobre el pago. Marca cualquier dato dudoso. |
-| Inspección del libro mayor | El agente consulta el espacio de trabajo seleccionado en Expense Budget Tracker, el esquema activo, las cuentas, las categorías y los posibles asientos duplicados. |
+| Inspección del libro mayor | El agente consulta el espacio de trabajo seleccionado en Nentaf, el esquema activo, las cuentas, las categorías y los posibles asientos duplicados. |
 | Vista previa | El agente muestra los datos extraídos, las dudas, la categoría elegida y la operación exacta que propone. |
 | Aprobación | Apruebas esa operación concreta o corriges los datos y pides una nueva vista previa. |
 | Verificación | El agente registra una transacción estructurada y la consulta de nuevo en el libro mayor. |
@@ -40,18 +40,18 @@ El proceso funciona como un traspaso entre el recibo y el gestor de gastos: el m
 
 Ese último paso es lo que hace útil un **escáner de recibos con IA para controlar gastos** dentro de un libro mayor auditable. Leer `$27.82` correctamente es solo el principio. El asiento también necesita el espacio de trabajo, la cuenta, el signo, la moneda y la categoría correctos, además de una decisión sobre los posibles duplicados.
 
-Si necesitas una app con cámara integrada, una bandeja de entrada para recibos y archivos adjuntos almacenados, este producto no ofrece eso. Expense Budget Tracker recibe los datos financieros estructurados. Las imágenes que debas conservar se quedan en tu sistema de archivos, tu archivo documental o el servicio que elijas.
+Si necesitas una app con cámara integrada, una bandeja de entrada para recibos y archivos adjuntos almacenados, este producto no ofrece eso. Nentaf recibe los datos financieros estructurados. Las imágenes que debas conservar se quedan en tu sistema de archivos, tu archivo documental o el servicio que elijas.
 
 ## Usa la API directa para agentes o el conector MCP remoto
 
-Expense Budget Tracker ofrece dos vías de conexión. Ambas llegan al mismo tipo de datos financieros, pero utilizan credenciales distintas y se comportan de forma diferente en el cliente.
+Nentaf ofrece dos vías de conexión. Ambas llegan al mismo tipo de datos financieros, pero utilizan credenciales distintas y se comportan de forma diferente en el cliente.
 
 ### API directa para agentes para Claude Code, Codex y agentes con capacidad HTTP
 
 La vía directa actual comienza en:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 Un agente empieza con `GET /v1/`, sigue las instrucciones de la respuesta, completa el alta con un código recibido por correo y guarda la `ApiKey` de larga duración fuera de la memoria del chat. Después consulta `/v1/me`, enumera y selecciona un espacio de trabajo, inspecciona `/v1/schema`, lee mediante `/v1/sql/query` y envía una única modificación aprobada a través de `/v1/sql/execute`.
@@ -63,7 +63,7 @@ Esta vía encaja bien cuando Claude Code o Codex ya pueden abrir el archivo del 
 Un cliente compatible con MCP puede conectarse en su lugar a:
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 Esta vía autoriza el acceso mediante OAuth en el navegador. Utiliza tokens de acceso y actualización de MCP, no la `ApiKey` de la API para agentes. Las lecturas usan herramientas como `list_workspaces`, `get_schema` y `sql_query`; las operaciones de escritura requieren el permiso independiente `expenses:write` y usan `sql_execute`.
@@ -106,7 +106,7 @@ Para este ejemplo, supongamos que el usuario confirma el espacio de trabajo `Per
 El agente debe llamar a:
 
 ```text
-GET https://api.expense-budget-tracker.com/v1/schema
+GET https://api.nentaf.com/v1/schema
 ```
 
 La respuesta del esquema es la fuente de referencia para las relaciones, las columnas, las restricciones y las reglas de escritura disponibles en ese momento. Los ejemplos de un artículo pueden quedar obsoletos; el agente debe seguir `/v1/schema` antes de generar SQL. En el esquema actual del libro mayor, un `INSERT` debe incluir explícitamente el `workspace_id` confirmado. Guardar un espacio de trabajo en la clave de API establece el contexto de la solicitud, pero no elimina esa columna de la fila que se va a insertar.
@@ -227,7 +227,7 @@ Esto sigue siendo una vista previa. El agente debe indicar el efecto esperado �
 Tras la aprobación, la API directa para agentes envía la sentencia exacta a:
 
 ```text
-POST https://api.expense-budget-tracker.com/v1/sql/execute
+POST https://api.nentaf.com/v1/sql/execute
 ```
 
 Después, el agente la verifica mediante `/v1/sql/query`:
@@ -273,7 +273,7 @@ Pégalo después de conectar el agente y sustituye los valores entre corchetes. 
 
 ```text
 Usa la imagen del recibo que está en [ruta exacta del archivo o archivo adjunto] y Expense
-Budget Tracker. Para la API directa, empieza en https://api.expense-budget-tracker.com/v1/
+Budget Tracker. Para la API directa, empieza en https://api.nentaf.com/v1/
 y sigue las instrucciones de la respuesta. Usa la ApiKey almacenada fuera de la memoria del
 chat. Si esta conexión usa MCP, utiliza en su lugar las herramientas de espacio de trabajo,
 esquema y consulta de MCP, y mantén la misma separación entre la vista previa y la aprobación.
@@ -321,12 +321,12 @@ No vincular el banco no significa que ningún dato salga de tu ordenador. Cada p
 | Límite | Datos implicados |
 |---|---|
 | Tu dispositivo o cliente | El recibo empieza como una foto o un archivo. El cliente solo obtiene el acceso al archivo que tú le concedas. |
-| Claude, Codex y el proveedor del modelo elegido | El contenido del recibo y tus instrucciones se procesan según las condiciones y la configuración de ese proveedor y cliente. Revisa esas condiciones para tu configuración; Expense Budget Tracker no puede ofrecer garantías de privacidad en nombre de Anthropic u OpenAI. |
-| API directa para agentes o conector MCP | El agente envía las lecturas concretas del espacio de trabajo y del esquema, las consultas del libro mayor y las operaciones estructuradas aprobadas que requiere la tarea. Ninguna de las dos conexiones con Expense Budget Tracker necesita la imagen del recibo. |
-| Almacenamiento de Expense Budget Tracker | En este flujo, el gestor guarda datos financieros estructurados y aprobados, como el importe, la moneda, la cuenta, la categoría, la contraparte y la nota. No almacena la imagen del recibo. |
+| Claude, Codex y el proveedor del modelo elegido | El contenido del recibo y tus instrucciones se procesan según las condiciones y la configuración de ese proveedor y cliente. Revisa esas condiciones para tu configuración; Nentaf no puede ofrecer garantías de privacidad en nombre de Anthropic u OpenAI. |
+| API directa para agentes o conector MCP | El agente envía las lecturas concretas del espacio de trabajo y del esquema, las consultas del libro mayor y las operaciones estructuradas aprobadas que requiere la tarea. Ninguna de las dos conexiones con Nentaf necesita la imagen del recibo. |
+| Almacenamiento de Nentaf | En este flujo, el gestor guarda datos financieros estructurados y aprobados, como el importe, la moneda, la cuenta, la categoría, la contraparte y la nota. No almacena la imagen del recibo. |
 | Tu archivo de recibos | Si necesitas la imagen original para devoluciones, garantías, reembolsos o archivo, la guardas en otro lugar que tú elijas. |
 
-Este flujo puede encajar bien si buscas una [app de presupuesto sin vincular el banco](/es/blog/budget-app-without-bank-linking/): no hace falta mantener una conexión bancaria permanente y cada cambio propuesto en el libro mayor permanece visible. Aun así, eliges un proveedor de IA, concedes acceso al archivo y envías determinadas lecturas y operaciones financieras mediante la conexión con Expense Budget Tracker.
+Este flujo puede encajar bien si buscas una [app de presupuesto sin vincular el banco](/es/blog/budget-app-without-bank-linking/): no hace falta mantener una conexión bancaria permanente y cada cambio propuesto en el libro mayor permanece visible. Aun así, eliges un proveedor de IA, concedes acceso al archivo y envías determinadas lecturas y operaciones financieras mediante la conexión con Nentaf.
 
 ## ¿Es este el tipo de escaneo de recibos que necesitas?
 
@@ -341,6 +341,6 @@ Usa este flujo de trabajo si quieres:
 - candidatos a duplicado en lugar de suposiciones silenciosas
 - un asiento estructurado y verificado en el libro mayor que puedas conciliar después
 
-Expense Budget Tracker no pretende sustituir a un archivo de recibos que permita hacer búsquedas.
+Nentaf no pretende sustituir a un archivo de recibos que permita hacer búsquedas.
 
 Empieza con un recibo nítido, una cuenta confirmada y una categoría conocida. Revisa la aritmética, aprueba un único asiento exacto, vuelve a consultarlo y cotéjalo cuando se contabilice el cargo. Este breve ciclo deja una pista de auditoría que podrás entender más adelante.

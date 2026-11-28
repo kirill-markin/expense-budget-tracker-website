@@ -245,9 +245,9 @@ If the Rivera family's final cost is $1,420 because the $100 reserve covers a $1
 
 The next target should use the actual season as evidence, adjusted for known changes. It should not copy the original estimate unchanged.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can keep the plan and the season's transactions in the same place:
+[Nentaf](/features/) can keep the plan and the season's transactions in the same place:
 
 - set monthly planned amounts for registration, equipment, and travel categories, then compare them with ledger-derived actuals
 - record income, expenses, and transfers as manual ledger entries

@@ -204,9 +204,9 @@ When Sam transfers the $60 set-aside to another owned account, checking falls to
 
 If the bank had posted the September 1 SSI payment on August 31, Sam would still assign it to September. And because SSI is part of the example, Sam would keep a separate resource snapshot and current notices. The $1,340 monthly budget does not establish which resources SSA counts.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can hold the bookkeeping side of an **SSDI budget** or **SSI budget**:
+[Nentaf](/features/) can hold the bookkeeping side of an **SSDI budget** or **SSI budget**:
 
 - record each benefit deposit, work deposit, and expense as a ledger transaction in its native currency
 - compare planned and actual monthly amounts by budget line

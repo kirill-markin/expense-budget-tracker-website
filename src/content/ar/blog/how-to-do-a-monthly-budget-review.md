@@ -38,7 +38,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 هذا كل شيء.
 
-إذا كان سجل معاملاتك ما يزال فوضويًا، فابدأ أولًا بتنظيف أعمق. هذا الدليل يفترض أن نظامك يعمل في المجمل، لكنه يحتاج الآن إلى روتين ثابت لإقفال الشهر. وإذا كنت تحتاج خطوة التشخيص أولًا، فابدأ من [كيف تُجري تدقيقًا لإنفاقك في 2026](https://expense-budget-tracker.com/ar/blog/how-to-do-a-spending-audit/).
+إذا كان سجل معاملاتك ما يزال فوضويًا، فابدأ أولًا بتنظيف أعمق. هذا الدليل يفترض أن نظامك يعمل في المجمل، لكنه يحتاج الآن إلى روتين ثابت لإقفال الشهر. وإذا كنت تحتاج خطوة التشخيص أولًا، فابدأ من [كيف تُجري تدقيقًا لإنفاقك في 2026](https://nentaf.com/ar/blog/how-to-do-a-spending-audit/).
 
 ## ما الذي تفتحه قبل أن تبدأ
 
@@ -65,7 +65,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 إذا كانت بياناتك موزعة بين تطبيقات البنوك وملفات PDF وCSV، فوحّدها أولًا. هذا الجزء يصبح أسهل بكثير عندما تستخدم سير عمل لاستيراد الكشوف بدل محاولة إعادة بناء الشهر من الذاكرة:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## قائمة المراجعة الشهرية للميزانية
 
@@ -92,9 +92,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 إذا كان توقيت الرواتب يشوّه الشهر باستمرار، فاستخدم الدليل المناسب لإيقاع دخلك:
 
-- [كيف تضع ميزانية لراتب كل أسبوعين في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-biweekly-paychecks/)
-- [كيف تضع ميزانية لراتب أسبوعي في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-weekly-paychecks/)
-- [كيف تضع ميزانية لراتب شهري في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-monthly-paychecks/)
+- [كيف تضع ميزانية لراتب كل أسبوعين في 2026](https://nentaf.com/ar/blog/how-to-budget-biweekly-paychecks/)
+- [كيف تضع ميزانية لراتب أسبوعي في 2026](https://nentaf.com/ar/blog/how-to-budget-weekly-paychecks/)
+- [كيف تضع ميزانية لراتب شهري في 2026](https://nentaf.com/ar/blog/how-to-budget-monthly-paychecks/)
 
 ### 3. طابق الأرصدة قبل أن تثق في إجماليات الفئات
 
@@ -112,7 +112,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 إذا كانت المشكلة هي عدم التطابق نفسه، فاستخدم الشرح الكامل هنا:
 
-- [كيف تطابق ميزانيتك مع رصيد حسابك البنكي في 2026](https://expense-budget-tracker.com/ar/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [كيف تطابق ميزانيتك مع رصيد حسابك البنكي في 2026](https://nentaf.com/ar/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 ### 4. أخرج الإنفاق الوهمي من الصورة
 
@@ -131,8 +131,8 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 أدلة مرتبطة:
 
-- [كيف تتتبع المرتجعات في ميزانيتك في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-refunds-in-your-budget/)
-- [كيف تتابع المصروفات القابلة للاسترداد في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-reimbursable-expenses/)
+- [كيف تتتبع المرتجعات في ميزانيتك في 2026](https://nentaf.com/ar/blog/how-to-track-refunds-in-your-budget/)
+- [كيف تتابع المصروفات القابلة للاسترداد في 2026](https://nentaf.com/ar/blog/how-to-track-reimbursable-expenses/)
 
 ### 5. قارن بين المخطط والفعلي حسب الفئة
 
@@ -158,7 +158,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 إذا كانت فئاتك غامضة لدرجة أنها لا تشرح السلوك، فأصلح نظام الفئات قبل أن تطارد العادات:
 
-- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات](https://expense-budget-tracker.com/ar/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات](https://nentaf.com/ar/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ### 6. افصل بين الأخطاء العابرة والأنماط المتكررة
 
@@ -196,9 +196,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 متابعات مفيدة:
 
-- [كيف تتابع الاشتراكات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-subscriptions/)
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تتابع الاشتراكات في 2026](https://nentaf.com/ar/blog/how-to-track-subscriptions/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ### 8. حدّد أرقام الشهر التالي قبل أن تغلق التبويب
 
@@ -215,7 +215,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 إذا كان الشهر سيئًا بما يكفي لتحتاج إلى إعادة ضبط، فابدأ بهذا بعده:
 
-- [كيف تعيد ضبط ميزانيتك بعد تجاوز الإنفاق في 2026](https://expense-budget-tracker.com/ar/blog/how-to-reset-your-budget-after-overspending/)
+- [كيف تعيد ضبط ميزانيتك بعد تجاوز الإنفاق في 2026](https://nentaf.com/ar/blog/how-to-reset-your-budget-after-overspending/)
 
 ### 9. اكتب ثلاثة قرارات وتوقف عند هذا الحد
 
@@ -280,9 +280,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 إذا كان واحد من هذه الأمور مألوفًا لك، فهذا طبيعي. والإصلاح غالبًا صغير.
 
-## أين يأتي دور Expense Budget Tracker
+## أين يأتي دور Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مفيد جدًا لهذا النوع من **المراجعة الشهرية للميزانية** لأن خطوات إقفال الشهر تكون في مكان واحد بدل أربعة أماكن:
+[Nentaf](https://nentaf.com/ar/) مفيد جدًا لهذا النوع من **المراجعة الشهرية للميزانية** لأن خطوات إقفال الشهر تكون في مكان واحد بدل أربعة أماكن:
 
 - الفئات والإنفاق الفعلي
 - أرصدة الحسابات
@@ -292,11 +292,11 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 هذه التركيبة مهمة لأن المراجعات الشهرية تصبح فوضوية عندما يعيش الإنفاق والأرصدة والتخطيط المستقبلي في أدوات منفصلة.
 
-وهو مناسب أيضًا إذا كنت لا تريد تسليم بياناتك البنكية إلى أداة مغلقة لا ترى ما بداخلها. Expense Budget Tracker مفتوح المصدر، ويدعم الاستضافة الذاتية، ويعمل جيدًا لمن يفضلون الاستيراد والمطابقة الواضحة بدل الربط البنكي التلقائي الذي يحاول أن يخمّن ما حدث.
+وهو مناسب أيضًا إذا كنت لا تريد تسليم بياناتك البنكية إلى أداة مغلقة لا ترى ما بداخلها. Nentaf مفتوح المصدر، ويدعم الاستضافة الذاتية، ويعمل جيدًا لمن يفضلون الاستيراد والمطابقة الواضحة بدل الربط البنكي التلقائي الذي يحاول أن يخمّن ما حدث.
 
 عمليًا، هذا يعني أنك تستطيع مراجعة الشهر، وتنظيف التشويش في الأرقام، وتجهيز الشهر التالي من دون التنقل بين تطبيق بنك وجدول بيانات وملف ملاحظات فقط لتفهم لماذا يبدو رصيدك النقدي غير منطقي.
 
-إذا أردت أن ترى المنتج عمليًا، فابدأ من [صفحة المزايا](https://expense-budget-tracker.com/ar/features/) أو [دليل البدء](https://expense-budget-tracker.com/ar/docs/getting-started/).
+إذا أردت أن ترى المنتج عمليًا، فابدأ من [صفحة المزايا](https://nentaf.com/ar/features/) أو [دليل البدء](https://nentaf.com/ar/docs/getting-started/).
 
 ## النسخة المفيدة فعلًا من المراجعة الشهرية للميزانية
 

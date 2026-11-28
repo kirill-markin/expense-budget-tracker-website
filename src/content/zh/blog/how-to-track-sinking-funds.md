@@ -138,7 +138,7 @@ keywords:
 
 这也是为什么这个话题经常和订阅追踪放在一起看。很多年度续费在单独看时不算什么，等好几笔挤到一起就很难受。如果你也有这个问题，这篇文章也很适合：
 
-- [2026 年如何追踪订阅支出](https://expense-budget-tracker.com/zh/blog/how-to-track-subscriptions/)
+- [2026 年如何追踪订阅支出](https://nentaf.com/zh/blog/how-to-track-subscriptions/)
 
 ## 把“支出用途”和“存放账户”分开
 
@@ -180,9 +180,9 @@ keywords:
 
 一个好的**如何追踪专项预留金**流程，应该减少焦虑，而不是把预算变成未来行政工作的博物馆。
 
-## Expense Budget Tracker 在这里做得好的地方
+## Nentaf 在这里做得好的地方
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合做**年度支出预算**，因为这个工作流需要的部件，它原本就集中在一起：
+[Nentaf](https://nentaf.com/zh/) 很适合做**年度支出预算**，因为这个工作流需要的部件，它原本就集中在一起：
 
 - 以分类为核心的月度规划
 - 真实账户上的余额
@@ -196,7 +196,7 @@ keywords:
 
 如果你的支出本身月月波动很大，这篇文章也很适合搭配着看：
 
-- [2026 年如何为不规律收入做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-irregular-income/)
+- [2026 年如何为不规律收入做预算](https://nentaf.com/zh/blog/how-to-budget-with-irregular-income/)
 
 ## 一个实际例子
 
@@ -235,7 +235,7 @@ keywords:
 
 最后这一点比过去更常见。如果你的年度成本用一种货币支付、日常生活用另一种、储蓄又在第三种，这篇文章会更深入：
 
-- [2026 年外籍人士如何做多币种预算](https://expense-budget-tracker.com/zh/blog/multi-currency-budgeting-for-expats/)
+- [2026 年外籍人士如何做多币种预算](https://nentaf.com/zh/blog/multi-currency-budgeting-for-expats/)
 
 ## 更好的原则
 
@@ -253,9 +253,9 @@ keywords:
 
 如果你正在找更好的**专项预留金预算应用**，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能页面](https://expense-budget-tracker.com/zh/features/)
-- [阅读自托管指南](https://expense-budget-tracker.com/zh/docs/self-hosting/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能页面](https://nentaf.com/zh/features/)
+- [阅读自托管指南](https://nentaf.com/zh/docs/self-hosting/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)
 
 专项预留金真正有用的版本，不是让你的财务变得更繁琐。

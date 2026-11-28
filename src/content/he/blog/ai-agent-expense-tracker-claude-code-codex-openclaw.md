@@ -4,11 +4,11 @@ description: "כך מחברים את Claude Code, את Codex או את OpenClaw 
 date: "2026-03-10"
 keywords:
   - "מעקב הוצאות עם בינה מלאכותית"
-  - "חיבור Claude Code ל-Expense Budget Tracker"
-  - "חיבור Codex ל-Expense Budget Tracker"
-  - "חיבור OpenClaw ל-Expense Budget Tracker"
-  - "מפתח API של Expense Budget Tracker"
-  - "הגדרת סוכן ל-Expense Budget Tracker"
+  - "חיבור Claude Code ל-Nentaf"
+  - "חיבור Codex ל-Nentaf"
+  - "חיבור OpenClaw ל-Nentaf"
+  - "מפתח API של Nentaf"
+  - "הגדרת סוכן ל-Nentaf"
 ---
 
 אם אתם רוצים להשתמש בסוכן בינה מלאכותית לניהול הוצאות, החלק המתסכל בדרך כלל הוא שלב ההגדרה.
@@ -24,9 +24,9 @@ keywords:
 
 זה אפשרי, אבל זה לא באמת תהליך שמותאם לסוכנים.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מציע עכשיו נקודת קצה ציבורית לגילוי עבור סוכני טרמינל כמו [Claude Code](https://docs.anthropic.com/en/docs/claude-code), OpenAI Codex או OpenClaw:
+[Nentaf](https://nentaf.com/he/) מציע עכשיו נקודת קצה ציבורית לגילוי עבור סוכני טרמינל כמו [Claude Code](https://docs.anthropic.com/en/docs/claude-code), OpenAI Codex או OpenClaw:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 המשתמש נותן לסוכן את הקישור היחיד הזה, ואז עונה על שתי שאלות פשוטות:
 
@@ -47,7 +47,7 @@ keywords:
 זאת הכתובת המדויקת:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 נקודת הקצה הזאת מחזירה מסמך גילוי קריא למכונה. הסוכן יכול להבין ממנו:
@@ -62,7 +62,7 @@ https://api.expense-budget-tracker.com/v1/
 ## דוגמת הנחיה עבור Claude Code
 
 ```text
-התחבר ל-Expense Budget Tracker באמצעות https://api.expense-budget-tracker.com/v1/.
+התחבר ל-Nentaf באמצעות https://api.nentaf.com/v1/.
 בקש ממני את כתובת האימייל של החשבון, המתן לקוד בן 8 הספרות שיגיע לתיבת הדואר שלי, סיים את ההגדרה,
 שמור את ה-ApiKey שמתקבל מחוץ לזיכרון השיחה, ואז ייבא עסקאות מתוך ~/Downloads/chase-march-2026.csv ואמת את היתרה הסופית.
 ```
@@ -70,7 +70,7 @@ https://api.expense-budget-tracker.com/v1/
 ## דוגמת הנחיה עבור Codex
 
 ```text
-השתמש ב-https://api.expense-budget-tracker.com/v1/ כדי להתחבר לחשבון ה-Expense Budget Tracker שלי.
+השתמש ב-https://api.nentaf.com/v1/ כדי להתחבר לחשבון ה-Nentaf שלי.
 כשצריך פרטי התחברות, בקש ממני קודם את כתובת האימייל ואז את הקוד בן 8 הספרות.
 אחרי ההגדרה, שמור את המפתח, בדוק את /schema, והצג לי את 20 העסקאות האחרונות שלי ואת סך ההוצאה שלי על מצרכים החודש.
 ```
@@ -78,7 +78,7 @@ https://api.expense-budget-tracker.com/v1/
 ## דוגמת הנחיה עבור OpenClaw
 
 ```text
-התחבר ל-Expense Budget Tracker דרך https://api.expense-budget-tracker.com/v1/.
+התחבר ל-Nentaf דרך https://api.nentaf.com/v1/.
 אחרי ההתחברות, שמור את מרחב העבודה האישי שלי כברירת המחדל למפתח הזה וייבא את קובץ ה-CSV שהעליתי.
 השתמש בקטגוריות קיימות כשאפשר, ותגיד לי אם יש יתרה שלא תואמת.
 ```
@@ -92,7 +92,7 @@ https://api.expense-budget-tracker.com/v1/
 הסוכן מתחיל כאן:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 התשובה אומרת לו להתחיל ב-`send_code`, כוללת את כתובת האתחול בדומיין האימות, ומפנה גם לסכמת זמן הריצה ולקישורי המימוש בקוד פתוח.
@@ -102,7 +102,7 @@ curl https://api.expense-budget-tracker.com/v1/
 הסוכן שולח את כתובת האימייל לשירות האימות:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
+curl -X POST https://auth.nentaf.com/api/agent/send-code \
   -H "Content-Type: application/json" \
   -d '{"email":"user@example.com"}'
 ```
@@ -118,7 +118,7 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
 אחר כך הסוכן קורא לנקודת הקצה הזאת:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
+curl -X POST https://auth.nentaf.com/api/agent/verify-code \
   -H "Content-Type: application/json" \
   -d '{
     "code":"12345678",
@@ -136,21 +136,21 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
 אחרי האימות, הסוכן משתמש ב-`Authorization: ApiKey <key>` וטוען את פרטי החשבון:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/me \
+curl https://api.nentaf.com/v1/me \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 אחר כך הוא שולף את רשימת מרחבי העבודה:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/workspaces \
+curl https://api.nentaf.com/v1/workspaces \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 אם צריך, הוא יכול ליצור מרחב עבודה חדש או לבחור במפורש מרחב עבודה קיים באמצעות `POST /v1/workspaces/{workspaceId}/select`.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/select \
+curl -X POST https://api.nentaf.com/v1/workspaces/workspace_123/select \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
@@ -159,7 +159,7 @@ curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/
 אחרי זה, העבודה השוטפת על הנתונים נעשית דרך דומיין האפליקציה:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql \
+curl -X POST https://api.nentaf.com/v1/sql \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ" \
   -H "X-Workspace-Id: workspace_123" \
   -H "Content-Type: application/json" \
@@ -214,13 +214,13 @@ curl -X POST https://api.expense-budget-tracker.com/v1/sql \
 
 ## מנהל הוצאות בקוד פתוח עם חיבור לסוכנים
 
-Expense Budget Tracker הוא פרויקט MIT ובקוד פתוח מלא:
+Nentaf הוא פרויקט MIT ובקוד פתוח מלא:
 
-- [אתר הפרויקט](https://expense-budget-tracker.com/he/)
+- [אתר הפרויקט](https://nentaf.com/he/)
 - [מאגר GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 - [README ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker/blob/main/README.md)
-- [תיעוד הגדרת סוכן בינה מלאכותית](https://expense-budget-tracker.com/he/docs/agent-setup/)
-- [תיעוד ה-API](https://expense-budget-tracker.com/he/docs/api/)
+- [תיעוד הגדרת סוכן בינה מלאכותית](https://nentaf.com/he/docs/agent-setup/)
+- [תיעוד ה-API](https://nentaf.com/he/docs/api/)
 
 אם אתם רוצים לארח אותו בעצמכם, התחילו כאן:
 
@@ -233,7 +233,7 @@ make up
 אם אתם מעדיפים את הגרסה המתארחת, תנו לסוכן שלכם את הכתובת הזאת:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 זה מספיק כדי ש-Claude Code, Codex או OpenClaw יתחילו לבד את תהליך ההתחברות.

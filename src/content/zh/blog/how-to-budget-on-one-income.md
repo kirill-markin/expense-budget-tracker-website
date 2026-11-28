@@ -107,8 +107,8 @@ keywords:
 
 如果收入节奏本身也是问题，这几篇配套文章更深入：
 
-- [2026 年如何为双周发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-biweekly-paychecks/)
-- [2026 年如何在月光状态下做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年如何为双周发薪做预算](https://nentaf.com/zh/blog/how-to-budget-biweekly-paychecks/)
+- [2026 年如何在月光状态下做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## 单收入家庭比双收入家庭更需要专项预备金
 
@@ -131,7 +131,7 @@ keywords:
 
 如果你想把这套系统里的专项预备金部分完整看一遍，可以从这里开始：
 
-- [2026 年如何追踪专项预备金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预备金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 单收入不等于由一个人承担全部心力负担
 
@@ -152,7 +152,7 @@ keywords:
 
 对于家庭共享场景，这篇也很适合：
 
-- [2026 年最适合情侣的预算应用](https://expense-budget-tracker.com/zh/blog/best-budget-app-for-couples/)
+- [2026 年最适合情侣的预算应用](https://nentaf.com/zh/blog/best-budget-app-for-couples/)
 
 ## 第一层缓冲不需要看起来多么了不起
 
@@ -171,8 +171,8 @@ keywords:
 
 如果你在想这层缓冲该怎么和债务、真正的应急现金一起安排，这几篇会有帮助：
 
-- [2026 年如何追踪紧急预备金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
-- [2026 年如何追踪信用卡还债进度](https://expense-budget-tracker.com/zh/blog/how-to-track-credit-card-debt-payoff/)
+- [2026 年如何追踪紧急预备金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪信用卡还债进度](https://nentaf.com/zh/blog/how-to-track-credit-card-debt-payoff/)
 
 ## 我真正会用的工作流
 
@@ -192,9 +192,9 @@ keywords:
 
 也不需要假装只要表格配色够冷静，单收入生活就会自动变容易。
 
-## Expense Budget Tracker 在这里的作用
+## Nentaf 在这里的作用
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合作为**单收入预算应用**，因为它已经支持那些最能让这种家庭安排稳住的部分：
+[Nentaf](https://nentaf.com/zh/) 很适合作为**单收入预算应用**，因为它已经支持那些最能让这种家庭安排稳住的部分：
 
 - 月度类别预算，以及计划与实际对照
 - 基于账户的真实余额，而不只是类别层面的乐观估计
@@ -207,7 +207,7 @@ keywords:
 
 如果你也很在意隐私，那这篇可以和本文一起看：
 
-- [2026 年不连接银行账户的预算应用](https://expense-budget-tracker.com/zh/blog/budget-app-without-bank-linking/)
+- [2026 年不连接银行账户的预算应用](https://nentaf.com/zh/blog/budget-app-without-bank-linking/)
 
 ## 更有用的规则
 

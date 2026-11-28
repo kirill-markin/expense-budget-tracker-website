@@ -259,7 +259,7 @@ Yo mantendría los requisitos muy prácticos:
 - importaciones que hagan menos manual la limpieza
 - suficiente planificación mensual para ver si el hogar depende de transferencias del negocio que de verdad sean sostenibles
 
-[Expense Budget Tracker](/es/features/) encaja de forma bastante natural en ese flujo de trabajo porque está construido alrededor de cuentas, transferencias, categorías y planificación mes a mes. Si estás automatizando importaciones o limpieza, la documentación sobre [flujos de trabajo con agentes](/es/docs/agent-setup/) y [autoalojamiento](/es/docs/self-hosting/) cubre la parte mecánica sin partir tu panorama financiero entre herramientas desconectadas.
+[Nentaf](/es/features/) encaja de forma bastante natural en ese flujo de trabajo porque está construido alrededor de cuentas, transferencias, categorías y planificación mes a mes. Si estás automatizando importaciones o limpieza, la documentación sobre [flujos de trabajo con agentes](/es/docs/agent-setup/) y [autoalojamiento](/es/docs/self-hosting/) cubre la parte mecánica sin partir tu panorama financiero entre herramientas desconectadas.
 
 ## Una versión limpia para empezar esta semana
 

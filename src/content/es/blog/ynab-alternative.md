@@ -64,7 +64,7 @@ Si desea un método guiado dentro de un producto SaaS pulido, YNAB todavía tien
 
 Si quiere algo más inspeccionable, programable y portátil, probablemente no quiera "YNAB pero más barato". Quieres un modelo diferente.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) comienza desde ese modelo diferente.
+[Nentaf](https://nentaf.com/es/) comienza desde ese modelo diferente.
 
 Es un **rastreador de presupuesto de código abierto** construido sobre Postgres, lo que suena un poco técnico hasta que te das cuenta de lo que cambia.
 
@@ -74,7 +74,7 @@ Eso importa.
 
 ## Aquí es donde la ruta del rastreador de presupuestos de código abierto se vuelve más interesante
 
-Expense Budget Tracker no intenta ganar luciendo más amigable que YNAB. Se trata de ser más honesto acerca de en qué se convierten eventualmente las finanzas personales.
+Nentaf no intenta ganar luciendo más amigable que YNAB. Se trata de ser más honesto acerca de en qué se convierten eventualmente las finanzas personales.
 
 Necesitas transacciones, obviamente. Pero también necesita saldos entre cuentas, transferencias entre sus propias cuentas que no pretendan ser gastos y una vista del presupuesto que pueda mostrar datos reales del pasado junto a planes futuros sin convertirse en una escena del crimen en una hoja de cálculo.
 
@@ -94,7 +94,7 @@ Creo que la versión útil es más simple que eso.
 
 Dale al sistema una interfaz real.
 
-Expense Budget Tracker expone una **aplicación de presupuesto con el modelo API SQL**. Eso significa que un agente de IA puede realizar un trabajo que realmente cuenta:
+Nentaf expone una **aplicación de presupuesto con el modelo API SQL**. Eso significa que un agente de IA puede realizar un trabajo que realmente cuenta:
 
 - lee primero tus categorías actuales
 - importar transacciones desde CSV, PDF o capturas de pantalla
@@ -110,8 +110,8 @@ Están cansados ​​de los sistemas que parecen modernos pero que aún así de
 
 Si desea conocer la superficie exacta del producto aquí, estos son los documentos relevantes:
 
-- [Configuración del agente de IA](https://expense-budget-tracker.com/es/docs/agent-setup/)
-- [Documentación de la API](https://expense-budget-tracker.com/es/docs/api/)
+- [Configuración del agente de IA](https://nentaf.com/es/docs/agent-setup/)
+- [Documentación de la API](https://nentaf.com/es/docs/api/)
 
 ## Los presupuestos multidivisa suelen ser el lugar donde empiezan a mentir las aplicaciones bonitas
 
@@ -123,7 +123,7 @@ Veo esto mucho con el **presupuesto multidivisa**.
 
 Las matemáticas no son la parte difícil. El modelo es la parte difícil.
 
-Expense Budget Tracker almacena las transacciones en su moneda original y las convierte en el momento del informe utilizando tipos de cambio diarios. Ese es el orden correcto. Guarde primero la verdad original. Informe más tarde.
+Nentaf almacena las transacciones en su moneda original y las convierte en el momento del informe utilizando tipos de cambio diarios. Ese es el orden correcto. Guarde primero la verdad original. Informe más tarde.
 
 Una vez que haces eso, el resto se vuelve más tranquilo.
 
@@ -131,7 +131,7 @@ Los saldos permanecen anclados en las cuentas reales. Las opiniones históricas 
 
 Si este es su problema, este artículo es el complemento más directo:
 
-- [Presupuesto multidivisa para expatriados en 2026](https://expense-budget-tracker.com/es/blog/multi-currency-budgeting-for-expats/)
+- [Presupuesto multidivisa para expatriados en 2026](https://nentaf.com/es/blog/multi-currency-budgeting-for-expats/)
 
 ## La aplicación de presupuesto autoalojada es importante incluso si no la autoalojas desde el primer día
 
@@ -143,7 +143,7 @@ O quieren saber que el producto puede seguir siendo suyo en el futuro, o quieren
 
 Ése es un instinto razonable.
 
-Con Expense Budget Tracker, puede usar la versión alojada y trasladarla más tarde, o autoalojarse desde el principio con Docker y Postgres. La cuestión no es que todo el mundo deba autoalojarse inmediatamente. La cuestión es que la opción cambia la dinámica de poder.
+Con Nentaf, puede usar la versión alojada y trasladarla más tarde, o autoalojarse desde el principio con Docker y Postgres. La cuestión no es que todo el mundo deba autoalojarse inmediatamente. La cuestión es que la opción cambia la dinámica de poder.
 
 No le estás rogando a una aplicación que siga comportándose.
 
@@ -151,7 +151,7 @@ Está utilizando software que aún puede pertenecerle.
 
 Si quieres el camino técnico, está aquí:
 
-- [Guía de autoalojamiento](https://expense-budget-tracker.com/es/docs/self-hosting/)
+- [Guía de autoalojamiento](https://nentaf.com/es/docs/self-hosting/)
 
 ## Entonces, ¿cuál es la mejor alternativa a YNAB en 2026?
 
@@ -159,12 +159,12 @@ Si su principal prioridad es la experiencia de elaboración de presupuestos para
 
 Si su prioridad es la propiedad, una mejor automatización, el autoalojamiento, el acceso a SQL y un modelo financiero que se mantenga cuerdo cuando la vida se vuelve menos ordenada, entonces un **rastreador de presupuestos de código abierto** es la respuesta más interesante.
 
-Ahí es donde encaja [Expense Budget Tracker](https://expense-budget-tracker.com/es/).
+Ahí es donde encaja [Nentaf](https://nentaf.com/es/).
 
 Yo lo pondría de esta manera:
 
 - YNAB es más potente como producto de presupuesto guiado
-- Expense Budget Tracker es más sólido como sistema financiero que puede inspeccionar, automatizar y controlar
+- Nentaf es más sólido como sistema financiero que puede inspeccionar, automatizar y controlar
 
 Esa no es la misma audiencia.
 
@@ -174,9 +174,9 @@ Pero es exactamente la audiencia la que tiende a buscar una **alternativa YNAB**
 
 Si está buscando activamente una **alternativa YNAB en 2026**, comience aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Lea la guía de autoalojamiento](https://expense-budget-tracker.com/es/docs/self-hosting/)
-- [Lea los documentos de la API](https://expense-budget-tracker.com/es/docs/api/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Lea la guía de autoalojamiento](https://nentaf.com/es/docs/self-hosting/)
+- [Lea los documentos de la API](https://nentaf.com/es/docs/api/)
 - [Ver la fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 YNAB no es el villano aquí.

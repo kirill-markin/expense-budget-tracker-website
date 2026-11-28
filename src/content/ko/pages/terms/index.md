@@ -1,6 +1,6 @@
 ---
 title: 서비스 이용약관
-description: Expense Budget Tracker의 서비스 이용약관입니다.
+description: Nentaf의 서비스 이용약관입니다.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## 서비스
 
-Expense Budget Tracker는 오픈 소스 개인 재무 관리 도구입니다. 베타 기간에는 호스팅형 웹사이트, 앱, API 및 MCP 서비스를 현 상태 그대로 무료로 제공합니다.
+Nentaf는 오픈 소스 개인 재무 관리 도구입니다. 베타 기간에는 호스팅형 웹사이트, 앱, API 및 MCP 서비스를 현 상태 그대로 무료로 제공합니다.
 
 ## 서비스 제공자
 
-호스팅형 Expense Budget Tracker 서비스는 SAMO DANNI EOOD(VAT: BG207395566)가 제공합니다. Expense Budget Tracker는 Kirill Markin이 만들었습니다. [kirill-markin.com](https://kirill-markin.com/)은 제작자 본인의 웹사이트이며 이 제품 및 관련 프로젝트와 연결되어 있습니다.
+호스팅형 Nentaf 서비스는 SAMO DANNI EOOD(VAT: BG207395566)가 제공합니다. Nentaf는 Kirill Markin이 만들었습니다. [kirill-markin.com](https://kirill-markin.com/)은 제작자 본인의 웹사이트이며 이 제품 및 관련 프로젝트와 연결되어 있습니다.
 
 ## 사용자 데이터
 

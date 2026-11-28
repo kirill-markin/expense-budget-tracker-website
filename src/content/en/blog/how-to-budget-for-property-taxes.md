@@ -106,8 +106,8 @@ The schedule changes. The monthly preparation should not.
 
 That setup works especially well alongside:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 One handles the saving logic. The other makes sure the due date does not sneak up on the wrong account.
 
@@ -135,8 +135,8 @@ If you are in a state or county that issues a later supplemental assessment, I w
 
 For the broader homeowner side, these pair well:
 
-- [How to Budget for Homeowners Insurance in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-homeowners-insurance/)
-- [How to Budget for Home Maintenance in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-home-maintenance/)
+- [How to Budget for Homeowners Insurance in 2026](https://nentaf.com/blog/how-to-budget-for-homeowners-insurance/)
+- [How to Budget for Home Maintenance in 2026](https://nentaf.com/blog/how-to-budget-for-home-maintenance/)
 
 ## Read the notice before the payment changes
 
@@ -165,7 +165,7 @@ If you plan to challenge an assessment, I would still budget off the bill that e
 
 That last account-timing problem matters if you spread annual bills across checking and savings. If the timing gets messy, this guide helps:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Do not mix property taxes with the emergency fund
 
@@ -185,11 +185,11 @@ If those are all mixed together, the budget starts lying about how much safety c
 
 This article is useful if that line has already gotten muddy:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because property taxes are not only one payment. They are a category target, an account-balance problem, and sometimes a shared-household coordination issue.
+[Nentaf](https://nentaf.com/features/) fits this workflow because property taxes are not only one payment. They are a category target, an account-balance problem, and sometimes a shared-household coordination issue.
 
 What actually helps here:
 
@@ -203,7 +203,7 @@ That is enough to run a serious **save for property taxes** workflow without a s
 
 If you are building the whole year instead of only one category, this one is relevant too:
 
-- [How to Make an Annual Budget in 2026](https://expense-budget-tracker.com/blog/how-to-make-an-annual-budget/)
+- [How to Make an Annual Budget in 2026](https://nentaf.com/blog/how-to-make-an-annual-budget/)
 
 ## The setup I would actually use
 

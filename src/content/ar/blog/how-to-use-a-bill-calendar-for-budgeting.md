@@ -193,7 +193,7 @@ keywords:
 
 إذا كنت تريد شرحًا أوسع لصناديق الادخار المخصص، فابدأ من هنا:
 
-- [كيف تتابع صناديق الادخار المخصص في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار المخصص في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## يجب أن يساعدك تقويم الميزانية على إجراء التحويلات مبكرًا، لا على عمليات الإنقاذ في آخر لحظة
 
@@ -251,9 +251,9 @@ keywords:
 
 فكثير من أنظمة **إعداد الميزانية باستخدام تقويم الفواتير** تصبح معقدة أكثر من اللازم لأن الناس يحاولون بناء نظام مالي كامل، بينما ما يحتاجونه فعلًا هو رؤية أوضح للتوقيت.
 
-## أين ينسجم Expense Budget Tracker مع هذا الأسلوب
+## أين ينسجم Nentaf مع هذا الأسلوب
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لسير عمل **تقويم الميزانية** حتى من دون تحويله إلى تطبيق تذكير، لأن العناصر التي تحتاجها موجودة فيه أصلًا:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لسير عمل **تقويم الميزانية** حتى من دون تحويله إلى تطبيق تذكير، لأن العناصر التي تحتاجها موجودة فيه أصلًا:
 
 - تخطيط ميزانية شهري مع أشهر قادمة
 - أرصدة متوقعة داخل عرض الميزانية بدل الاكتفاء بإجماليات تنظر إلى الخلف
@@ -269,9 +269,9 @@ keywords:
 
 إذا كان شهرك أضيق مما تريد، فقد تناسبك هذه المقالات أيضًا:
 
-- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
-- [كيف تضع ميزانية لراتب كل أسبوعين في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-biweekly-paychecks/)
-- [كيف تتابع الاشتراكات في 2026 وتتجنب خسارة المال في الرسوم المتكررة](https://expense-budget-tracker.com/ar/blog/how-to-track-subscriptions/)
+- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://nentaf.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
+- [كيف تضع ميزانية لراتب كل أسبوعين في 2026](https://nentaf.com/ar/blog/how-to-budget-biweekly-paychecks/)
+- [كيف تتابع الاشتراكات في 2026 وتتجنب خسارة المال في الرسوم المتكررة](https://nentaf.com/ar/blog/how-to-track-subscriptions/)
 
 ## القاعدة المفيدة
 
@@ -287,7 +287,7 @@ keywords:
 
 إذا كانت هذه هي المشكلة التي تحاول حلها، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اطّلع على المزايا](https://expense-budget-tracker.com/ar/features/)
-- [افتح التطبيق](https://app.expense-budget-tracker.com/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اطّلع على المزايا](https://nentaf.com/ar/features/)
+- [افتح التطبيق](https://app.nentaf.com/)
 - [اعرض الشيفرة المصدرية على GitHub](https://github.com/kirill-markin/expense-budget-tracker)

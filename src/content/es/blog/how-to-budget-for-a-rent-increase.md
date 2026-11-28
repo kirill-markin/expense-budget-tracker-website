@@ -94,7 +94,7 @@ Calcula:
 
 Si necesitas desglosar mejor el coste de mudarte, este artículo entra más a fondo:
 
-- [Cómo presupuestar una mudanza en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-moving-expenses/)
+- [Cómo presupuestar una mudanza en 2026](https://nentaf.com/es/blog/how-to-budget-for-moving-expenses/)
 
 La idea es simple: no compares una subida mensual del alquiler con una mudanza imaginaria y gratis.
 
@@ -120,8 +120,8 @@ Eso es lo que debería detectar una revisión de **asequibilidad de una subida d
 
 Si quieres una forma clara de ver si la vivienda se está comiendo el resto del presupuesto, estas guías relacionadas ayudan:
 
-- [Cómo usar la regla presupuestaria 50/30/20 en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-the-50-30-20-budget-rule/)
-- [Cómo adelantar un mes tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo usar la regla presupuestaria 50/30/20 en 2026](https://nentaf.com/es/blog/how-to-use-the-50-30-20-budget-rule/)
+- [Cómo adelantar un mes tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
 
 ## Rehaz el mes en este orden
 
@@ -190,7 +190,7 @@ Si el alquiler cae el día 1, el pago de la tarjeta el día 3 y la nómina entra
 
 Por eso yo acompañaría este ajuste del alquiler con esto:
 
-- [Cómo usar un calendario de facturas para presupuestar en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de facturas para presupuestar en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## El error típico es vaciar categorías estables que sí estaban haciendo trabajo real
 
@@ -214,7 +214,7 @@ Ese es el instinto correcto. Una subida del alquiler debería obligar al presupu
 
 Si de verdad necesitas una versión temporalmente más austera del mes, usa un plan recortado de forma deliberada:
 
-- [Cómo hacer un presupuesto de supervivencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-make-a-bare-bones-budget/)
+- [Cómo hacer un presupuesto de supervivencia en 2026](https://nentaf.com/es/blog/how-to-make-a-bare-bones-budget/)
 
 ## Todo esto se vuelve más fácil cuando el cambio del alquiler está visible dentro del mismo sistema que saldos y transferencias
 
@@ -230,7 +230,7 @@ La transferencia que necesitas antes de pagar el alquiler vive en tu cabeza.
 
 Ese es un mal sistema para un **presupuesto para renovar el contrato de alquiler**.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien en este flujo porque la subida del alquiler no tiene por qué quedarse en algo teórico:
+[Nentaf](https://nentaf.com/es/) encaja bien en este flujo porque la subida del alquiler no tiene por qué quedarse en algo teórico:
 
 - actualizas la categoría de vivienda en la cuadrícula de presupuesto
 - comparas previsto frente a real después del primer mes con la renovación
@@ -241,7 +241,7 @@ Ese es un mal sistema para un **presupuesto para renovar el contrato de alquiler
 
 Si también importa la parte compartida de la vivienda, este es el artículo relacionado:
 
-- [Cómo dividir el alquiler y los suministros con compañeros de piso en 2026](https://expense-budget-tracker.com/es/blog/how-to-split-rent-and-utilities-with-roommates/)
+- [Cómo dividir el alquiler y los suministros con compañeros de piso en 2026](https://nentaf.com/es/blog/how-to-split-rent-and-utilities-with-roommates/)
 
 ## Un proceso simple para el mes antes de que entre en vigor la renovación
 
@@ -274,9 +274,9 @@ Lo que suele romper el mes es la reescritura descuidada que viene después.
 
 Si quieres rehacer un **presupuesto por subida del coste de la vivienda** sin pelearte con hojas de cálculo, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Ver las funciones](https://expense-budget-tracker.com/es/features/)
-- [Abrir la app](https://app.expense-budget-tracker.com/)
-- [Leer la documentación para agentes](https://expense-budget-tracker.com/es/docs/agent-setup/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Ver las funciones](https://nentaf.com/es/features/)
+- [Abrir la app](https://app.nentaf.com/)
+- [Leer la documentación para agentes](https://nentaf.com/es/docs/agent-setup/)
 
 El mejor momento para corregir una subida del alquiler es antes de que el nuevo contrato te dé la lección en el idioma de la cuenta corriente.

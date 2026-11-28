@@ -132,9 +132,9 @@ keywords:
 
 如果你现在 20% 那一桶里的首要任务是还债，而不是储蓄，这几篇配套文章会讲得更深入：
 
-- [2026 年如何追踪信用卡还债进度](https://expense-budget-tracker.com/zh/blog/how-to-track-credit-card-debt-payoff/)
-- [2026 年如何用信用卡做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-credit-cards/)
-- [2026 年如何摆脱信用卡账期周转](https://expense-budget-tracker.com/zh/blog/how-to-get-off-the-credit-card-float/)
+- [2026 年如何追踪信用卡还债进度](https://nentaf.com/zh/blog/how-to-track-credit-card-debt-payoff/)
+- [2026 年如何用信用卡做预算](https://nentaf.com/zh/blog/how-to-budget-with-credit-cards/)
+- [2026 年如何摆脱信用卡账期周转](https://nentaf.com/zh/blog/how-to-get-off-the-credit-card-float/)
 
 ## 住房成本高，并不会让这条规则失效，只会改变你使用它的方式
 
@@ -227,9 +227,9 @@ keywords:
 
 如果问题真正出在这里，这几篇配套文章会很适合接着读：
 
-- [2026 年如何为可变支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-variable-expenses/)
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
-- [2026 年如何做结转预算](https://expense-budget-tracker.com/zh/blog/how-to-do-rollover-budgeting/)
+- [2026 年如何为可变支出做预算](https://nentaf.com/zh/blog/how-to-budget-variable-expenses/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何做结转预算](https://nentaf.com/zh/blog/how-to-do-rollover-budgeting/)
 
 ## 一套实用的 50/30/20 月度工作流
 
@@ -264,11 +264,11 @@ keywords:
 
 如果混乱的一部分本来就来自账户结构，这篇文章会更适合继续往下看：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Expense Budget Tracker 适合放在什么位置
+## Nentaf 适合放在什么位置
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合配合这种更实用的**50/30/20 预算规则**工作流，因为产品本身已经覆盖了这套方法最容易出问题的部分：
+[Nentaf](https://nentaf.com/zh/) 很适合配合这种更实用的**50/30/20 预算规则**工作流，因为产品本身已经覆盖了这套方法最容易出问题的部分：
 
 - 月度分类预算，以及计划值与实际值的对照
 - 跨账户查看真实余额，让这些比例始终和真实现金位置保持一致
@@ -281,7 +281,7 @@ keywords:
 
 如果你在 20% 那一桶里的首要任务更偏向现金储备，而不是还债，也可以先从这篇开始：
 
-- [2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪紧急备用金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
 
 ## 真正有用的规则
 

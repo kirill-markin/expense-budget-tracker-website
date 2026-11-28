@@ -195,9 +195,9 @@ La opinión dice que Covered EWA no es crédito conforme al Reglamento Z federal
 
 Esta opinión consultiva es una orientación interpretativa y dice que no tiene fuerza ni efecto de ley. Los mecanismos del producto, otras leyes federales, la legislación estatal y los cambios legales posteriores pueden seguir siendo relevantes. El método presupuestario de este artículo no clasifica ningún producto concreto.
 
-## Registra los anticipos en Expense Budget Tracker sin contabilizarlos dos veces
+## Registra los anticipos en Nentaf sin contabilizarlos dos veces
 
-[Expense Budget Tracker](/es/features/) usa movimientos contables con signo para ingresos, gastos y transferencias. Para mantener exactos los ingresos salariales y los cargos del proveedor, crea una cuenta llamada `EWA clearing`. Es una cuenta contable transitoria y sintética, no una cuenta bancaria ni una clasificación legal de la operación.
+[Nentaf](/es/features/) usa movimientos contables con signo para ingresos, gastos y transferencias. Para mantener exactos los ingresos salariales y los cargos del proveedor, crea una cuenta llamada `EWA clearing`. Es una cuenta contable transitoria y sintética, no una cuenta bancaria ni una clasificación legal de la operación.
 
 Para el ejemplo integrado con el empleador, introduce manualmente estos movimientos:
 

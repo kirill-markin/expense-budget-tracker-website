@@ -72,7 +72,7 @@ keywords:
 
 如果账户这一层本来就有点乱，这篇配套文章可以先看：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 你不是要证明这个月从头到尾都很有条理。
 
@@ -94,7 +94,7 @@ keywords:
 
 如果交易记录分散在账单或导出文件里，那就先把它们导进来：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 你并不需要做一份完美的历史重建。
 
@@ -126,7 +126,7 @@ keywords:
 
 这里最容易绕住人的通常是信用卡。你本月的消费可能已经记进去了，但现金层面的影响会晚一点，以信用卡还款的形式出现。最好让刷卡消费和之后的还款在逻辑上连起来，而不是把还款当成突然冒出来的新账单：
 
-- [2026 年如何用信用卡做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-credit-cards/)
+- [2026 年如何用信用卡做预算](https://nentaf.com/zh/blog/how-to-budget-with-credit-cards/)
 
 一旦同一笔钱不再被迫做两份工作，**月中预算设置**就会轻松很多。
 
@@ -179,7 +179,7 @@ keywords:
 
 如果到期日本身就是让你紧张的来源，那也把日历视图拉进来一起看：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 这样拆开有两个直接好处。第一，你不会再给过去的事情重复留钱。第二，你能更清楚地看到，按当前现金位置，不靠乐观想象，你到底够不够撑到月底。
 
@@ -203,7 +203,7 @@ keywords:
 
 如果余额和预算一直打架，越早修越好：
 
-- [2026 年如何让预算和银行余额对上](https://expense-budget-tracker.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [2026 年如何让预算和银行余额对上](https://nentaf.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 这部分工作不算好看。
 
@@ -237,15 +237,15 @@ keywords:
 
 如果你更大的目标，是别再每个月都像在半空中接手这个月，那么最适合接着看的就是这篇：
 
-- [2026 年如何把预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何把预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
 
 那篇讲的是怎么把缓冲空间真正做出来。
 
 这篇讲的是，不重写前半个月，也能先把当前这个月控制住。
 
-## Expense Budget Tracker 适合用在什么地方
+## Nentaf 适合用在什么地方
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合处理**如何在月中开始做预算**这个问题，因为这套流程需要同时做到两件事：
+[Nentaf](https://nentaf.com/zh/) 很适合处理**如何在月中开始做预算**这个问题，因为这套流程需要同时做到两件事：
 
 - 清楚看到什么已经发生了
 - 实际地给还没发生的部分分配资金

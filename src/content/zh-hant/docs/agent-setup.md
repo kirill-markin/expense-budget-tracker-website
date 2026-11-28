@@ -7,17 +7,17 @@ description: 只要將 API 探索網址交給 Claude Code、Codex 或 OpenClaw�
 
 請提供以下網址。
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 這是供 AI 代理程式使用的正式公開 API 探索端點。傳回的文件會說明如何開始驗證身分、接下來該呼叫哪些端點、之後採用哪種驗證方式，以及去哪裡查閱目前的結構描述和開源實作。
 
-本指南適用於從終端機或 HTTP 用戶端直接連接 Agent API 的情況。若用戶端支援 MCP，請改用託管 [MCP 連接器](/zh-hant/docs/mcp-connector/)，連到 `https://mcp.expense-budget-tracker.com/mcp`，然後在瀏覽器中完成 OAuth 授權，無須設定 ApiKey。
+本指南適用於從終端機或 HTTP 用戶端直接連接 Agent API 的情況。若用戶端支援 MCP，請改用託管 [MCP 連接器](/zh-hant/docs/mcp-connector/)，連到 `https://mcp.nentaf.com/mcp`，然後在瀏覽器中完成 OAuth 授權，無須設定 ApiKey。
 
 ## 使用者要做什麼
 
 1. 開啟 Claude Code、Codex、OpenClaw，或其他可發送 HTTP 請求的代理程式。
-2. 請代理程式使用 `https://api.expense-budget-tracker.com/v1/` 連線至 Expense Budget Tracker。
-3. 代理程式詢問電子郵件地址時，提供你在 Expense Budget Tracker 使用的電子郵件地址。
+2. 請代理程式使用 `https://api.nentaf.com/v1/` 連線至 Nentaf。
+3. 代理程式詢問電子郵件地址時，提供你在 Nentaf 使用的電子郵件地址。
 4. 到收件匣查看 8 位數驗證碼。
 5. 將驗證碼交給代理程式。
 6. 讓代理程式將傳回的 ApiKey 儲存於聊天記憶之外，再繼續處理匯入、查詢或預算任務。
@@ -28,20 +28,20 @@ description: 只要將 API 探索網址交給 Claude Code、Codex 或 OpenClaw�
 
 請依下列完整步驟操作。
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. 讀取探索回應，依照回應提供的動作執行，避免將後續步驟寫死
 3. 以 `POST` 將使用者的電子郵件地址送至回應提供的 `bootstrapUrl`
 4. 接收 `otpSessionToken` 和 `verify_code` 動作
 5. 向使用者索取電子郵件中的 8 位數驗證碼
-6. 以 `POST` 將 `code`、`otpSessionToken` 和連線的 `label` 送至 `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. 以 `POST` 將 `code`、`otpSessionToken` 和連線的 `label` 送至 `https://auth.nentaf.com/api/agent/verify-code`
 7. 接收新的 `ApiKey`
 8. 將金鑰儲存於聊天記憶之外，建議使用 `EXPENSE_BUDGET_TRACKER_API_KEY`
-9. 以 `Authorization: ApiKey <key>` 呼叫 `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
+9. 以 `Authorization: ApiKey <key>` 呼叫 `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
 11. 如有需要，以 `POST /v1/workspaces` 建立工作空間
 12. 以 `POST /v1/workspaces/{workspaceId}/select` 儲存預設工作空間
-13. 以 `GET https://api.expense-budget-tracker.com/v1/schema` 檢視允許存取的關聯
-14. 以 `POST https://api.expense-budget-tracker.com/v1/sql/query` 讀取資料，以 `POST https://api.expense-budget-tracker.com/v1/sql/execute` 執行已核准的寫入操作
+13. 以 `GET https://api.nentaf.com/v1/schema` 檢視允許存取的關聯
+14. 以 `POST https://api.nentaf.com/v1/sql/query` 讀取資料，以 `POST https://api.nentaf.com/v1/sql/execute` 執行已核准的寫入操作
 
 請明確指定工作空間。系統會保留這項設定。呼叫 `POST /v1/workspaces/{workspaceId}/select` 後，系統會記住該 API 金鑰所選的工作空間，因此之後呼叫 `/v1/sql/query` 和 `/v1/sql/execute` 時可省略 `X-Workspace-Id`。若要在某次請求改用另一個工作空間，仍可送出 `X-Workspace-Id`。相容端點 `POST /v1/sql` 只用於需要以原子方式執行多條陳述式的指令碼。一般讀寫請使用各自的端點。
 
@@ -64,7 +64,7 @@ description: 只要將 API 探索網址交給 Claude Code、Codex 或 OpenClaw�
 從以下指令開始。
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 接著依伺服器傳回的動作執行。若探索文件已提供後續步驟，請使用文件中的動作。
@@ -81,21 +81,21 @@ curl https://api.expense-budget-tracker.com/v1/
 ### Claude Code
 
 ```text
-Connect to Expense Budget Tracker using https://api.expense-budget-tracker.com/v1/.
+Connect to Nentaf using https://api.nentaf.com/v1/.
 Use my account email when needed, ask me for the 8-digit code, save the returned ApiKey outside chat memory, then import my latest bank statement from ~/Downloads.
 ```
 
 ### Codex
 
 ```text
-Use https://api.expense-budget-tracker.com/v1/ to connect to my Expense Budget Tracker account.
+Use https://api.nentaf.com/v1/ to connect to my Nentaf account.
 Ask for my email, wait for the email code, save the key, inspect /schema, and then show my latest transactions.
 ```
 
 ### OpenClaw
 
 ```text
-Connect yourself to Expense Budget Tracker through https://api.expense-budget-tracker.com/v1/.
+Connect yourself to Nentaf through https://api.nentaf.com/v1/.
 After login, list my workspaces, save one as the default for this key, and import the new CSV I uploaded.
 ```
 

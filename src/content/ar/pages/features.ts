@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_AR: PageContent = {
         {
           title: "Agent API",
           description:
-            "مسار مستقل للوكلاء عبر سطر الأوامر أو HTTP المباشر. ابدأ بطلب GET إلى https://api.expense-budget-tracker.com/v1/، ثم استخدم Agent API بمصادقة ApiKey لتنفيذ استعلامات SQL مقيّدة مع RLS واختيار مساحة العمل وحدود الاستخدام والتدقيق.",
+            "مسار مستقل للوكلاء عبر سطر الأوامر أو HTTP المباشر. ابدأ بطلب GET إلى https://api.nentaf.com/v1/، ثم استخدم Agent API بمصادقة ApiKey لتنفيذ استعلامات SQL مقيّدة مع RLS واختيار مساحة العمل وحدود الاستخدام والتدقيق.",
         },
         {
           title: "خادم MCP مستضاف",
           description:
-            "يمكن لعملاء MCP البعيدين الذين يدعمون OAuth الاتصال بـ https://mcp.expense-budget-tracker.com/mcp والاستعلام عن بياناتك المالية باستخدام النطاق الإلزامي expenses:read. ويمكن للعميل أيضًا طلب النطاق الاختياري expenses:write؛ ويظهر في شاشة موافقة OAuth ويلزم لإجراء التعديلات.",
+            "يمكن لعملاء MCP البعيدين الذين يدعمون OAuth الاتصال بـ https://mcp.nentaf.com/mcp والاستعلام عن بياناتك المالية باستخدام النطاق الإلزامي expenses:read. ويمكن للعميل أيضًا طلب النطاق الاختياري expenses:write؛ ويظهر في شاشة موافقة OAuth ويلزم لإجراء التعديلات.",
         },
         {
           title: "دردشة الذكاء الاصطناعي",

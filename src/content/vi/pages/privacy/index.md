@@ -1,6 +1,6 @@
 ---
 title: Chính sách quyền riêng tư
-description: Chính sách quyền riêng tư của Expense Budget Tracker.
+description: Chính sách quyền riêng tư của Nentaf.
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ Khi bạn dùng phiên bản đám mây, chúng tôi lưu dữ liệu tài chín
 
 ## Đơn vị vận hành
 
-SAMO DANNI EOOD (VAT: BG207395566) vận hành dịch vụ Expense Budget Tracker trên đám mây. Kirill Markin phát triển Expense Budget Tracker. [kirill-markin.com](https://kirill-markin.com/) là trang web cá nhân của Kirill Markin, gắn với hệ sinh thái sản phẩm này.
+SAMO DANNI EOOD (VAT: BG207395566) vận hành dịch vụ Nentaf trên đám mây. Kirill Markin phát triển Nentaf. [kirill-markin.com](https://kirill-markin.com/) là trang web cá nhân của Kirill Markin, gắn với hệ sinh thái sản phẩm này.
 
 Chính sách này áp dụng cho trang web, ứng dụng, API và dịch vụ MCP từ xa do chúng tôi vận hành. Các bản tự lưu trữ thuộc quyền kiểm soát của đơn vị vận hành tương ứng.
 
@@ -22,9 +22,9 @@ Chúng tôi chỉ dùng dữ liệu tài chính của bạn để cung cấp d�
 
 ## MCP và ứng dụng khách AI của bên thứ ba
 
-Khi bạn kết nối ứng dụng khách AI với dịch vụ MCP do chúng tôi vận hành, Expense Budget Tracker xử lý yêu cầu cấp quyền OAuth, yêu cầu gọi công cụ và các đối số đi kèm, không gian làm việc được chọn và các bản ghi tài chính cần thiết để đáp ứng yêu cầu đọc hoặc thực hiện thao tác ghi đã được chấp thuận. Các thay đổi qua MCP và qua ứng dụng web đều được ghi vào cùng bộ dữ liệu tài chính trên đám mây.
+Khi bạn kết nối ứng dụng khách AI với dịch vụ MCP do chúng tôi vận hành, Nentaf xử lý yêu cầu cấp quyền OAuth, yêu cầu gọi công cụ và các đối số đi kèm, không gian làm việc được chọn và các bản ghi tài chính cần thiết để đáp ứng yêu cầu đọc hoặc thực hiện thao tác ghi đã được chấp thuận. Các thay đổi qua MCP và qua ứng dụng web đều được ghi vào cùng bộ dữ liệu tài chính trên đám mây.
 
-Dịch vụ lưu tên và các URL chuyển hướng của ứng dụng khách đã đăng ký, siêu dữ liệu về kết nối và phạm vi quyền, các mốc thời gian tạo kết nối, hoạt động và thu hồi, cùng các giá trị băm một chiều của mã cấp quyền OAuth, mã thông báo truy cập và mã thông báo làm mới. Dịch vụ không lưu mã thông báo OAuth ở dạng gốc. Dịch vụ MCP nhận từng yêu cầu gọi công cụ và trả về kết quả được yêu cầu. Dịch vụ không ghi cuộc trò chuyện trong ứng dụng khách AI vào lịch sử trò chuyện của Expense Budget Tracker.
+Dịch vụ lưu tên và các URL chuyển hướng của ứng dụng khách đã đăng ký, siêu dữ liệu về kết nối và phạm vi quyền, các mốc thời gian tạo kết nối, hoạt động và thu hồi, cùng các giá trị băm một chiều của mã cấp quyền OAuth, mã thông báo truy cập và mã thông báo làm mới. Dịch vụ không lưu mã thông báo OAuth ở dạng gốc. Dịch vụ MCP nhận từng yêu cầu gọi công cụ và trả về kết quả được yêu cầu. Dịch vụ không ghi cuộc trò chuyện trong ứng dụng khách AI vào lịch sử trò chuyện của Nentaf.
 
 Ứng dụng khách AI do một bên thứ ba độc lập cung cấp. Bên đó có thể xử lý hoặc lưu câu lệnh, đối số công cụ và dữ liệu tài chính trả về theo điều khoản và chính sách quyền riêng tư của họ. Hãy xem chính sách của bên cung cấp ứng dụng khách trước khi kết nối. Bạn có thể thu hồi kết nối MCP bất kỳ lúc nào trong **Cài đặt > Quyền truy cập của tác nhân và chương trình**. Xem mục «Xóa dữ liệu» bên dưới để biết cách yêu cầu xóa tài khoản của bạn trên dịch vụ đám mây.
 

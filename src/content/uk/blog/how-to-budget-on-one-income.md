@@ -107,8 +107,8 @@ keywords:
 
 Якщо проблема ще й у ритмі доходу, ці тексти теж допоможуть:
 
-- [Як планувати бюджет при зарплаті раз на два тижні у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-biweekly-paychecks/)
-- [Як планувати бюджет від зарплати до зарплати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-paycheck-to-paycheck/)
+- [Як планувати бюджет при зарплаті раз на два тижні у 2026 році](https://nentaf.com/uk/blog/how-to-budget-biweekly-paychecks/)
+- [Як планувати бюджет від зарплати до зарплати у 2026 році](https://nentaf.com/uk/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## Домогосподарствам з одним доходом накопичувальні фонди потрібні навіть більше, ніж двохдохідним
 
@@ -131,7 +131,7 @@ keywords:
 
 Якщо хочете окремо розібрати сторону накопичувальних фондів, почніть тут:
 
-- [Як відстежувати накопичувальні фонди у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
+- [Як відстежувати накопичувальні фонди у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
 
 ## Один дохід не означає, що одна людина має тягнути весь ментальний тягар
 
@@ -152,7 +152,7 @@ keywords:
 
 Для сімейних сценаріїв із кількома людьми також підійде цей текст:
 
-- [Найкращий застосунок для бюджету для пар у 2026 році](https://expense-budget-tracker.com/uk/blog/best-budget-app-for-couples/)
+- [Найкращий застосунок для бюджету для пар у 2026 році](https://nentaf.com/uk/blog/best-budget-app-for-couples/)
 
 ## Перший буфер не мусить бути вражаючим
 
@@ -171,8 +171,8 @@ keywords:
 
 Якщо ви зараз вирішуєте, як цей буфер співвідноситься з боргами і справжньою фінансовою подушкою, допоможуть ці тексти:
 
-- [Як відстежувати emergency fund у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-your-emergency-fund/)
-- [Як відстежувати погашення боргу за кредитною карткою у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-credit-card-debt-payoff/)
+- [Як відстежувати emergency fund у 2026 році](https://nentaf.com/uk/blog/how-to-track-your-emergency-fund/)
+- [Як відстежувати погашення боргу за кредитною карткою у 2026 році](https://nentaf.com/uk/blog/how-to-track-credit-card-debt-payoff/)
 
 ## Який флоу я б реально використовував
 
@@ -192,9 +192,9 @@ keywords:
 
 Без удавання, що один дохід раптом стає легким, якщо кольори в таблиці достатньо спокійні.
 
-## Де тут підходить Expense Budget Tracker
+## Де тут підходить Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить як **застосунок для бюджету на один дохід**, бо продукт уже підтримує частини, які зазвичай і тримають таку схему:
+[Nentaf](https://nentaf.com/uk/) добре підходить як **застосунок для бюджету на один дохід**, бо продукт уже підтримує частини, які зазвичай і тримають таку схему:
 
 - місячне бюджетування по категоріях із видимістю плану та факту
 - реальні баланси по рахунках, а не лише оптимізм категорій
@@ -207,7 +207,7 @@ keywords:
 
 Якщо важлива ще й тема приватності, поруч добре лягає цей текст:
 
-- [Застосунок для бюджету без підключення банку у 2026 році](https://expense-budget-tracker.com/uk/blog/budget-app-without-bank-linking/)
+- [Застосунок для бюджету без підключення банку у 2026 році](https://nentaf.com/uk/blog/budget-app-without-bank-linking/)
 
 ## Корисне правило
 

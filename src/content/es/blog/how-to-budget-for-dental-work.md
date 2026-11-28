@@ -221,9 +221,9 @@ Los datos de asequibilidad de KFF para 2026 dicen que muchos hogares ya arrastra
 
 Si es probable que la factura vuelva frágil el mes, [Cómo reconstruir tu fondo de emergencia en 2026](/es/blog/how-to-rebuild-your-emergency-fund/) y [Cómo llevar el control de tu fondo de emergencia en 2026](/es/blog/how-to-track-your-emergency-fund/) son buenos siguientes pasos una vez resuelto el tratamiento inmediato.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) es útil aquí porque presupuestar un tratamiento dental no es solo una cuestión de categorías. También es una cuestión de calendario y de saldos.
+[Nentaf](/es/features/) es útil aquí porque presupuestar un tratamiento dental no es solo una cuestión de categorías. También es una cuestión de calendario y de saldos.
 
 El flujo práctico es sencillo:
 

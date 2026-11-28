@@ -65,8 +65,8 @@ keywords:
 
 إذا كان هذا الفصل غير واضح أصلًا في ميزانيتك، فهذه المقالات المرتبطة تساعد:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
 
 ## قاعدة 1% نقطة بداية وليست وعدًا
 
@@ -210,7 +210,7 @@ keywords:
 
 إذا كانت ميزانيتك تتضمن بالفعل عدة حسابات، فهذه المقالة المرافقة ذات صلة:
 
-- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://nentaf.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## ماذا تفعل مع الإصلاحات الكبيرة
 
@@ -234,7 +234,7 @@ keywords:
 
 إذا كنت تعرف بالفعل أن مشروعًا كبيرًا قادم، فهو ينتمي إلى الخطة السنوية، لا إلى قسم "سأتعامل معه لاحقًا" في عقلك:
 
-- [كيف تضع ميزانية سنوية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-make-an-annual-budget/)
+- [كيف تضع ميزانية سنوية في 2026](https://nentaf.com/ar/blog/how-to-make-an-annual-budget/)
 
 ## أين تندرج تكاليف التأمين ورسوم اتحاد الملاك (HOA) والتكاليف المرتبطة بالمرافق
 
@@ -264,9 +264,9 @@ keywords:
 
 وعادةً ما أبقي هذه البنود ضمن صيانة المنزل، لا ضمن فئة فواتير المرافق. فهي جزء من الحفاظ على الأنظمة، لا من استهلاك الخدمة نفسها.
 
-## كيف يدعم Expense Budget Tracker هذا الأسلوب
+## كيف يدعم Nentaf هذا الأسلوب
 
-إذا كنت تريد إدارة ذلك داخل برنامج، فإن [Expense Budget Tracker](https://expense-budget-tracker.com/ar/) يوفر الأجزاء التي تجعل وضع ميزانية لصيانة المنزل مربكًا عادة في التطبيقات الأبسط:
+إذا كنت تريد إدارة ذلك داخل برنامج، فإن [Nentaf](https://nentaf.com/ar/) يوفر الأجزاء التي تجعل وضع ميزانية لصيانة المنزل مربكًا عادة في التطبيقات الأبسط:
 
 - تخطيط شهري للفئات مع بند مخصص لصيانة المنزل
 - معاملات مستوردة من الكشوف وملفات التصدير، حتى تتمكن من تقدير الرقم المبدئي من سجل حقيقي

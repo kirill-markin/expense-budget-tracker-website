@@ -17,7 +17,7 @@ Una cifra de patrimonio neto puede ser matemáticamente correcta y aun así no s
 
 Ese riesgo aumenta cuando un hogar tiene efectivo, deudas e inversiones repartidos entre varias monedas. La solución no tiene por qué pasar por el acceso automático al banco. Puedes crear un **rastreador de patrimonio neto sin vincular cuentas bancarias** fiable, siempre que el proceso permita rastrear cada saldo y detectar todas las cuentas desactualizadas.
 
-Expense Budget Tracker cubre la parte del trabajo relacionada con el libro contable y los saldos de las cuentas, pero su alcance es más limitado que el de una plataforma integral de gestión patrimonial.
+Nentaf cubre la parte del trabajo relacionada con el libro contable y los saldos de las cuentas, pero su alcance es más limitado que el de una plataforma integral de gestión patrimonial.
 
 ![Rastreador de patrimonio neto multidivisa sin vincular cuentas bancarias, con cuentas de efectivo, deuda e inversión agrupadas para su revisión](/blog/net-worth-tracker-without-bank-linking.png)
 
@@ -25,7 +25,7 @@ Expense Budget Tracker cubre la parte del trabajo relacionada con el libro conta
 
 La definición básica es sencilla: **el patrimonio neto equivale a los activos menos los pasivos**. La Oficina para la Protección Financiera del Consumidor de Estados Unidos utiliza el mismo cálculo en su kit [Your Money, Your Goals](https://files.consumerfinance.gov/f/201504_cfpb_ymyg_toolkit-workers.pdf).
 
-Una herramienta específica para el patrimonio neto suele partir de un registro de activos. Añades una cuenta bancaria, una vivienda, un coche, un préstamo y quizá inversiones individuales, y después actualizas su valor. Expense Budget Tracker comienza en otro punto: el libro contable. No tiene un campo aparte en el que puedas introducir la valoración de una vivienda o un coche.
+Una herramienta específica para el patrimonio neto suele partir de un registro de activos. Añades una cuenta bancaria, una vivienda, un coche, un préstamo y quizá inversiones individuales, y después actualizas su valor. Nentaf comienza en otro punto: el libro contable. No tiene un campo aparte en el que puedas introducir la valoración de una vivienda o un coche.
 
 La vista Balances suma los movimientos del libro contable de cada cuenta. Una cuenta aparece cuando hay actividad en el libro; no existe un registro manual de activos independiente detrás de la pantalla. La moneda nativa permanece asociada a la cuenta y a sus transacciones, y el saldo actual también puede convertirse a una única moneda de referencia mediante datos diarios de tipos de cambio.
 
@@ -39,7 +39,7 @@ Esto hace que el saldo combinado sea útil como vista del patrimonio neto cuando
 
 Eso no convierte el producto en un rastreador patrimonial universal. Los límites están claros:
 
-| Lo que Expense Budget Tracker hace bien | Lo que no ofrece actualmente |
+| Lo que Nentaf hace bien | Lo que no ofrece actualmente |
 | --- | --- |
 | Saldos derivados del libro contable para cuentas de efectivo, tarjetas, préstamos y otras cuentas transaccionales | Sincronización bancaria automática o vinculación mediante credenciales bancarias |
 | Una vista en la moneda de referencia para cuentas con distintas monedas nativas | Posiciones desglosadas por instrumento o fuentes de datos de brókeres |
@@ -60,11 +60,11 @@ Decide qué cuentas deben formar parte del total del hogar. Una lista práctica 
 
 Elige una única moneda de referencia para la vista combinada. Una persona expatriada que viva en España podría elegir EUR aunque reciba ingresos o tenga ahorros en USD. Un hogar que prevea la mayoría de sus gastos futuros en GBP podría elegir GBP. Esta decisión cambia cómo se muestra el resumen; no reescribe los movimientos del libro contable en la moneda nativa.
 
-A continuación, crea las cuentas mediante la actividad del libro contable. Expense Budget Tracker obtiene su lista de cuentas de los movimientos del libro, por lo que la primera transacción importada o un movimiento inicial con fecha anterior da de alta la cuenta. Mantén todos los movimientos de esa cuenta en su moneda nativa real. Si necesitas ayuda para elegir un método de importación, consulta el [proceso para importar extractos bancarios](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) y la guía más amplia sobre cómo usar una [aplicación de presupuesto sin vincular cuentas bancarias](/es/blog/budget-app-without-bank-linking/).
+A continuación, crea las cuentas mediante la actividad del libro contable. Nentaf obtiene su lista de cuentas de los movimientos del libro, por lo que la primera transacción importada o un movimiento inicial con fecha anterior da de alta la cuenta. Mantén todos los movimientos de esa cuenta en su moneda nativa real. Si necesitas ayuda para elegir un método de importación, consulta el [proceso para importar extractos bancarios](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) y la guía más amplia sobre cómo usar una [aplicación de presupuesto sin vincular cuentas bancarias](/es/blog/budget-app-without-bank-linking/).
 
 Para cada cuenta, elige una fecha de corte inmediatamente anterior a la primera transacción que vayas a importar. Toma del extracto el saldo contabilizado en esa fecha de corte y añade después un único movimiento inicial con fecha anterior por ese importe exacto. Importa solo las transacciones posteriores. En el caso de una deuda, introduce el importe adeudado como saldo negativo, aunque el extracto lo muestre como un número positivo.
 
-Expense Budget Tracker no tiene un tipo de movimiento específico para el saldo inicial, así que este movimiento de configuración debe utilizar los mecanismos habituales de ingresos o gastos del libro contable. Asígnale una categoría clara, como `Opening balance`. La etiqueta permite auditar el movimiento, pero no lo excluye automáticamente de los informes. Colócalo justo antes de la fecha de corte y comienza el análisis normal de ingresos y gastos a partir de las operaciones posteriores. No introduzcas el saldo de hoy para después importar las transacciones que lo generaron. Si el saldo sigue sin cuadrar, revisa la fecha de corte, las transacciones pendientes, las comisiones, los intereses y las transferencias que falten, en vez de añadir un ajuste sin explicación. La [guía de conciliación](/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/) ofrece una secuencia más completa.
+Nentaf no tiene un tipo de movimiento específico para el saldo inicial, así que este movimiento de configuración debe utilizar los mecanismos habituales de ingresos o gastos del libro contable. Asígnale una categoría clara, como `Opening balance`. La etiqueta permite auditar el movimiento, pero no lo excluye automáticamente de los informes. Colócalo justo antes de la fecha de corte y comienza el análisis normal de ingresos y gastos a partir de las operaciones posteriores. No introduzcas el saldo de hoy para después importar las transacciones que lo generaron. Si el saldo sigue sin cuadrar, revisa la fecha de corte, las transacciones pendientes, las comisiones, los intereses y las transferencias que falten, en vez de añadir un ajuste sin explicación. La [guía de conciliación](/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/) ofrece una secuencia más completa.
 
 La convención de signos se encarga de una parte del cálculo del patrimonio neto:
 
@@ -78,7 +78,7 @@ Ese último movimiento es una transferencia interna. No debería generar un gast
 
 Las transferencias son la forma más fácil de inflar por accidente los ingresos o los gastos. Mover dinero de una cuenta corriente a una de ahorro cambia dónde está el activo, no el patrimonio neto del hogar.
 
-Expense Budget Tracker representa una transferencia mediante dos movimientos vinculados del libro contable: un importe negativo en la cuenta de origen y otro positivo en la cuenta de destino. Deben existir ambas partes. En una transferencia dentro de la misma moneda, los importes del principal deben tener el mismo valor y signo opuesto.
+Nentaf representa una transferencia mediante dos movimientos vinculados del libro contable: un importe negativo en la cuenta de origen y otro positivo en la cuenta de destino. Deben existir ambas partes. En una transferencia dentro de la misma moneda, los importes del principal deben tener el mismo valor y signo opuesto.
 
 En una transferencia entre monedas, registra el importe entregado en la cuenta de origen y el recibido en la cuenta de destino, cada uno en su moneda nativa. Si el banco descuenta una comisión del cargo en origen, sepárala en su propio movimiento de gasto en vez de ocultarla dentro de la transferencia. Por ejemplo, un cargo de $1,005 para cambiar $1,000 debería registrarse como una transferencia de $1,000 más una comisión de $5. El principal sigue siendo un movimiento interno; la comisión es un gasto real. El total en la moneda de referencia también puede variar porque el tipo de cambio diario de la aplicación no coincidirá necesariamente con el utilizado por el banco.
 
@@ -115,7 +115,7 @@ Un proceso práctico de cierre de mes sería este:
 4. Si el valor del extracto es mayor, registra la diferencia como un movimiento positivo de tipo ingreso. Si es menor, registra la diferencia como un movimiento negativo de tipo gasto. Utiliza una categoría específica, como `Investment valuation adjustment`, y la fecha del extracto.
 5. Marca la cuenta como `investment` y asígnale el nivel de liquidez que corresponda a tu propia definición.
 
-El paso 4 tiene una limitación importante: Expense Budget Tracker no dispone de un tipo de movimiento para valorar inversiones. Esos ajustes utilizan los mecanismos habituales de ingresos o gastos, por lo que afectan a los informes de ingresos y gastos basados en el libro contable siempre que el intervalo incluya su fecha; no existe una exclusión automática por categoría. Son asientos contables, no una prueba de que hayas recibido ingresos o gastado efectivo. Si esta solución vuelve confusos tus informes presupuestarios, mantén el rendimiento de las inversiones en un rastreador de cartera específico y utiliza Expense Budget Tracker solo para el efectivo que entra o sale de la cuenta del bróker.
+El paso 4 tiene una limitación importante: Nentaf no dispone de un tipo de movimiento para valorar inversiones. Esos ajustes utilizan los mecanismos habituales de ingresos o gastos, por lo que afectan a los informes de ingresos y gastos basados en el libro contable siempre que el intervalo incluya su fecha; no existe una exclusión automática por categoría. Son asientos contables, no una prueba de que hayas recibido ingresos o gastado efectivo. Si esta solución vuelve confusos tus informes presupuestarios, mantén el rendimiento de las inversiones en un rastreador de cartera específico y utiliza Nentaf solo para el efectivo que entra o sale de la cuenta del bróker.
 
 El producto no sabe si el total de la cuenta del bróker procede de un fondo, un bono o efectivo sin invertir. No puede actualizar precios, calcular la asignación ni explicar el rendimiento. Conserva el total del proveedor que registraste y lo incluye en la vista del saldo del hogar.
 
@@ -153,7 +153,7 @@ Un rastreador de patrimonio neto no se vuelve fiable por actualizarse solo. Es f
 
 Cuando sea posible, utiliza la misma fecha de revisión cada mes y sigue esta secuencia:
 
-1. **Recopila los saldos de referencia.** Descarga o abre los extractos de todas las cuentas bancarias, tarjetas, préstamos y cuentas de inversión incluidas. No hace falta vincular ninguna credencial bancaria con Expense Budget Tracker.
+1. **Recopila los saldos de referencia.** Descarga o abre los extractos de todas las cuentas bancarias, tarjetas, préstamos y cuentas de inversión incluidas. No hace falta vincular ninguna credencial bancaria con Nentaf.
 2. **Importa o introduce la actividad nueva.** Añade las transacciones completadas en la moneda nativa de la cuenta. Evita mezclar sin indicarlo importes pendientes y contabilizados.
 3. **Empareja las transferencias internas.** Revisa los movimientos hacia cuentas de ahorro, los pagos de tarjetas, las aportaciones a cuentas de inversión y las conversiones entre monedas. Deben existir ambas partes y cualquier comisión debe registrarse por separado.
 4. **Concilia las cuentas de efectivo y deuda.** Compara cada saldo derivado del libro contable con su extracto. Investiga las diferencias antes de añadir un movimiento de ajuste.
@@ -165,7 +165,7 @@ Cuando sea posible, utiliza la misma fecha de revisión cada mes y sigue esta se
 
 ## Qué significa y qué no significa «sin vincular cuentas bancarias»
 
-Que no haya sincronización bancaria automática significa que Expense Budget Tracker no pide credenciales de banca en línea ni descarga continuamente las transacciones de un banco. Tú proporcionas los datos mediante entradas manuales, importaciones revisadas de extractos o un proceso asistido por un agente.
+Que no haya sincronización bancaria automática significa que Nentaf no pide credenciales de banca en línea ni descarga continuamente las transacciones de un banco. Tú proporcionas los datos mediante entradas manuales, importaciones revisadas de extractos o un proceso asistido por un agente.
 
 No significa que los datos no existan en ningún otro lugar. Si utilizas la aplicación web alojada, los datos financieros se guardan en ese servicio. Si quieres ejecutar el software en una infraestructura bajo tu control, el proyecto es de código abierto y tiene una [guía de autoalojamiento](/es/docs/self-hosting/). Elige el modelo de despliegue que se ajuste a tus requisitos de privacidad y mantenimiento.
 
@@ -176,13 +176,13 @@ Actualmente hay cuatro formas de trabajar con el producto:
 - la Agent API para agentes de terminal y clientes HTTP directos
 - un despliegue autoalojado
 
-Los usuarios técnicos deberían empezar a explorar la Agent API con `GET https://api.expense-budget-tracker.com/v1/`. Las lecturas utilizan `POST /v1/sql/query`; las escrituras aprobadas de forma explícita utilizan `POST /v1/sql/execute`. Un agente puede ayudar a importar y conciliar extractos mientras el usuario revisa los cambios propuestos. La [guía de primeros pasos](/es/docs/getting-started/) explica los puntos de entrada disponibles.
+Los usuarios técnicos deberían empezar a explorar la Agent API con `GET https://api.nentaf.com/v1/`. Las lecturas utilizan `POST /v1/sql/query`; las escrituras aprobadas de forma explícita utilizan `POST /v1/sql/execute`. Un agente puede ayudar a importar y conciliar extractos mientras el usuario revisa los cambios propuestos. La [guía de primeros pasos](/es/docs/getting-started/) explica los puntos de entrada disponibles.
 
 ## Cuándo es una alternativa mejor que una hoja de cálculo
 
 Una hoja de cálculo sigue siendo razonable para una instantánea anual sencilla. Se vuelve frágil cuando las fórmulas, los saldos copiados, las etiquetas de las transferencias y los tipos de cambio dependen de la memoria.
 
-Expense Budget Tracker es una **alternativa a la hoja de cálculo de finanzas personales** más sólida cuando quieres:
+Nentaf es una **alternativa a la hoja de cálculo de finanzas personales** más sólida cuando quieres:
 
 - controlar el patrimonio neto de varias cuentas a partir de un libro contable de transacciones
 - conservar intactas las monedas originales

@@ -1,13 +1,13 @@
 ---
 title: Konektor MCP
-description: Połącz klienta MCP z Expense Budget Tracker przez OAuth, aby bezpiecznie odczytywać lub aktualizować dane finansowe.
+description: Połącz klienta MCP z Nentaf przez OAuth, aby bezpiecznie odczytywać lub aktualizować dane finansowe.
 ---
 
 ## Przegląd
 
-Konektor Model Context Protocol (MCP) dla Expense Budget Tracker jest dostępny w chmurze pod poniższym adresem.
+Konektor Model Context Protocol (MCP) dla Nentaf jest dostępny w chmurze pod poniższym adresem.
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 Konektor korzysta z transportu Streamable HTTP i autoryzacji OAuth. Podaj ten adres klientowi MCP, który obsługuje zdalne serwery Streamable HTTP i automatyczne wykrywanie konfiguracji OAuth. Klient otworzy przeglądarkę, w której zalogujesz się i zatwierdzisz dostęp.
 
@@ -17,15 +17,15 @@ Dane uwierzytelniające MCP to tokeny dostępu i odświeżania OAuth. Klucz `Api
 
 Hostowany konektor udostępnia metadane chronionego zasobu pod adresem:
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 Te metadane wskazują klientowi serwer autoryzacji. Metadane tego serwera znajdziesz pod adresem:
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 Zgodny klient wykonuje następujące kroki:
 
-1. Łączy się z `https://mcp.expense-budget-tracker.com/mcp` i odczytuje metadane chronionego zasobu.
+1. Łączy się z `https://mcp.nentaf.com/mcp` i odczytuje metadane chronionego zasobu.
 2. Rejestruje się dynamicznie jako publiczny klient OAuth. Ten typ klienta nie używa sekretu.
 3. Rozpoczyna autoryzację w trybie Authorization Code i otwiera adres autoryzacji w przeglądarce użytkownika.
 4. Używa PKCE dla każdego żądania autoryzacji. Obsługiwana jest tylko metoda `S256` do obliczania wartości code challenge.
@@ -84,4 +84,4 @@ Serwer ogranicza dozwolone instrukcje SQL i dostępne relacje. Są to dodatkowe 
 
 Autoryzowany klient MCP może odczytywać dane finansowe, a z `expenses:write` także je zmieniać. Przed połączeniem przeczytaj [Politykę prywatności](/pl/privacy/) oraz zasady przetwarzania danych przez dostawcę klienta MCP.
 
-Powyższe adresy dotyczą wyłącznie usługi Expense Budget Tracker w chmurze, którą utrzymujemy. Jeśli wdrażasz aplikację samodzielnie, skorzystaj z [instrukcji uruchomienia na własnym serwerze](/pl/docs/self-hosting/) i skonfiguruj punkt końcowy MCP i metadane OAuth dla swoich domen. Implementacja jest dostępna w [repozytorium kodu źródłowego](https://github.com/kirill-markin/expense-budget-tracker).
+Powyższe adresy dotyczą wyłącznie usługi Nentaf w chmurze, którą utrzymujemy. Jeśli wdrażasz aplikację samodzielnie, skorzystaj z [instrukcji uruchomienia na własnym serwerze](/pl/docs/self-hosting/) i skonfiguruj punkt końcowy MCP i metadane OAuth dla swoich domen. Implementacja jest dostępna w [repozytorium kodu źródłowego](https://github.com/kirill-markin/expense-budget-tracker).

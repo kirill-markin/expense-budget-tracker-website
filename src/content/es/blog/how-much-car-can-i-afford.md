@@ -215,9 +215,9 @@ Después reconcilia el plan con lo que realmente se cargó:
 
 Ese primer mes te dice si la compra encaja en el presupuesto que creías tener o en el que de verdad existe.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja en este flujo porque la parte útil de decidir qué coche comprar no es buscar anuncios. Es ver la cuota, el seguro, las futuras reparaciones y las tasas irregulares dentro del mismo presupuesto antes de comprometerte.
+[Nentaf](/es/features/) encaja en este flujo porque la parte útil de decidir qué coche comprar no es buscar anuncios. Es ver la cuota, el seguro, las futuras reparaciones y las tasas irregulares dentro del mismo presupuesto antes de comprometerte.
 
 Así es como respondes **cuánto coche puedo permitirme** de una forma que sobrevive a la vida real en lugar de sobrevivir solo a la hoja del concesionario. El valor está en mantener visibles en el mismo sitio la cuota, los fondos para gastos previstos y el saldo de caja real.
 

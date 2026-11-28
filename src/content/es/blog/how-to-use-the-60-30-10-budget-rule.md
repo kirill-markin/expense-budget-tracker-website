@@ -224,9 +224,9 @@ Ese contexto importa porque el [rastreador del Urban Institute](https://www.urba
 
 Igualmente tienes que gestionar el mes. Simplemente ayuda saber si la presión es sobre todo de comportamiento, local o estructural.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) resulta útil aquí por una razón práctica: la parte de **app de presupuesto 60/30/10** solo importa si los porcentajes siguen atados a cifras reales en cuentas reales.
+[Nentaf](/es/features/) resulta útil aquí por una razón práctica: la parte de **app de presupuesto 60/30/10** solo importa si los porcentajes siguen atados a cifras reales en cuentas reales.
 
 En la práctica, eso suele significar:
 

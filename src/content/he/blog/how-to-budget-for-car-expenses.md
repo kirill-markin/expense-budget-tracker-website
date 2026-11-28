@@ -61,7 +61,7 @@ keywords:
 
 אם ההיסטוריה מפוזרת בין כרטיסים וחשבונות בנק, עדיף קודם לייבא אותה במקום לנסות לשחזר הכול מהזיכרון:
 
-- [איך לייבא דפי חשבון בנק למערכת מעקב הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנק למערכת מעקב הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 אתם מחפשים את הדפוס, לא שחזור מושלם ברמת בית משפט.
 
@@ -82,7 +82,7 @@ keywords:
 
 אם הביטוח משולם אחת לחצי שנה או פעם בשנה במקום מדי חודש, אל תסמנו אותו כ"בלתי צפוי". תנו לו תפקיד חודשי בכל מקרה. בדיוק כאן קרן ייעודית עוזרת:
 
-- [איך לעקוב אחרי קרנות ייעודיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות ייעודיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## דלק, טעינה, אגרה וחניה הם עלויות נהיגה, לא הפתעות
 
@@ -100,7 +100,7 @@ keywords:
 
 אם קטגוריות משתנות כבר עושות לכם בעיות גם במקומות אחרים, המאמר המשלים הזה מתאים מאוד:
 
-- [איך לתקצב הוצאות משתנות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-variable-expenses/)
+- [איך לתקצב הוצאות משתנות ב-2026](https://nentaf.com/he/blog/how-to-budget-variable-expenses/)
 
 ## תיקונים ותחזוקה צריכים רזרבה משלהם
 
@@ -151,7 +151,7 @@ keywords:
 
 זו אחת הסיבות לכך שתזמון חשוב כמעט כמו החישוב של הקטגוריה עצמה. אם מועדי התשלום ממשיכים להפתיע אתכם, כנראה שהתקציב צריך גם שכבת לוח שנה:
 
-- [איך להשתמש בלוח חשבונות לתקצוב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח חשבונות לתקצוב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## חניה ואגרה צריכות החלטה, לא להישאר מחשבה בדיעבד
 
@@ -185,7 +185,7 @@ keywords:
 
 המאמר הזה נכנס עמוק יותר להבחנה הזאת:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
 
 ## דוגמה פשוטה לתקציב רכב חודשי
 
@@ -227,17 +227,17 @@ keywords:
 
 אם המערכת שלכם משתמשת בכמה חשבונות, זה חשוב במיוחד:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### לשכוח שכרטיסי אשראי משנים את העיתוי, לא את מהות הקטגוריה
 
 קניית דלק בכרטיס אשראי עדיין שייכת לדלק ברגע הקנייה. תשלום הכרטיס אחר כך הוא הדרך שבה סגרתם את העסקה, לא הוצאת תחבורה שנייה:
 
-- [איך לתקצב שימוש בכרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-credit-cards/)
+- [איך לתקצב שימוש בכרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-budget-with-credit-cards/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/features/) מתאים לתהליך העבודה הזה כי החלק השימושי כאן הוא לא מודול רכב מיוחד. זו פשוט תשתית התקציב הבסיסית:
+[Nentaf](https://nentaf.com/he/features/) מתאים לתהליך העבודה הזה כי החלק השימושי כאן הוא לא מודול רכב מיוחד. זו פשוט תשתית התקציב הבסיסית:
 
 - קטגוריות תקציב חודשיות עם השוואה בין מתוכנן לביצוע בפועל
 - מעקב אחרי יתרות בכל החשבונות האמיתיים שלכם

@@ -46,6 +46,6 @@ Hay dos modos controlados por la variable de entorno `AUTH_MODE`:
 
 Para los clientes automatizados, el punto de entrada público de descubrimiento es `GET /v1/`. La incorporación de agentes usa OTP por correo electrónico en el dominio de autenticación, devuelve una `ApiKey` de larga duración y, a partir de ahí, ejecuta SQL mediante la API para máquinas expuesta a través de API Gateway.
 
-Los clientes compatibles con MCP se conectan por separado a `https://mcp.expense-budget-tracker.com/mcp`. Una HTTP API de API Gateway y una Lambda MCP dedicadas gestionan esa ruta, mientras que la autorización interactiva usa OAuth en el navegador a través del dominio de autenticación.
+Los clientes compatibles con MCP se conectan por separado a `https://mcp.nentaf.com/mcp`. Una HTTP API de API Gateway y una Lambda MCP dedicadas gestionan esa ruta, mientras que la autorización interactiva usa OAuth en el navegador a través del dominio de autenticación.
 
 Cada usuario recibe un espacio de trabajo aislado. Las políticas de RLS comprueban la pertenencia en cada consulta, incluidas las solicitudes SQL que llegan desde clientes automatizados.

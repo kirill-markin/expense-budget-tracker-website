@@ -5,9 +5,9 @@ description: Подключение агентов и справочник по 
 
 ## Обзор
 
-Expense Budget Tracker предоставляет один публичный API для программного доступа:
+Nentaf предоставляет один публичный API для программного доступа:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 С этим API можно работать двумя способами:
 
@@ -16,13 +16,13 @@ Expense Budget Tracker предоставляет один публичный AP
 
 Для всех запросов применяется тот же механизм Postgres Row Level Security, что и в веб-приложении.
 
-Если ваш клиент поддерживает MCP, используйте размещенный [MCP-коннектор](/ru/docs/mcp-connector/) по адресу `https://mcp.expense-budget-tracker.com/mcp` и авторизуйте его через OAuth в браузере. Эта страница описывает отдельное подключение через Agent API и прямой HTTP-контракт с долгоживущим `ApiKey`.
+Если ваш клиент поддерживает MCP, используйте размещенный [MCP-коннектор](/ru/docs/mcp-connector/) по адресу `https://mcp.nentaf.com/mcp` и авторизуйте его через OAuth в браузере. Эта страница описывает отдельное подключение через Agent API и прямой HTTP-контракт с долгоживущим `ApiKey`.
 
 ## Точка входа, исходный код и runtime-схема
 
 Начинайте здесь:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Ответ этой точки входа подсказывает агенту, как начать аутентификацию и какие вызовы выполнять дальше. Он также содержит ссылки на README и исходный код реализации. API предоставляет:
 
@@ -37,20 +37,20 @@ Expense Budget Tracker предоставляет один публичный AP
 
 ### Поток аутентификации
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Прочитайте действие `send_code` и значение `bootstrapUrl`, которые вернет сервер
-3. Отправьте `POST` с адресом электронной почты пользователя на `https://auth.expense-budget-tracker.com/api/agent/send-code`
+3. Отправьте `POST` с адресом электронной почты пользователя на `https://auth.nentaf.com/api/agent/send-code`
 4. Получите `otpSessionToken`
 5. Запросите у пользователя 8-значный код из письма
-6. Отправьте `POST` с `code`, `otpSessionToken` и `label` на `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. Отправьте `POST` с `code`, `otpSessionToken` и `label` на `https://auth.nentaf.com/api/agent/verify-code`
 7. Получите долгоживущий `ApiKey`
 8. Сохраните этот ключ вне чата, в отдельном хранилище
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. При необходимости создайте рабочее пространство через `POST https://api.expense-budget-tracker.com/v1/workspaces`
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. Читайте данные через `POST https://api.expense-budget-tracker.com/v1/sql/query`, а одобренные изменения отправляйте через `POST https://api.expense-budget-tracker.com/v1/sql/execute`
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. При необходимости создайте рабочее пространство через `POST https://api.nentaf.com/v1/workspaces`
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. Читайте данные через `POST https://api.nentaf.com/v1/sql/query`, а одобренные изменения отправляйте через `POST https://api.nentaf.com/v1/sql/execute`
 
 ### Заголовок аутентификации
 
@@ -74,7 +74,7 @@ Expense Budget Tracker предоставляет один публичный AP
 Передавайте ключ в заголовке авторизации `ApiKey`:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

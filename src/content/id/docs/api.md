@@ -5,9 +5,9 @@ description: Penyiapan agen dan referensi API SQL untuk mengakses data keuangan 
 
 ## Ringkasan
 
-Expense Budget Tracker menyediakan satu API publik untuk klien mesin di alamat berikut.
+Nentaf menyediakan satu API publik untuk klien mesin di alamat berikut.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 API yang sama dapat digunakan dengan dua cara.
 
@@ -16,13 +16,13 @@ API yang sama dapat digunakan dengan dua cara.
 
 Semua permintaan tunduk pada aturan keamanan tingkat baris di Postgres (Row Level Security atau RLS) yang sama dengan aplikasi web.
 
-Jika klien Anda mendukung MCP, gunakan [konektor MCP](/id/docs/mcp-connector/) terkelola di `https://mcp.expense-budget-tracker.com/mcp` dan berikan otorisasi melalui OAuth di browser. Halaman ini membahas penyiapan API Agen dan ketentuan untuk mengirim permintaan HTTP langsung. Keduanya menggunakan `ApiKey` yang berlaku untuk jangka panjang.
+Jika klien Anda mendukung MCP, gunakan [konektor MCP](/id/docs/mcp-connector/) terkelola di `https://mcp.nentaf.com/mcp` dan berikan otorisasi melalui OAuth di browser. Halaman ini membahas penyiapan API Agen dan ketentuan untuk mengirim permintaan HTTP langsung. Keduanya menggunakan `ApiKey` yang berlaku untuk jangka panjang.
 
 ## Penemuan API, kode sumber, dan skema yang berlaku
 
 Mulai dari URL berikut.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Respons penemuan API menjelaskan kepada agen cara memulai autentikasi dan endpoint berikutnya yang perlu dipanggil. Respons itu juga menautkan README dan kode implementasi. API menyediakan endpoint berikut.
 
@@ -37,20 +37,20 @@ Agar Claude Code, Codex, OpenClaw, atau agen lain dapat menyiapkan koneksi sendi
 
 ### Alur autentikasi
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Baca tindakan `send_code` dan `bootstrapUrl` yang dikembalikan.
-3. Kirim alamat email pengguna melalui `POST` ke `https://auth.expense-budget-tracker.com/api/agent/send-code`.
+3. Kirim alamat email pengguna melalui `POST` ke `https://auth.nentaf.com/api/agent/send-code`.
 4. Terima `otpSessionToken`.
 5. Minta kode verifikasi 8 digit dari email pengguna.
-6. Kirim `code`, `otpSessionToken`, dan `label` melalui `POST` ke `https://auth.expense-budget-tracker.com/api/agent/verify-code`.
+6. Kirim `code`, `otpSessionToken`, dan `label` melalui `POST` ke `https://auth.nentaf.com/api/agent/verify-code`.
 7. Terima `ApiKey` yang berlaku untuk jangka panjang.
 8. Simpan kunci di luar memori obrolan.
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. Jika perlu, gunakan `POST https://api.expense-budget-tracker.com/v1/workspaces` untuk membuat ruang kerja.
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. Baca dengan `POST https://api.expense-budget-tracker.com/v1/sql/query` dan kirim operasi tulis yang disetujui melalui `POST https://api.expense-budget-tracker.com/v1/sql/execute`.
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. Jika perlu, gunakan `POST https://api.nentaf.com/v1/workspaces` untuk membuat ruang kerja.
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. Baca dengan `POST https://api.nentaf.com/v1/sql/query` dan kirim operasi tulis yang disetujui melalui `POST https://api.nentaf.com/v1/sql/execute`.
 
 ### Header autentikasi
 
@@ -74,7 +74,7 @@ Skrip, tugas cron, dasbor, dan aplikasi kustom dapat langsung memakai API yang s
 Kirim kunci melalui header autentikasi ApiKey.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

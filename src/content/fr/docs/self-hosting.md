@@ -1,6 +1,6 @@
 ---
 title: Guide d’auto-hébergement
-description: Déployez Expense Budget Tracker sur votre propre serveur avec Docker Compose et Postgres.
+description: Déployez Nentaf sur votre propre serveur avec Docker Compose et Postgres.
 ---
 
 ## Prérequis

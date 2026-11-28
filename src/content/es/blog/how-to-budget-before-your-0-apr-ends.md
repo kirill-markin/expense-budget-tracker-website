@@ -146,9 +146,9 @@ Crea eventos de calendario para:
 
 Incluye el nombre de la tarjeta, el importe previsto y dónde confirmar el saldo que muestra el emisor. Un [calendario de facturas](/blog/how-to-use-a-bill-calendar-for-budgeting/) resulta útil porque muestra los pagos junto a las nóminas y las fechas de vencimiento de los gastos esenciales, en vez de dejar la promoción perdida en el asunto de un correo.
 
-## Usa Expense Budget Tracker sin convertir el capital en gasto
+## Usa Nentaf sin convertir el capital en gasto
 
-[Expense Budget Tracker](/) puede reunir el saldo de la tarjeta, el presupuesto habitual y los pagos reales en un solo libro mayor. Mantén el calendario exacto de la promoción y la fecha límite del emisor en la hoja externa y el calendario que preparaste antes.
+[Nentaf](/) puede reunir el saldo de la tarjeta, el presupuesto habitual y los pagos reales en un solo libro mayor. Mantén el calendario exacto de la promoción y la fecha límite del emisor en la hoja externa y el calendario que preparaste antes.
 
 Sigue este proceso:
 
@@ -162,7 +162,7 @@ Sigue este proceso:
 
 Puedes introducir y revisar el presupuesto y los movimientos del libro mayor en la interfaz del producto, mediante el conector MCP alojado o con la API para agentes. Consulta [Primeros pasos](/docs/getting-started/) para conocer las opciones de configuración. Si quieres un proceso más completo para seguir el saldo, usa [Cómo seguir el pago de la deuda de una tarjeta de crédito](/blog/how-to-track-credit-card-debt-payoff/).
 
-Expense Budget Tracker **no** se conecta a tu emisor para leer las condiciones de la tarjeta, guardar las condiciones promocionales en los metadatos de la cuenta, calcular intereses según la APR, planificar transferencias ni enviar recordatorios de fechas límite. El contrato de la tarjeta y el saldo que muestra el emisor siguen siendo las referencias oficiales. La hoja externa contiene el calendario de pagos y tu calendario personal se ocupa de los recordatorios.
+Nentaf **no** se conecta a tu emisor para leer las condiciones de la tarjeta, guardar las condiciones promocionales en los metadatos de la cuenta, calcular intereses según la APR, planificar transferencias ni enviar recordatorios de fechas límite. El contrato de la tarjeta y el saldo que muestra el emisor siguen siendo las referencias oficiales. La hoja externa contiene el calendario de pagos y tu calendario personal se ocupa de los recordatorios.
 
 ## Termina cuando el saldo figure en cero, no cuando envíes el pago
 

@@ -186,9 +186,9 @@ The budget move:
 
 One version gives you extra room. The other version asks for a tighter month. Mixing them up is how people end up confused in April and annoyed again in October.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) is useful here because a 27-paycheck year is really a visibility problem:
+[Nentaf](/features/) is useful here because a 27-paycheck year is really a visibility problem:
 
 - one salary number says one thing
 - actual pay stubs may say another

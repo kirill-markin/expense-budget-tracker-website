@@ -262,9 +262,9 @@ La [CFPB dice](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgag
 
 Eso no significa que "todo faltante implique ayuda por dificultades". Solo significa que esperar hasta ir ya con retraso es una mala estrategia.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja en este problema porque un faltante de escrow no es una sola cifra. Es un problema presupuestario de antes y después, con saldos, calendario y, casi siempre, un ajuste temporal montado encima de un coste de vivienda que ya quedó más alto de forma permanente.
+[Nentaf](/es/features/) encaja en este problema porque un faltante de escrow no es una sola cifra. Es un problema presupuestario de antes y después, con saldos, calendario y, casi siempre, un ajuste temporal montado encima de un coste de vivienda que ya quedó más alto de forma permanente.
 
 Lo que realmente ayuda aquí:
 

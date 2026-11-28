@@ -35,12 +35,12 @@ export const FEATURES_PAGE_CONTENT_JA = {
         {
           title: "Agent API",
           description:
-            "CLI や HTTP を直接使うエージェント向けの接続方法です。GET https://api.expense-budget-tracker.com/v1/ から始め、ApiKey で認証して、制限付きの SQL を実行します。行レベルセキュリティ（RLS）が常に適用され、ワークスペースの選択、レート制限、監査にも対応しています。",
+            "CLI や HTTP を直接使うエージェント向けの接続方法です。GET https://api.nentaf.com/v1/ から始め、ApiKey で認証して、制限付きの SQL を実行します。行レベルセキュリティ（RLS）が常に適用され、ワークスペースの選択、レート制限、監査にも対応しています。",
         },
         {
           title: "ホスト型 MCP サーバー",
           description:
-            "OAuth 対応のリモート MCP クライアントは https://mcp.expense-budget-tracker.com/mcp に接続し、必須の expenses:read スコープで家計データを照会できます。データの作成・変更・削除には任意の expenses:write スコープが必要です。クライアントがその権限を要求すると、OAuth の同意画面に表示されます。",
+            "OAuth 対応のリモート MCP クライアントは https://mcp.nentaf.com/mcp に接続し、必須の expenses:read スコープで家計データを照会できます。データの作成・変更・削除には任意の expenses:write スコープが必要です。クライアントがその権限を要求すると、OAuth の同意画面に表示されます。",
         },
         {
           title: "AI チャット",

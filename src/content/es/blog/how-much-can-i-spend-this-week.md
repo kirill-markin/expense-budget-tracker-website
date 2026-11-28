@@ -40,8 +40,8 @@ En cuanto tratas todo eso como dinero disponible, la semana deja de decirte la v
 
 Por eso un **límite de gasto semanal** útil tiene que empezar por el dinero ya comprometido y por las fechas, no solo por la cifra de arriba en la cuenta corriente. Si ya sientes que los vencimientos se te amontonan, estas dos guías ayudan con la parte de calendario:
 
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [Cómo hacer un presupuesto cuando las facturas vencen antes del día de cobro en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-when-bills-are-due-before-payday/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo hacer un presupuesto cuando las facturas vencen antes del día de cobro en 2026](https://nentaf.com/es/blog/how-to-budget-when-bills-are-due-before-payday/)
 
 ## Cómo calcular cuánto puedes gastar esta semana
 
@@ -65,7 +65,7 @@ Mira los saldos que importan hoy:
 
 Si el dinero está repartido entre varios sitios, la cifra semanal se deforma enseguida. Ahí es donde importa tener una visión clara de todas las cuentas:
 
-- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### 2. Reserva primero lo que ya tiene trabajo antes de que termine la semana
 
@@ -95,7 +95,7 @@ Las categorías que más suelen deformar un **presupuesto por semana** son:
 
 Si el supermercado es donde tu semana se suele torcer, empieza aquí:
 
-- [Cómo presupuestar la compra en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-groceries/)
+- [Cómo presupuestar la compra en 2026](https://nentaf.com/es/blog/how-to-budget-groceries/)
 
 ### 4. Dale a esta semana una cifra que encaje con esta semana real
 
@@ -120,11 +120,11 @@ Esa es la parte que el consejo genérico de **planificador de presupuesto semana
 
 Si el problema de ritmo viene de ingresos semanales y no del gasto semanal, esta guía entra más a fondo:
 
-- [Cómo hacer un presupuesto si cobras cada semana en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-weekly-paychecks/)
+- [Cómo hacer un presupuesto si cobras cada semana en 2026](https://nentaf.com/es/blog/how-to-budget-weekly-paychecks/)
 
 Si la presión viene de categorías que suben y bajan, esta se parece más al problema real:
 
-- [Cómo presupuestar los gastos variables en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-variable-expenses/)
+- [Cómo presupuestar los gastos variables en 2026](https://nentaf.com/es/blog/how-to-budget-variable-expenses/)
 
 ### 5. Vuelve a revisar la cifra a mitad de semana
 
@@ -183,16 +183,16 @@ Cuando pasa eso, la gente dice que presupuestar por semanas no funciona. Normalm
 
 Estas dos guías ayudan a limpiar esa parte:
 
-- [Cómo realizar un seguimiento de las suscripciones en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-subscriptions/)
-- [Cómo seguir tus fondos de previsión en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo realizar un seguimiento de las suscripciones en 2026](https://nentaf.com/es/blog/how-to-track-subscriptions/)
+- [Cómo seguir tus fondos de previsión en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 Si la presión de la tarjeta forma parte de la historia, esta ayuda a separar el problema del desfase de la tarjeta de las decisiones normales de gasto semanal:
 
-- [Cómo realizar un seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-credit-card-debt-payoff/)
+- [Cómo realizar un seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-track-credit-card-debt-payoff/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja en este flujo porque la cifra semanal no es una función aislada. Es el resultado de tener las piezas correctas en el mismo sitio:
+[Nentaf](https://nentaf.com/es/) encaja en este flujo porque la cifra semanal no es una función aislada. Es el resultado de tener las piezas correctas en el mismo sitio:
 
 - presupuestos mensuales por categoría con visibilidad entre planificado y real
 - saldos al día en varias cuentas

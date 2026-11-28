@@ -1,6 +1,6 @@
 ---
 title: Hướng dẫn tự lưu trữ
-description: Chạy Expense Budget Tracker trên máy chủ riêng bằng Docker Compose và Postgres.
+description: Chạy Nentaf trên máy chủ riêng bằng Docker Compose và Postgres.
 ---
 
 ## Yêu cầu

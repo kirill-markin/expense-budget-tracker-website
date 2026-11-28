@@ -204,9 +204,9 @@ Cuando Sam transfiere la reserva de $60 a otra cuenta propia, la cuenta corrient
 
 Si el banco hubiera acreditado el pago de SSI del 1 de septiembre el 31 de agosto, Sam lo seguiría asignando a septiembre. Y como SSI forma parte del ejemplo, Sam mantendría aparte el registro actualizado de recursos y los avisos vigentes. El presupuesto mensual de $1,340 no determina qué recursos cuenta la SSA.
 
-## Cómo encaja Expense Budget Tracker
+## Cómo encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) puede encargarse de la parte contable de un **presupuesto de SSDI** o un **presupuesto de SSI**:
+[Nentaf](/es/features/) puede encargarse de la parte contable de un **presupuesto de SSDI** o un **presupuesto de SSI**:
 
 - registrar cada depósito de beneficios, depósito de ingresos laborales y gasto como una transacción del libro mayor en su moneda original
 - comparar los montos mensuales planificados y reales en cada partida del presupuesto

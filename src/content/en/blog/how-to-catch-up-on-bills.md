@@ -199,9 +199,9 @@ I would not run a huge monthly review right now. Do one short catch-up review ea
 
 Ten minutes is enough. The point is to stop surprises from outrunning the plan.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits this workflow because being behind on bills hits categories, timing, account balances, and visibility at the same time.
+[Nentaf](https://nentaf.com/) fits this workflow because being behind on bills hits categories, timing, account balances, and visibility at the same time.
 
 The practical setup is simple:
 
@@ -211,7 +211,7 @@ The practical setup is simple:
 - use imports or manual entry to keep the ledger honest
 - compare planned versus actual so "I thought I paid that" stops being part of the workflow
 
-This kind of month usually falls apart when the plan lives in one place, the account balance in another, and the late bills inside email and memory. Expense Budget Tracker helps because categories, balances, transactions, and monthly planning live in one system instead of four.
+This kind of month usually falls apart when the plan lives in one place, the account balance in another, and the late bills inside email and memory. Nentaf helps because categories, balances, transactions, and monthly planning live in one system instead of four.
 
 If you are starting from scratch, the most relevant entry points are the [features page](/features/) and the [getting started guide](/docs/getting-started/).
 

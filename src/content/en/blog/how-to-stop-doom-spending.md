@@ -186,9 +186,9 @@ That is a better fallback than announcing a full spending ban and then reboundin
 
 If the month already slipped past prevention, [How to Reset Your Budget After Overspending in 2026](/blog/how-to-reset-your-budget-after-overspending/) is the repair guide. This article is about stopping the slide earlier.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) fits this workflow because stopping doom spending is mostly about seeing the pressure before it turns into cleanup.
+[Nentaf](/features/) fits this workflow because stopping doom spending is mostly about seeing the pressure before it turns into cleanup.
 
 It helps with that by making it easier to:
 

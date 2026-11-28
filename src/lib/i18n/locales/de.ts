@@ -44,11 +44,11 @@ export const messages = {
     humanWebApp: "Web-App",
     agentTitle: "Für KI-Agenten",
     agentDescription:
-      "Füge den MCP-Server von Expense Budget Tracker zu einem kompatiblen Client hinzu. Mit der passenden Freigabe kann dein KI-Agent deine Finanzdaten lesen und aktualisieren.",
+      "Füge den MCP-Server von Nentaf zu einem kompatiblen Client hinzu. Mit der passenden Freigabe kann dein KI-Agent deine Finanzdaten lesen und aktualisieren.",
     showcaseEyebrow: "Einblick in die App",
     showcaseTitle: "Ein Blick auf die Budgetplanung",
     showcaseImageAlt:
-      "Oberfläche von Expense Budget Tracker mit KI-Chat, Budgetkategorien, Ist-Ausgaben, dem aktuellen Monat und Plänen für kommende Monate.",
+      "Oberfläche von Nentaf mit KI-Chat, Budgetkategorien, Ist-Ausgaben, dem aktuellen Monat und Plänen für kommende Monate.",
   },
   docs: {
     title: "Dokumentation",
@@ -57,7 +57,7 @@ export const messages = {
   },
   blogIndex: {
     title: "Blog",
-    description: "Neuigkeiten, Anleitungen und Tipps rund um Expense Budget Tracker.",
+    description: "Neuigkeiten, Anleitungen und Tipps rund um Nentaf.",
     empty: "Hier erscheinen bald Beiträge.",
   },
   blogPost: {
@@ -66,7 +66,7 @@ export const messages = {
     relatedHeading: "Weiterlesen",
   },
   blogCta: {
-    heading: "Expense Budget Tracker ausprobieren",
+    heading: "Nentaf ausprobieren",
     buttonLabel: "Jetzt ausprobieren",
   },
   legal: {

@@ -193,7 +193,7 @@ keywords:
 
 Якщо хочете глибше розібратися з цією частиною, почніть тут:
 
-- [Як відстежувати фонди накопичення у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
+- [Як відстежувати фонди накопичення у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
 
 ## Календар платежів має допомагати переказувати гроші завчасно, а не рятувати ситуацію в останню хвилину
 
@@ -251,9 +251,9 @@ keywords:
 
 Часто люди надмірно ускладнюють **календар платежів для бюджету**, бо намагаються винайти цілу операційну систему для особистих фінансів, хоча насправді їм просто потрібна краща видимість дат і руху грошей.
 
-## Де тут доречний Expense Budget Tracker
+## Де тут доречний Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для роботи з **календарем платежів**, навіть якщо не перетворювати застосунок на сервіс нагадувань, бо потрібні складові тут уже є:
+[Nentaf](https://nentaf.com/uk/) добре підходить для роботи з **календарем платежів**, навіть якщо не перетворювати застосунок на сервіс нагадувань, бо потрібні складові тут уже є:
 
 - помісячне планування бюджету з майбутніми місяцями
 - прогнозовані баланси у вікні бюджету, а не лише підсумки за минулий період
@@ -269,9 +269,9 @@ keywords:
 
 Якщо ваш місяць зараз тісніший, ніж хотілося б, вам також можуть стати в пригоді ці матеріали:
 
-- [Як планувати бюджет від зарплати до зарплати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-paycheck-to-paycheck/)
-- [Як планувати бюджет при зарплаті раз на два тижні у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-biweekly-paychecks/)
-- [Як відстежувати підписки у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-subscriptions/)
+- [Як планувати бюджет від зарплати до зарплати у 2026 році](https://nentaf.com/uk/blog/how-to-budget-paycheck-to-paycheck/)
+- [Як планувати бюджет при зарплаті раз на два тижні у 2026 році](https://nentaf.com/uk/blog/how-to-budget-biweekly-paychecks/)
+- [Як відстежувати підписки у 2026 році](https://nentaf.com/uk/blog/how-to-track-subscriptions/)
 
 ## Просте правило
 
@@ -287,7 +287,7 @@ keywords:
 
 Якщо саме це ви й намагаєтеся розв’язати, почніть тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Подивитися можливості](https://expense-budget-tracker.com/uk/features/)
-- [Відкрити застосунок](https://app.expense-budget-tracker.com/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Подивитися можливості](https://nentaf.com/uk/features/)
+- [Відкрити застосунок](https://app.nentaf.com/)
 - [Подивитися код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

@@ -46,6 +46,6 @@ Two modes via `AUTH_MODE` env var:
 
 For machine clients, the public discovery entrypoint is `GET /v1/`. Agent onboarding uses email OTP on the auth domain, returns a long-lived ApiKey, and then runs SQL through the API Gateway machine API.
 
-MCP-capable clients connect separately to `https://mcp.expense-budget-tracker.com/mcp`. A dedicated API Gateway HTTP API and MCP Lambda handle that path, while interactive authorization uses browser OAuth on the auth domain.
+MCP-capable clients connect separately to `https://mcp.nentaf.com/mcp`. A dedicated API Gateway HTTP API and MCP Lambda handle that path, while interactive authorization uses browser OAuth on the auth domain.
 
 Each user gets an isolated workspace. RLS policies check membership on every query, including machine-facing SQL requests.

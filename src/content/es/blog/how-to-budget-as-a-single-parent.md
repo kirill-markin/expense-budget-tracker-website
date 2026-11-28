@@ -272,9 +272,9 @@ Termina con una actualización concreta: cambia la fecha límite de un campament
 
 Si otra persona adulta autorizada ayuda a gestionar los gastos acordados, trabajad con los mismos datos y límites de acceso. Una vista compartida puede mejorar la visibilidad, pero no cambia quién es titular ni quién tiene la responsabilidad, ni modifica acuerdos u órdenes.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) puede ocuparse de la parte contable de este plan:
+[Nentaf](/es/features/) puede ocuparse de la parte contable de este plan:
 
 - comparar las categorías mensuales planificadas y reales de cuidado infantil, gastos escolares, manutención y gastos habituales del hogar
 - revisar los saldos acumulados calculados a partir del registro financiero junto al plan de flujo de caja con fechas

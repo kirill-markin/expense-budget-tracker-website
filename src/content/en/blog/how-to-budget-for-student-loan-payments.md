@@ -155,11 +155,11 @@ Budget at least one future month with the student loan line already in it, even 
 
 If the wider issue is that you never have room before the next paycheck lands, this article helps more:
 
-- [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/)
+- [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/)
 
 If you are trying to build breathing room so the next month is funded before it starts, this is the better companion:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 ## The bank balance still matters more than the category story
 
@@ -194,7 +194,7 @@ That usually means some combination of:
 
 If the numbers are still too tight after that, this is where a lean emergency budget becomes useful:
 
-- [How to Make a Bare-Bones Budget in 2026](https://expense-budget-tracker.com/blog/how-to-make-a-bare-bones-budget/)
+- [How to Make a Bare-Bones Budget in 2026](https://nentaf.com/blog/how-to-make-a-bare-bones-budget/)
 
 The point is not to dramatize the student loan payment. It is to stop the budget from lying about whether the month actually works.
 
@@ -220,7 +220,7 @@ Imported statements help you verify:
 
 If your accounts are currently fragmented, start here:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Shared visibility helps if more than one person absorbs the payment
 
@@ -239,9 +239,9 @@ You do not need a giant shared-finance theory. You just need both people to see:
 - the account balance it depends on
 - whether the amount is expected to change later in the year
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a good fit for **how to budget for student loan payments** because the product already supports the parts this workflow needs:
+[Nentaf](https://nentaf.com/) is a good fit for **how to budget for student loan payments** because the product already supports the parts this workflow needs:
 
 - a monthly budget grid where the student loan line sits next to the rest of the month's obligations
 - planned versus actual tracking, so you can see whether the payment matched the budgeted amount

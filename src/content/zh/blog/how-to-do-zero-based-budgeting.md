@@ -115,7 +115,7 @@ keywords:
 
 这也正是为什么，预留金和零基预算本来就应该放在一起。如果你想更深入看这一块，这篇更对路：
 
-- [2026 年如何追踪预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 最快把零基预算做坏的方法，就是把账户转账当成钱消失了
 
@@ -171,7 +171,7 @@ keywords:
 
 如果你的思路更适合信封式做法，这篇配套文章会更贴近：
 
-- [2026 年如何做数字信封预算](https://expense-budget-tracker.com/zh/blog/how-to-do-digital-cash-stuffing/)
+- [2026 年如何做数字信封预算](https://nentaf.com/zh/blog/how-to-do-digital-cash-stuffing/)
 
 ## 当整个月的收支盘面始终看得见时，零基预算会容易很多
 
@@ -188,7 +188,7 @@ keywords:
 
 如果你想更深入看预算分类这一层，可以先看这篇：
 
-- [如何用支出分类管理个人预算](https://expense-budget-tracker.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [如何用支出分类管理个人预算](https://nentaf.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## 就算收入不整齐，这个方法也照样成立
 
@@ -207,12 +207,12 @@ keywords:
 
 如果你真正卡住的是发薪节奏，这两篇会更对症：
 
-- [2026 年如何为双周发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-biweekly-paychecks/)
-- [2026 年如何为不规则收入做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-irregular-income/)
+- [2026 年如何为双周发薪做预算](https://nentaf.com/zh/blog/how-to-budget-biweekly-paychecks/)
+- [2026 年如何为不规则收入做预算](https://nentaf.com/zh/blog/how-to-budget-with-irregular-income/)
 
-## Expense Budget Tracker 在这里为什么合适
+## Nentaf 在这里为什么合适
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合做**零基预算**，因为它已经覆盖了这套方法在现实里最容易出错的几个关键环节：
+[Nentaf](https://nentaf.com/zh/) 很适合做**零基预算**，因为它已经覆盖了这套方法在现实里最容易出错的几个关键环节：
 
 - 按月查看预算分类，并清楚对比计划与实际
 - 跨账户、跨货币的真实余额
@@ -225,7 +225,7 @@ keywords:
 
 如果你比起自动同步银行账户，更在意隐私，这篇很适合和本文一起看：
 
-- [2026 年不连接银行账户的预算应用](https://expense-budget-tracker.com/zh/blog/budget-app-without-bank-linking/)
+- [2026 年不连接银行账户的预算应用](https://nentaf.com/zh/blog/budget-app-without-bank-linking/)
 
 ## 真正有用的规则
 
@@ -245,7 +245,7 @@ keywords:
 
 如果你想要的正是这种系统，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [阅读自托管指南](https://expense-budget-tracker.com/zh/docs/self-hosting/)
-- [阅读 API 文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [阅读自托管指南](https://nentaf.com/zh/docs/self-hosting/)
+- [阅读 API 文档](https://nentaf.com/zh/docs/api/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

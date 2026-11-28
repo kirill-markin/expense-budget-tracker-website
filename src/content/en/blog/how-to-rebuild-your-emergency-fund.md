@@ -270,9 +270,9 @@ Once a month, check:
 
 Five minutes is enough if the categories and balances are already in one place.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/) works well for **how to rebuild your emergency fund** because this is not just a savings-account question. It is a full-budget visibility question.
+[Nentaf](/) works well for **how to rebuild your emergency fund** because this is not just a savings-account question. It is a full-budget visibility question.
 
 The useful parts are very practical:
 

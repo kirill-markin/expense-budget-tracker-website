@@ -232,9 +232,9 @@ keywords:
 
 אם המערכת מציגה רק טרנזקציות לאחור, הלחץ התפעולי מגיע מאוחר יותר ממה שצריך.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**תקציב עם כמה חשבונות בנק** כי המוצר כבר מכסה את החלקים שבדרך כלל נשברים ראשונים:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**תקציב עם כמה חשבונות בנק** כי המוצר כבר מכסה את החלקים שבדרך כלל נשברים ראשונים:
 
 - יתרות אמיתיות על פני חשבונות
 - העברות שמטופלות בנפרד מהוצאה
@@ -250,15 +250,15 @@ keywords:
 
 אם התזמון הוא החלק הקשה יותר אצלכם בבית, המאמר המשלים הזה מתאים מאוד:
 
-- [איך להשתמש בלוח חשבונות לתקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח חשבונות לתקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 אם הבעיה האמיתית היא שכסף של קטגוריות מתערבב כל הזמן עם הוצאות מתוכננות גדולות, זה יעזור:
 
-- [איך לעקוב אחרי קרנות יעד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות יעד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ואם המערכת שלכם צפופה מספיק כך שכל יום משכורת עדיין מרגיש עמוס, התחילו כאן:
 
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## הכלל השימושי
 
@@ -276,7 +276,7 @@ keywords:
 
 אם זה המבנה שאתם רוצים, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [ראו את הפיצ'רים](https://expense-budget-tracker.com/he/features/)
-- [פתחו את האפליקציה](https://app.expense-budget-tracker.com/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [ראו את הפיצ'רים](https://nentaf.com/he/features/)
+- [פתחו את האפליקציה](https://app.nentaf.com/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)

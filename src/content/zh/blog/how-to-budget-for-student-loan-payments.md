@@ -155,11 +155,11 @@ keywords:
 
 如果更大的问题是：每次还没等到下一笔工资到账，你就已经没有空间了，这篇会更有帮助：
 
-- [2026 年月光族怎么做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年月光族怎么做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
 
 如果你是在努力建立缓冲，好让下个月在开始前就已经有钱可用，那更适合搭配这篇：
 
-- [2026 年如何把预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何把预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
 
 ## 银行余额仍然比分类故事更重要
 
@@ -194,7 +194,7 @@ keywords:
 
 如果这样之后数字还是太紧，这时候就适合用一份更精简的应急预算：
 
-- [2026 年如何做极简生存预算](https://expense-budget-tracker.com/zh/blog/how-to-make-a-bare-bones-budget/)
+- [2026 年如何做极简生存预算](https://nentaf.com/zh/blog/how-to-make-a-bare-bones-budget/)
 
 重点不是把学生贷款还款这件事渲染得多戏剧化。重点是，不要让预算继续假装这个月其实还能运转。
 
@@ -220,7 +220,7 @@ keywords:
 
 如果你现在的账户本来就比较分散，可以先看这篇：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 如果这笔还款影响不止一个人，共享可见性会更有帮助
 
@@ -239,9 +239,9 @@ keywords:
 - 这笔还款依赖的账户余额
 - 这一年稍后金额是否预计还会变化
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合解决**如何为学生贷款还款做预算**这个问题，因为这个产品已经支持这套流程真正需要的部分：
+[Nentaf](https://nentaf.com/zh/) 很适合解决**如何为学生贷款还款做预算**这个问题，因为这个产品已经支持这套流程真正需要的部分：
 
 - 月度预算网格里可以把学生贷款这一行和其他当月义务并排放在一起
 - 支持计划金额与实际金额对照，方便你核实还款是否与预算一致

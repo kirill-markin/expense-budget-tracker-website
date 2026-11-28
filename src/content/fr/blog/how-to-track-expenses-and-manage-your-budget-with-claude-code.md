@@ -1,6 +1,6 @@
 ---
 title: "Suivre ses dépenses avec Claude Code : connexion, import et rapprochement"
-description: "Connectez Claude Code à Expense Budget Tracker avec un seul lien, vérifiez et approuvez les écritures avant d’importer vos relevés, rapprochez les soldes et mettez à jour votre budget sans connexion bancaire."
+description: "Connectez Claude Code à Nentaf avec un seul lien, vérifiez et approuvez les écritures avant d’importer vos relevés, rapprochez les soldes et mettez à jour votre budget sans connexion bancaire."
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ Le rapprochement d’un relevé de quatre lignes peut donner un écart de `€0.
 
 Pour suivre vos dépenses avec Claude Code, vérifiez deux choses. Les mouvements enregistrés doivent expliquer le solde bancaire, et les catégories doivent correspondre aux opérations vérifiées sur le relevé. Claude Code peut extraire les données du relevé, faire les calculs et appeler l’API. À vous de choisir le compte et les catégories, de vérifier les lignes proposées et d’approuver précisément les écritures à enregistrer.
 
-Expense Budget Tracker ne se connecte pas directement à votre banque et ne propose pas d’interface pour importer le fichier de relevé dans ce parcours. Exportez vous-même le relevé, placez-le dans un dossier que Claude Code est autorisé à lire et transmettez uniquement les lignes approuvées via l’API pour agents hébergée. Si votre priorité est d’éviter un accès bancaire permanent, découvrez les [avantages et limites d’une application de budget sans connexion bancaire (en anglais)](/blog/budget-app-without-bank-linking/).
+Nentaf ne se connecte pas directement à votre banque et ne propose pas d’interface pour importer le fichier de relevé dans ce parcours. Exportez vous-même le relevé, placez-le dans un dossier que Claude Code est autorisé à lire et transmettez uniquement les lignes approuvées via l’API pour agents hébergée. Si votre priorité est d’éviter un accès bancaire permanent, découvrez les [avantages et limites d’une application de budget sans connexion bancaire (en anglais)](/blog/budget-app-without-bank-linking/).
 
 ![Une restauratrice de mosaïques retire un carreau bleu mal placé d’une bande en terre cuite, à côté d’une balance en laiton en équilibre](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Installez Claude Code et connectez-vous en suivant le [guide de démarrage offic
 Ouvrez `claude` dans le répertoire qui contient le relevé ou donnez-lui accès à ce répertoire par une méthode compatible avec votre configuration. Collez ensuite cette instruction.
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-Le [lien de découverte sur le domaine de l’application](https://app.expense-budget-tracker.com/api/agent) renvoie le document de découverte en vigueur. Il indique actuellement `https://api.expense-budget-tracker.com/v1/` comme base de l’API, ainsi que les URL d’authentification et des actions SQL. Collez le lien du domaine de l’application pour que Claude Code suive les URL renvoyées par le service, sans mémoriser la séquence interne.
+Le [lien de découverte sur le domaine de l’application](https://app.nentaf.com/api/agent) renvoie le document de découverte en vigueur. Il indique actuellement `https://api.nentaf.com/v1/` comme base de l’API, ainsi que les URL d’authentification et des actions SQL. Collez le lien du domaine de l’application pour que Claude Code suive les URL renvoyées par le service, sans mémoriser la séquence interne.
 
 L’inscription et la connexion suivent la même procédure de vérification par e-mail. Quand vous transmettez le code de vérification à 8 chiffres, Claude Code reçoit une clé `ApiKey` de longue durée. Approuvez un emplacement de stockage précis, comme un fichier de secrets exclu du suivi des versions. Ne mettez jamais la clé dans `CLAUDE.md` et ne l’enregistrez jamais dans un dépôt. Le [guide de configuration des agents IA](/fr/docs/agent-setup/) explique les étapes d’authentification et de sélection de l’espace de travail.
 
@@ -55,7 +55,7 @@ Le suivi des dépenses avec Claude peut désigner deux intégrations. Cet articl
 | | Claude Code avec l’API pour agents | Claude ou Claude Desktop avec MCP |
 |---|---|---|
 | Usage | Travail dans le terminal avec des fichiers locaux accessibles et des requêtes HTTP directes | Conversations dans un client Claude compatible avec MCP |
-| Point de départ | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| Point de départ | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | Authentification | Code à usage unique reçu par e-mail, puis clé `ApiKey` de longue durée | OAuth dans le navigateur |
 | Accès aux données | URL de découverte qui mènent aux points d’accès de lecture et d’écriture | Outil `sql_query` et, en option, `sql_execute` |
 | Accès au relevé | Fichiers et répertoires accessibles à cette session de Claude Code | Le connecteur distant ne donne pas accès aux fichiers locaux |
@@ -64,7 +64,7 @@ Chaque intégration utilise ses propres identifiants d’accès. Pour l’applic
 
 Gardez aussi deux points à l’esprit.
 
-- Le fournisseur du modèle traite les données séparément de l’API et du stockage d’Expense Budget Tracker. Avant de partager un relevé, consultez la [documentation sur l’utilisation des données dans Claude Code](https://code.claude.com/docs/fr/data-usage) et les conditions du fournisseur configuré dans votre installation.
+- Le fournisseur du modèle traite les données séparément de l’API et du stockage de Nentaf. Avant de partager un relevé, consultez la [documentation sur l’utilisation des données dans Claude Code](https://code.claude.com/docs/fr/data-usage) et les conditions du fournisseur configuré dans votre installation.
 - La configuration locale Docker Compose du [guide d’auto-hébergement](/fr/docs/self-hosting/) démarre l’application web, le service d’authentification, la base de données et le processus de récupération des taux de change. L’API pour agents gérée utilisée ici n’en fait pas partie. Le dépôt propose un déploiement AWS distinct qui inclut l’API publique pour les agents et les programmes.
 
 ## Définir précisément le périmètre de l’import
@@ -74,7 +74,7 @@ Pour le premier essai, prenez un seul compte, une seule devise et une période d
 Donnez ces six informations à Claude Code.
 
 1. Le chemin local du relevé.
-2. Le compte bancaire et le compte correspondant dans Expense Budget Tracker.
+2. Le compte bancaire et le compte correspondant dans Nentaf.
 3. La devise du compte.
 4. Les dates de comptabilisation de la première et de la dernière opération.
 5. Le solde d’ouverture ou le dernier solde vérifié.
@@ -85,9 +85,9 @@ Laissez de côté les transactions en attente jusqu’à leur comptabilisation. 
 Vous pouvez ajouter ces règles au fichier `CLAUDE.md` du répertoire où vous travaillez sur vos finances.
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ Une grosse dépense peut être exceptionnelle. Un dépassement apparent peut ven
 
 Pour chaque relevé, suivez les étapes dans cet ordre.
 
-1. Partez de `https://app.expense-budget-tracker.com/api/agent` et suivez les indications du document de découverte.
+1. Partez de `https://app.nentaf.com/api/agent` et suivez les indications du document de découverte.
 2. Chargez le contexte du compte utilisateur, confirmez l’espace de travail et consultez le schéma en vigueur.
 3. Donnez à Claude Code un fichier de relevé accessible et précisez les soldes d’ouverture et de clôture.
 4. Consultez les écritures comptables sur la même période et préparez l’aperçu complet de l’import.

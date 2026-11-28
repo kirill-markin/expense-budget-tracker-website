@@ -66,7 +66,7 @@ keywords:
 
 如果你想要的是更可检查、更可编程、更可迁移的东西，那么你大概并不是真的想找“更便宜的 YNAB”，而是想换一个模型。
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 就是从这个不同模型出发的。
+[Nentaf](https://nentaf.com/zh/) 就是从这个不同模型出发的。
 
 它是一款建立在 Postgres 之上的**开源预算工具**。这个描述听起来有点技术，但一旦你意识到它意味着什么，差别就会很明显。
 
@@ -76,7 +76,7 @@ keywords:
 
 ## 开源预算工具真正开始变有意思的地方
 
-Expense Budget Tracker 并不是靠“比 YNAB 更友好”来取胜的，它更像是在诚实面对：个人财务发展到后面，本来就会变成一套更接近系统工程的东西。
+Nentaf 并不是靠“比 YNAB 更友好”来取胜的，它更像是在诚实面对：个人财务发展到后面，本来就会变成一套更接近系统工程的东西。
 
 交易当然重要。
 
@@ -102,7 +102,7 @@ Expense Budget Tracker 并不是靠“比 YNAB 更友好”来取胜的，它更
 
 给系统一个真实接口。
 
-Expense Budget Tracker 走的是**带 SQL API 的预算应用**这条路。也就是说，AI 代理可以做那些真正算数的事情：
+Nentaf 走的是**带 SQL API 的预算应用**这条路。也就是说，AI 代理可以做那些真正算数的事情：
 
 - 先读你现有的分类
 - 从 CSV、PDF 或截图里导入交易
@@ -118,8 +118,8 @@ Expense Budget Tracker 走的是**带 SQL API 的预算应用**这条路。也�
 
 如果你想看这里对应的产品入口，这两篇最直接：
 
-- [AI 代理接入指南](https://expense-budget-tracker.com/zh/docs/agent-setup/)
-- [API 文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [AI 代理接入指南](https://nentaf.com/zh/docs/agent-setup/)
+- [API 文档](https://nentaf.com/zh/docs/api/)
 
 ## 多币种预算，通常是那些漂亮 App 开始说谎的地方
 
@@ -131,7 +131,7 @@ Expense Budget Tracker 走的是**带 SQL API 的预算应用**这条路。也�
 
 难点不是数学，而是模型。
 
-Expense Budget Tracker 会先把交易保存在原始币种里，再在报表阶段按照每日汇率换算。这是正确顺序：先保留原始事实，之后再出报表。
+Nentaf 会先把交易保存在原始币种里，再在报表阶段按照每日汇率换算。这是正确顺序：先保留原始事实，之后再出报表。
 
 只要顺序是对的，很多事就会平静很多。
 
@@ -139,7 +139,7 @@ Expense Budget Tracker 会先把交易保存在原始币种里，再在报表阶
 
 如果这正是你的痛点，这篇配套文章会更直接：
 
-- [2026 年外籍人士如何做多币种预算](https://expense-budget-tracker.com/zh/blog/multi-currency-budgeting-for-expats/)
+- [2026 年外籍人士如何做多币种预算](https://nentaf.com/zh/blog/multi-currency-budgeting-for-expats/)
 
 ## 自托管预算应用的重要性，并不取决于你第一天就真的去自托管
 
@@ -153,7 +153,7 @@ Expense Budget Tracker 会先把交易保存在原始币种里，再在报表阶
 
 这完全合理。
 
-有了 Expense Budget Tracker，你可以先用托管版，以后再迁移；也可以一开始就用 Docker 和 Postgres 自己托管。重点不在于所有人都必须立刻自己部署，而在于：这个选项本身已经改变了权力关系。
+有了 Nentaf，你可以先用托管版，以后再迁移；也可以一开始就用 Docker 和 Postgres 自己托管。重点不在于所有人都必须立刻自己部署，而在于：这个选项本身已经改变了权力关系。
 
 你不再是在央求某个 App 继续表现良好。
 
@@ -161,7 +161,7 @@ Expense Budget Tracker 会先把交易保存在原始币种里，再在报表阶
 
 如果你想看技术路径，可以从这里开始：
 
-- [自托管指南](https://expense-budget-tracker.com/zh/docs/self-hosting/)
+- [自托管指南](https://nentaf.com/zh/docs/self-hosting/)
 
 ## 那么，2026 年最好的 YNAB 替代方案是什么？
 
@@ -169,12 +169,12 @@ Expense Budget Tracker 会先把交易保存在原始币种里，再在报表阶
 
 但如果你更在意所有权、更强自动化、自托管、SQL 访问能力，以及一套在生活越来越不整齐时仍然能保持理智的财务模型，那么**开源预算工具**会是更有意思的答案。
 
-这就是 [Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 所在的位置。
+这就是 [Nentaf](https://nentaf.com/zh/) 所在的位置。
 
 我会这样概括：
 
 - YNAB 更强在“引导式预算产品”
-- Expense Budget Tracker 更强在“可检查、可自动化、可控制的财务系统”
+- Nentaf 更强在“可检查、可自动化、可控制的财务系统”
 
 它们面对的不是同一类用户。
 
@@ -184,9 +184,9 @@ Expense Budget Tracker 会先把交易保存在原始币种里，再在报表阶
 
 如果你正在认真找一款**2026 年 YNAB 替代方案**，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [阅读自托管指南](https://expense-budget-tracker.com/zh/docs/self-hosting/)
-- [阅读 API 文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [阅读自托管指南](https://nentaf.com/zh/docs/self-hosting/)
+- [阅读 API 文档](https://nentaf.com/zh/docs/api/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)
 
 YNAB 不是这里的反派。

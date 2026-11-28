@@ -199,9 +199,9 @@ Esa revisión es aburrida. Mejor. Lo aburrido es como evitas que una mala semana
 
 Si ya usaste ahorros o tuviste que vaciar una reserva del coche, combínalo con [Cómo reconstruir tu fondo de emergencia en 2026](/es/blog/how-to-rebuild-your-emergency-fund/) o [Cómo hacer seguimiento de tu fondo de emergencia en 2026](/es/blog/how-to-track-your-emergency-fund/), según cuál de los dos bolsillos haya recibido el golpe.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/) ayuda con este tipo de reparación porque la parte difícil rara vez es la aritmética. La parte difícil es ver la reparación y el resto del mes en un mismo sitio.
+[Nentaf](/es/) ayuda con este tipo de reparación porque la parte difícil rara vez es la aritmética. La parte difícil es ver la reparación y el resto del mes en un mismo sitio.
 
 El flujo práctico es simple:
 

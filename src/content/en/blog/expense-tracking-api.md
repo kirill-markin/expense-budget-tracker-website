@@ -20,7 +20,7 @@ That is the real difficulty in automating personal finance. Sending SQL or JSON 
 
 A safe client needs more than a write endpoint. It needs a working order: discover the current contract, authenticate, select the right workspace, inspect the schema, read what already exists, ask a human to approve a precise change, try a small representative write, continue in deliberate batches, and reconcile the result.
 
-Here is how to build that workflow with Expense Budget Tracker's restricted SQL API.
+Here is how to build that workflow with Nentaf's restricted SQL API.
 
 ![A rail-switch operator tests one wagon through a junction before a short batch follows.](/blog/expense-tracking-api.png)
 
@@ -44,17 +44,17 @@ The most useful distinction is the one between actuals and plans:
 - Budget lines record what you intended or now plan.
 - Reports compare the two; an import should not merge them.
 
-Expense Budget Tracker's [budget grid and balance features](/features/) use this separation. The API client has to preserve it too.
+Nentaf's [budget grid and balance features](/features/) use this separation. The API client has to preserve it too.
 
 ## Start with the live contract
 
-The public entry point is the [Expense Budget Tracker discovery document](https://api.expense-budget-tracker.com/v1/). It describes the current authentication flow, points clients to the runtime schema, links the open-source implementation, and tells a script or agent what to call next.
+The public entry point is the [Nentaf discovery document](https://api.nentaf.com/v1/). It describes the current authentication flow, points clients to the runtime schema, links the open-source implementation, and tells a script or agent what to call next.
 
 Use those live responses as the contract. A saved relation list or an old code example can become stale while remaining completely believable.
 
 The current setup sequence is:
 
-1. Load `GET https://api.expense-budget-tracker.com/v1/`.
+1. Load `GET https://api.nentaf.com/v1/`.
 2. Send the user's email to the returned `bootstrapUrl`.
 3. Ask for the 8-digit code sent by email, then follow the returned verification action.
 4. Save the long-lived ApiKey outside chat memory.
@@ -71,7 +71,7 @@ Discovery is public:
 
 ```bash
 curl --fail --silent --show-error \
-  https://api.expense-budget-tracker.com/v1/
+  https://api.nentaf.com/v1/
 ```
 
 After verification, keep the returned key in an approved secret store or local environment variable. Use an obvious placeholder in documentation and scripts; a realistic-looking key has no benefit.
@@ -85,7 +85,7 @@ Authenticated requests use the complete `ApiKey` authorization scheme:
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/me
+  https://api.nentaf.com/v1/me
 ```
 
 ### Make workspace selection explicit
@@ -95,7 +95,7 @@ List the workspaces available to the key owner, choose the one the user actually
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/workspaces
+  https://api.nentaf.com/v1/workspaces
 ```
 
 ```bash
@@ -104,7 +104,7 @@ export EXPENSE_BUDGET_TRACKER_WORKSPACE_ID="<workspace-id-from-list>"
 curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  "https://api.expense-budget-tracker.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
+  "https://api.nentaf.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
 ```
 
 Later `/v1/sql` requests can omit `X-Workspace-Id` after that selection. The header remains available as a one-request override. Treat it as an intentional switch, not a convenience to hide inside a helper: the easiest way to put good data in the wrong place is to make workspace context invisible.
@@ -116,7 +116,7 @@ The discovery document describes onboarding and the transport workflow. Authenti
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/schema
+  https://api.nentaf.com/v1/schema
 ```
 
 Read the complete response before generating SQL. Check:
@@ -151,7 +151,7 @@ curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
   -H "Content-Type: application/json" \
-  https://api.expense-budget-tracker.com/v1/sql \
+  https://api.nentaf.com/v1/sql \
   -d '{"sql":"SELECT * FROM accounts LIMIT 10"}'
 ```
 
@@ -237,7 +237,7 @@ For every statement returned by `/v1/sql`, inspect its count and truncation meta
 
 A deterministic script is a good fit for one stable CSV format. An AI agent helps when PDFs, screenshots, inconsistent merchant descriptions, or category decisions require interpretation. Both should use the same discovery, approval, and reconciliation sequence.
 
-Expense Budget Tracker has no automatic bank connection. You provide a statement, export, screenshot, or other source data; the script or agent works from that input. The [bank-statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) and the guide to [budgeting without bank linking](/blog/budget-app-without-bank-linking/) explain that workflow in more detail.
+Nentaf has no automatic bank connection. You provide a statement, export, screenshot, or other source data; the script or agent works from that input. The [bank-statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) and the guide to [budgeting without bank linking](/blog/budget-app-without-bank-linking/) explain that workflow in more detail.
 
 For an agent, discovery is especially useful: Claude Code, Codex, or another HTTP-capable tool can start with one URL and follow the actions the service returns. The user still provides the email code, approves writes, and keeps the ApiKey outside chat memory.
 

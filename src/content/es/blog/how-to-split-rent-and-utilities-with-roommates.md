@@ -116,7 +116,7 @@ Los snacks personales, la comida a domicilio, los productos para dietas específ
 
 Si la compra es el problema recurrente, este artículo complementario ayuda con la parte de categorías:
 
-- [Cómo presupuestar la compra en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-groceries/)
+- [Cómo presupuestar la compra en 2026](https://nentaf.com/es/blog/how-to-budget-groceries/)
 
 ## Los reembolsos no deberían fingir que son ingresos
 
@@ -135,7 +135,7 @@ Eso mantiene el presupuesto honesto en ambos sentidos:
 
 Si los reembolsos son la parte que sigue rompiendo el mes, aquí se profundiza más:
 
-- [Cómo llevar el control de los gastos reembolsables en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-reimbursable-expenses/)
+- [Cómo llevar el control de los gastos reembolsables en 2026](https://nentaf.com/es/blog/how-to-track-reimbursable-expenses/)
 
 ## Un cierre mensual del piso vale más que 19 liquidaciones pequeñas
 
@@ -174,15 +174,15 @@ Si un solo sistema intenta responder a las dos cosas sin separar lo compartido d
 
 Por eso también importa el calendario de pagos. El alquiler, internet y los suministros pueden ser asumibles a nivel mensual y aun así generar tensión si una sola persona los adelanta todos desde la cuenta equivocada. Si el problema también tiene que ver con las fechas de vencimiento, este artículo encaja bien:
 
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Y si el dinero está repartido entre varias cuentas o tarjetas:
 
-- [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Dónde encaja mejor Expense Budget Tracker en un piso compartido
+## Dónde encaja mejor Nentaf en un piso compartido
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien en este tipo de flujo de trabajo doméstico compartido porque el producto ya admite las piezas contables aburridas de las que depende un presupuesto entre compañeros:
+[Nentaf](https://nentaf.com/es/) encaja bien en este tipo de flujo de trabajo doméstico compartido porque el producto ya admite las piezas contables aburridas de las que depende un presupuesto entre compañeros:
 
 - espacios de trabajo compartidos e invitaciones para tener visibilidad a nivel de piso
 - una cuadrícula de presupuesto mensual donde lo planificado frente a lo real puede mostrar si los suministros, los productos del hogar o la compra compartida se están desviando

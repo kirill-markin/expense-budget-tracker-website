@@ -171,11 +171,11 @@ keywords:
 
 وفي جانب الاستيراد من سير العمل، يناسبك هذا الدليل أيضًا:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 وإذا كانت المشكلة الأكبر هي الخصوصية ولا تريد الربط البنكي أصلًا، فهذا المقال مناسب:
 
-- [تطبيق ميزانية من دون ربط بنكي في 2026](https://expense-budget-tracker.com/ar/blog/budget-app-without-bank-linking/)
+- [تطبيق ميزانية من دون ربط بنكي في 2026](https://nentaf.com/ar/blog/budget-app-without-bank-linking/)
 
 ## التسوية الأسبوعية هي ما يمنع النقد من التحول إلى حكايات
 
@@ -213,11 +213,11 @@ keywords:
 
 وإذا كنت تقسّم مصاريف السفر أو المصروفات المشتركة، فهذا المقال يفيدك في المشكلة المجاورة:
 
-- [كيف تتابع مصاريف السفر المشتركة في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-shared-travel-expenses/)
+- [كيف تتابع مصاريف السفر المشتركة في 2026](https://nentaf.com/ar/blog/how-to-track-shared-travel-expenses/)
 
-## لماذا يناسب Expense Budget Tracker هذا أفضل من معظم تطبيقات الميزانية
+## لماذا يناسب Nentaf هذا أفضل من معظم تطبيقات الميزانية
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لـ **كيف تتابع المصروفات النقدية** لأن سير العمل يحتاج أصلًا إلى العناصر التي بُني عليها المنتج:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لـ **كيف تتابع المصروفات النقدية** لأن سير العمل يحتاج أصلًا إلى العناصر التي بُني عليها المنتج:
 
 - حسابات وأرصدة منفصلة
 - تحويلات بين الحسابات
@@ -249,10 +249,10 @@ keywords:
 
 إذا كنت تريد سير عمل عمليًا من نوع **تطبيق ميزانية الأظرف النقدية** من دون تقسيم حياتك المالية إلى أنظمة منفصلة، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [افتح التطبيق](https://app.expense-budget-tracker.com/)
-- [اقرأ دليل الاستضافة الذاتية](https://expense-budget-tracker.com/ar/docs/self-hosting/)
-- [اقرأ توثيق API](https://expense-budget-tracker.com/ar/docs/api/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [افتح التطبيق](https://app.nentaf.com/)
+- [اقرأ دليل الاستضافة الذاتية](https://nentaf.com/ar/docs/self-hosting/)
+- [اقرأ توثيق API](https://nentaf.com/ar/docs/api/)
 - [اعرض الشيفرة المصدرية على GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 النقد ليس صعبًا لأن الحسابات صعبة.

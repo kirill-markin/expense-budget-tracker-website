@@ -191,9 +191,9 @@ Si quieres que el bonus reduzca el estrés mensual continuo, muchas veces un bue
 
 Por eso [Cómo ir un mes por delante en 2026](/es/blog/how-to-get-a-month-ahead/) es una continuación tan buena si el problema real es el calendario de cobros y pagos y no el tamaño del bonus en sí.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja en este flujo porque el dinero de un bonus no es solo una cuestión de "ingreso extra". Es una cuestión de planificación y visibilidad.
+[Nentaf](/es/features/) encaja en este flujo porque el dinero de un bonus no es solo una cuestión de "ingreso extra". Es una cuestión de planificación y visibilidad.
 
 El flujo útil dentro del producto es sencillo:
 
@@ -211,7 +211,7 @@ Eso importa porque un bonus suele tocar varias partes del sistema a la vez:
 - pueden aumentar pagos de deuda
 - algunas categorías futuras pueden necesitar menos presión después
 
-Expense Budget Tracker resulta útil en un mes así porque la cuadrícula del presupuesto, los saldos de las cuentas, las transferencias y los paneles viven en el mismo modelo. No tienes que adivinar si el bonus mejoró el mes. Puedes verlo.
+Nentaf resulta útil en un mes así porque la cuadrícula del presupuesto, los saldos de las cuentas, las transferencias y los paneles viven en el mismo modelo. No tienes que adivinar si el bonus mejoró el mes. Puedes verlo.
 
 Si quieres la revisión de limpieza cuando haya terminado el mes del bonus, [Cómo hacer una revisión mensual del presupuesto en 2026](/es/blog/how-to-do-a-monthly-budget-review/) es la siguiente lectura correcta.
 

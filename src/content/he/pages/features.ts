@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_HE: PageContent = {
         {
           title: "Agent API",
           description:
-            "נתיב נפרד לסוכני שורת פקודה או HTTP ישיר. התחילו עם GET https://api.expense-budget-tracker.com/v1/, ולאחר מכן השתמשו ב-Agent API עם אימות ApiKey להרצת שאילתות SQL מוגבלות עם RLS, בחירת מרחב עבודה, מגבלות קצב וביקורת.",
+            "נתיב נפרד לסוכני שורת פקודה או HTTP ישיר. התחילו עם GET https://api.nentaf.com/v1/, ולאחר מכן השתמשו ב-Agent API עם אימות ApiKey להרצת שאילתות SQL מוגבלות עם RLS, בחירת מרחב עבודה, מגבלות קצב וביקורת.",
         },
         {
           title: "שרת MCP מתארח",
           description:
-            "לקוחות MCP מרוחקים שתומכים ב-OAuth יכולים להתחבר אל https://mcp.expense-budget-tracker.com/mcp ולשאול את הנתונים הפיננסיים שלכם עם ההרשאה הנדרשת expenses:read. הלקוח יכול לבקש גם את ההרשאה האופציונלית expenses:write; היא מוצגת במסך ההסכמה של OAuth ונדרשת לביצוע שינויים.",
+            "לקוחות MCP מרוחקים שתומכים ב-OAuth יכולים להתחבר אל https://mcp.nentaf.com/mcp ולשאול את הנתונים הפיננסיים שלכם עם ההרשאה הנדרשת expenses:read. הלקוח יכול לבקש גם את ההרשאה האופציונלית expenses:write; היא מוצגת במסך ההסכמה של OAuth ונדרשת לביצוע שינויים.",
         },
         {
           title: "צ'אט AI",

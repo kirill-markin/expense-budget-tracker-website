@@ -114,7 +114,7 @@ keywords:
 
 בדיוק בגלל זה קרנות ייעוד ותקציב בשיטת אפס-יתרה הולכים יחד. אם אתם רוצים להעמיק בחלק הזה, המאמר הזה נכנס אליו בפירוט:
 
-- [איך לעקוב אחרי קרנות ייעוד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות ייעוד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## הדרך המהירה ביותר לשבור תקציב בשיטת אפס-יתרה היא להתייחס להעברות בין חשבונות כאילו הכסף נעלם
 
@@ -170,7 +170,7 @@ keywords:
 
 אם הגרסה בסגנון מעטפות מתאימה יותר לאופן שבו אתם חושבים, המאמר המשלים הזה יהיה קרוב יותר למה שאתם מחפשים:
 
-- [איך לנהל תקציב מעטפות דיגיטלי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-do-digital-cash-stuffing/)
+- [איך לנהל תקציב מעטפות דיגיטלי ב-2026](https://nentaf.com/he/blog/how-to-do-digital-cash-stuffing/)
 
 ## תקציב בשיטת אפס-יתרה נעשה קל יותר כשהחודש נשאר מול העיניים
 
@@ -187,7 +187,7 @@ keywords:
 
 אם אתם רוצים את צד הקטגוריות בפירוט, התחילו כאן:
 
-- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://expense-budget-tracker.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://nentaf.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## השיטה הזו עדיין עובדת גם אם ההכנסה שלכם לא קבועה
 
@@ -206,12 +206,12 @@ keywords:
 
 אם תזמון המשכורת הוא הבעיה העיקרית, אלה המאמרים שיתאימו יותר:
 
-- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-biweekly-paychecks/)
-- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-irregular-income/)
+- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://nentaf.com/he/blog/how-to-budget-biweekly-paychecks/)
+- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://nentaf.com/he/blog/how-to-budget-with-irregular-income/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**תקציב בשיטת אפס-יתרה** כי הוא כבר תומך בחלקים שבדרך כלל קובעים אם השיטה תחזיק מעמד גם בחיים האמיתיים:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**תקציב בשיטת אפס-יתרה** כי הוא כבר תומך בחלקים שבדרך כלל קובעים אם השיטה תחזיק מעמד גם בחיים האמיתיים:
 
 - תקציב חודשי לפי קטגוריות עם תמונה ברורה של תכנון מול ביצוע
 - יתרות אמיתיות על פני חשבונות ומטבעות
@@ -224,7 +224,7 @@ keywords:
 
 אם נושא הפרטיות חשוב לכם יותר מסנכרון בנק אוטומטי, המאמר הזה הוא המשך טבעי:
 
-- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://expense-budget-tracker.com/he/blog/budget-app-without-bank-linking/)
+- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://nentaf.com/he/blog/budget-app-without-bank-linking/)
 
 ## הכלל השימושי
 
@@ -244,7 +244,7 @@ keywords:
 
 אם זה מה שאתם רוצים, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [קראו את מדריך האירוח העצמי](https://expense-budget-tracker.com/he/docs/self-hosting/)
-- [קראו את תיעוד ה-API](https://expense-budget-tracker.com/he/docs/api/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [קראו את מדריך האירוח העצמי](https://nentaf.com/he/docs/self-hosting/)
+- [קראו את תיעוד ה-API](https://nentaf.com/he/docs/api/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)

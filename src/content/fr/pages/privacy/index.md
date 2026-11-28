@@ -1,6 +1,6 @@
 ---
 title: Politique de confidentialité
-description: Politique de confidentialité d’Expense Budget Tracker.
+description: Politique de confidentialité de Nentaf.
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ Lorsque vous utilisez la version cloud, nous stockons les données financières 
 
 ## Exploitant
 
-Le service hébergé Expense Budget Tracker est exploité par SAMO DANNI EOOD (TVA : BG207395566). Le site personnel de son créateur, Kirill Markin, se trouve à l’adresse [kirill-markin.com](https://kirill-markin.com/) et fait partie du même ensemble de produits.
+Le service hébergé Nentaf est exploité par SAMO DANNI EOOD (TVA : BG207395566). Le site personnel de son créateur, Kirill Markin, se trouve à l’adresse [kirill-markin.com](https://kirill-markin.com/) et fait partie du même ensemble de produits.
 
 Cette politique s’applique au site web, à l’application, à l’API et au service MCP distant que nous hébergeons et exploitons. Les instances auto-hébergées restent sous le contrôle de leur exploitant.
 
@@ -22,7 +22,7 @@ Nous utilisons vos données financières uniquement pour fournir le service. Nou
 
 ## MCP et clients IA tiers
 
-Lorsque vous connectez un client IA au service MCP hébergé, Expense Budget Tracker traite la demande d’autorisation OAuth, l’outil demandé et ses arguments, l’espace de travail sélectionné et les données financières nécessaires pour répondre à une requête de lecture ou effectuer une opération d’écriture approuvée. Les modifications effectuées via MCP sont enregistrées dans les mêmes données financières hébergées que celles faites dans l’application web.
+Lorsque vous connectez un client IA au service MCP hébergé, Nentaf traite la demande d’autorisation OAuth, l’outil demandé et ses arguments, l’espace de travail sélectionné et les données financières nécessaires pour répondre à une requête de lecture ou effectuer une opération d’écriture approuvée. Les modifications effectuées via MCP sont enregistrées dans les mêmes données financières hébergées que celles faites dans l’application web.
 
 Le service conserve le nom et les URL de redirection du client enregistré, les métadonnées de connexion et des autorisations accordées, les horodatages de création, d’activité et de révocation, ainsi que les empreintes issues du hachage à sens unique des codes d’autorisation OAuth et des jetons d’accès et de renouvellement. Le service ne stocke pas les jetons OAuth en clair. Le service MCP reçoit chaque appel à un outil et renvoie le résultat demandé. Il ne conserve pas la conversation du client IA dans l’historique des conversations du produit.
 

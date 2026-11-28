@@ -226,9 +226,9 @@ image: "/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png"
 
 具体取决于这次受影响的是哪一笔资金。
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](/zh/) 适合处理这类修车支出，因为真正困难的部分，通常不是算术，而是把这次维修和这个月剩下的生活放到同一个视图里。
+[Nentaf](/zh/) 适合处理这类修车支出，因为真正困难的部分，通常不是算术，而是把这次维修和这个月剩下的生活放到同一个视图里。
 
 实际操作很简单：
 

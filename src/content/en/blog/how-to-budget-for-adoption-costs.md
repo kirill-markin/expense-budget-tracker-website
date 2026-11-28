@@ -311,9 +311,9 @@ Use the household's actual situation. Do not assume an infant, two parents, a sp
 
 The transition budget deserves its own review after the first full month. A provider fee that ended should not become a recurring household target. A continuing care or transport cost should not stay hidden in a one-time adoption category.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker's features](/features/) support the bookkeeping layer of an **adoption budget**:
+[Nentaf's features](/features/) support the bookkeeping layer of an **adoption budget**:
 
 - manual entries for income, expenses, and transfers
 - monthly planned and actual values by category

@@ -1,6 +1,6 @@
 ---
 title: Terms of Service
-description: Terms of service for Expense Budget Tracker.
+description: Terms of service for Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## Service
 
-Expense Budget Tracker is an open-source personal finance tool. The hosted website, app, API, and MCP service are provided as-is during the beta period at no cost.
+Nentaf is an open-source personal finance tool. The hosted website, app, API, and MCP service are provided as-is during the beta period at no cost.
 
 ## Service Provider
 
-The hosted Expense Budget Tracker service is provided by SAMO DANNI EOOD (VAT: BG207395566). Expense Budget Tracker was created by Kirill Markin, and [kirill-markin.com](https://kirill-markin.com/) is the related personal website for the same creator and product ecosystem.
+The hosted Nentaf service is provided by SAMO DANNI EOOD (VAT: BG207395566). Nentaf was created by Kirill Markin, and [kirill-markin.com](https://kirill-markin.com/) is the related personal website for the same creator and product ecosystem.
 
 ## Your Data
 

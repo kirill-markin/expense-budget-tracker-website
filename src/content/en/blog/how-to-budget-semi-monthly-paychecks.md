@@ -172,7 +172,7 @@ That distinction matters because **budgeting on the 1st and 15th** gets much eas
 
 If due-date pressure is the main problem, this companion article fits well:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## The longer gap is where semi-monthly budgets usually break
 
@@ -215,7 +215,7 @@ If one paycheck needs to move money before a bill gets paid, the budget should s
 
 If multiple accounts are the bigger pain, this is the better companion read:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Semi-monthly pay gets easier once future months stop looking optional
 
@@ -238,11 +238,11 @@ That does not mean it belongs to the current month.
 
 If month-ahead planning is the real goal, start here too:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## Why Expense Budget Tracker fits semi-monthly budgeting better than paycheck-only tools
+## Why Nentaf fits semi-monthly budgeting better than paycheck-only tools
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **how to budget semimonthly paychecks** because the product already covers the parts this setup usually makes messy:
+[Nentaf](https://nentaf.com/) is a strong fit for **how to budget semimonthly paychecks** because the product already covers the parts this setup usually makes messy:
 
 - monthly categories instead of paycheck-only buckets
 - real balances across accounts
@@ -272,7 +272,7 @@ It is much better at surviving the 28th, the 30th, the 1st, and every other poin
 
 If that is the problem you are trying to solve, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [See the features](https://expense-budget-tracker.com/features/)
-- [Open the app](https://app.expense-budget-tracker.com/)
+- [Open Nentaf](https://nentaf.com/)
+- [See the features](https://nentaf.com/features/)
+- [Open the app](https://app.nentaf.com/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

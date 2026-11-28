@@ -1,6 +1,6 @@
 ---
 title: מדריך לאירוח עצמי
-description: הפעילו את Expense Budget Tracker על שרת משלכם באמצעות Docker Compose ו-Postgres.
+description: הפעילו את Nentaf על שרת משלכם באמצעות Docker Compose ו-Postgres.
 ---
 
 ## דרישות

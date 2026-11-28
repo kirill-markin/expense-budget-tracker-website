@@ -1,6 +1,6 @@
 ---
 title: دليل الاستضافة الذاتية
-description: شغّل Expense Budget Tracker على خادمك باستخدام Docker Compose وPostgres.
+description: شغّل Nentaf على خادمك باستخدام Docker Compose وPostgres.
 ---
 
 ## المتطلبات

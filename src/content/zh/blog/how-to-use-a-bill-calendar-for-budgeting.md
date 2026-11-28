@@ -191,7 +191,7 @@ keywords:
 
 如果你想先把专项预留金这一侧搞清楚，可以从这里开始：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 预算日历真正该帮助你的，是更早做转账，而不是最后一刻补救
 
@@ -249,9 +249,9 @@ keywords:
 
 很多**账单日历预算**之所以被做复杂，是因为人们试图设计一整套个人财务操作系统，而他们真正需要的其实只是更好的时点可见性。
 
-## Expense Budget Tracker 在这里适合的位置
+## Nentaf 在这里适合的位置
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合支撑**预算日历**工作流，即便它本身不是一个提醒 App，因为真正重要的部件它本来就已经具备：
+[Nentaf](https://nentaf.com/zh/) 很适合支撑**预算日历**工作流，即便它本身不是一个提醒 App，因为真正重要的部件它本来就已经具备：
 
 - 支持未来月份的月度预算规划
 - 在预算视图里展示预估余额，而不仅仅是回顾型总额
@@ -267,9 +267,9 @@ keywords:
 
 如果你的月份比你希望的更紧，这几篇文章也很适合一起看：
 
-- [2026 年如何月光预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
-- [2026 年如何为双周工资做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-biweekly-paychecks/)
-- [2026 年如何追踪订阅支出](https://expense-budget-tracker.com/zh/blog/how-to-track-subscriptions/)
+- [2026 年如何月光预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年如何为双周工资做预算](https://nentaf.com/zh/blog/how-to-budget-biweekly-paychecks/)
+- [2026 年如何追踪订阅支出](https://nentaf.com/zh/blog/how-to-track-subscriptions/)
 
 ## 真正有用的原则
 
@@ -285,7 +285,7 @@ keywords:
 
 如果你要解决的正是这个问题，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能页面](https://expense-budget-tracker.com/zh/features/)
-- [打开应用](https://app.expense-budget-tracker.com/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能页面](https://nentaf.com/zh/features/)
+- [打开应用](https://app.nentaf.com/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

@@ -127,9 +127,9 @@ Sigue estas reglas:
 
 Esta distinción mantiene ambas vistas fieles a la realidad: $29 es el presupuesto normalizado para suscripciones en el ejemplo, mientras que el libro contable contiene los cargos en sus fechas reales y el plan de flujo de caja muestra que en febrero se necesitan $94.
 
-## Un método realista con Expense Budget Tracker
+## Un método realista con Nentaf
 
-Las [funciones de Expense Budget Tracker](/es/features/) abarcan transacciones, saldos, transferencias, presupuestos, categorías, espacios de trabajo compartidos e informes multidivisa. También ofrece un chat de IA en el navegador y dos vías remotas para agentes autenticados: un conector MCP y la Agent API. No es un servicio de gestión de suscripciones: no mantiene una conexión bancaria para importar movimientos, no detecta suscripciones automáticamente, no envía sus propios recordatorios de renovación ni cancela suscripciones con los proveedores por ti.
+Las [funciones de Nentaf](/es/features/) abarcan transacciones, saldos, transferencias, presupuestos, categorías, espacios de trabajo compartidos e informes multidivisa. También ofrece un chat de IA en el navegador y dos vías remotas para agentes autenticados: un conector MCP y la Agent API. No es un servicio de gestión de suscripciones: no mantiene una conexión bancaria para importar movimientos, no detecta suscripciones automáticamente, no envía sus propios recordatorios de renovación ni cancela suscripciones con los proveedores por ti.
 
 Un flujo de trabajo práctico es este:
 

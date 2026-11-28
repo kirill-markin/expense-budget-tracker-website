@@ -139,9 +139,9 @@ El ritmo básico de Consumer.gov funciona bien: prepara un plan, registra los ga
 
 Este ciclo funciona tanto si el documento se llama presupuesto como si se llama plan de gastos y ahorro o plan de gastos mensual. El nombre no garantiza que las cifras sean correctas; las transacciones y la conciliación, sí.
 
-## Dónde encaja Expense Budget Tracker y dónde no
+## Dónde encaja Nentaf y dónde no
 
-Las [funciones de Expense Budget Tracker](/features/) permiten seguir este proceso con importes mensuales planificados y reales por categoría, saldos de cuenta calculados a partir del registro y transferencias entre tus propias cuentas. La aplicación también admite cuentas en varias divisas y espacios de trabajo compartidos.
+Las [funciones de Nentaf](/features/) permiten seguir este proceso con importes mensuales planificados y reales por categoría, saldos de cuenta calculados a partir del registro y transferencias entre tus propias cuentas. La aplicación también admite cuentas en varias divisas y espacios de trabajo compartidos.
 
 No se conecta a cuentas bancarias ni ofrece importación o categorización automática de transacciones de forma nativa. Tú sigues siendo responsable de introducir en el registro todas las transacciones, clasificarlas correctamente y conciliar los saldos. Si buscas una aplicación que se sincronice con el banco y se encargue de todo, esta no es esa aplicación. El proceso está pensado para quien quiere controlar de forma explícita las categorías, las cuentas, las transferencias y los registros compartidos.
 

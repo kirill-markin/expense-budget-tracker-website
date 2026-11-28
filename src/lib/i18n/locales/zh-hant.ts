@@ -44,11 +44,11 @@ export const messages = {
     humanWebApp: "網頁版",
     agentTitle: "供 AI 代理程式使用",
     agentDescription:
-      "將 Expense Budget Tracker 的 MCP 伺服器加入相容的用戶端，就能讓 AI 代理程式讀取和更新你的財務資料。",
+      "將 Nentaf 的 MCP 伺服器加入相容的用戶端，就能讓 AI 代理程式讀取和更新你的財務資料。",
     showcaseEyebrow: "實際操作畫面",
     showcaseTitle: "先看看預算工作空間，再了解各項功能",
     showcaseImageAlt:
-      "Expense Budget Tracker 的介面，顯示 AI 聊天、預算類別、實際支出、本月資料和往後幾個月的預算。",
+      "Nentaf 的介面，顯示 AI 聊天、預算類別、實際支出、本月資料和往後幾個月的預算。",
   },
   docs: {
     title: "使用文件",
@@ -57,7 +57,7 @@ export const messages = {
   },
   blogIndex: {
     title: "部落格",
-    description: "Expense Budget Tracker 的最新消息、教學和實用心得。",
+    description: "Nentaf 的最新消息、教學和實用心得。",
     empty: "文章即將發布。",
   },
   blogPost: {
@@ -66,7 +66,7 @@ export const messages = {
     relatedHeading: "延伸閱讀",
   },
   blogCta: {
-    heading: "試用 Expense Budget Tracker",
+    heading: "試用 Nentaf",
     buttonLabel: "立即試用",
   },
   legal: {

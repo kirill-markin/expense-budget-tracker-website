@@ -114,7 +114,7 @@ keywords:
 
 دقیقاً به همین دلیل است که صندوق‌های هدف‌دار و بودجه‌بندی صفرمبنا باید کنار هم باشند. اگر می‌خواهید این بخش را عمیق‌تر ببینید، این مقاله ادامه طبیعی همین بحث است:
 
-- [چطور در ۲۰۲۶ صندوق‌های هدف‌دار را پیگیری کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در ۲۰۲۶ صندوق‌های هدف‌دار را پیگیری کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
 
 ## سریع‌ترین راه برای خراب‌کردن بودجه‌بندی صفرمبنا این است که انتقال بین حساب‌ها را ناپدیدشدن پول حساب کنید
 
@@ -168,7 +168,7 @@ keywords:
 
 اگر نسخه پاکتی این روش بیشتر با ذهن شما جور درمی‌آید، این مقاله همراه انتخاب نزدیک‌تری است:
 
-- [چطور در ۲۰۲۶ بودجه‌بندی پاکتی دیجیتال انجام دهیم](https://expense-budget-tracker.com/fa/blog/how-to-do-digital-cash-stuffing/)
+- [چطور در ۲۰۲۶ بودجه‌بندی پاکتی دیجیتال انجام دهیم](https://nentaf.com/fa/blog/how-to-do-digital-cash-stuffing/)
 
 ## وقتی تصویر ماه جلوی چشم بماند، بودجه‌بندی صفرمبنا خیلی آسان‌تر می‌شود
 
@@ -185,7 +185,7 @@ keywords:
 
 اگر می‌خواهید بخش مربوط به دسته‌ها را دقیق‌تر ببینید، از اینجا شروع کنید:
 
-- [چطور با دسته‌بندی هزینه‌ها بودجه شخصی را مدیریت کنیم](https://expense-budget-tracker.com/fa/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [چطور با دسته‌بندی هزینه‌ها بودجه شخصی را مدیریت کنیم](https://nentaf.com/fa/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## این روش حتی وقتی درآمد شما منظم نیست هم جواب می‌دهد
 
@@ -204,12 +204,12 @@ keywords:
 
 اگر مشکل اصلی شما همان ریتم پرداخت حقوق است، این مقاله‌های همراه مناسب‌ترند:
 
-- [چطور در ۲۰۲۶ برای حقوق‌های دو‌هفته‌یک‌بار بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-biweekly-paychecks/)
-- [چطور در ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-irregular-income/)
+- [چطور در ۲۰۲۶ برای حقوق‌های دو‌هفته‌یک‌بار بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-biweekly-paychecks/)
+- [چطور در ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-irregular-income/)
 
-## Expense Budget Tracker اینجا چه کمکی می‌کند
+## Nentaf اینجا چه کمکی می‌کند
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای **بودجه‌بندی صفرمبنا** انتخاب مناسبی است، چون از همان بخش‌هایی پشتیبانی می‌کند که معمولاً باعث می‌شوند این روش در زندگی واقعی دوام بیاورد:
+[Nentaf](https://nentaf.com/fa/) برای **بودجه‌بندی صفرمبنا** انتخاب مناسبی است، چون از همان بخش‌هایی پشتیبانی می‌کند که معمولاً باعث می‌شوند این روش در زندگی واقعی دوام بیاورد:
 
 - بودجه‌بندی ماهانه دسته‌ها با امکان دیدن برنامه در برابر واقعیت
 - مانده‌حساب واقعی در چند حساب و چند ارز
@@ -222,7 +222,7 @@ keywords:
 
 اگر موضوع حریم خصوصی برایتان از همگام‌سازی خودکار بانکی مهم‌تر است، این مقاله مکمل خوبی برای همین بحث است:
 
-- [اپ بودجه‌بندی بدون اتصال بانکی در ۲۰۲۶](https://expense-budget-tracker.com/fa/blog/budget-app-without-bank-linking/)
+- [اپ بودجه‌بندی بدون اتصال بانکی در ۲۰۲۶](https://nentaf.com/fa/blog/budget-app-without-bank-linking/)
 
 ## قانون مفید
 
@@ -242,7 +242,7 @@ keywords:
 
 اگر دقیقاً دنبال همین هستید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [راهنمای میزبانی شخصی را بخوانید](https://expense-budget-tracker.com/fa/docs/self-hosting/)
-- [مستندات API را بخوانید](https://expense-budget-tracker.com/fa/docs/api/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [راهنمای میزبانی شخصی را بخوانید](https://nentaf.com/fa/docs/self-hosting/)
+- [مستندات API را بخوانید](https://nentaf.com/fa/docs/api/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)

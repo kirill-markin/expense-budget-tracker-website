@@ -119,7 +119,7 @@ keywords:
 
 إذا كنت ما زلت تفصل بين الادخار المخطط له والمال المخصص للأمان الحقيقي، فهذه المقالة المرافقة مفيدة:
 
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## ابدأ بالاثني عشر شهرًا القادمة، لا بنسخة السنة التقويمية المتخيلة
 
@@ -161,7 +161,7 @@ keywords:
 
 إذا كانت البيانات الخام ما تزال مبعثرة، فهذه المقالة تساعد في جانب الترتيب:
 
-- [كيف تستورد كشوف البنك إلى متتبع مصروفات في 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد كشوف البنك إلى متتبع مصروفات في 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## ينبغي أن تسمّي الميزانية السنوية المصروفات الحقيقية، لا ضغطًا مستقبليًا غامضًا
 
@@ -186,7 +186,7 @@ keywords:
 
 إذا كنت تحتاج إلى النسخة المبنية على مستوى الفئات من هذا النظام، فابدأ من هنا:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## حوّل الإجماليات السنوية إلى وظائف شهرية
 
@@ -232,7 +232,7 @@ keywords:
 
 إذا كان إنفاقك يتأرجح من شهر إلى آخر، فهذه المقالة المرافقة تنسجم جيدًا مع المنظور السنوي:
 
-- [كيف تضع ميزانية للمصاريف المتغيرة في 2026](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/)
+- [كيف تضع ميزانية للمصاريف المتغيرة في 2026](https://nentaf.com/blog/how-to-budget-variable-expenses/)
 
 ## ما تزال الميزانية السنوية الجيدة تحتاج إلى احترام الأرصدة الفعلية
 
@@ -260,7 +260,7 @@ keywords:
 
 إذا كان توقيت مواعيد الاستحقاق جزءًا من المشكلة، فهذه المقالة تتعمق أكثر:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## ثلاثة أخطاء تجعل الميزانيات السنوية تبدو عديمة الفائدة
 
@@ -318,12 +318,12 @@ keywords:
 
 إذا كان جانب الشهر هو الأضعف لديك، فهاتان المقالتان تساعدان أولًا:
 
-- [كيف تتابع الاشتراكات في 2026](https://expense-budget-tracker.com/blog/how-to-track-subscriptions/)
-- [كيف تسبق ميزانيتك بشهر في 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [كيف تتابع الاشتراكات في 2026](https://nentaf.com/blog/how-to-track-subscriptions/)
+- [كيف تسبق ميزانيتك بشهر في 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## أين يأتي دور Expense Budget Tracker
+## أين يأتي دور Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) مناسب جدًا لسؤال **كيف تضع ميزانية سنوية** لأن التخطيط السنوي لا ينجح إلا عندما يشترك المنظور السنوي والتنفيذ الشهري في مصدر الحقيقة نفسه.
+[Nentaf](https://nentaf.com/) مناسب جدًا لسؤال **كيف تضع ميزانية سنوية** لأن التخطيط السنوي لا ينجح إلا عندما يشترك المنظور السنوي والتنفيذ الشهري في مصدر الحقيقة نفسه.
 
 العناصر المفيدة هنا موجودة أصلًا في المنتج:
 

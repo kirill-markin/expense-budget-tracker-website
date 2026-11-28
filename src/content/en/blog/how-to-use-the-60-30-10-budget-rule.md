@@ -224,9 +224,9 @@ That context matters because the [Urban Institute tracker](https://www.urban.org
 
 You still need to manage the month. It just helps to know whether the pressure is mainly behavioral, local, or structural.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) is useful here for one practical reason: the **60/30/10 budgeting app** part only matters if the percentages stay tied to real numbers in real accounts.
+[Nentaf](/features/) is useful here for one practical reason: the **60/30/10 budgeting app** part only matters if the percentages stay tied to real numbers in real accounts.
 
 In practice that usually means:
 

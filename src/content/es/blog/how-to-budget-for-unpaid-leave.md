@@ -216,7 +216,7 @@ Yo normalmente lo separaría al menos así:
 
 Los recibos importan más aquí de lo habitual porque los reembolsos, el uso de la HSA y el reparto de costes familiares se vuelven confusos muy rápido.
 
-[Expense Budget Tracker](/es/) encaja bien aquí porque te permite mantener el presupuesto de la baja vinculado a gastos reales en vez de a una promesa en una hoja de cálculo. Puedes configurar categorías separadas para gasto médico, cuidado infantil, cuidados familiares y apoyo doméstico; planificar facturas por fecha; registrar qué se cargó de verdad; guardar recibos unidos al gasto correcto; ver cómo se mueve el saldo de tu fondo de emergencia; y anotar gastos privados o manuales incluso cuando no quieres que cada cargo entre automáticamente.
+[Nentaf](/es/) encaja bien aquí porque te permite mantener el presupuesto de la baja vinculado a gastos reales en vez de a una promesa en una hoja de cálculo. Puedes configurar categorías separadas para gasto médico, cuidado infantil, cuidados familiares y apoyo doméstico; planificar facturas por fecha; registrar qué se cargó de verdad; guardar recibos unidos al gasto correcto; ver cómo se mueve el saldo de tu fondo de emergencia; y anotar gastos privados o manuales incluso cuando no quieres que cada cargo entre automáticamente.
 
 Si tus categorías necesitan orden antes de empezar, [Cómo gestionar tu presupuesto personal con categorías de gasto en 2026](/es/blog/how-to-manage-personal-budget-with-expense-categories/) ayuda con esa preparación. Si el gasto médico se va a pagar con una HSA, [Cómo llevar el control de los gastos y recibos de la HSA en 2026](/es/blog/how-to-track-hsa-expenses-and-receipts/) es el siguiente paso.
 

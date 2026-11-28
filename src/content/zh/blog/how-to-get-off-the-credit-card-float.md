@@ -271,9 +271,9 @@ keywords:
 
 而是因为，模糊的压力一旦有了形状，就更容易被处理。
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合用来处理“**如何摆脱信用卡账期周转**”这个问题，因为它覆盖的正是最容易先出问题的那些部分：
+[Nentaf](https://nentaf.com/zh/) 很适合用来处理“**如何摆脱信用卡账期周转**”这个问题，因为它覆盖的正是最容易先出问题的那些部分：
 
 - 跨账户的真实余额
 - 将转账与消费分开
@@ -289,15 +289,15 @@ keywords:
 
 如果你的压力主要来自到期日和账户时间安排，这篇也很适合接着看：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 如果问题在于几个账户之间的钱一直在不同方向上流转，可以先看这里：
 
-- [2026 年如何在多个银行账户之间做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何在多个银行账户之间做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 如果你的“安全现金”看起来比实际更自由，这篇也会有帮助：
 
-- [2026 年如何追踪紧急预备金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪紧急预备金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
 
 ## 更有用的一条规则
 
@@ -315,7 +315,7 @@ keywords:
 
 如果你想要的就是这种状态，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能](https://expense-budget-tracker.com/zh/features/)
-- [打开应用](https://app.expense-budget-tracker.com/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能](https://nentaf.com/zh/features/)
+- [打开应用](https://app.nentaf.com/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

@@ -86,7 +86,7 @@ keywords:
 
 如果你同时使用多个账户，这里很快就会变得复杂。下面这篇会讲得更深入：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### 2. 刷卡消费已经记进预算，但现金还没离开活期账户
 
@@ -100,7 +100,7 @@ keywords:
 
 如果主要困扰你的正是信用卡时间差，也可以先看这里：
 
-- [2026 年如何用信用卡做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-credit-cards/)
+- [2026 年如何用信用卡做预算](https://nentaf.com/zh/blog/how-to-budget-with-credit-cards/)
 
 ### 3. 待处理交易让余额看起来不对
 
@@ -148,7 +148,7 @@ keywords:
 
 如果这堆混乱里也包含现金记录，这篇会很相关：
 
-- [2026 年如何追踪现金支出](https://expense-budget-tracker.com/zh/blog/how-to-track-cash-expenses/)
+- [2026 年如何追踪现金支出](https://nentaf.com/zh/blog/how-to-track-cash-expenses/)
 
 ## 一套不会把自己变成第二份工作的实用对账流程
 
@@ -232,7 +232,7 @@ keywords:
 
 如果真正的问题是，这个月有一半的交易根本没有进预算，那你大概率首先需要的是更好的录入流程。这时候，导入账单就会很有帮助：
 
-- [2026 年如何将银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何将银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 这篇文章讨论的是下一步。
 
@@ -252,11 +252,11 @@ keywords:
 
 如果总是被账单时间点搞乱，提前看未来的账单日历会很有帮助：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
-## Expense Budget Tracker 在这里能帮上什么忙
+## Nentaf 在这里能帮上什么忙
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 对这种**按银行余额做预算**的场景很有帮助，因为它把那些最容易各走各路的部分，放进了同一个系统里：
+[Nentaf](https://nentaf.com/zh/) 对这种**按银行余额做预算**的场景很有帮助，因为它把那些最容易各走各路的部分，放进了同一个系统里：
 
 - 账户余额
 - 分类预算

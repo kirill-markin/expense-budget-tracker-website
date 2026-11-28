@@ -5,9 +5,9 @@ description: 家計データにプログラムからアクセスするための�
 
 ## 概要
 
-Expense Budget Tracker のプログラム向け公開 API は、次の URL から利用できます。
+Nentaf のプログラム向け公開 API は、次の URL から利用できます。
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 この API には 2 通りの接続方法があります。
 
@@ -16,13 +16,13 @@ Expense Budget Tracker のプログラム向け公開 API は、次の URL か�
 
 すべてのリクエストには、Web アプリと同じ Postgres の行レベルセキュリティが適用されます。
 
-MCP 対応のクライアントは、`https://mcp.expense-budget-tracker.com/mcp` のホスト型 [MCP コネクタ](/ja/docs/mcp-connector/) を利用し、ブラウザで OAuth 認可を行います。ここでは、長期間有効な `ApiKey` を使う別系統の Agent API について、接続設定と HTTP リクエストの仕様を説明します。
+MCP 対応のクライアントは、`https://mcp.nentaf.com/mcp` のホスト型 [MCP コネクタ](/ja/docs/mcp-connector/) を利用し、ブラウザで OAuth 認可を行います。ここでは、長期間有効な `ApiKey` を使う別系統の Agent API について、接続設定と HTTP リクエストの仕様を説明します。
 
 ## ディスカバリー、ソースコード、実行時のスキーマ
 
 まず次の URL を使います。
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 ディスカバリーレスポンスには、初回認証の方法と、次に呼び出すエンドポイントが記載されています。README と実装のソースコードへのリンクもあります。API は次のエンドポイントを公開しています。
 
@@ -37,20 +37,20 @@ Claude Code、Codex、OpenClaw などのエージェントに接続を任せる�
 
 ### 認証フロー
 
-1. `GET https://api.expense-budget-tracker.com/v1/` を実行します。
+1. `GET https://api.nentaf.com/v1/` を実行します。
 2. 返された `send_code` アクションと `bootstrapUrl` を読み取ります。
-3. ユーザーのメールアドレスを `https://auth.expense-budget-tracker.com/api/agent/send-code` に `POST` します。
+3. ユーザーのメールアドレスを `https://auth.nentaf.com/api/agent/send-code` に `POST` します。
 4. `otpSessionToken` を受け取ります。
 5. ユーザーに、メールで届いた 8 桁の確認コードを聞きます。
-6. `code`、`otpSessionToken`、`label` を `https://auth.expense-budget-tracker.com/api/agent/verify-code` に `POST` します。
+6. `code`、`otpSessionToken`、`label` を `https://auth.nentaf.com/api/agent/verify-code` に `POST` します。
 7. 長期間有効な `ApiKey` を受け取ります。
 8. キーをチャットのメモリとは別の場所に保存します。
-9. `GET https://api.expense-budget-tracker.com/v1/me` を実行します。
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces` を実行します。
-11. 必要に応じて `POST https://api.expense-budget-tracker.com/v1/workspaces` でワークスペースを作成します。
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select` を実行します。
-13. `GET https://api.expense-budget-tracker.com/v1/schema` を実行します。
-14. 読み取りは `POST https://api.expense-budget-tracker.com/v1/sql/query`、承認済みの書き込みは `POST https://api.expense-budget-tracker.com/v1/sql/execute` で行います。
+9. `GET https://api.nentaf.com/v1/me` を実行します。
+10. `GET https://api.nentaf.com/v1/workspaces` を実行します。
+11. 必要に応じて `POST https://api.nentaf.com/v1/workspaces` でワークスペースを作成します。
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select` を実行します。
+13. `GET https://api.nentaf.com/v1/schema` を実行します。
+14. 読み取りは `POST https://api.nentaf.com/v1/sql/query`、承認済みの書き込みは `POST https://api.nentaf.com/v1/sql/execute` で行います。
 
 ### 認証ヘッダー
 
@@ -74,7 +74,7 @@ Claude Code、Codex、OpenClaw などのエージェントに接続を任せる�
 ApiKey を認証ヘッダーに指定します。
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

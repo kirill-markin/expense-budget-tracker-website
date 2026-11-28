@@ -1,6 +1,6 @@
 ---
 title: "Copilot Money Alternative: Open Source and Multi-Currency"
-description: "Compare Copilot Money with Expense Budget Tracker on bank sync, currencies, sharing, and cost. Use a small CSV migration test before switching."
+description: "Compare Copilot Money with Nentaf on bank sync, currencies, sharing, and cost. Use a small CSV migration test before switching."
 date: "2026-03-19"
 updated: "2026-09-20"
 image: "/blog/copilot-money-alternative-v2.png"
@@ -14,15 +14,15 @@ keywords:
 
 A USD checking account and a EUR account need two separate balances, even when you want one household spending report. Copilot Money currently supports USD only, so this is a concrete reason to consider a **Copilot Money alternative**. Its documented workaround for another currency is to enter a converted amount manually. [Copilot Money's currency guidance](https://help.copilot.money/en/articles/10715424-international-currency) explains the limitation.
 
-Expense Budget Tracker is an open-source alternative that keeps native-currency entries and converts them for reporting. It also offers workspace invitations and self-hosting. The tradeoff is ongoing entry work: there is no automatic bank sync or native Copilot Money importer. You enter transactions in the browser or review an external agent's proposed import.
+Nentaf is an open-source alternative that keeps native-currency entries and converts them for reporting. It also offers workspace invitations and self-hosting. The tradeoff is ongoing entry work: there is no automatic bank sync or native Copilot Money importer. You enter transactions in the browser or review an external agent's proposed import.
 
-This comparison uses published product documentation, checked September 20, 2026. It isn't a hands-on migration report. Expense Budget Tracker is our product; the useful test is whether its workflow fits your accounts.
+This comparison uses published product documentation, checked September 20, 2026. It isn't a hands-on migration report. Nentaf is our product; the useful test is whether its workflow fits your accounts.
 
 ![A person tests one crate in a rowboat while two more crates wait on the dock](/blog/copilot-money-alternative-v2.png)
 
 ## Compare the work you'll do each week
 
-| Need | Copilot Money | Expense Budget Tracker |
+| Need | Copilot Money | Nentaf |
 |---|---|---|
 | Bank activity | Bank connections bring activity into the app | Manual entries or reviewed imports through an external agent or script |
 | Currencies | USD; no native foreign-currency conversion | Native-currency entries, with supported daily rates for reporting |
@@ -34,9 +34,9 @@ This comparison uses published product documentation, checked September 20, 2026
 
 Copilot Money's [product site](https://www.copilot.money/) lists platforms and pricing. Its [quick-start guide](https://help.copilot.money/en/articles/11157550-quick-start-guide) describes US availability, bank connections, budgets, subscriptions, and investments. Sharing is supported: its [partner-sharing instructions](https://help.copilot.money/en/articles/4523792-sharing-your-account-with-a-partner) explain access through the same account.
 
-For Expense Budget Tracker, check the [current pricing](/pricing/) before deciding. Free during beta isn't a permanent pricing promise. Self-hosting also means taking responsibility for updates and backups; the [self-hosting guide](/docs/self-hosting/) shows what's involved. An external AI provider may still process financial data you give it, even when you host the tracker yourself.
+For Nentaf, check the [current pricing](/pricing/) before deciding. Free during beta isn't a permanent pricing promise. Self-hosting also means taking responsibility for updates and backups; the [self-hosting guide](/docs/self-hosting/) shows what's involved. An external AI provider may still process financial data you give it, even when you host the tracker yourself.
 
-If automatic bank updates keep your budget current, switching to reviewed entry may add work you won't want to maintain. Expense Budget Tracker also isn't a replacement for passive subscription detection or investment portfolio management. If preserving separate currencies or controlling hosting matters more, try a small migration before moving your history.
+If automatic bank updates keep your budget current, switching to reviewed entry may add work you won't want to maintain. Nentaf also isn't a replacement for passive subscription detection or investment portfolio management. If preserving separate currencies or controlling hosting matters more, try a small migration before moving your history.
 
 ## What a Copilot Money export can carry over
 
@@ -72,7 +72,7 @@ Don't recover a foreign account's currency by relabeling exported dollar amounts
 
 ## Check balances before comparing reports
 
-Here is an illustrative trial using Expense Budget Tracker's normalized signs: outflows are negative; income, incoming transfers, and refunds are positive. These signs describe the target ledger, not Copilot Money's CSV format. The amounts are invented for the example.
+Here is an illustrative trial using Nentaf's normalized signs: outflows are negative; income, incoming transfers, and refunds are positive. These signs describe the target ledger, not Copilot Money's CSV format. The amounts are invented for the example.
 
 | Account | Opening balance | Posted movements | Closing balance |
 |---|---:|---|---:|
@@ -84,7 +84,7 @@ Checking reconciles as `1,000 + 500 − 80 + 20 − 200 − 3 = 1,237`. Savings 
 
 For this trial, net USD spending is $63 and net EUR spending is €45. Don't add them to get “108” of household spending. First match all three closing balances to their own evidence. Then use a reporting currency and supported reporting rates to compare the amounts.
 
-Reporting rates don't establish what a bank actually exchanged. A cross-currency transfer needs the real posted amount on each side. Check rate coverage for every currency you need; Expense Budget Tracker doesn't promise arbitrary-currency coverage. The [multi-currency budgeting guide](/blog/multi-currency-budgeting-for-expats/) explains the supported currencies and how reporting conversion differs from account reconciliation.
+Reporting rates don't establish what a bank actually exchanged. A cross-currency transfer needs the real posted amount on each side. Check rate coverage for every currency you need; Nentaf doesn't promise arbitrary-currency coverage. The [multi-currency budgeting guide](/blog/multi-currency-budgeting-for-expats/) explains the supported currencies and how reporting conversion differs from account reconciliation.
 
 ## Decide after the trial, before moving years of data
 

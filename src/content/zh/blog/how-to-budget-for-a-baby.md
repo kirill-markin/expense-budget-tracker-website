@@ -59,7 +59,7 @@ keywords:
 
 如果你家最容易失控的就是时间点，这篇配套文章会更贴近：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## 分娩相关预算，先按你们真实的保险安排来算
 
@@ -80,7 +80,7 @@ keywords:
 
 如果医疗这一侧需要更细的分类结构，这篇文章讲得更深入：
 
-- [2026 年如何为医疗支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-medical-expenses/)
+- [2026 年如何为医疗支出做预算](https://nentaf.com/zh/blog/how-to-budget-for-medical-expenses/)
 
 ## 真正最容易把计划打乱的，往往是休假期间的收入变化
 
@@ -105,7 +105,7 @@ keywords:
 
 如果在产后恢复或休假期间，某一位伴侣会先承担更多家庭开销，也最好提前说清楚，而不是之后再临场应对：
 
-- [2026 年如何和伴侣分摊开销](https://expense-budget-tracker.com/zh/blog/how-to-split-expenses-with-your-partner/)
+- [2026 年如何和伴侣分摊开销](https://nentaf.com/zh/blog/how-to-split-expenses-with-your-partner/)
 
 ## 宝宝用品，分阶段买会更稳
 
@@ -141,7 +141,7 @@ keywords:
 
 如果你不想让这些不平整的支出，每次都随机打中某一个月份，那就把它们当成正常的专项预留金来处理：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 托育费用，最好在休假结束前就先算出来
 
@@ -166,7 +166,7 @@ keywords:
 
 这篇文章本身刻意写得比托育更广。如果休假结束后，托育会成为最主要的持续性支出，那就接着看这篇更细的分类指南：
 
-- [2026 年如何为儿童照护支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-childcare-expenses/)
+- [2026 年如何为儿童照护支出做预算](https://nentaf.com/zh/blog/how-to-budget-for-childcare-expenses/)
 
 ## 一个简单的宝宝预算规划示例
 
@@ -198,9 +198,9 @@ keywords:
 
 未来的你，还是得面对订金、注册费和第一笔托育费。趁现在还有时间，就先把这些数字算出来并开始预留。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 很适合这种工作流，因为真正困难的，不是找到一个“宝宝专用计算器”，而是同时把几种不同类型的家庭财务都维持在可见状态：
+[Nentaf](https://nentaf.com/zh/features/) 很适合这种工作流，因为真正困难的，不是找到一个“宝宝专用计算器”，而是同时把几种不同类型的家庭财务都维持在可见状态：
 
 - 为分娩、休假收入缺口、尿布、托育和家庭支持性支出建立月度分类
 - 对比计划金额和实际支出，让预留金和真实账单可以诚实地放在一起看
@@ -213,7 +213,7 @@ keywords:
 
 如果真正缺的是导入历史记录这一环，可以从这里开始：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 如果是我来做，我会用这套设置
 

@@ -140,7 +140,7 @@ Después, comprueba el saldo de la cuenta contra el extracto en vez de reconstru
 
 Si ahora mismo la parte agotadora es limpiar extractos, empieza también por aquí:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Pagar la deuda se complica cuando los meses futuros siguen en blanco
 
@@ -161,7 +161,7 @@ Si la vista de planificación no puede enseñarte esos meses futuros, el sistema
 
 Esto importa todavía más si tus ingresos son irregulares. Si ese también es tu caso, este artículo complementario encaja mejor:
 
-- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-irregular-income/)
+- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/es/blog/how-to-budget-with-irregular-income/)
 
 ## Una app de presupuesto para pagar deudas debería responder unas cuantas preguntas aburridas con claridad
 
@@ -179,9 +179,9 @@ No necesito confeti inspirador. No necesito complejidad falsa. No necesito otro 
 
 Quiero un sistema que se comporte como un libro mayor honesto con una superficie de planificación encima.
 
-## Por qué Expense Budget Tracker encaja mejor aquí que la mayoría de las apps de presupuesto de consumo
+## Por qué Nentaf encaja mejor aquí que la mayoría de las apps de presupuesto de consumo
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien con **cómo seguir el pago de la deuda de tarjeta de crédito** porque el producto ya tiene las piezas que este flujo necesita:
+[Nentaf](https://nentaf.com/es/) encaja bien con **cómo seguir el pago de la deuda de tarjeta de crédito** porque el producto ya tiene las piezas que este flujo necesita:
 
 - saldos vivos por cuenta
 - planificación mensual del presupuesto para el mes actual y los siguientes
@@ -205,9 +205,9 @@ Menos energía de póster motivacional. Más números honestos.
 
 Si eso es lo que buscas, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Leer la guía de autoalojamiento](https://expense-budget-tracker.com/es/docs/self-hosting/)
-- [Leer la documentación de la API](https://expense-budget-tracker.com/es/docs/api/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Leer la guía de autoalojamiento](https://nentaf.com/es/docs/self-hosting/)
+- [Leer la documentación de la API](https://nentaf.com/es/docs/api/)
 - [Ver el código fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 Tanto la bola de nieve como la avalancha pueden funcionar.

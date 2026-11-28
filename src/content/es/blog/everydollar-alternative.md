@@ -11,14 +11,14 @@ keywords:
   - "app de presupuesto de base cero"
   - "exportación CSV de EveryDollar"
   - "app de presupuesto sin sincronización bancaria"
-  - "EveryDollar vs Expense Budget Tracker"
+  - "EveryDollar vs Nentaf"
 ---
 
 Abre un mes cerrado en EveryDollar y descarga el CSV. El archivo contiene seis campos —`Group`, `Item`, `Type`, `Date`, `Merchant` y `Amount`— para las transacciones que ya registraste. No incluye todo el año en una sola exportación, la actividad sin registrar ni un campo que identifique la cuenta en el formato documentado ([instrucciones de exportación de EveryDollar](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/360040571391-Export-Tracked-Transactions)).
 
 Ese archivo puede conservar la finalidad de las categorías. Por sí solo, no permite comprobar que una cuenta corriente o una tarjeta de crédito incluya todos los movimientos.
 
-Esta es la cuestión práctica al elegir una **alternativa a EveryDollar en 2026**. EveryDollar combina el presupuesto de base cero con orientación y, en Premium, la importación automática de transacciones. Expense Budget Tracker ofrece un libro mayor de código abierto, autoalojamiento, transferencias explícitas, registros en su moneda nativa y acceso programático. A cambio, tú te encargas de introducir o revisar los datos y conciliarlos.
+Esta es la cuestión práctica al elegir una **alternativa a EveryDollar en 2026**. EveryDollar combina el presupuesto de base cero con orientación y, en Premium, la importación automática de transacciones. Nentaf ofrece un libro mayor de código abierto, autoalojamiento, transferencias explícitas, registros en su moneda nativa y acceso programático. A cambio, tú te encargas de introducir o revisar los datos y conciliarlos.
 
 ![Un cantero encaja una de seis piedras en una sección de prueba del muro medida con precisión](/blog/everydollar-alternative.png)
 
@@ -26,13 +26,13 @@ Esta es la cuestión práctica al elegir una **alternativa a EveryDollar en 2026
 
 Quédate con EveryDollar si su sistema guiado de presupuesto de base cero ya funciona para tu hogar o si Bank Connect te ahorra un trabajo que no harías a mano con constancia. La versión gratuita incluye presupuestos mensuales, categorías y partidas ilimitadas, seguimiento manual, fondos para gastos previstos, división de transacciones y fechas de vencimiento de facturas. A 29 de agosto de 2026, tras una prueba de 14 días, Premium cuesta $79.99 al año o $17.99 al mes. Añade conexión bancaria, planificación del sueldo, informes, exportación CSV, objetivos a más largo plazo, asesoramiento, patrimonio neto proyectado y uso compartido en el hogar ([planes y precios de EveryDollar](https://www.ramseysolutions.com/money/everydollar/primary)).
 
-Prueba [Expense Budget Tracker](/features/) si lo que echas en falta es control sobre los datos: un libro mayor que puedas inspeccionar, registros en varias monedas nativas, espacios de trabajo compartidos, MCP alojado, una Agent API HTTP directa o autoalojamiento. Incluye una cuadrícula mensual que compara el presupuesto planificado con el real, pero no enseña ni impone el método Ramsey, no ofrece el asesoramiento de EveryDollar ni reproduce sus contenidos de orientación financiera.
+Prueba [Nentaf](/features/) si lo que echas en falta es control sobre los datos: un libro mayor que puedas inspeccionar, registros en varias monedas nativas, espacios de trabajo compartidos, MCP alojado, una Agent API HTTP directa o autoalojamiento. Incluye una cuadrícula mensual que compara el presupuesto planificado con el real, pero no enseña ni impone el método Ramsey, no ofrece el asesoramiento de EveryDollar ni reproduce sus contenidos de orientación financiera.
 
-La principal pérdida es que las transacciones dejan de llegar automáticamente. Expense Budget Tracker no tiene conexión bancaria automática ni un importador de EveryDollar con un solo clic. Puedes introducir las transacciones en la app web o pedir a un agente de terminal compatible que relacione los datos de un archivo con el nuevo esquema y envíe las operaciones revisadas mediante la Agent API. En ambos casos, debes conciliar el resultado con los extractos originales.
+La principal pérdida es que las transacciones dejan de llegar automáticamente. Nentaf no tiene conexión bancaria automática ni un importador de EveryDollar con un solo clic. Puedes introducir las transacciones en la app web o pedir a un agente de terminal compatible que relacione los datos de un archivo con el nuevo esquema y envíe las operaciones revisadas mediante la Agent API. En ambos casos, debes conciliar el resultado con los extractos originales.
 
-## EveryDollar frente a Expense Budget Tracker
+## EveryDollar frente a Nentaf
 
-| Decisión | EveryDollar | Expense Budget Tracker |
+| Decisión | EveryDollar | Nentaf |
 | --- | --- | --- |
 | Modelo de presupuesto | Presupuesto de base cero guiado: asigna los ingresos antes de gastar y comprueba cuánto queda en cada categoría | Cuadrícula mensual que compara los importes planificados con los reales, calculados a partir de los apuntes del libro mayor |
 | Entrada de transacciones | Entrada manual en Free; importaciones automáticas mediante Bank Connect en Premium | Entrada manual en la web o flujo de archivos revisado mediante un agente de terminal compatible; sin conexión bancaria |
@@ -46,13 +46,13 @@ La principal pérdida es que las transacciones dejan de llegar automáticamente.
 
 EveryDollar define el presupuesto de base cero como decidir adónde irá cada dólar antes de gastarlo, de modo que los ingresos menos los gastos sean cero. Su [descripción de funcionalidades](https://www.ramseysolutions.com/money/everydollar/features) añade seguimiento del progreso, lecciones, talleres y asistencia de expertos para apoyar ese hábito. Esas funciones forman parte del valor del producto, sobre todo si quieres que la app te guíe con el método en lugar de mostrarte sus mecanismos internos.
 
-Expense Budget Tracker permite aplicar un presupuesto de base cero, pero no te enseña el método. Tú defines los ingresos y gastos previstos, los comparas con los importes reales calculados a partir del libro mayor y decides qué cambiar. Si necesitas una explicación del método, empieza por [Cómo hacer un presupuesto de base cero](/blog/how-to-do-zero-based-budgeting/).
+Nentaf permite aplicar un presupuesto de base cero, pero no te enseña el método. Tú defines los ingresos y gastos previstos, los comparas con los importes reales calculados a partir del libro mayor y decides qué cambiar. Si necesitas una explicación del método, empieza por [Cómo hacer un presupuesto de base cero](/blog/how-to-do-zero-based-budgeting/).
 
 ## La conexión bancaria y las importaciones revisadas exigen hábitos distintos
 
 EveryDollar Bank Connect es una función exclusiva de Premium. Una vez conectada, importa automáticamente las transacciones al presupuesto; los usuarios de la versión gratuita las introducen a mano ([guía de conexión bancaria de EveryDollar](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/47421247285261-Getting-Started-with-Bank-Connection)). Aun así, debes asignar los movimientos importados al presupuesto. La diferencia es que los datos de origen llegan sin que tengas que descargarlos cada mes.
 
-Expense Budget Tracker sigue el camino contrario. No hay una conexión bancaria permanente ni una opción para subir archivos desde el navegador. La app web admite la entrada manual. Si quieres trabajar a partir de un archivo, un agente de terminal compatible puede leer un CSV que le proporciones expresamente, inspeccionar el espacio de trabajo y el esquema de destino, proponer la correspondencia y enviar las operaciones revisadas mediante la Agent API. La [guía de configuración del agente](/docs/agent-setup/) explica cómo conectarlo.
+Nentaf sigue el camino contrario. No hay una conexión bancaria permanente ni una opción para subir archivos desde el navegador. La app web admite la entrada manual. Si quieres trabajar a partir de un archivo, un agente de terminal compatible puede leer un CSV que le proporciones expresamente, inspeccionar el espacio de trabajo y el esquema de destino, proponer la correspondencia y enviar las operaciones revisadas mediante la Agent API. La [guía de configuración del agente](/docs/agent-setup/) explica cómo conectarlo.
 
 Esto te ofrece un punto claro de aprobación, pero no es sincronización bancaria automática con otro nombre. El cliente de terminal o su proveedor de IA pueden procesar el archivo, y un agente puede crear filas que parezcan correctas aunque tengan un signo, una cuenta o un tratamiento de transferencia equivocados. La [guía de apps de presupuesto sin vincular el banco](/blog/budget-app-without-bank-linking/) explica el recorrido de los datos y lo que implica revisarlos.
 
@@ -76,7 +76,7 @@ Por eso una **exportación CSV de EveryDollar** no debería ser la única fuente
 
 Los dos productos pueden describir el mismo mes de manera distinta. Anota cómo se corresponde cada movimiento antes de importar nada.
 
-| Movimiento financiero | Registro en Expense Budget Tracker | Error de migración |
+| Movimiento financiero | Registro en Nentaf | Error de migración |
 | --- | --- | --- |
 | Compra de alimentos con una tarjeta registrada | Un apunte `spend` en la cuenta de la tarjeta, asignado a Alimentación | Importar la compra y luego el pago de la tarjeta como dos gastos |
 | Ingreso del sueldo | Un apunte `income` en la cuenta que lo recibió | Tratar como ingreso una transferencia entrante entre cuentas propias |
@@ -90,7 +90,7 @@ No rediseñes las categorías durante la prueba piloto. Conserva primero nombres
 
 Define al mismo tiempo el perímetro de las cuentas. El pago de una tarjeta solo es una transferencia interna cuando tanto la tarjeta como la cuenta desde la que se paga están representadas en el libro mayor. Si una de las dos queda fuera del sistema, no inventes otra cuenta propia solo para emparejar las filas. Documenta qué cuentas están incluidas y revisa de acuerdo con ese perímetro el movimiento que solo aparece en una de ellas.
 
-Los fondos para gastos previstos exigen la misma separación. El efectivo pertenece a la cuenta que lo contiene; su finalidad futura, al plan. Expense Budget Tracker no reproduce automáticamente el funcionamiento de los fondos de EveryDollar. Si para tu rutina es importante mantener un saldo por categoría para esos fondos, prueba ese comportamiento concreto antes de cambiar.
+Los fondos para gastos previstos exigen la misma separación. El efectivo pertenece a la cuenta que lo contiene; su finalidad futura, al plan. Nentaf no reproduce automáticamente el funcionamiento de los fondos de EveryDollar. Si para tu rutina es importante mantener un saldo por categoría para esos fondos, prueba ese comportamiento concreto antes de cambiar.
 
 ## Cómo migrar un mes con seguridad
 
@@ -118,7 +118,7 @@ No importes el CSV de EveryDollar y el extracto como dos fuentes independientes 
 
 ### 3. Decide cómo tratar el saldo inicial antes de registrar datos
 
-Expense Budget Tracker calcula los saldos a partir de los apuntes del libro mayor. El esquema actual no tiene un campo separado para el saldo inicial ni un tipo `opening`, así que durante la migración no puedes dar por hecho que exista un apunte inicial neutro.
+Nentaf calcula los saldos a partir de los apuntes del libro mayor. El esquema actual no tiene un campo separado para el saldo inicial ni un tipo `opening`, así que durante la migración no puedes dar por hecho que exista un apunte inicial neutro.
 
 Para la prueba piloto, puedes prescindir de él. Concilia el movimiento neto del mes: la suma de los movimientos importados de la cuenta debe ser igual al saldo final del extracto menos su saldo inicial. El saldo de la cuenta dentro de la nueva app todavía no coincidirá con el saldo real, pero la prueba puede demostrar que el mes se trasladó correctamente.
 
@@ -172,7 +172,7 @@ Migra otra cuenta u otro mes solo cuando el primero cuadre y la rutina funcione 
 
 ## Qué cambia con el código abierto y el autoalojamiento
 
-Una **app de presupuesto autoalojada** cambia quién se encarga de la aplicación y de la base de datos. Expense Budget Tracker puede ejecutarse con Docker Compose y Postgres en una infraestructura bajo tu control. La versión gestionada ofrece el mismo modelo de producto sin obligarte a administrar un servidor.
+Una **app de presupuesto autoalojada** cambia quién se encarga de la aplicación y de la base de datos. Nentaf puede ejecutarse con Docker Compose y Postgres en una infraestructura bajo tu control. La versión gestionada ofrece el mismo modelo de producto sin obligarte a administrar un servidor.
 
 El autoalojamiento no garantiza que una migración sea correcta. Sigues necesitando copias de seguridad, actualizaciones, control de acceso y recuperación. Una transacción duplicada no deja de serlo por estar en tu propia base de datos. Si un cliente de IA externo lee un extracto, ese cliente continúa formando parte del recorrido de los datos aunque la app de destino esté autoalojada.
 
@@ -187,7 +187,7 @@ Quédate con EveryDollar si quieres:
 - planificación del sueldo, informes, objetivos, recomendaciones, formación o asesoramiento
 - un producto de consumo gestionado que exija menos trabajo técnico en el hogar
 
-Prueba Expense Budget Tracker si necesitas:
+Prueba Nentaf si necesitas:
 
 - un libro mayor de código abierto, gestionado o autoalojado
 - saldos de cuentas derivados de apuntes que puedas inspeccionar
@@ -196,4 +196,4 @@ Prueba Expense Budget Tracker si necesitas:
 - espacios de trabajo compartidos, MCP alojado o una Agent API HTTP directa
 - entrada manual o importaciones revisadas en lugar de una conexión bancaria permanente
 
-Una **alternativa a EveryDollar** solo es útil si el control adicional compensa el esfuerzo dentro de tu rutina. [Abre Expense Budget Tracker](https://app.expense-budget-tracker.com/) junto a EveryDollar y prueba un mes cerrado. Mantén intactos el presupuesto anterior y los archivos de origen hasta que las compras, los ingresos, los pagos de tarjetas, las transferencias, el propósito de los fondos para gastos previstos y los movimientos de cada cuenta cuadren en ambos sistemas.
+Una **alternativa a EveryDollar** solo es útil si el control adicional compensa el esfuerzo dentro de tu rutina. [Abre Nentaf](https://app.nentaf.com/) junto a EveryDollar y prueba un mes cerrado. Mantén intactos el presupuesto anterior y los archivos de origen hasta que las compras, los ingresos, los pagos de tarjetas, las transferencias, el propósito de los fondos para gastos previstos y los movimientos de cada cuenta cuadren en ambos sistemas.

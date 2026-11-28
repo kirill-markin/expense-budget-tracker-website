@@ -108,8 +108,8 @@ keywords:
 
 ويعمل هذا الإعداد جيدًا خصوصًا مع:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 إحدى المقالتين تعالج منطق الادخار. والأخرى تضمن ألا يباغتك موعد الاستحقاق في الحساب الخطأ.
 
@@ -137,8 +137,8 @@ keywords:
 
 ومن جهة إدارة المنزل ككل، هاتان المقالتان مناسبتان أيضًا:
 
-- [كيف تضع ميزانية لتأمين المنزل في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-for-homeowners-insurance/)
-- [كيف تضع ميزانية لصيانة المنزل في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-for-home-maintenance/)
+- [كيف تضع ميزانية لتأمين المنزل في 2026](https://nentaf.com/ar/blog/how-to-budget-for-homeowners-insurance/)
+- [كيف تضع ميزانية لصيانة المنزل في 2026](https://nentaf.com/ar/blog/how-to-budget-for-home-maintenance/)
 
 ## اقرأ الإشعار قبل أن تتغير الدفعة
 
@@ -167,7 +167,7 @@ keywords:
 
 ومشكلة توقيت الحسابات هذه تهم إذا كنت توزع الفواتير السنوية بين الحساب الجاري والادخار. وإذا أصبح التوقيت فوضويًا، فهذا الدليل يساعد:
 
-- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://nentaf.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## لا تخلط ضرائب العقار مع صندوق الطوارئ
 
@@ -187,11 +187,11 @@ keywords:
 
 وهذه المقالة مفيدة إذا كان هذا الحد قد أصبح ضبابيًا أصلًا:
 
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
 
-## أين يناسب Expense Budget Tracker
+## أين يناسب Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/features/) مناسب لهذا المسار لأن ضرائب العقار ليست دفعة واحدة فقط. إنها هدف فئة، ومشكلة رصيد حساب، وأحيانًا مسألة تنسيق داخل أسرة مشتركة.
+[Nentaf](https://nentaf.com/ar/features/) مناسب لهذا المسار لأن ضرائب العقار ليست دفعة واحدة فقط. إنها هدف فئة، ومشكلة رصيد حساب، وأحيانًا مسألة تنسيق داخل أسرة مشتركة.
 
 ما يفيد هنا فعليًا:
 
@@ -205,7 +205,7 @@ keywords:
 
 إذا كنت تبني السنة كلها لا هذه الفئة وحدها، فهذه المقالة مرتبطة أيضًا:
 
-- [كيف تضع ميزانية سنوية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-make-an-annual-budget/)
+- [كيف تضع ميزانية سنوية في 2026](https://nentaf.com/ar/blog/how-to-make-an-annual-budget/)
 
 ## الإعداد الذي سأستخدمه فعليًا
 

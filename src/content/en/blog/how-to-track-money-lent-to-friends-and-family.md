@@ -58,7 +58,7 @@ Use a budget category such as **Personal lending**. Record the advance there whe
 
 This is a simple cash-budget method. The category shows money lent and recovered; it doesn't measure consumption like groceries or transport. Keep it separate from those categories when reviewing living costs. Formal accounting for a loan asset is outside this workflow.
 
-In Expense Budget Tracker, `spend` entries have negative amounts for outflows and positive amounts for reversals. A $300 advance is a `-300` entry in Personal lending. An $80 repayment is a `+80` entry in that category. Use the account where the money actually leaves or arrives.
+In Nentaf, `spend` entries have negative amounts for outflows and positive amounts for reversals. A $300 advance is a `-300` entry in Personal lending. An $80 repayment is a `+80` entry in that category. Use the account where the money actually leaves or arrives.
 
 Don't also record the repayment as income. Returning your principal doesn't create earnings, and entering the same receipt twice would overstate your account balance. The amount still owed belongs in the external loan register; this method doesn't create a cash account for the borrower.
 
@@ -117,7 +117,7 @@ Keep overdue and forgiven amounts separate. A late payment, or your belief that 
 
 ## Put the manual workflow into practice
 
-In [Expense Budget Tracker](https://app.expense-budget-tracker.com), use the account ledger and a Personal lending spending category with the signs shown above. Keep the loan references, repayment plans, and outstanding amounts in your separate register. This uses the app's general [budget and balance tracking features](/features/); the workflow is manual and doesn't require a dedicated loan module or automatic repayment reminders.
+In [Nentaf](https://app.nentaf.com), use the account ledger and a Personal lending spending category with the signs shown above. Keep the loan references, repayment plans, and outstanding amounts in your separate register. This uses the app's general [budget and balance tracking features](/features/); the workflow is manual and doesn't require a dedicated loan module or automatic repayment reminders.
 
 For each receipt, confirm the amount, destination account, and loan reference before updating both records once. If the money first reaches a tracked payment-app balance, record the repayment there. Moving it to checking later is an [internal transfer](/blog/do-bank-transfers-count-as-expenses/), so it doesn't reduce the loan a second time.
 

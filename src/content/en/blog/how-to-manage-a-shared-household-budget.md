@@ -188,9 +188,9 @@ If two of those problems sound familiar, these companion articles help:
 - [How to Reconcile Your Budget With Your Bank Balance in 2026](/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 - [How to Budget With Multiple Bank Accounts in 2026](/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Where Expense Budget Tracker fits well
+## Where Nentaf fits well
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for a **shared household budget** because the product lines up with the parts shared households usually struggle with in practice:
+[Nentaf](https://nentaf.com/) is a strong fit for a **shared household budget** because the product lines up with the parts shared households usually struggle with in practice:
 
 - shared workspaces with invites, so more than one adult can work in the same system
 - a monthly budget grid for planned versus actual spending
@@ -206,7 +206,7 @@ Useful entry points:
 - [Features](/features/)
 - [Getting Started](/docs/getting-started/)
 - [Self-Hosting Guide](/docs/self-hosting/)
-- [Open the app](https://app.expense-budget-tracker.com/)
+- [Open the app](https://app.nentaf.com/)
 
 ## The version worth remembering
 

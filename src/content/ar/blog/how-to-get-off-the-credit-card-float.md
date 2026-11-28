@@ -271,9 +271,9 @@ keywords:
 
 بل لأن الضغط الضبابي يصبح أسهل في الإصلاح كثيرًا عندما يأخذ شكلًا واضحًا.
 
-## أين يناسب Expense Budget Tracker هذا الاحتياج
+## أين يناسب Nentaf هذا الاحتياج
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لمسألة **كيف تتخلص من تعويم البطاقة الائتمانية** لأنه يغطي بالفعل الأجزاء التي تنكسر أولًا عادة:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لمسألة **كيف تتخلص من تعويم البطاقة الائتمانية** لأنه يغطي بالفعل الأجزاء التي تنكسر أولًا عادة:
 
 - أرصدة حقيقية عبر الحسابات
 - تحويلات منفصلة عن الإنفاق
@@ -289,15 +289,15 @@ keywords:
 
 إذا كان الضغط يدور أساسًا حول تواريخ الاستحقاق وتوقيت الحسابات، فهذه المقالة تناسبك بعد ذلك:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 وإذا كان الضغط يأتي من عدة حسابات توجّه المال في اتجاهات مختلفة، فابدأ من هنا:
 
-- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://nentaf.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
 
 وإذا كان جزء من المشكلة أن نقد الأمان لديك أقل حرية مما يبدو، فهذه تساعد أيضًا:
 
-- [كيف تتابع صندوق الطوارئ الخاص بك في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صندوق الطوارئ الخاص بك في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
 
 ## القاعدة المفيدة
 
@@ -315,7 +315,7 @@ keywords:
 
 إذا كان هذا هو الإعداد الذي تريده، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اطلع على المزايا](https://expense-budget-tracker.com/ar/features/)
-- [افتح التطبيق](https://app.expense-budget-tracker.com/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اطلع على المزايا](https://nentaf.com/ar/features/)
+- [افتح التطبيق](https://app.nentaf.com/)
 - [شاهد الشيفرة على GitHub](https://github.com/kirill-markin/expense-budget-tracker)

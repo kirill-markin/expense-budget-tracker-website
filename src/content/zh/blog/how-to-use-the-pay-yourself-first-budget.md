@@ -119,8 +119,8 @@ MyMoney.gov 现在仍然建议先支付自己。美联储（Federal Reserve）�
 
 如果你真正卡在这里，下一篇会更对症：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [2026 年如何按双周发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-biweekly-paychecks/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何按双周发薪做预算](https://nentaf.com/zh/blog/how-to-budget-biweekly-paychecks/)
 
 ## 分类看起来没问题，账户本身却仍然可能正在出事
 
@@ -170,9 +170,9 @@ MyMoney.gov 现在仍然建议先支付自己。美联储（Federal Reserve）�
 
 这几篇配套文章能把这个拆分讲得更清楚：
 
-- [2026 年如何追踪你的紧急备用金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
-- [2026 年如何把预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何追踪你的紧急备用金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何把预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
 
 ## 一旦有多个账户，“先支付自己”预算会变得更敏感
 
@@ -191,7 +191,7 @@ MyMoney.gov 现在仍然建议先支付自己。美联储（Federal Reserve）�
 
 如果让你焦虑的是账户结构本身，那这篇会更贴近：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## 2026 年实用版“先支付自己”方法，可以这样设置
 
@@ -287,8 +287,8 @@ MyMoney.gov 现在仍然建议先支付自己。美联储（Federal Reserve）�
 
 如果你真正需要的是对每个分类都盯得更紧，那更好的起点会是这些：
 
-- [2026 年如何使用 50/30/20 预算规则](https://expense-budget-tracker.com/zh/blog/how-to-use-the-50-30-20-budget-rule/)
-- [2026 年如何做零基预算](https://expense-budget-tracker.com/zh/blog/how-to-do-zero-based-budgeting/)
+- [2026 年如何使用 50/30/20 预算规则](https://nentaf.com/zh/blog/how-to-use-the-50-30-20-budget-rule/)
+- [2026 年如何做零基预算](https://nentaf.com/zh/blog/how-to-do-zero-based-budgeting/)
 
 ## 当下面这些前提基本成立时，“先支付自己”预算最好用
 
@@ -311,9 +311,9 @@ MyMoney.gov 现在仍然建议先支付自己。美联储（Federal Reserve）�
 
 它只是意味着，这套方法需要比互联网通常承认的更多一点结构。
 
-## Expense Budget Tracker 在这里适合扮演的角色
+## Nentaf 在这里适合扮演的角色
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合配合 **先支付自己预算** 使用，因为它能处理那些通常决定“简单方法到底还能不能保持简单”的部分：
+[Nentaf](https://nentaf.com/zh/) 很适合配合 **先支付自己预算** 使用，因为它能处理那些通常决定“简单方法到底还能不能保持简单”的部分：
 
 - 当支出开始跑偏时，提供刚刚好的分类预算护栏
 - 跨账户查看真实余额，让先存计划始终贴着真实现金
@@ -342,7 +342,7 @@ MyMoney.gov 现在仍然建议先支付自己。美联储（Federal Reserve）�
 
 如果你想按这种方式搭起来，起点在这里：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [阅读入门指南](https://expense-budget-tracker.com/zh/docs/getting-started/)
-- [阅读 API 文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [阅读入门指南](https://nentaf.com/zh/docs/getting-started/)
+- [阅读 API 文档](https://nentaf.com/zh/docs/api/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

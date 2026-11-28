@@ -243,9 +243,9 @@ Use this short checklist:
 
 The IRS stated in its [July 1, 2026 Trump Accounts webinar](https://www.irs.gov/newsroom/understanding-trump-accounts-working-families-tax-cuts-youtube-video-text-script) that more guidance, forms, instructions, regulations, and procedural updates were expected. Keep the date and official source of each rule decision in the notes instead of assuming a 2026 article will answer a later-year question.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker's features](/features/) support the household bookkeeping around a Trump Account contribution:
+[Nentaf's features](/features/) support the household bookkeeping around a Trump Account contribution:
 
 - set a monthly planned amount and compare it with the actual household-funded transfer in the budget grid
 - record manual income, expense, and transfer entries without treating outside deposits as household income

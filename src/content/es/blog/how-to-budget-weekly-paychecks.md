@@ -47,7 +47,7 @@ En un sistema para **presupuestar ingresos semanales**, el truco no está en adi
 
 Si la cantidad que cobras sí es inestable, esta guía complementaria encaja mejor:
 
-- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
+- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
 
 ## El gran error es convertir un mes en cuatro presupuestos diminutos
 
@@ -137,7 +137,7 @@ Por eso el seguimiento por categorías importa más que limitarse a repartir el 
 
 Si quieres profundizar en la parte de categorías, esta guía combina bien con un presupuesto de cobro semanal:
 
-- [Cómo administrar un presupuesto personal con categorías de gastos](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Cómo administrar un presupuesto personal con categorías de gastos](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## La revisión semanal debería ser corta y un poco aburrida
 
@@ -185,9 +185,9 @@ Esa es una de las razones por las que cobrar cada semana puede dar una sensació
 
 Si quieres un mejor destino para esos meses con nómina extra, estos temas complementarios sí aportan valor:
 
-- [Cómo seguir tus fondos de previsión en 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [Cómo seguir tu fondo de emergencia en 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
-- [Cómo realizar un seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [Cómo seguir tus fondos de previsión en 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [Cómo seguir tu fondo de emergencia en 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
+- [Cómo realizar un seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
 ## El presupuesto debería saber distinguir entre gasto y transferencias
 
@@ -216,7 +216,7 @@ Por eso quiero una **app de presupuesto para cobrar cada semana** o un flujo de 
 
 Si ahora mismo lo más estresante ya es manejar varias cuentas, este artículo es mejor lectura complementaria:
 
-- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## El verdadero riesgo es gastar como si cada viernes reiniciara el mes
 
@@ -236,8 +236,8 @@ Esto importa todavía más si usas mucho las tarjetas para el gasto del día a d
 
 Si las tarjetas forman parte de lo que está distorsionando el mes, empieza también por aquí:
 
-- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
-- [Cómo dejar de vivir al ritmo del float de la tarjeta de crédito en 2026](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/)
+- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
+- [Cómo dejar de vivir al ritmo del float de la tarjeta de crédito en 2026](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/)
 
 ## Cobrar cada semana puede ayudarte a adelantarte un mes, pero solo si el sistema sigue siendo mensual
 
@@ -257,11 +257,11 @@ Eso es anticipación, no colchón. Un colchón real significa que las facturas d
 
 Si el objetivo principal es construir ese margen, este artículo complementario profundiza más:
 
-- [Cómo adelantar tu presupuesto un mes en 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [Cómo adelantar tu presupuesto un mes en 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## Dónde puede ayudarte Expense Budget Tracker
+## Dónde puede ayudarte Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) encaja bien para **cómo hacer un presupuesto cobrando cada semana** porque ya cubre las partes que normalmente hacen que este tipo de sistema falle.
+[Nentaf](https://nentaf.com/) encaja bien para **cómo hacer un presupuesto cobrando cada semana** porque ya cubre las partes que normalmente hacen que este tipo de sistema falle.
 
 Presupuestar si cobras cada semana no consiste solo en asignarle una tarea al dinero del viernes. Consiste en mantener un único plan mensual conectado con saldos reales y movimientos reales.
 
@@ -294,4 +294,4 @@ Confía más en los saldos que en las sensaciones.
 
 Esa es la versión de **presupuestar nóminas semanales** con la que yo sí querría vivir. Es lo bastante simple como para seguir usándola en un mes normal y lo bastante honesta como para seguir funcionando cuando las fechas de vencimiento se amontonan y el viernes de repente parece mucho más lejos de lo que parecía el martes.
 
-Si quieres ver ese sistema en la práctica, empieza por [Expense Budget Tracker](https://expense-budget-tracker.com/), echa un vistazo a la [página de funcionalidades](https://expense-budget-tracker.com/features/) o [consulta el código fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+Si quieres ver ese sistema en la práctica, empieza por [Nentaf](https://nentaf.com/), echa un vistazo a la [página de funcionalidades](https://nentaf.com/features/) o [consulta el código fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker).

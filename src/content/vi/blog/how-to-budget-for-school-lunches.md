@@ -209,7 +209,7 @@ Chia tổng đó cho mười tháng học.
 
 `$461.50 ÷ 10 = $46.15 mỗi tháng`
 
-Để riêng một khoản cố định mỗi tháng thì dễ nhớ hơn, nhưng bạn cần đủ tiền ban đầu để trang trải nếu tháng đầu tốn nhiều. Bạn có thể dùng một [quỹ dành riêng cho khoản chi đã biết trước (tiếng Anh)](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) để bù chênh lệch giữa các tháng. Nếu dòng tiền eo hẹp, hãy giữ mức theo lịch của từng tháng.
+Để riêng một khoản cố định mỗi tháng thì dễ nhớ hơn, nhưng bạn cần đủ tiền ban đầu để trang trải nếu tháng đầu tốn nhiều. Bạn có thể dùng một [quỹ dành riêng cho khoản chi đã biết trước (tiếng Anh)](https://nentaf.com/blog/how-to-track-sinking-funds/) để bù chênh lệch giữa các tháng. Nếu dòng tiền eo hẹp, hãy giữ mức theo lịch của từng tháng.
 
 ## So sánh chi phí bữa trưa mang từ nhà và mua ở trường
 
@@ -234,7 +234,7 @@ Với bữa trưa ở trường giá $3.25, bữa mang theo trong ví dụ này 
 
 Giá thực phẩm, số phần dùng được từ mỗi gói, khẩu phần, đồ bỏ đi và giá của trường đều có thể đảo ngược kết quả. Hãy lấy hóa đơn gần đây và chia giá mỗi gói cho số phần thực tế gia đình dùng được. Như vậy, chi phí mỗi bữa đã tính cả phần thường xuyên bị bỏ đi.
 
-Phép so sánh này chỉ xét chi phí. Xem [cách lập ngân sách mua thực phẩm năm 2026 (tiếng Anh)](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) để quy các lần mua thực phẩm về mức chi tiêu hằng tháng.
+Phép so sánh này chỉ xét chi phí. Xem [cách lập ngân sách mua thực phẩm năm 2026 (tiếng Anh)](https://nentaf.com/blog/how-to-budget-groceries/) để quy các lần mua thực phẩm về mức chi tiêu hằng tháng.
 
 ## Kiểm tra điều kiện ăn trưa miễn phí hoặc giảm giá năm học 2026–27
 
@@ -262,7 +262,7 @@ Khi lập ngân sách tiền ăn ở trường, hãy tính các khoản sau.
 
 Nguyên liệu cho bữa trưa mang theo thường hợp với danh mục thực phẩm vì được mua cùng đồ ăn ở nhà trong một lần đi chợ hay siêu thị. Bạn có thể tạm gắn nhãn để so sánh chính xác hai cách ăn trưa. Xếp hộp cơm, bình nước và hộp đựng tái sử dụng vào đồ dùng đầu năm học, tách khỏi tiền ăn thường xuyên.
 
-[Cách lập ngân sách đầu năm học 2026 (tiếng Anh)](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/) hướng dẫn tách đợt mua sắm tháng 8 khỏi các khoản còn phát sinh suốt năm.
+[Cách lập ngân sách đầu năm học 2026 (tiếng Anh)](https://nentaf.com/blog/how-to-budget-for-back-to-school/) hướng dẫn tách đợt mua sắm tháng 8 khỏi các khoản còn phát sinh suốt năm.
 
 ## Ghi chép tài khoản tiền ăn ở trường để tránh tính chi phí hai lần
 
@@ -294,7 +294,7 @@ Cách này cho thấy số dư đầu kỳ, tiền nạp thêm, tiền mua bữa
 | Con mua bữa trưa giá $3.25 | Không ghi lại | Chi phí ăn ở trường $3.25 |
 | Số dư tiền ăn cuối tháng | Kiểm tra trên cổng | Tính từ các bút toán đã ghi |
 
-Nếu ghi khoản nạp $50 là chi phí rồi ghi tiếp các bữa mua bằng số tiền đó là chi phí, bạn đã tính cùng một khoản chi hai lần. [Cách lập ngân sách với nhiều tài khoản ngân hàng năm 2026 (tiếng Anh)](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) giải thích cùng nguyên tắc chuyển tiền cho các khoản chi khác của gia đình.
+Nếu ghi khoản nạp $50 là chi phí rồi ghi tiếp các bữa mua bằng số tiền đó là chi phí, bạn đã tính cùng một khoản chi hai lần. [Cách lập ngân sách với nhiều tài khoản ngân hàng năm 2026 (tiếng Anh)](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) giải thích cùng nguyên tắc chuyển tiền cho các khoản chi khác của gia đình.
 
 ## Xem lại kế hoạch mỗi tháng một lần
 
@@ -308,11 +308,11 @@ Cuối tháng, hãy đối chiếu các mục sau.
 
 Xác định lý do có chênh lệch trước khi chỉnh ngân sách tháng sau. Một ngày nghỉ học, thêm một tuần mang bữa trưa và việc mua đồ ăn vặt thường xuyên là ba trường hợp khác nhau. Nếu một tháng có 22 ngày đi học, hãy tính lại theo lịch tháng sau trước khi dùng cùng mức ngân sách.
 
-[Cách lập ngân sách hằng tháng năm 2026 (tiếng Anh)](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) áp dụng cùng cách so sánh dự kiến với thực tế cho các khoản còn lại của gia đình.
+[Cách lập ngân sách hằng tháng năm 2026 (tiếng Anh)](https://nentaf.com/blog/how-to-make-a-monthly-budget/) áp dụng cùng cách so sánh dự kiến với thực tế cho các khoản còn lại của gia đình.
 
-## Cách dùng Expense Budget Tracker
+## Cách dùng Nentaf
 
-Trong [Expense Budget Tracker](https://expense-budget-tracker.com/vi/features/), bạn có thể tạo danh mục tiền ăn ở trường theo tháng với số tiền dự kiến và thực tế. Ứng dụng tính số dư tài khoản từ các bút toán và ghi nhận tiền chuyển giữa các tài khoản bạn theo dõi là giao dịch chuyển tiền.
+Trong [Nentaf](https://nentaf.com/vi/features/), bạn có thể tạo danh mục tiền ăn ở trường theo tháng với số tiền dự kiến và thực tế. Ứng dụng tính số dư tài khoản từ các bút toán và ghi nhận tiền chuyển giữa các tài khoản bạn theo dõi là giao dịch chuyển tiền.
 
 Nếu dùng cách đơn giản, chỉ cần ghi mỗi lần nạp tiền và phí cổng thanh toán là chi phí. Nếu theo dõi chi tiết, hãy tạo tài khoản riêng cho tiền ăn, ghi tiền nạp là chuyển tiền, ghi phí từ tài khoản thanh toán và ghi các bữa đã ăn là chi phí. Bạn cần tự thêm các bút toán để ứng dụng biết trường đã thu những khoản nào. Cổng của trường vẫn là nguồn dữ liệu về từng bữa.
 

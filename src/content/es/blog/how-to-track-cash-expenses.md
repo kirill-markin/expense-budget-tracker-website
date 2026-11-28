@@ -171,11 +171,11 @@ Si una de esas piezas falta, el presupuesto vuelve a ser halagador.
 
 Para el lado importado del flujo de trabajo, esta guía también encaja bien:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Si el problema más importante es la privacidad y no desea vincular ningún banco, este es relevante:
 
-- [Aplicación de presupuesto sin vinculación bancaria en 2026](https://expense-budget-tracker.com/es/blog/budget-app-without-bank-linking/)
+- [Aplicación de presupuesto sin vinculación bancaria en 2026](https://nentaf.com/es/blog/budget-app-without-bank-linking/)
 
 ## La conciliación semanal es lo que evita que el efectivo se convierta en folklore
 
@@ -213,11 +213,11 @@ Eso evita que el efectivo se convierta en un cubo de conveniencia sin seguimient
 
 Y si está dividiendo los viajes o los gastos compartidos, este artículo le ayudará con el problema adyacente:
 
-- [Cómo realizar un seguimiento de los gastos de viaje compartidos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-shared-travel-expenses/)
+- [Cómo realizar un seguimiento de los gastos de viaje compartidos en 2026](https://nentaf.com/es/blog/how-to-track-shared-travel-expenses/)
 
-## Por qué Expense Budget Tracker se adapta mejor a esto que la mayoría de las aplicaciones económicas
+## Por qué Nentaf se adapta mejor a esto que la mayoría de las aplicaciones económicas
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) es una buena opción para **cómo realizar un seguimiento de los gastos en efectivo** porque el flujo de trabajo ya necesita las piezas en torno a las cuales se construye el producto:
+[Nentaf](https://nentaf.com/es/) es una buena opción para **cómo realizar un seguimiento de los gastos en efectivo** porque el flujo de trabajo ya necesita las piezas en torno a las cuales se construye el producto:
 
 - cuentas y saldos separados
 - transferencias entre cuentas
@@ -249,10 +249,10 @@ Esa es la versión de **cómo realizar un seguimiento de los gastos en efectivo*
 
 Si desea un flujo de trabajo práctico de **aplicación de presupuesto de sobres de efectivo** sin dividir su vida financiera en sistemas separados, comience aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Abre la aplicación](https://app.expense-budget-tracker.com/)
-- [Lea la guía de autoalojamiento](https://expense-budget-tracker.com/es/docs/self-hosting/)
-- [Lea los documentos de la API](https://expense-budget-tracker.com/es/docs/api/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Abre la aplicación](https://app.nentaf.com/)
+- [Lea la guía de autoalojamiento](https://nentaf.com/es/docs/self-hosting/)
+- [Lea los documentos de la API](https://nentaf.com/es/docs/api/)
 - [Ver la fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 El dinero en efectivo no es difícil porque las matemáticas son difíciles.

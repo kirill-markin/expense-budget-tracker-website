@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_DE = {
         {
           title: "Agent-API",
           description:
-            "Für CLI-Agenten und direkten HTTP-Zugriff gibt es einen eigenen Einstieg. Rufe zuerst GET https://api.expense-budget-tracker.com/v1/ auf und führe dann über die Agent-API mit einem ApiKey eingeschränktes SQL aus. Auch hier gelten der vollständige Zugriffsschutz auf Zeilenebene und Anfragelimits. Du kannst den Arbeitsbereich auswählen und die Vorgänge nachvollziehen.",
+            "Für CLI-Agenten und direkten HTTP-Zugriff gibt es einen eigenen Einstieg. Rufe zuerst GET https://api.nentaf.com/v1/ auf und führe dann über die Agent-API mit einem ApiKey eingeschränktes SQL aus. Auch hier gelten der vollständige Zugriffsschutz auf Zeilenebene und Anfragelimits. Du kannst den Arbeitsbereich auswählen und die Vorgänge nachvollziehen.",
         },
         {
           title: "Gehosteter MCP-Server",
           description:
-            "OAuth-fähige MCP-Clients können sich über https://mcp.expense-budget-tracker.com/mcp verbinden und deine Finanzdaten mit der erforderlichen Berechtigung expenses:read abfragen. Ein Client kann zusätzlich expenses:write anfordern. Diese Berechtigung erscheint bei der OAuth-Freigabe und ist nötig, um Daten anzulegen, zu ändern oder zu löschen.",
+            "OAuth-fähige MCP-Clients können sich über https://mcp.nentaf.com/mcp verbinden und deine Finanzdaten mit der erforderlichen Berechtigung expenses:read abfragen. Ein Client kann zusätzlich expenses:write anfordern. Diese Berechtigung erscheint bei der OAuth-Freigabe und ist nötig, um Daten anzulegen, zu ändern oder zu löschen.",
         },
         {
           title: "KI-Chat",

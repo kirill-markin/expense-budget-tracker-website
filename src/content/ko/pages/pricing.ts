@@ -43,7 +43,7 @@ export const PRICING_PAGE_CONTENT_KO = {
           ],
           cta: {
             label: "시작하기",
-            href: "https://app.expense-budget-tracker.com",
+            href: "https://app.nentaf.com",
           },
         },
       ],

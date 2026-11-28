@@ -56,7 +56,7 @@ keywords:
 
 如果你让同一个账户同时承担这两份工作，就会更难回答一个很简单的问题：这里面的哪部分钱，真的可以花？
 
-如果你现在的账户结构本来就有点模糊，更适合一起读的是[2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)。
+如果你现在的账户结构本来就有点模糊，更适合一起读的是[2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)。
 
 ## 别先想整数，先看接下来 7 到 14 天
 
@@ -88,7 +88,7 @@ keywords:
 - 某笔水电费比平时早一天清算
 - 一笔杂货或加油消费比预期更晚才正式入账
 
-如果真正让你焦虑的是账单时间，[2026 年工资到账前账单先到期，预算该怎么做](https://expense-budget-tracker.com/zh/blog/how-to-budget-when-bills-are-due-before-payday/)和[2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)是我最建议接着看的两篇。
+如果真正让你焦虑的是账单时间，[2026 年工资到账前账单先到期，预算该怎么做](https://nentaf.com/zh/blog/how-to-budget-when-bills-are-due-before-payday/)和[2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)是我最建议接着看的两篇。
 
 ## 一个活期账户缓冲的实际例子
 
@@ -179,7 +179,7 @@ keywords:
 
 这是临时的呼吸空间。
 
-如果更大的问题是整体现金流不稳定，而不只是活期账户怎么摆，[2026 年如何为不固定收入做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-irregular-income/)和[2026 年如何把预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)会更对题。
+如果更大的问题是整体现金流不稳定，而不只是活期账户怎么摆，[2026 年如何为不固定收入做预算](https://nentaf.com/zh/blog/how-to-budget-with-irregular-income/)和[2026 年如何把预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)会更对题。
 
 ## 最好的缓冲，靠风险来定，不靠乐观
 
@@ -225,7 +225,7 @@ keywords:
 
 如果你的紧急备用金本身还在搭建中，重点不是为了追求完美的储蓄分层，就把活期尽量掏空。重点是，不要把长期储备金和短期账单的钱混成一笔。
 
-[2026 年我该准备多少紧急备用金](https://expense-budget-tracker.com/zh/blog/how-much-emergency-fund-should-i-have/)会更详细地讲储备本身该有多大。这篇文章要处理的是，其中有多少真的需要留在日常使用的账户里。
+[2026 年我该准备多少紧急备用金](https://nentaf.com/zh/blog/how-much-emergency-fund-should-i-have/)会更详细地讲储备本身该有多大。这篇文章要处理的是，其中有多少真的需要留在日常使用的账户里。
 
 ## 自动扣款会改变合适的活期余额
 
@@ -252,7 +252,7 @@ CFPB 明确提醒过，即便你没有为一次性借记卡或 ATM 交易开通�
 
 如果你不想让这件事变贵，相关数字也值得看一眼。[CFPB 提到](https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-overdraft-nsf-revenue-in-2023-down-more-than-50-versus-pre-pandemic-levels-saving-consumers-over-6-billion-annually/)，即便在疫情前高点之后已经明显下降，资产超过 10 亿美元的银行在 2023 年依然报告了 58.3 亿美元的透支和 NSF 手续费收入。总额变小了，风险没有消失。
 
-如果你想专门搭一套更直接的防手续费方法，可以接着看[2026 年如何避免透支手续费](https://expense-budget-tracker.com/zh/blog/how-to-avoid-overdraft-fees/)。
+如果你想专门搭一套更直接的防手续费方法，可以接着看[2026 年如何避免透支手续费](https://nentaf.com/zh/blog/how-to-avoid-overdraft-fees/)。
 
 ## 活期里该放的是账单的钱，不是分类上的混乱
 
@@ -276,7 +276,7 @@ CFPB 明确提醒过，即便你没有为一次性借记卡或 ATM 交易开通�
 
 这个账户能不能不靠额外救援，就扛过下一组正常义务？
 
-如果答案并不直观，那问题可能出在账户结构、分类结构，或者两者都有。[2026 年如何让预算和银行余额对上](https://expense-budget-tracker.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)就是专门处理这层清理工作的。
+如果答案并不直观，那问题可能出在账户结构、分类结构，或者两者都有。[2026 年如何让预算和银行余额对上](https://nentaf.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)就是专门处理这层清理工作的。
 
 ## 什么时候可以少留一点在活期
 
@@ -300,9 +300,9 @@ CFPB 明确提醒过，即便你没有为一次性借记卡或 ATM 交易开通�
 
 如果只是因为“别的地方收益更高”，就把活期扫到几乎见底，那听起来很有效率，直到一笔信用卡还款和两笔待入账消费一起落下来。
 
-## Expense Budget Tracker 在这里能做什么
+## Nentaf 在这里能做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 适合处理**活期账户该留多少钱**这个问题，因为这从来都不是一个单个数字的问题。它卡在分类计划、账户余额、内部转账，以及接下来几周时间表的交叉点上。
+[Nentaf](https://nentaf.com/zh/) 适合处理**活期账户该留多少钱**这个问题，因为这从来都不是一个单个数字的问题。它卡在分类计划、账户余额、内部转账，以及接下来几周时间表的交叉点上。
 
 这个产品本身就很贴合这套工作流：
 
@@ -314,7 +314,7 @@ CFPB 明确提醒过，即便你没有为一次性借记卡或 ATM 交易开通�
 
 这种组合更容易帮你看清：活期里的余额到底真的可用，还是其实已经被别处预先占用了。
 
-如果你正在评估这套做法，接下来最值得看的链接是[功能页](https://expense-budget-tracker.com/zh/features/)和[入门指南](https://expense-budget-tracker.com/zh/docs/getting-started/)。
+如果你正在评估这套做法，接下来最值得看的链接是[功能页](https://nentaf.com/zh/features/)和[入门指南](https://nentaf.com/zh/docs/getting-started/)。
 
 ## 活期里到底该留多少
 

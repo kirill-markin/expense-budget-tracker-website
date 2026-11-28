@@ -213,9 +213,9 @@ La partida de $310 para suministros se gestiona como un [fondo para gastos previ
 - Tratar el crédito disponible, el pago previsto de una reclamación o una posible ayuda por desastre como efectivo ya disponible.
 - Gastar la reserva en suministros antes de la temporada y seguir mostrando después el saldo anterior de la reserva.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) puede registrar el plan financiero y las transacciones posteriores.
+[Nentaf](/es/features/) puede registrar el plan financiero y las transacciones posteriores.
 
 Puedes utilizarlo para:
 

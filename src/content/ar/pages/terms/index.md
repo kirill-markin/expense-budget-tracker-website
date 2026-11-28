@@ -1,6 +1,6 @@
 ---
 title: شروط الخدمة
-description: شروط خدمة Expense Budget Tracker.
+description: شروط خدمة Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## الخدمة
 
-Expense Budget Tracker أداة مفتوحة المصدر لإدارة الشؤون المالية الشخصية. تشمل النسخة المستضافة الموقع والتطبيق وواجهة API وخدمة MCP، وتُقدَّم كما هي خلال فترة الإصدار التجريبي وبدون مقابل.
+Nentaf أداة مفتوحة المصدر لإدارة الشؤون المالية الشخصية. تشمل النسخة المستضافة الموقع والتطبيق وواجهة API وخدمة MCP، وتُقدَّم كما هي خلال فترة الإصدار التجريبي وبدون مقابل.
 
 ## مزود الخدمة
 
-تُقدَّم خدمة Expense Budget Tracker المستضافة من قبل SAMO DANNI EOOD ‏(VAT: BG207395566). أنشأ كيريل ماركين Expense Budget Tracker، ويُعد [kirill-markin.com](https://kirill-markin.com/) الموقع الشخصي ذي الصلة بالمُنشئ نفسه وبمنظومة المنتج نفسها.
+تُقدَّم خدمة Nentaf المستضافة من قبل SAMO DANNI EOOD ‏(VAT: BG207395566). أنشأ كيريل ماركين Nentaf، ويُعد [kirill-markin.com](https://kirill-markin.com/) الموقع الشخصي ذي الصلة بالمُنشئ نفسه وبمنظومة المنتج نفسها.
 
 ## بياناتك
 

@@ -209,7 +209,7 @@ Divida o total pelos dez meses de aula.
 
 `$461.50 ÷ 10 = $46.15 por mês`
 
-Uma contribuição fixa é mais fácil de lembrar. Comece com saldo suficiente para cobrir um mês mais caro logo no início. Uma pequena [reserva para despesas previstas (em inglês)](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) pode cobrir a diferença. Se o dinheiro estiver apertado, use o valor calculado para cada mês do calendário.
+Uma contribuição fixa é mais fácil de lembrar. Comece com saldo suficiente para cobrir um mês mais caro logo no início. Uma pequena [reserva para despesas previstas (em inglês)](https://nentaf.com/blog/how-to-track-sinking-funds/) pode cobrir a diferença. Se o dinheiro estiver apertado, use o valor calculado para cada mês do calendário.
 
 ## Compare o custo do almoço de casa com o da escola
 
@@ -234,7 +234,7 @@ Em comparação com o almoço de $3.25 na escola, o almoço de casa do exemplo c
 
 O almoço de casa pode sair mais caro dependendo dos preços no supermercado, do rendimento das embalagens, do tamanho das porções, do desperdício e do preço da refeição na escola. Use comprovantes recentes e divida o preço de cada embalagem pelo número de porções aproveitáveis que sua família realmente consegue preparar. Assim, o desperdício habitual já entra no custo por almoço.
 
-A comparação considera apenas o custo das refeições. O guia [como planejar o orçamento de supermercado em 2026 (em inglês)](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) mostra como transformar as compras de alimentos em um valor mensal.
+A comparação considera apenas o custo das refeições. O guia [como planejar o orçamento de supermercado em 2026 (em inglês)](https://nentaf.com/blog/how-to-budget-groceries/) mostra como transformar as compras de alimentos em um valor mensal.
 
 ## Confira quem tem direito a almoço grátis ou com desconto em 2026–27
 
@@ -262,7 +262,7 @@ Defina o que entra no orçamento de refeições escolares.
 
 Os ingredientes do almoço levado de casa costumam entrar em supermercado, porque vêm na mesma compra dos alimentos que a família consome em casa. Use uma etiqueta temporária se quiser comparar com mais precisão os custos dos dois tipos de almoço. Lancheiras, garrafas e potes reutilizáveis entram nos materiais de volta às aulas. As refeições entram nas despesas recorrentes.
 
-O guia [como planejar as despesas de volta às aulas em 2026 (em inglês)](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/) mostra como separar as compras de agosto das despesas que continuam durante o ano letivo.
+O guia [como planejar as despesas de volta às aulas em 2026 (em inglês)](https://nentaf.com/blog/how-to-budget-for-back-to-school/) mostra como separar as compras de agosto das despesas que continuam durante o ano letivo.
 
 ## Registre a conta de refeições sem contar despesas duas vezes
 
@@ -294,7 +294,7 @@ Esse método mostra o saldo inicial, as recargas, as refeições consumidas e o 
 | A criança compra um almoço de $3.25 | Deixe a compra fora do registro | Despesa de $3.25 com refeições escolares |
 | Saldo da conta de refeições no fim do mês | Consulte o portal | Calcule pelos lançamentos registrados |
 
-Se registrar a recarga de $50 como despesa, deixe de fora as refeições pagas com ela. Registrar as duas coisas dobra a contagem do mesmo gasto. O guia [como fazer um orçamento com várias contas bancárias em 2026 (em inglês)](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) explica como aplicar o mesmo princípio de transferências às outras contas da família.
+Se registrar a recarga de $50 como despesa, deixe de fora as refeições pagas com ela. Registrar as duas coisas dobra a contagem do mesmo gasto. O guia [como fazer um orçamento com várias contas bancárias em 2026 (em inglês)](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) explica como aplicar o mesmo princípio de transferências às outras contas da família.
 
 ## Revise o plano uma vez por mês
 
@@ -308,11 +308,11 @@ No fim do mês, confira os seguintes pontos.
 
 Entenda o motivo de uma diferença antes de mudar o próximo orçamento. Uma falta, uma semana a mais de almoço de casa e compras frequentes de lanches têm efeitos diferentes. Um mês de 22 dias de compra pode pedir um valor diferente dos meses seguintes.
 
-O guia [como fazer um orçamento mensal em 2026 (em inglês)](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) aplica a mesma comparação entre valores previstos e realizados ao restante do orçamento familiar.
+O guia [como fazer um orçamento mensal em 2026 (em inglês)](https://nentaf.com/blog/how-to-make-a-monthly-budget/) aplica a mesma comparação entre valores previstos e realizados ao restante do orçamento familiar.
 
-## Como usar o Expense Budget Tracker
+## Como usar o Nentaf
 
-No [Expense Budget Tracker](/pt-br/features/), você pode criar uma categoria mensal de refeições escolares com valores previstos e realizados. O app calcula o saldo das contas a partir dos lançamentos. Movimentações entre suas próprias contas são registradas como transferências.
+No [Nentaf](/pt-br/features/), você pode criar uma categoria mensal de refeições escolares com valores previstos e realizados. O app calcula o saldo das contas a partir dos lançamentos. Movimentações entre suas próprias contas são registradas como transferências.
 
 No método simples, registre as recargas e as tarifas como despesas. No método detalhado, acompanhe o saldo de refeições em uma conta separada, registre a recarga como transferência, lance a tarifa como despesa na conta corrente e as refeições consumidas como despesas na conta de refeições. O portal da escola é a fonte dos dados de cada refeição. Para acompanhar as cobranças no app, adicione os lançamentos correspondentes.
 

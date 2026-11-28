@@ -115,7 +115,7 @@ Si la meta importa este año, pertenece al plan anual.
 
 Si todavía estás separando el ahorro planificado del efectivo que de verdad es para emergencias, este artículo complementario ayuda:
 
-- [Cómo seguir tu fondo de emergencia en 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [Cómo seguir tu fondo de emergencia en 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## Empieza por los próximos 12 meses, no por la versión idealizada del año natural
 
@@ -155,7 +155,7 @@ Eso importa porque **cómo hacer un presupuesto anual** no suele ser un problema
 
 Si los datos siguen dispersos, este artículo ayuda con la parte de ordenar todo eso:
 
-- [Cómo importar extractos bancarios a un gestor de gastos en 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un gestor de gastos en 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## El presupuesto anual debería nombrar gastos reales, no estrés futuro en abstracto
 
@@ -180,7 +180,7 @@ El presupuesto anual responde a una pregunta de planificación: ¿qué exige el 
 
 Si necesitas la versión de ese sistema a nivel de categorías, empieza aquí:
 
-- [Cómo seguir tus fondos de previsión en 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [Cómo seguir tus fondos de previsión en 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Convierte los totales del año en tareas mensuales
 
@@ -226,7 +226,7 @@ Por ejemplo:
 
 Si tu gasto cambia bastante de un mes a otro, este artículo complementario encaja bien con la vista anual:
 
-- [Cómo presupuestar los gastos variables en 2026](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/)
+- [Cómo presupuestar los gastos variables en 2026](https://nentaf.com/blog/how-to-budget-variable-expenses/)
 
 ## Un buen presupuesto anual sigue teniendo que respetar los saldos reales
 
@@ -254,7 +254,7 @@ Si esas dos partes dejan de hablarse, el plan queda bonito sobre el papel y poco
 
 Si el problema tiene que ver con el calendario de vencimientos, este artículo entra más a fondo:
 
-- [Cómo usar un calendario de facturas para presupuestar en 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de facturas para presupuestar en 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Tres errores que hacen que un presupuesto anual parezca inútil
 
@@ -308,12 +308,12 @@ No está para tapar categorías que nunca fueron realistas.
 
 Estos artículos ayudan a ajustar primero la parte mensual si ahí es donde flojea el sistema:
 
-- [Cómo seguir tus suscripciones en 2026](https://expense-budget-tracker.com/blog/how-to-track-subscriptions/)
-- [Cómo adelantar tu presupuesto un mes en 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [Cómo seguir tus suscripciones en 2026](https://nentaf.com/blog/how-to-track-subscriptions/)
+- [Cómo adelantar tu presupuesto un mes en 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) encaja bien si estás resolviendo **cómo hacer un presupuesto anual** porque la planificación anual solo funciona cuando la vista del año y la ejecución mensual comparten la misma fuente de verdad.
+[Nentaf](https://nentaf.com/) encaja bien si estás resolviendo **cómo hacer un presupuesto anual** porque la planificación anual solo funciona cuando la vista del año y la ejecución mensual comparten la misma fuente de verdad.
 
 Las piezas útiles ya están dentro del producto:
 

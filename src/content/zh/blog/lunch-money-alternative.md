@@ -71,7 +71,7 @@ Lunch Money 刚好站在一个更有意思的中间地带。
 
 但信任正是从这些无聊处长出来的。
 
-这也是为什么，当财务系统不再只是轻量玩具时，[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 会更合适。它把账户、余额、分类、转账和报表放进同一个模型里，而不是指望靠界面替你把混乱抹平。
+这也是为什么，当财务系统不再只是轻量玩具时，[Nentaf](https://nentaf.com/zh/) 会更合适。它把账户、余额、分类、转账和报表放进同一个模型里，而不是指望靠界面替你把混乱抹平。
 
 我花了很多时间观察个人理财软件，反复看到的一个事实是：很多人以为自己遇到的是设计问题，实际上遇到的是数据模型问题。
 
@@ -103,11 +103,11 @@ Lunch Money 刚好站在一个更有意思的中间地带。
 
 这也是为什么，导入质量这么重要。一旦你的财务横跨多个账户和多种习惯，导入就不再只是“方便功能”，而是产品值不值得信任的一部分。
 
-Expense Budget Tracker 更适合这个流程，因为账单导入可以直接进入真实记账，而不是“上传成功”之后还得再花半小时手工清理。
+Nentaf 更适合这个流程，因为账单导入可以直接进入真实记账，而不是“上传成功”之后还得再花半小时手工清理。
 
 如果你主要是因为这个原因开始四处看替代方案，这篇会更深入：
 
-- [2026 年如何把银行账单导入记账应用](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账应用](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 多币种，是很多“灵活财务工具”开始虚张声势的地方
 
@@ -130,13 +130,13 @@ Expense Budget Tracker 更适合这个流程，因为账单导入可以直接进
 - 余额绑定真实账户
 - 报表时再统一换算
 
-Expense Budget Tracker 就是这么做的。原始交易事实会先被完整保留，报表则在其上生成，而不是在录入早期就把数据压扁。
+Nentaf 就是这么做的。原始交易事实会先被完整保留，报表则在其上生成，而不是在录入早期就把数据压扁。
 
 这听起来有点技术，但正因为如此，当生活不再整齐时，数字才更可信。
 
 如果你换工具最主要的原因就是多币种，这篇文章更聚焦：
 
-- [2026 年外籍人士如何做多币种预算](https://expense-budget-tracker.com/zh/blog/multi-currency-budgeting-for-expats/)
+- [2026 年外籍人士如何做多币种预算](https://nentaf.com/zh/blog/multi-currency-budgeting-for-expats/)
 
 ## 数据所有权，比很多人想的更重要
 
@@ -154,7 +154,7 @@ Expense Budget Tracker 就是这么做的。原始交易事实会先被完整保
 
 如果你最在意的是所有权，这篇会更深入：
 
-- [适合开发者自托管的开源预算工具](https://expense-budget-tracker.com/zh/blog/self-hosted-open-source-budget-tracker-for-developers/)
+- [适合开发者自托管的开源预算工具](https://nentaf.com/zh/blog/self-hosted-open-source-budget-tracker-for-developers/)
 
 ## 共享工作区往往被低估，直到金钱不再只是一个人的事
 
@@ -168,7 +168,7 @@ Expense Budget Tracker 就是这么做的。原始交易事实会先被完整保
 
 这也是为什么共享工作区很重要。真正有用的系统，不是一个后来再补一点协作功能的私人预算工具，而是一套能让多个人同时看到同一组数字、并相信同一份事实来源的财务模型。
 
-Expense Budget Tracker 通过共享工作区、成员邀请和清晰的账户层级，更适合这种场景。
+Nentaf 通过共享工作区、成员邀请和清晰的账户层级，更适合这种场景。
 
 它不只适合理财爱好者，也更适合那些已经走出“始终由某一个人独自维护那张家庭表格”阶段的家庭和小型共享场景。
 
@@ -180,10 +180,10 @@ Expense Budget Tracker 通过共享工作区、成员邀请和清晰的账户层
 
 而是换一套基础。
 
-这也是为什么 [Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 会是 2026 年更强的**Lunch Money 替代方案**。不是因为它要完美复刻 Lunch Money，而是因为它围绕那些一旦财务系统不再只是漂亮界面、而开始变成真实基础设施之后就会变得更重要的部分来构建。
+这也是为什么 [Nentaf](https://nentaf.com/zh/) 会是 2026 年更强的**Lunch Money 替代方案**。不是因为它要完美复刻 Lunch Money，而是因为它围绕那些一旦财务系统不再只是漂亮界面、而开始变成真实基础设施之后就会变得更重要的部分来构建。
 
 如果你想继续往这个方向了解：
 
-- [前往应用](https://app.expense-budget-tracker.com/)
-- [阅读入门指南](https://expense-budget-tracker.com/zh/docs/getting-started/)
+- [前往应用](https://app.nentaf.com/)
+- [阅读入门指南](https://nentaf.com/zh/docs/getting-started/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

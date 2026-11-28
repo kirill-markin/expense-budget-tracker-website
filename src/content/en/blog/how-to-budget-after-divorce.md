@@ -269,9 +269,9 @@ Check:
 
 End with named actions and dates: who will call the insurer, when the childcare invoice is due, which permitted transfer needs confirmation, and when an estimate will be replaced. The review should reduce uncertainty, not reopen the entire separation each week.
 
-## Where Expense Budget Tracker can help
+## Where Nentaf can help
 
-You can run this plan in a spreadsheet or a dedicated tracker. [Expense Budget Tracker's features](/features/) fit the bookkeeping parts of a **post-divorce budget** without deciding any legal questions for you:
+You can run this plan in a spreadsheet or a dedicated tracker. [Nentaf's features](/features/) fit the bookkeeping parts of a **post-divorce budget** without deciding any legal questions for you:
 
 - build planned-versus-actual monthly budgets for each of the three transition months
 - use manual entries and clear categories for one-time setup costs, child expenses, support, and reimbursements

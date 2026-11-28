@@ -155,7 +155,7 @@ The categories keep the month honest while the paycheck timing tells you how to 
 
 If you want the category side in more detail, this companion guide goes deeper:
 
-- [How to Manage a Personal Budget with Expense Categories](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [How to Manage a Personal Budget with Expense Categories](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## Biweekly budgeting gets easier when you stop pretending every month starts from zero
 
@@ -188,7 +188,7 @@ If your amount changes all the time, the budget needs more caution around foreca
 
 If your situation is truly variable rather than just biweekly, this companion piece is the better fit:
 
-- [How to Budget With Irregular Income in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
+- [How to Budget With Irregular Income in 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
 
 ## Sinking funds and debt payoff should already know what to do with extra-paycheck months
 
@@ -216,8 +216,8 @@ That is a better use of three-paycheck months than letting them vanish into a ni
 
 If those are the bigger issues right now, these help too:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [How to Track Credit Card Debt Payoff in 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [How to Track Credit Card Debt Payoff in 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
 ## The real source of truth is still your balances
 
@@ -238,9 +238,9 @@ Without that, the plan can look responsible while the cash timing is quietly wro
 
 That is also why biweekly budgeting gets messy in households with more than one account. One person gets paid on one Friday, the other on another Friday, rent leaves from one account, and savings live somewhere else. If the software cannot keep those relationships honest, the budget starts flattering you.
 
-## Why Expense Budget Tracker fits this better than paycheck-only budgeting tools
+## Why Nentaf fits this better than paycheck-only budgeting tools
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **how to budget biweekly paychecks** because it keeps the timing problem connected to the rest of the finance system:
+[Nentaf](https://nentaf.com/) is a strong fit for **how to budget biweekly paychecks** because it keeps the timing problem connected to the rest of the finance system:
 
 - monthly category budgeting instead of paycheck-only theater
 - real account balances derived from the ledger

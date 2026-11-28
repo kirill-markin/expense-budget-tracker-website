@@ -45,7 +45,7 @@ keywords:
 
 如果你的收入金额本身并不稳定，那更适合看这篇配套指南：
 
-- [2026 年如何为不规则收入做预算](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
+- [2026 年如何为不规则收入做预算](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
 
 ## 最大的错误，是把一个月拆成四个小预算
 
@@ -135,7 +135,7 @@ keywords:
 
 如果你想更深入看看分类这一层，这篇和每周发薪预算很适合一起读：
 
-- [如何用支出分类管理个人预算](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [如何用支出分类管理个人预算](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## 每周检查应该很短，而且有点无聊
 
@@ -183,9 +183,9 @@ keywords:
 
 如果你想给那些额外发薪的月份找一个更明确的去处，这几篇很适合作为配套阅读：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [2026 年如何追踪紧急预备金](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
-- [2026 年如何追踪信用卡还债进度](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪紧急预备金](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪信用卡还债进度](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
 ## 预算必须分得清“支出”和“转账”
 
@@ -214,7 +214,7 @@ keywords:
 
 如果真正让你焦虑的已经是多账户本身，那更适合先看这篇：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## 真正的风险，是你会觉得每到周五整个“月”就重新开始了
 
@@ -234,8 +234,8 @@ keywords:
 
 如果真正扭曲整个月的是信用卡，那这两篇也值得一起看：
 
-- [2026 年如何用信用卡做预算](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
-- [2026 年如何摆脱信用卡垫付循环](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/)
+- [2026 年如何用信用卡做预算](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
+- [2026 年如何摆脱信用卡垫付循环](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/)
 
 ## 每周发薪确实有助于你提前跑到下个月，但前提是系统仍然以“月”为单位
 
@@ -255,11 +255,11 @@ keywords:
 
 如果你现在的主要目标就是建立这种空间，这篇配套文章会讲得更深入：
 
-- [2026 年如何提前一个月做好预算](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [2026 年如何提前一个月做好预算](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## Expense Budget Tracker 可以在哪些地方帮上忙
+## Nentaf 可以在哪些地方帮上忙
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) 之所以适合解决**每周发薪怎么做预算**，是因为它已经覆盖了这类系统最容易出问题的部分。
+[Nentaf](https://nentaf.com/) 之所以适合解决**每周发薪怎么做预算**，是因为它已经覆盖了这类系统最容易出问题的部分。
 
 每周发薪预算，并不只是给周五到账的钱安排一个任务。更关键的是，让一份月度计划始终和真实余额、真实的资金流动保持连接。
 
@@ -292,4 +292,4 @@ keywords:
 
 这才是我真正愿意长期使用的**每周发薪预算**版本。它足够简单，普通月份里也能长期执行；它也足够诚实，即使账单扎堆出现，或者到了周二你突然发现周五其实没有想象中那么近，它依然能运转。
 
-如果你想看看这套方式在实际产品里是什么样，可以先从 [Expense Budget Tracker](https://expense-budget-tracker.com/) 开始，看看 [功能页面](https://expense-budget-tracker.com/features/)，或者 [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)。
+如果你想看看这套方式在实际产品里是什么样，可以先从 [Nentaf](https://nentaf.com/) 开始，看看 [功能页面](https://nentaf.com/features/)，或者 [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)。

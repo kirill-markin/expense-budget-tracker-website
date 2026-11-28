@@ -245,9 +245,9 @@ Si el coste final de la familia Rivera es de $1,420 porque la reserva de $100 cu
 
 El siguiente objetivo debe tomar como referencia los costes reales de la temporada y ajustarlos a los cambios conocidos. No debe limitarse a copiar la estimación original.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) puede mantener el plan y las transacciones de la temporada en el mismo lugar:
+[Nentaf](/es/features/) puede mantener el plan y las transacciones de la temporada en el mismo lugar:
 
 - fija importes mensuales planificados para las categorías de inscripción, equipamiento y viajes y compáralos con los importes reales calculados a partir del registro financiero
 - registra ingresos, gastos y transferencias como movimientos manuales del registro financiero

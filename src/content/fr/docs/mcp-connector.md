@@ -1,13 +1,13 @@
 ---
 title: Connecteur MCP
-description: Connectez un client MCP à Expense Budget Tracker via OAuth pour consulter ou modifier vos données financières en toute sécurité.
+description: Connectez un client MCP à Nentaf via OAuth pour consulter ou modifier vos données financières en toute sécurité.
 ---
 
 ## Présentation
 
-Expense Budget Tracker propose un connecteur hébergé pour le protocole MCP (Model Context Protocol) à l’adresse suivante.
+Nentaf propose un connecteur hébergé pour le protocole MCP (Model Context Protocol) à l’adresse suivante.
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 Ce point d’accès utilise Streamable HTTP et OAuth. Fournissez cette URL à un client MCP compatible avec les serveurs distants via Streamable HTTP et avec la découverte OAuth. Le client ouvre un navigateur pour vous permettre de vous connecter et d’approuver l’accès.
 
@@ -17,15 +17,15 @@ Le client présente son jeton d’accès OAuth au point d’accès MCP. Pour ren
 
 Le connecteur hébergé publie les métadonnées de la ressource protégée à cette adresse.
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 Ces métadonnées indiquent au client le serveur d’autorisation. Les métadonnées de ce serveur sont disponibles à cette adresse.
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 Un client compatible suit ces étapes.
 
-1. Se connecter à `https://mcp.expense-budget-tracker.com/mcp` et découvrir les métadonnées de la ressource protégée.
+1. Se connecter à `https://mcp.nentaf.com/mcp` et découvrir les métadonnées de la ressource protégée.
 2. S’enregistrer dynamiquement comme client OAuth public, sans utiliser de secret client.
 3. Lancer le flux de code d’autorisation et ouvrir l’URL d’autorisation dans le navigateur de l’utilisateur.
 4. Utiliser PKCE pour chaque demande d’autorisation. `S256` est la seule méthode de calcul du challenge PKCE prise en charge.
@@ -84,4 +84,4 @@ Le serveur limite les instructions SQL et les relations accessibles. Ces contrô
 
 Un client MCP autorisé peut lire les données financières. Avec `expenses:write`, il peut également y ajouter des données, les modifier ou les supprimer. Consultez la [politique de confidentialité](/fr/privacy/) et la politique de traitement des données du client avant de le connecter.
 
-Les URL indiquées ci-dessus concernent uniquement le service géré Expense Budget Tracker. Pour votre propre déploiement, commencez par le [guide d’auto-hébergement](/fr/docs/self-hosting/) et configurez le point d’accès MCP et les métadonnées OAuth pour vos domaines. Le code est disponible dans le [dépôt du code source (en anglais)](https://github.com/kirill-markin/expense-budget-tracker).
+Les URL indiquées ci-dessus concernent uniquement le service géré Nentaf. Pour votre propre déploiement, commencez par le [guide d’auto-hébergement](/fr/docs/self-hosting/) et configurez le point d’accès MCP et les métadonnées OAuth pour vos domaines. Le code est disponible dans le [dépôt du code source (en anglais)](https://github.com/kirill-markin/expense-budget-tracker).

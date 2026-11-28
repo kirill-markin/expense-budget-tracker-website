@@ -5,9 +5,9 @@ description: 代理程式初始設定及 SQL API 參考，供程式存取你的�
 
 ## 概覽
 
-Expense Budget Tracker 提供一套公開 API，供程式呼叫。
+Nentaf 提供一套公開 API，供程式呼叫。
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 同一套 API 有兩種使用方式。
 
@@ -16,13 +16,13 @@ Expense Budget Tracker 提供一套公開 API，供程式呼叫。
 
 所有請求都受 Postgres 資料列層級安全性約束，與網頁版採用相同的規則。
 
-若用戶端支援 MCP，請使用位於 `https://mcp.expense-budget-tracker.com/mcp` 的託管 [MCP 連接器](/zh-hant/docs/mcp-connector/)，並在瀏覽器中透過 OAuth 授權。本頁說明另一套整合方式，說明如何用長期有效的 `ApiKey` 設定 Agent API，以及直接發送 HTTP 請求時應遵循的規格。
+若用戶端支援 MCP，請使用位於 `https://mcp.nentaf.com/mcp` 的託管 [MCP 連接器](/zh-hant/docs/mcp-connector/)，並在瀏覽器中透過 OAuth 授權。本頁說明另一套整合方式，說明如何用長期有效的 `ApiKey` 設定 Agent API，以及直接發送 HTTP 請求時應遵循的規格。
 
 ## API 探索、原始碼和目前的結構描述
 
 從這裡開始。
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 探索回應會告訴代理程式如何啟動身分驗證，以及接下來要呼叫什麼，也會提供 README 和實作原始碼的連結。API 提供以下端點。
 
@@ -37,20 +37,20 @@ Expense Budget Tracker 提供一套公開 API，供程式呼叫。
 
 ### 身分驗證流程
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. 讀取回應提供的 `send_code` 動作和 `bootstrapUrl`
-3. 以 `POST` 將使用者的電子郵件地址送至 `https://auth.expense-budget-tracker.com/api/agent/send-code`
+3. 以 `POST` 將使用者的電子郵件地址送至 `https://auth.nentaf.com/api/agent/send-code`
 4. 接收 `otpSessionToken`
 5. 向使用者索取電子郵件中的 8 位數驗證碼
-6. 以 `POST` 將 `code`、`otpSessionToken` 和 `label` 送至 `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. 以 `POST` 將 `code`、`otpSessionToken` 和 `label` 送至 `https://auth.nentaf.com/api/agent/verify-code`
 7. 接收長期有效的 `ApiKey`
 8. 將金鑰儲存在聊天記憶之外
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. 視需要呼叫 `POST https://api.expense-budget-tracker.com/v1/workspaces` 建立工作空間
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. 以 `POST https://api.expense-budget-tracker.com/v1/sql/query` 讀取資料，以 `POST https://api.expense-budget-tracker.com/v1/sql/execute` 送出已核准的寫入
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. 視需要呼叫 `POST https://api.nentaf.com/v1/workspaces` 建立工作空間
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. 以 `POST https://api.nentaf.com/v1/sql/query` 讀取資料，以 `POST https://api.nentaf.com/v1/sql/execute` 送出已核准的寫入
 
 ### 驗證標頭
 
@@ -74,7 +74,7 @@ Expense Budget Tracker 提供一套公開 API，供程式呼叫。
 透過 ApiKey 驗證標頭傳送金鑰。
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

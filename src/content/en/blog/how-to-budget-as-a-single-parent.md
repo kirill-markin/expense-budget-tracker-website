@@ -272,9 +272,9 @@ End with a specific update: move a camp deadline, replace an estimate with an in
 
 If another authorized adult helps manage agreed expenses, use the same facts and access boundaries. A shared view can improve visibility, but it does not change ownership, responsibility, an agreement, or an order.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can hold the bookkeeping side of this plan:
+[Nentaf](/features/) can hold the bookkeeping side of this plan:
 
 - compare planned and actual monthly categories for childcare, school costs, support, and household operations
 - review ledger-derived running balances alongside the dated cash-flow plan

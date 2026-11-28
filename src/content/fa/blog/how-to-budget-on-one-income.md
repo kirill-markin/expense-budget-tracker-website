@@ -107,8 +107,8 @@ keywords:
 
 اگر ریتم خود درآمد هم بخشی از مشکل است، این مقاله‌های همراه عمیق‌تر می‌شوند:
 
-- [چطور در ۲۰۲۶ برای حقوق‌های دو‌هفته‌یک‌بار بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-biweekly-paychecks/)
-- [چطور در ۲۰۲۶ حقوق‌به‌حقوق بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-paycheck-to-paycheck/)
+- [چطور در ۲۰۲۶ برای حقوق‌های دو‌هفته‌یک‌بار بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-biweekly-paychecks/)
+- [چطور در ۲۰۲۶ حقوق‌به‌حقوق بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## خانوارهای تک‌درآمدی حتی بیشتر از دو‌درآمدی‌ها به sinking fund نیاز دارند
 
@@ -131,7 +131,7 @@ keywords:
 
 اگر بخش sinking fund برایتان مهم‌تر است، از اینجا شروع کنید:
 
-- [چطور در ۲۰۲۶ sinking fundها را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در ۲۰۲۶ sinking fundها را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
 
 ## یک درآمد به این معنا نیست که یک نفر باید تمام بار ذهنی را حمل کند
 
@@ -152,7 +152,7 @@ keywords:
 
 برای setupهای اشتراک‌گذاری در خانوار، این مقاله هم مناسب است:
 
-- [بهترین اپ بودجه‌بندی برای زوج‌ها در ۲۰۲۶](https://expense-budget-tracker.com/fa/blog/best-budget-app-for-couples/)
+- [بهترین اپ بودجه‌بندی برای زوج‌ها در ۲۰۲۶](https://nentaf.com/fa/blog/best-budget-app-for-couples/)
 
 ## اولین buffer لازم نیست چشمگیر باشد
 
@@ -171,8 +171,8 @@ keywords:
 
 اگر می‌خواهید بدانید این buffer چه نسبتی با بدهی و پول اضطراری واقعی دارد، این مقاله‌ها کمک می‌کنند:
 
-- [چطور در ۲۰۲۶ صندوق اضطراری‌تان را دنبال کنید](https://expense-budget-tracker.com/fa/blog/how-to-track-your-emergency-fund/)
-- [چطور در ۲۰۲۶ بازپرداخت بدهی کارت اعتباری را دنبال کنید](https://expense-budget-tracker.com/fa/blog/how-to-track-credit-card-debt-payoff/)
+- [چطور در ۲۰۲۶ صندوق اضطراری‌تان را دنبال کنید](https://nentaf.com/fa/blog/how-to-track-your-emergency-fund/)
+- [چطور در ۲۰۲۶ بازپرداخت بدهی کارت اعتباری را دنبال کنید](https://nentaf.com/fa/blog/how-to-track-credit-card-debt-payoff/)
 
 ## workflowی که خودم واقعاً استفاده می‌کنم
 
@@ -192,9 +192,9 @@ keywords:
 
 بدون اینکه وانمود کنیم اگر رنگ‌های صفحه‌گسترده آرام‌تر باشند، یک درآمد ناگهان آسان می‌شود.
 
-## Expense Budget Tracker اینجا کجا می‌نشیند
+## Nentaf اینجا کجا می‌نشیند
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای یک **اپ بودجهٔ تک‌درآمدی** انتخاب خوبی است، چون محصول از قبل همان چیزهایی را دارد که معمولاً باعث می‌شوند این راه‌اندازی سر پا بماند:
+[Nentaf](https://nentaf.com/fa/) برای یک **اپ بودجهٔ تک‌درآمدی** انتخاب خوبی است، چون محصول از قبل همان چیزهایی را دارد که معمولاً باعث می‌شوند این راه‌اندازی سر پا بماند:
 
 - بودجه‌بندی ماهانهٔ دسته‌بندی‌ها با دید planned در برابر actual
 - مانده‌حساب واقعی در چند حساب، نه فقط خوش‌بینی دسته‌بندی‌ها
@@ -207,7 +207,7 @@ keywords:
 
 اگر جنبهٔ privacy هم برایتان مهم است، این مقالهٔ همراه دقیقاً کنار همین موضوع قرار می‌گیرد:
 
-- [اپ بودجه‌بندی بدون اتصال بانکی در ۲۰۲۶](https://expense-budget-tracker.com/fa/blog/budget-app-without-bank-linking/)
+- [اپ بودجه‌بندی بدون اتصال بانکی در ۲۰۲۶](https://nentaf.com/fa/blog/budget-app-without-bank-linking/)
 
 ## قانون مفید
 

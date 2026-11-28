@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_FA: PageContent = {
   locale: "fa",
-  title: "Expense Budget Tracker - نرم‌افزار متن‌باز مدیریت مالی شخصی",
+  title: "Nentaf - نرم‌افزار متن‌باز مدیریت مالی شخصی",
   description:
     "نرم‌افزار متن‌باز ثبت هزینه و مدیریت بودجه با پشتیبانی از چند ارز، داشبوردهای مالی، سرور میزبانی‌شده MCP و Agent API.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_FA: PageContent = {
         "یک نرم‌افزار متن‌باز برای مدیریت مالی شخصی با پشتیبانی از چند ارز، بودجه‌بندی، داشبوردهای مالی و اتصال مستقیم به ایجنت‌ها. کافی است آدرس شناسایی API را به Claude Code، Codex یا OpenClaw بدهید، کد تایید ایمیل را وارد کنید و ادامه کار را به ایجنت بسپارید.",
       primaryLink: {
         label: "شروع کنید",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "مشاهده در GitHub",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_FA: PageContent = {
       },
       hintText: "کلاینت راه‌دور MCP سازگار با OAuth را متصل کنید:",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_FA: PageContent = {
         {
           title: "MCP و Agent API",
           description:
-            "یک کلاینت راه‌دور MCP سازگار با OAuth را برای خواندن داده‌های مالی با مجوز الزامی expenses:read متصل کنید. کلاینت همچنین می‌تواند مجوز اختیاری expenses:write را درخواست کند؛ این مجوز در صفحه رضایت OAuth نمایش داده می‌شود و برای تغییر داده‌ها لازم است. برای ایجنت‌های خط فرمان یا HTTP مستقیم، با GET https://api.expense-budget-tracker.com/v1/ شروع کنید و از Agent API با ApiKey استفاده کنید.",
+            "یک کلاینت راه‌دور MCP سازگار با OAuth را برای خواندن داده‌های مالی با مجوز الزامی expenses:read متصل کنید. کلاینت همچنین می‌تواند مجوز اختیاری expenses:write را درخواست کند؛ این مجوز در صفحه رضایت OAuth نمایش داده می‌شود و برای تغییر داده‌ها لازم است. برای ایجنت‌های خط فرمان یا HTTP مستقیم، با GET https://api.nentaf.com/v1/ شروع کنید و از Agent API با ApiKey استفاده کنید.",
         },
         {
           title: "جداسازی فضای کاری",

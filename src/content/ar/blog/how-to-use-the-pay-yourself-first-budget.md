@@ -121,8 +121,8 @@ keywords:
 
 إذا كانت هذه هي المشكلة الفعلية لديك، فابدأ من هنا:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [كيف تضع ميزانية لراتب كل أسبوعين في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-biweekly-paychecks/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تضع ميزانية لراتب كل أسبوعين في 2026](https://nentaf.com/ar/blog/how-to-budget-biweekly-paychecks/)
 
 ## قد تبدو الفئة بخير بينما الحساب يقترب من المشكلة
 
@@ -172,9 +172,9 @@ keywords:
 
 وهذه المقالات المرافقة تدخل أعمق في هذا التقسيم:
 
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
-- [كيف تسبق ميزانيتك بشهر في 2026](https://expense-budget-tracker.com/ar/blog/how-to-get-a-month-ahead/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تسبق ميزانيتك بشهر في 2026](https://nentaf.com/ar/blog/how-to-get-a-month-ahead/)
 
 ## تعدد الحسابات يجعل ميزانية ادفع لنفسك أولًا أكثر حساسية
 
@@ -193,7 +193,7 @@ keywords:
 
 إذا كان هيكل الحسابات جزءًا من التوتر، فهذه المقالة أقرب إلى مشكلتك:
 
-- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://nentaf.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## طريقة عملية لإعداد أسلوب ادفع لنفسك أولًا في 2026
 
@@ -287,8 +287,8 @@ keywords:
 
 أما إذا كان ما تحتاجه فعلًا هو سيطرة أدق على كل فئة، فهذه بدايات أفضل:
 
-- [كيف تستخدم قاعدة ميزانية 50/30/20 في 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-the-50-30-20-budget-rule/)
-- [كيف تطبق الميزانية الصفرية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-do-zero-based-budgeting/)
+- [كيف تستخدم قاعدة ميزانية 50/30/20 في 2026](https://nentaf.com/ar/blog/how-to-use-the-50-30-20-budget-rule/)
+- [كيف تطبق الميزانية الصفرية في 2026](https://nentaf.com/ar/blog/how-to-do-zero-based-budgeting/)
 
 ## تعمل ميزانية ادفع لنفسك أولًا بأفضل شكل عندما تكون هذه الأمور صحيحة أصلًا إلى حد كبير
 
@@ -311,9 +311,9 @@ keywords:
 
 بل يعني أن الطريقة تحتاج إلى هيكل يحيط بها أكثر مما يعترف به الإنترنت عادة.
 
-## أين يدخل Expense Budget Tracker في الصورة
+## أين يدخل Nentaf في الصورة
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لـ **ميزانية ادفع لنفسك أولًا** لأنه يتعامل مع الأجزاء التي تحدد عادة ما إذا كانت الطريقة البسيطة ستبقى بسيطة فعلًا:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لـ **ميزانية ادفع لنفسك أولًا** لأنه يتعامل مع الأجزاء التي تحدد عادة ما إذا كانت الطريقة البسيطة ستبقى بسيطة فعلًا:
 
 - ميزانية فئات عندما تحتاج إلى حواجز خفيفة حول الإنفاق الذي يبدأ في الانفلات
 - أرصدة حقيقية عبر الحسابات، حتى تبقى خطة الادخار أولًا مرتبطة بالنقد الفعلي
@@ -342,7 +342,7 @@ keywords:
 
 إذا كان هذا هو الإعداد الذي تريده، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اقرأ دليل البدء](https://expense-budget-tracker.com/ar/docs/getting-started/)
-- [اقرأ توثيق الواجهة البرمجية API](https://expense-budget-tracker.com/ar/docs/api/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اقرأ دليل البدء](https://nentaf.com/ar/docs/getting-started/)
+- [اقرأ توثيق الواجهة البرمجية API](https://nentaf.com/ar/docs/api/)
 - [اطلع على الشيفرة المصدرية على GitHub](https://github.com/kirill-markin/expense-budget-tracker)

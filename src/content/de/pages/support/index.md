@@ -1,6 +1,6 @@
 ---
 title: Support
-description: Hilfe zu Expense Budget Tracker und Hinweise zum Melden von Sicherheitsproblemen, auch beim gehosteten MCP-Dienst.
+description: Hilfe zu Nentaf und Hinweise zum Melden von Sicherheitsproblemen, auch beim gehosteten MCP-Dienst.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ Sende keine Passwörter, Sitzungscookies, OAuth-Codes, Zugriffs- oder Refresh-To
 
 ## Sicherheitsprobleme melden
 
-Melde eine vermutete Schwachstelle vertraulich per E-Mail an [markinkirill@gmail.com](mailto:markinkirill@gmail.com) mit dem Betreff **Expense Budget Tracker security report**. Beschreibe die kürzestmöglichen Schritte, mit denen sich das Problem nachvollziehen lässt, und entferne dabei sensible Angaben. Veröffentliche die Meldung keinesfalls als GitHub-Issue. Füge keine gültigen Zugangsdaten oder Finanzdaten bei. Falls der Zugriff möglicherweise für Unbefugte offensteht oder offenstand, widerrufe zuerst die Verbindung unter **Einstellungen > Zugriff für Agenten und Programme** und ersetze alle anderen betroffenen Zugangsdaten.
+Melde eine vermutete Schwachstelle vertraulich per E-Mail an [markinkirill@gmail.com](mailto:markinkirill@gmail.com) mit dem Betreff **Nentaf security report**. Beschreibe die kürzestmöglichen Schritte, mit denen sich das Problem nachvollziehen lässt, und entferne dabei sensible Angaben. Veröffentliche die Meldung keinesfalls als GitHub-Issue. Füge keine gültigen Zugangsdaten oder Finanzdaten bei. Falls der Zugriff möglicherweise für Unbefugte offensteht oder offenstand, widerrufe zuerst die Verbindung unter **Einstellungen > Zugriff für Agenten und Programme** und ersetze alle anderen betroffenen Zugangsdaten.
 
 ## Fehler, Selbsthosting und Fragen an die Community
 

@@ -68,7 +68,7 @@ keywords:
 
 如果只是新一点房子的表面翻新，缓冲金也许接近 10% 就够了。可要是房龄更老，或者项目会碰到管道、电路、格局调整、结构工程，我会更愿意把缓冲拉到 15% 到 20%。
 
-这也是“计划中的翻新”和“普通房屋维护”真正分开的地方。更换一个磨损的厨余处理器，通常还是[房屋维护](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-home-maintenance/)。但如果要拆墙、改橱柜、排八周工期，那就是一个有自己预算和日历的项目了。
+这也是“计划中的翻新”和“普通房屋维护”真正分开的地方。更换一个磨损的厨余处理器，通常还是[房屋维护](https://nentaf.com/zh/blog/how-to-budget-for-home-maintenance/)。但如果要拆墙、改橱柜、排八周工期，那就是一个有自己预算和日历的项目了。
 
 ## 在签字之前，先把付款进度排出来
 
@@ -99,7 +99,7 @@ keywords:
 
 如果你打算为了积分把电器或洁具刷到信用卡上，那就同一天把现金预留出来。积分并不能解决账单周期问题。
 
-到了这里，翻新预算更像账单日历，而不像愿望清单。如果你本来就容易在到期日压力上出问题，可以把项目和正常账单一起排，逻辑和[2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)里讲的是一样的。
+到了这里，翻新预算更像账单日历，而不像愿望清单。如果你本来就容易在到期日压力上出问题，可以把项目和正常账单一起排，逻辑和[2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)里讲的是一样的。
 
 ## 把翻新资金和紧急备用金分开
 
@@ -128,7 +128,7 @@ keywords:
 - 第一笔大额订金在 8 个月后到期
 - 每月翻新储蓄目标：`$24,000 / 8 = $3,000`
 
-这本质上就是一个名字更响的专项预留金。如果这个月度目标不现实，那就该在签字前先缩减范围，或者把开工日期往后挪。如果你需要先把这套机制搭起来，可以看[2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)。如果项目总想去借真正安全现金，那就接着看[2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)。
+这本质上就是一个名字更响的专项预留金。如果这个月度目标不现实，那就该在签字前先缩减范围，或者把开工日期往后挪。如果你需要先把这套机制搭起来，可以看[2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)。如果项目总想去借真正安全现金，那就接着看[2026 年如何追踪紧急备用金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)。
 
 ## 趁你还喜欢原始报价的时候，先把变更单规则定下来
 
@@ -192,8 +192,8 @@ keywords:
 
 保持预留金可见，提早挪钱，并把这些内部移动记成转账，而不是支出。如果项目会跨多个账户或信用卡，这两篇配套文章很有帮助：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
-- [2026 年如何用信用卡做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-credit-cards/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用信用卡做预算](https://nentaf.com/zh/blog/how-to-budget-with-credit-cards/)
 
 ## 退款、返利和业主自行采购，也要按同一套纪律追踪
 
@@ -211,13 +211,13 @@ keywords:
 
 如果瓷砖店退了 $380，这笔钱应该冲减瓷砖或饰面成本。如果承包商退回了一部分没用掉的暂定金额，那也应该冲减暂定金额原本对应的那一行。否则项目总额会一直虚高，后面的月份也会看起来比真实情况更好看。
 
-这和[2026 年如何在预算里追踪退款](https://expense-budget-tracker.com/zh/blog/how-to-track-refunds-in-your-budget/)里讲的是同一条清理规则。灰尘落定之后，分类应该能说出净成本的真话。
+这和[2026 年如何在预算里追踪退款](https://nentaf.com/zh/blog/how-to-track-refunds-in-your-budget/)里讲的是同一条清理规则。灰尘落定之后，分类应该能说出净成本的真话。
 
 业主自行采购也要一样严格。不要让电器、灯具、抽屉五金、油漆，或者某次金额比预期大得多的五金店补货，最后都消失在“购物”这种大类里。只要它属于这次翻新，就应该回到翻新预算里。
 
-## Expense Budget Tracker 在这里怎么用
+## Nentaf 在这里怎么用
 
-这种项目更适合被当成一套计划好的现金流系统，而不是一堆收据。[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 里真正有用的设置，其实很朴素：
+这种项目更适合被当成一套计划好的现金流系统，而不是一堆收据。[Nentaf](https://nentaf.com/zh/features/) 里真正有用的设置，其实很朴素：
 
 - 给翻新单独建分类，不要把它藏进住房或杂项里
 - 让翻新预留金对照真实账户余额保持可见
@@ -226,7 +226,7 @@ keywords:
 - 过一遍导入的银行和信用卡交易，让供应商扣款落在正确分类
 - 变更单一批准，当天就更新预算，不要拖两周
 
-这正是 Expense Budget Tracker 这种思路有用的地方。分类会告诉你项目正在吃掉什么。预留金会告诉你钱是不是真的在那里。现金流视图会告诉你下一笔工程款打出去后，这个月剩下的部分还能不能站住。
+这正是 Nentaf 这种思路有用的地方。分类会告诉你项目正在吃掉什么。预留金会告诉你钱是不是真的在那里。现金流视图会告诉你下一笔工程款打出去后，这个月剩下的部分还能不能站住。
 
 ## 一份不会把整个月一起拖垮的装修预算
 

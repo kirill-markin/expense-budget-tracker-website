@@ -132,7 +132,7 @@ Then categorize what actually landed instead of reconstructing your financial li
 
 If the import step is the annoying part right now, start here too:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## BNPL gets more dangerous when account balances are already tight
 
@@ -168,9 +168,9 @@ It is still timing.
 
 It just stops pretending to be simpler than it is.
 
-## Why Expense Budget Tracker fits this better than most budgeting tools
+## Why Nentaf fits this better than most budgeting tools
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for a **buy now pay later budget** because the product already has the parts this workflow needs:
+[Nentaf](https://nentaf.com/) is a strong fit for a **buy now pay later budget** because the product already has the parts this workflow needs:
 
 - imported transactions from CSV, screenshots, and PDF bank statements
 - a category-based budget view for current and future months
@@ -194,9 +194,9 @@ Keep the purchase tied to the real category. Read the actual installment timing 
 
 If that is what you want, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [Read the self-hosting guide](https://expense-budget-tracker.com/docs/self-hosting/)
-- [Read the API docs](https://expense-budget-tracker.com/docs/api/)
+- [Open Nentaf](https://nentaf.com/)
+- [Read the self-hosting guide](https://nentaf.com/docs/self-hosting/)
+- [Read the API docs](https://nentaf.com/docs/api/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 BNPL is not hard because the math is complicated.

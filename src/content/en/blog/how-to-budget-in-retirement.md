@@ -251,9 +251,9 @@ Payment timing deserves its own check. If Social Security arrives on one date, a
 
 Keep the review calm. One higher grocery month may be a one-time change. Three similar overruns usually mean the planned number needs attention. [How to Do a Monthly Budget Review in 2026](/blog/how-to-do-a-monthly-budget-review/) provides a longer month-close checklist, while [How to Reconcile Your Budget With Your Bank Balance in 2026](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) helps when the ledger and account do not agree.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker's features](/features/) support the bookkeeping layer of a **retirement budget**:
+[Nentaf's features](/features/) support the bookkeeping layer of a **retirement budget**:
 
 - manual ledger entries for income, expenses, and transfers
 - a monthly budget grid with planned, actual, and gap values by category

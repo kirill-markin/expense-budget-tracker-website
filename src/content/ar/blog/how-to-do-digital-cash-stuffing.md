@@ -208,7 +208,7 @@ keywords:
 
 إذا أردت هذا الجزء بتفصيل أكبر، فهذه المقالة المكملة مناسبة:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## نظام الأظرف الرقمية لا يحتاج إلى ربط بنكي كي ينجح
 
@@ -227,7 +227,7 @@ keywords:
 
 إذا كانت الخصوصية هي السبب الرئيسي الذي يدفعك إلى هذا الأسلوب، فابدأ من هنا أيضًا:
 
-- [تطبيق ميزانية من دون ربط بنكي في 2026](https://expense-budget-tracker.com/ar/blog/budget-app-without-bank-linking/)
+- [تطبيق ميزانية من دون ربط بنكي في 2026](https://nentaf.com/ar/blog/budget-app-without-bank-linking/)
 
 ## الأظرف النقدية أم الأظرف الرقمية؟
 
@@ -239,9 +239,9 @@ keywords:
 
 ولهذا أظن أن البحث عن تطبيقات تطبق طريقة الأظرف يواصل النمو. فالناس يريدون القوة النفسية لطريقة الأظرف من دون أن يحملوا النقد معهم وكأننا ما زلنا في 2004.
 
-## أين يناسب Expense Budget Tracker هذا الاستخدام
+## أين يناسب Nentaf هذا الاستخدام
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لـ **ميزانية الأظرف بلا نقد** لأن المنتج يدعم أصلًا العناصر التي يحتاجها هذا النظام:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لـ **ميزانية الأظرف بلا نقد** لأن المنتج يدعم أصلًا العناصر التي يحتاجها هذا النظام:
 
 - ميزانية شهرية قائمة على الفئات
 - أرصدة فعلية عبر حسابات متعددة
@@ -254,7 +254,7 @@ keywords:
 
 إذا كان ما تريده أساسًا هو إعادة استيراد المعاملات إلى الميزانية، فهذه المقالة تتوسع أكثر:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## الطريقة الأدق للتفكير في الموضوع
 
@@ -278,7 +278,7 @@ keywords:
 
 إذا كان هذا ما تريده، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اقرأ دليل الاستضافة الذاتية](https://expense-budget-tracker.com/ar/docs/self-hosting/)
-- [اقرأ توثيق API](https://expense-budget-tracker.com/ar/docs/api/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اقرأ دليل الاستضافة الذاتية](https://nentaf.com/ar/docs/self-hosting/)
+- [اقرأ توثيق API](https://nentaf.com/ar/docs/api/)
 - [شاهد الشيفرة على GitHub](https://github.com/kirill-markin/expense-budget-tracker)

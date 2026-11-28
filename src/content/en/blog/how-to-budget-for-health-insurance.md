@@ -212,9 +212,9 @@ That setup answers useful questions fast:
 
 If you keep all of this inside one `medical` bucket, you lose the signal you actually needed.
 
-## Where Expense Budget Tracker fits naturally
+## Where Nentaf fits naturally
 
-[Expense Budget Tracker](/) is useful here because health insurance is half category problem and half cash-flow problem.
+[Nentaf](/) is useful here because health insurance is half category problem and half cash-flow problem.
 
 The practical benefit is that you can keep:
 

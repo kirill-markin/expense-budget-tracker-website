@@ -241,9 +241,9 @@ keywords:
 
 没有这些，“用上个月的收入生活”就会变成那种写在笔记本上很好看、到了 6 号就开始散架的话。
 
-## Expense Budget Tracker 在这里能起什么作用
+## Nentaf 在这里能起什么作用
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合 **如何提前一个月** 这个问题，因为这个产品本来就覆盖了通常决定“缓冲是不是真的存在”的那些关键部分：
+[Nentaf](https://nentaf.com/zh/) 很适合 **如何提前一个月** 这个问题，因为这个产品本来就覆盖了通常决定“缓冲是不是真的存在”的那些关键部分：
 
 - 支持未来月份的月度预算规划
 - 预算视图里的预测余额
@@ -259,15 +259,15 @@ keywords:
 
 如果更难的问题在于每个月一开始还是空间太小，可以接着看这篇：
 
-- [2026 年如何在月光状态下做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年如何在月光状态下做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
 
 如果真正的压力更来自信用卡时间点，而不是整个月份结构，这篇也合适：
 
-- [2026 年如何摆脱信用卡账期周转](https://expense-budget-tracker.com/zh/blog/how-to-get-off-the-credit-card-float/)
+- [2026 年如何摆脱信用卡账期周转](https://nentaf.com/zh/blog/how-to-get-off-the-credit-card-float/)
 
 如果是不规则支出总在破坏你的进度，那就从这里开始：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 一个实用规则
 
@@ -285,7 +285,7 @@ keywords:
 
 如果你要的就是这种安排，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能](https://expense-budget-tracker.com/zh/features/)
-- [打开应用](https://app.expense-budget-tracker.com/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能](https://nentaf.com/zh/features/)
+- [打开应用](https://app.nentaf.com/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

@@ -44,11 +44,11 @@ export const messages = {
     humanWebApp: "웹 앱",
     agentTitle: "AI 에이전트 연동",
     agentDescription:
-      "MCP로 AI 에이전트를 연결하세요. 호환되는 MCP 클라이언트에 Expense Budget Tracker 서버를 추가하면 에이전트가 재무 데이터를 조회하고 변경할 수 있습니다.",
+      "MCP로 AI 에이전트를 연결하세요. 호환되는 MCP 클라이언트에 Nentaf 서버를 추가하면 에이전트가 재무 데이터를 조회하고 변경할 수 있습니다.",
     showcaseEyebrow: "실제 앱 화면",
     showcaseTitle: "기능을 살펴보기 전에 예산 관리 화면부터 보세요",
     showcaseImageAlt:
-      "AI 채팅, 예산 카테고리, 실제 지출액, 이번 달 내역, 앞으로의 예산 계획이 표시된 Expense Budget Tracker 화면.",
+      "AI 채팅, 예산 카테고리, 실제 지출액, 이번 달 내역, 앞으로의 예산 계획이 표시된 Nentaf 화면.",
   },
   docs: {
     title: "문서",
@@ -57,7 +57,7 @@ export const messages = {
   },
   blogIndex: {
     title: "블로그",
-    description: "Expense Budget Tracker의 소식, 사용법, 재무 관리 팁을 확인하세요.",
+    description: "Nentaf의 소식, 사용법, 재무 관리 팁을 확인하세요.",
     empty: "곧 새 글을 올립니다.",
   },
   blogPost: {
@@ -66,7 +66,7 @@ export const messages = {
     relatedHeading: "함께 읽을 글",
   },
   blogCta: {
-    heading: "Expense Budget Tracker를 사용해 보세요",
+    heading: "Nentaf를 사용해 보세요",
     buttonLabel: "사용해 보기",
   },
   legal: {

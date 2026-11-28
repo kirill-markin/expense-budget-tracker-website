@@ -46,6 +46,6 @@ Worker (FX fetchers) ---------------------------------------^
 
 프로그램에서 API에 연결하려면 공개 API 안내 엔드포인트인 `GET /v1/`에서 시작합니다. 에이전트는 인증 도메인에서 이메일 일회용 인증 코드를 확인하고 장기간 유효한 ApiKey를 받은 뒤 API Gateway의 프로그램용 API로 SQL을 실행합니다.
 
-MCP를 지원하는 클라이언트는 별도로 `https://mcp.expense-budget-tracker.com/mcp`에 연결합니다. 이 경로는 전용 API Gateway HTTP API와 MCP Lambda가 처리하며, 사용자는 브라우저에서 인증 도메인의 OAuth 절차를 거쳐 접근을 승인합니다.
+MCP를 지원하는 클라이언트는 별도로 `https://mcp.nentaf.com/mcp`에 연결합니다. 이 경로는 전용 API Gateway HTTP API와 MCP Lambda가 처리하며, 사용자는 브라우저에서 인증 도메인의 OAuth 절차를 거쳐 접근을 승인합니다.
 
 사용자마다 격리된 워크스페이스가 제공됩니다. RLS 정책은 프로그램의 SQL 요청을 포함한 모든 쿼리에서 사용자가 해당 워크스페이스의 멤버인지 확인합니다.

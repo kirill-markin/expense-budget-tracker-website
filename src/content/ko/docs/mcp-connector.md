@@ -1,13 +1,13 @@
 ---
 title: MCP 커넥터
-description: OAuth로 MCP 클라이언트를 Expense Budget Tracker에 연결해 재무 데이터를 안전하게 조회하거나 변경하는 방법입니다.
+description: OAuth로 MCP 클라이언트를 Nentaf에 연결해 재무 데이터를 안전하게 조회하거나 변경하는 방법입니다.
 ---
 
 ## 개요
 
-Expense Budget Tracker의 호스팅형 Model Context Protocol(MCP) 커넥터 주소입니다.
+Nentaf의 호스팅형 Model Context Protocol(MCP) 커넥터 주소입니다.
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 이 엔드포인트는 Streamable HTTP와 OAuth를 사용합니다. 원격 Streamable HTTP 서버와 OAuth 메타데이터 검색을 지원하는 MCP 클라이언트에 이 URL을 입력하세요. 브라우저가 열리면 로그인한 뒤 접근을 승인하세요.
 
@@ -17,15 +17,15 @@ MCP 인증에는 OAuth 액세스 토큰과 갱신 토큰을 사용합니다. [�
 
 호스팅형 커넥터는 보호된 리소스의 메타데이터를 아래 주소에 공개합니다.
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 이 메타데이터는 클라이언트에 인가 서버의 위치를 알려 줍니다. 인가 서버의 메타데이터는 다음 주소에서 확인할 수 있습니다.
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 호환 클라이언트는 다음 순서로 연결합니다.
 
-1. `https://mcp.expense-budget-tracker.com/mcp`에 연결해 보호된 리소스의 메타데이터를 찾습니다.
+1. `https://mcp.nentaf.com/mcp`에 연결해 보호된 리소스의 메타데이터를 찾습니다.
 2. 공개 OAuth 클라이언트로 동적 등록합니다. 클라이언트 시크릿은 사용하지 않습니다.
 3. 인가 코드 방식을 시작하고 사용자 브라우저에서 인가 URL을 엽니다.
 4. 모든 인가 요청에 PKCE를 사용합니다. 지원되는 코드 챌린지 방식은 `S256`뿐입니다.
@@ -84,4 +84,4 @@ MCP 인증에는 OAuth 액세스 토큰과 갱신 토큰을 사용합니다. [�
 
 승인된 MCP 클라이언트는 재무 데이터를 조회할 수 있으며, `expenses:write` 권한이 있으면 변경할 수도 있습니다. 연결하기 전에 [개인정보 처리방침](/ko/privacy/)과 해당 클라이언트의 데이터 처리 방침을 확인하세요.
 
-위의 호스팅 URL은 관리형 Expense Budget Tracker 서비스에만 해당합니다. 직접 배포하려면 [자체 호스팅 가이드](/ko/docs/self-hosting/)를 참고해 자체 도메인에 맞는 MCP 엔드포인트와 OAuth 메타데이터를 설정하세요. 구현은 [소스 저장소](https://github.com/kirill-markin/expense-budget-tracker)에서 확인할 수 있습니다.
+위의 호스팅 URL은 관리형 Nentaf 서비스에만 해당합니다. 직접 배포하려면 [자체 호스팅 가이드](/ko/docs/self-hosting/)를 참고해 자체 도메인에 맞는 MCP 엔드포인트와 OAuth 메타데이터를 설정하세요. 구현은 [소스 저장소](https://github.com/kirill-markin/expense-budget-tracker)에서 확인할 수 있습니다.

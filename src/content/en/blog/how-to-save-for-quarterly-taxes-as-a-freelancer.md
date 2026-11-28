@@ -49,7 +49,7 @@ Those dates are boring and reliable. Freelance income usually is not.
 
 If you rely on memory, the system breaks in a very predictable way. One strong month makes you feel rich. One weak month arrives right before a due date. Now the tax payment feels like an emergency even though the deadline was public the whole time.
 
-If deadlines are the recurring pain point, [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/) pairs well with this workflow.
+If deadlines are the recurring pain point, [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/) pairs well with this workflow.
 
 One small note: federal disaster relief and state estimated-tax rules can create exceptions, so keep those separate from your normal operating system.
 
@@ -106,7 +106,7 @@ This distinction matters because otherwise the same money gets distorted twice:
 - once when you move it to savings
 - again when the payment goes out
 
-If multiple accounts are already part of your setup, [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) goes deeper on that part.
+If multiple accounts are already part of your setup, [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) goes deeper on that part.
 
 ## A tax reserve is not your emergency fund with better branding
 
@@ -118,7 +118,7 @@ Quarterly taxes are not an emergency. They are planned future spending with a go
 
 That is why I would keep the tax reserve mentally and operationally separate from the emergency fund. Otherwise the emergency-fund number looks healthier than it really is right up until the quarter ends.
 
-If those two buckets keep blurring together, [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/) helps with that separation. If the harder problem is that client income itself is uneven, [How to Budget With Irregular Income in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/) is the better companion piece.
+If those two buckets keep blurring together, [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/) helps with that separation. If the harder problem is that client income itself is uneven, [How to Budget With Irregular Income in 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/) is the better companion piece.
 
 ## A quarterly-tax workflow that actually holds up
 
@@ -147,11 +147,11 @@ The payment itself is not the hard part. The hard part is reaching the due date 
 
 That is why statement imports help more than people expect in a **quarterly tax budget freelancer** workflow. They let you close the quarter from real transactions instead of from memory and mild optimism.
 
-If imports are the weak point right now, [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/) is the next useful step.
+If imports are the weak point right now, [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/) is the next useful step.
 
-## Where Expense Budget Tracker fits this better than a lot of budget apps
+## Where Nentaf fits this better than a lot of budget apps
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for this workflow because the product already supports the pieces a freelancer tax reserve depends on:
+[Nentaf](https://nentaf.com/) is a strong fit for this workflow because the product already supports the pieces a freelancer tax reserve depends on:
 
 - a monthly budget grid for planned versus actual categories
 - balance tracking across real accounts so you can see whether the reserved cash is still there

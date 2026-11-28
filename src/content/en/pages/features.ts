@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_EN: PageContent = {
         {
           title: "Agent API",
           description:
-            "A separate path for CLI and direct HTTP agents. Start with GET https://api.expense-budget-tracker.com/v1/, then use the ApiKey-authenticated Agent API to run restricted SQL with full RLS enforcement, workspace selection, rate limits, and auditability.",
+            "A separate path for CLI and direct HTTP agents. Start with GET https://api.nentaf.com/v1/, then use the ApiKey-authenticated Agent API to run restricted SQL with full RLS enforcement, workspace selection, rate limits, and auditability.",
         },
         {
           title: "Hosted MCP Server",
           description:
-            "OAuth-capable remote MCP clients can connect at https://mcp.expense-budget-tracker.com/mcp and query your financial data with the required expenses:read scope. A client can also request the optional expenses:write scope, which appears on the OAuth consent screen and is required for mutations.",
+            "OAuth-capable remote MCP clients can connect at https://mcp.nentaf.com/mcp and query your financial data with the required expenses:read scope. A client can also request the optional expenses:write scope, which appears on the OAuth consent screen and is required for mutations.",
         },
         {
           title: "AI Chat",

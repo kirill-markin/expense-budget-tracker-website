@@ -20,7 +20,7 @@ Ese es el verdadero reto al automatizar las finanzas personales. Enviar SQL o JS
 
 Un cliente seguro necesita algo más que un punto de acceso para escrituras. Debe seguir un orden de trabajo: consultar el contrato vigente, autenticarse, seleccionar el espacio de trabajo correcto, inspeccionar el esquema, leer lo que ya existe, pedir a una persona que apruebe un cambio concreto, hacer una pequeña prueba de escritura, continuar en lotes controlados y conciliar el resultado.
 
-Así se construye ese flujo de trabajo con la API SQL restringida de Expense Budget Tracker.
+Así se construye ese flujo de trabajo con la API SQL restringida de Nentaf.
 
 ![Un operario de cambios ferroviarios prueba el paso de un vagón por un desvío antes de que siga un pequeño lote.](/blog/expense-tracking-api.png)
 
@@ -44,17 +44,17 @@ La distinción más útil es la que separa los importes reales de los planes:
 - Las partidas presupuestarias registran lo que pretendías gastar o lo que planeas ahora.
 - Los informes comparan ambos grupos; una importación no debe mezclarlos.
 
-La [cuadrícula presupuestaria y las funciones de seguimiento de saldos](/es/features/) de Expense Budget Tracker mantienen esta separación. El cliente de la API debe respetarla también.
+La [cuadrícula presupuestaria y las funciones de seguimiento de saldos](/es/features/) de Nentaf mantienen esta separación. El cliente de la API debe respetarla también.
 
 ## Empieza por el contrato vigente
 
-El punto de entrada público es el [documento de descubrimiento de Expense Budget Tracker](https://api.expense-budget-tracker.com/v1/). Describe el flujo de autenticación actual, dirige a los clientes al esquema en tiempo de ejecución, enlaza la implementación de código abierto e indica a un script o agente qué llamada debe hacer a continuación.
+El punto de entrada público es el [documento de descubrimiento de Nentaf](https://api.nentaf.com/v1/). Describe el flujo de autenticación actual, dirige a los clientes al esquema en tiempo de ejecución, enlaza la implementación de código abierto e indica a un script o agente qué llamada debe hacer a continuación.
 
 Toma esas respuestas vigentes como contrato. Una lista de relaciones guardada o un ejemplo de código antiguo pueden quedar obsoletos sin dejar de parecer del todo fiables.
 
 La secuencia de configuración actual es esta:
 
-1. Consulta `GET https://api.expense-budget-tracker.com/v1/`.
+1. Consulta `GET https://api.nentaf.com/v1/`.
 2. Envía el correo electrónico del usuario a la `bootstrapUrl` recibida.
 3. Pide al usuario el código de 8 dígitos enviado por correo y sigue la acción de verificación recibida.
 4. Guarda la ApiKey de larga duración fuera de la memoria del chat.
@@ -71,7 +71,7 @@ El descubrimiento es público:
 
 ```bash
 curl --fail --silent --show-error \
-  https://api.expense-budget-tracker.com/v1/
+  https://api.nentaf.com/v1/
 ```
 
 Tras completar la verificación, guarda la clave recibida en un gestor de secretos aprobado o en una variable de entorno local. Utiliza un marcador claramente reconocible en la documentación y los scripts; una clave que parezca real no aporta ninguna ventaja.
@@ -85,7 +85,7 @@ Las solicitudes autenticadas utilizan el esquema de autorización completo `ApiK
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/me
+  https://api.nentaf.com/v1/me
 ```
 
 ### Haz explícita la selección del espacio de trabajo
@@ -95,7 +95,7 @@ Obtén los espacios de trabajo disponibles para el titular de la clave, elige el
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/workspaces
+  https://api.nentaf.com/v1/workspaces
 ```
 
 ```bash
@@ -104,7 +104,7 @@ export EXPENSE_BUDGET_TRACKER_WORKSPACE_ID="<workspace-id-from-list>"
 curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  "https://api.expense-budget-tracker.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
+  "https://api.nentaf.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
 ```
 
 Después de seleccionarlo, las solicitudes posteriores a `/v1/sql` pueden omitir `X-Workspace-Id`. La cabecera sigue disponible para sustituir el espacio de trabajo en una sola solicitud. Trátala como un cambio deliberado, no como una comodidad escondida dentro de una función auxiliar: la forma más fácil de guardar datos correctos en el lugar equivocado es ocultar el contexto del espacio de trabajo.
@@ -116,7 +116,7 @@ El documento de descubrimiento describe la incorporación y el flujo de transpor
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/schema
+  https://api.nentaf.com/v1/schema
 ```
 
 Lee la respuesta completa antes de generar SQL. Comprueba:
@@ -151,7 +151,7 @@ curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
   -H "Content-Type: application/json" \
-  https://api.expense-budget-tracker.com/v1/sql \
+  https://api.nentaf.com/v1/sql \
   -d '{"sql":"SELECT * FROM accounts LIMIT 10"}'
 ```
 
@@ -237,7 +237,7 @@ Para cada sentencia devuelta por `/v1/sql`, revisa los metadatos de recuento y t
 
 Un script determinista encaja bien con un formato CSV estable. Un agente de IA resulta útil cuando hace falta criterio para interpretar archivos PDF, capturas de pantalla, descripciones incoherentes de comercios o decisiones de categorización. Ambos deben seguir la misma secuencia de descubrimiento, aprobación y conciliación.
 
-Expense Budget Tracker no se conecta automáticamente al banco. Tú proporcionas un extracto, una exportación, una captura de pantalla u otros datos de origen; el script o el agente trabaja con esa información. La [guía para importar extractos bancarios](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) y la guía para [presupuestar sin vincular el banco](/es/blog/budget-app-without-bank-linking/) explican ese flujo de trabajo con más detalle.
+Nentaf no se conecta automáticamente al banco. Tú proporcionas un extracto, una exportación, una captura de pantalla u otros datos de origen; el script o el agente trabaja con esa información. La [guía para importar extractos bancarios](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) y la guía para [presupuestar sin vincular el banco](/es/blog/budget-app-without-bank-linking/) explican ese flujo de trabajo con más detalle.
 
 Para un agente, el descubrimiento resulta especialmente útil: Claude Code, Codex u otra herramienta capaz de hacer solicitudes HTTP puede empezar con una sola URL y seguir las acciones que devuelve el servicio. El usuario sigue proporcionando el código recibido por correo, aprueba las escrituras y mantiene la ApiKey fuera de la memoria del chat.
 

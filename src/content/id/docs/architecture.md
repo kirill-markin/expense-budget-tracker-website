@@ -46,6 +46,6 @@ Variabel lingkungan `AUTH_MODE` mengatur dua mode berikut.
 
 Klien mesin memulai penemuan API dari endpoint publik `GET /v1/`. Untuk menyiapkan akses, agen memverifikasi kode sekali pakai dari email melalui domain autentikasi. Setelah menerima ApiKey yang berlaku untuk jangka panjang, agen menjalankan SQL melalui API Gateway.
 
-Klien yang mendukung MCP terhubung secara terpisah ke `https://mcp.expense-budget-tracker.com/mcp`. HTTP API khusus di API Gateway dan MCP Lambda menangani jalur tersebut. Otorisasi interaktif berlangsung melalui OAuth di browser pada domain autentikasi.
+Klien yang mendukung MCP terhubung secara terpisah ke `https://mcp.nentaf.com/mcp`. HTTP API khusus di API Gateway dan MCP Lambda menangani jalur tersebut. Otorisasi interaktif berlangsung melalui OAuth di browser pada domain autentikasi.
 
 Setiap pengguna mendapat ruang kerja yang terisolasi. Kebijakan RLS memeriksa keanggotaan di setiap kueri, termasuk permintaan SQL dari klien mesin.

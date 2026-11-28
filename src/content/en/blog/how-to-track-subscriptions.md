@@ -127,9 +127,9 @@ Use these rules:
 
 This distinction keeps both views honest: $29 is the normalized subscription budget in the worked example, while the ledger contains the charges on their real dates and the cash-flow plan shows February’s $94 requirement.
 
-## An honest Expense Budget Tracker workflow
+## An honest Nentaf workflow
 
-[Expense Budget Tracker’s features](/features/) cover transactions, balances, transfers, budgets, categories, shared workspaces, and multi-currency reporting. It also provides browser AI chat and two remote routes for authenticated agents: an MCP connector and the Agent API. It is not a subscription-management service: it does not passively connect to bank accounts, detect subscriptions automatically, send native renewal reminders, or cancel a merchant for you.
+[Nentaf’s features](/features/) cover transactions, balances, transfers, budgets, categories, shared workspaces, and multi-currency reporting. It also provides browser AI chat and two remote routes for authenticated agents: an MCP connector and the Agent API. It is not a subscription-management service: it does not passively connect to bank accounts, detect subscriptions automatically, send native renewal reminders, or cancel a merchant for you.
 
 A practical setup is:
 

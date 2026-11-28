@@ -234,9 +234,9 @@ A roommate can lower the individual housing number, but the agreement needs a cl
 
 Staying with family while you build the fund or improve the monthly margin is a valid financial choice. It can create the runway for a less fragile move. If sharing the current home is difficult or unsafe, the decision may involve priorities that a budget cannot measure; local housing and support services may matter more than a textbook savings target.
 
-## Keep the plan visible in Expense Budget Tracker
+## Keep the plan visible in Nentaf
 
-[Expense Budget Tracker](/features/) can hold the planning and ledger side of a **moving out budget**:
+[Nentaf](/features/) can hold the planning and ledger side of a **moving out budget**:
 
 - create planned monthly income and spending lines for the future apartment budget
 - record actual ledger entries as application, setup, and moving charges occur

@@ -73,7 +73,7 @@ That is more useful than staring at a tidy-looking month and assuming the timing
 
 Monthly pay works better when due dates are mapped before spending starts drifting. If that part is messy right now, this companion article is worth reading too:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## One monthly budget still needs weekly guardrails
 
@@ -126,7 +126,7 @@ If cards are part of normal spending, the rule is simple:
 
 If the card side is what keeps distorting the month, read this next:
 
-- [How to Budget With Credit Cards in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
+- [How to Budget With Credit Cards in 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
 
 ## Sinking funds keep one paycheck from paying for three different months
 
@@ -146,7 +146,7 @@ That is where sinking funds help:
 
 If the annual-expense side is part of the stress, this article fits naturally here:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Being paid monthly is not the same as being a month ahead
 
@@ -169,7 +169,7 @@ That is not a one-month buffer. It is one paycheck doing a very convincing impre
 
 If your actual goal is to stop living so close to the deposit date, this companion piece goes deeper:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 ## Multiple accounts are fine if the transfers stay honest
 
@@ -188,7 +188,7 @@ With monthly pay, that matters even more because there is only one deposit event
 
 If account structure is doing half the stressing for you, this is the better side read:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## The month should get easier as it goes, not tighter
 
@@ -205,11 +205,11 @@ If the opposite keeps happening, one of these is usually true:
 
 This topic overlaps a little with paycheck-to-paycheck budgeting, but it is not the same problem. The difference is that monthly-pay stress can hide longer before it becomes obvious. If the month still feels fragile even with one full salary deposit, this article may help too:
 
-- [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/)
+- [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits **how to budget monthly paychecks** because the hard part is not only assigning the paycheck a job. The hard part is keeping the whole month honest after that first deposit stops looking fresh.
+[Nentaf](https://nentaf.com/) fits **how to budget monthly paychecks** because the hard part is not only assigning the paycheck a job. The hard part is keeping the whole month honest after that first deposit stops looking fresh.
 
 That is where the product can help:
 
@@ -234,4 +234,4 @@ That is the version of **budget when paid once a month** I actually trust.
 
 It is less about payday excitement and more about making sure the month gets calmer as it unfolds instead of more fragile.
 
-If that is the problem you are trying to solve, start with [Expense Budget Tracker](https://expense-budget-tracker.com/), review the [features page](https://expense-budget-tracker.com/features/), or open the [web app](https://app.expense-budget-tracker.com/).
+If that is the problem you are trying to solve, start with [Nentaf](https://nentaf.com/), review the [features page](https://nentaf.com/features/), or open the [web app](https://app.nentaf.com/).

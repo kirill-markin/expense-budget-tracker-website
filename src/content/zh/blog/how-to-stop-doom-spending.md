@@ -187,9 +187,9 @@ Intuit 的数据在这里很有参考价值，因为它说明了另一个方向�
 
 如果这个月已经不只是预防层面的问题，而是真的滑过去了，那就接着看[2026 年预算超支后如何重置](/zh/blog/how-to-reset-your-budget-after-overspending/)。这篇文章讲的是，如何更早把下滑势头拦住。
 
-## Expense Budget Tracker 在这里能起什么作用
+## Nentaf 在这里能起什么作用
 
-[Expense Budget Tracker](/zh/features/) 很适合这套工作流，因为想停住压力型消费，本质上就是要在一切变成善后之前，先看见压力正在哪里堆积。
+[Nentaf](/zh/features/) 很适合这套工作流，因为想停住压力型消费，本质上就是要在一切变成善后之前，先看见压力正在哪里堆积。
 
 它在这里能帮上的地方包括：
 

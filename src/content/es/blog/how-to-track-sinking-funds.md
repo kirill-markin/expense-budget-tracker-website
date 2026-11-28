@@ -137,7 +137,7 @@ Hay gastos futuros tan evidentes que merece la pena seguirlos por separado desde
 
 Esta es una de las razones por las que este tema encaja tan bien con el seguimiento de suscripciones. Muchas renovaciones anuales parecen pequeñas hasta que varias coinciden a la vez. Si ese también es tu problema, este artículo te puede ayudar:
 
-- [Cómo llevar el control de las suscripciones en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-subscriptions/)
+- [Cómo llevar el control de las suscripciones en 2026](https://nentaf.com/es/blog/how-to-track-subscriptions/)
 
 ## Separar el gasto de la cuenta de almacenamiento
 
@@ -179,9 +179,9 @@ Ya añadirás más después si el sistema sigue siendo manejable.
 
 Una buena forma de **llevar el control de los fondos para gastos previstos** debería reducir la ansiedad, no convertir tu presupuesto en un museo de gestiones futuras.
 
-## Lo que aquí hace bien Expense Budget Tracker
+## Lo que aquí hace bien Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien para **presupuestar gastos anuales** porque el producto ya reúne en un solo sitio las piezas que este sistema necesita:
+[Nentaf](https://nentaf.com/es/) encaja muy bien para **presupuestar gastos anuales** porque el producto ya reúne en un solo sitio las piezas que este sistema necesita:
 
 - planificación mensual basada en categorías
 - saldos en cuentas reales
@@ -195,7 +195,7 @@ Algunos productos son buenos paneles de ahorro, pero malos sistemas de presupues
 
 Si tus gastos varían bastante de un mes a otro, este otro artículo encaja muy bien con la misma idea:
 
-- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-irregular-income/)
+- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/es/blog/how-to-budget-with-irregular-income/)
 
 ## Un ejemplo práctico
 
@@ -234,7 +234,7 @@ Esto es especialmente útil cuando:
 
 Esto último importa más que antes. Mucha gente tiene ahora sus gastos anuales en una moneda, su día a día en otra y sus ahorros en una tercera. Si es tu caso, este artículo complementario entra más a fondo:
 
-- [Presupuesto multidivisa para expatriados en 2026](https://expense-budget-tracker.com/es/blog/multi-currency-budgeting-for-expats/)
+- [Presupuesto multidivisa para expatriados en 2026](https://nentaf.com/es/blog/multi-currency-budgeting-for-expats/)
 
 ## La mejor regla
 
@@ -252,9 +252,9 @@ Es un sistema mucho más tranquilo que seguir fingiendo que los mismos gastos pr
 
 Si buscas una **app de presupuesto para gastos previstos** mejor, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Leer la página de funciones](https://expense-budget-tracker.com/es/features/)
-- [Leer la guía de autoalojamiento](https://expense-budget-tracker.com/es/docs/self-hosting/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Leer la página de funciones](https://nentaf.com/es/features/)
+- [Leer la guía de autoalojamiento](https://nentaf.com/es/docs/self-hosting/)
 - [Ver el código en GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 La versión útil de los fondos para gastos previstos no consiste en complicar más tus finanzas.

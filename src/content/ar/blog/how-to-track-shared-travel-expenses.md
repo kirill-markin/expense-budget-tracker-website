@@ -92,7 +92,7 @@ keywords:
 
 إذا كان شخص واحد يملك الجدول، فإن ميزانية الرحلة كلها تعتمد بصمت على بقاء ذلك الشخص منظمًا. أما البقية فعادة لا يرون إلا لقطات شاشة ويسألون إن كانت الإجماليات ما تزال محدثة.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) يسلك طريقًا أفضل لهذا النوع من تخطيط الرحلات:
+[Nentaf](https://nentaf.com/ar/) يسلك طريقًا أفضل لهذا النوع من تخطيط الرحلات:
 
 - مساحات عمل مشتركة مع دعوات
 - أرصدة وتحويلات داخل النظام نفسه
@@ -144,9 +144,9 @@ keywords:
 
 إذا كان هذا يبدو مألوفًا لك، فهذه القراءات المرافقة تتوسع أكثر:
 
-- [أفضل تطبيق ميزانية للأزواج في 2026](https://expense-budget-tracker.com/ar/blog/best-budget-app-for-couples/)
-- [إعداد ميزانية متعددة العملات للمغتربين في 2026](https://expense-budget-tracker.com/ar/blog/multi-currency-budgeting-for-expats/)
-- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [أفضل تطبيق ميزانية للأزواج في 2026](https://nentaf.com/ar/blog/best-budget-app-for-couples/)
+- [إعداد ميزانية متعددة العملات للمغتربين في 2026](https://nentaf.com/ar/blog/multi-currency-budgeting-for-expats/)
+- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## الجزء المفيد من الذكاء الاصطناعي هنا ليس صندوق الدردشة
 
@@ -160,12 +160,12 @@ keywords:
 
 وهنا يستطيع الذكاء الاصطناعي أن يساعد فعلًا.
 
-يمتلك Expense Budget Tracker أصلًا API منشورًا وإعدادًا جاهزًا للوكلاء مثل Claude Code وCodex وOpenClaw، وهذا عملي أكثر بكثير من وضع عبارة "AI" على لوحة معلومات وتسميته ابتكارًا.
+يمتلك Nentaf أصلًا API منشورًا وإعدادًا جاهزًا للوكلاء مثل Claude Code وCodex وOpenClaw، وهذا عملي أكثر بكثير من وضع عبارة "AI" على لوحة معلومات وتسميته ابتكارًا.
 
 إذا كنت تريد الجانب التقني، فابدأ من هنا:
 
-- [إعداد الوكلاء](https://expense-budget-tracker.com/ar/docs/agent-setup/)
-- [مرجع API](https://expense-budget-tracker.com/ar/docs/api/)
+- [إعداد الوكلاء](https://nentaf.com/ar/docs/agent-setup/)
+- [مرجع API](https://nentaf.com/ar/docs/api/)
 
 أنا لن أختار **متتبع مصاريف سفر** لمجرد أنه يملك صندوق دردشة. بل سأختاره إذا كان يخفف أعمال الترتيب اليدوي بعد يوم عادي من الحجوزات والوجبات والتعويضات.
 
@@ -187,7 +187,7 @@ keywords:
 
 أما إذا كنت تريد أن تعيش الرحلة داخل ميزانية حقيقية، عبر حسابات حقيقية، مع تحويلات فعلية وعملات متعددة، فالإجابة الأفضل هي نظام مالي حقيقي.
 
-وهنا يأتي دور [Expense Budget Tracker](https://expense-budget-tracker.com/ar/).
+وهنا يأتي دور [Nentaf](https://nentaf.com/ar/).
 
 وأصف المفاضلة هكذا: تطبيقات التقسيم جيدة في حساب من يدين لمن. أما متتبع الميزانية المشترك فهو أفضل عندما تريد أيضًا أن تعرف كم كلّفت الرحلة فعلًا، وأين ذهب المال، وكيف تنسجم مع بقية وضعك المالي.
 
@@ -197,9 +197,9 @@ keywords:
 
 إذا كنت تريد طريقة أهدأ للتعامل مع **تقسيم مصاريف السفر**، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اطّلع على المزايا](https://expense-budget-tracker.com/ar/features/)
-- [افتح التطبيق](https://app.expense-budget-tracker.com/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اطّلع على المزايا](https://nentaf.com/ar/features/)
+- [افتح التطبيق](https://app.nentaf.com/)
 - [اعرض الشيفرة المصدرية على GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 المفترض أن تصنع الرحلات صورًا وقصصًا، وربما عشاءً واحدًا أغلى قليلًا من اللازم.

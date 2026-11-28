@@ -191,7 +191,7 @@ Lo pesado es reunir los datos:
 - comparación con el periodo actual
 - transferencias excluidas del gasto
 
-Ahí es donde [Expense Budget Tracker](/es/features/) ayuda de forma práctica. El trabajo no es la fórmula. El trabajo es mantener el historial de categorías lo bastante limpio como para que la fórmula signifique algo.
+Ahí es donde [Nentaf](/es/features/) ayuda de forma práctica. El trabajo no es la fórmula. El trabajo es mantener el historial de categorías lo bastante limpio como para que la fórmula signifique algo.
 
 El flujo útil se parece a esto:
 

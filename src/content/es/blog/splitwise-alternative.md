@@ -21,15 +21,15 @@ Una compra de supermercado de $120, repartida al 50 % entre dos personas, puede 
 
 Esa diferencia define qué **alternativa a Splitwise en 2026** necesitas. Si buscas una forma mejor de calcular quién debe cuánto y a quién, compara apps que también se dediquen a repartir gastos. Si necesitas comparar el presupuesto con el gasto real, conciliar saldos de cuentas, registrar transferencias y obtener informes del hogar, te hace falta otro tipo de registro.
 
-[Expense Budget Tracker](/features/) encaja en el segundo caso. No es un sustituto directo de Splitwise, y esa distinción importa más que una larga lista de funciones.
+[Nentaf](/features/) encaja en el segundo caso. No es un sustituto directo de Splitwise, y esa distinción importa más que una larga lista de funciones.
 
 ## La respuesta corta
 
 Splitwise está pensado para gestionar gastos compartidos: registra quién pagó, permite repartir el coste a partes iguales, en importes desiguales, por porcentaje o por participaciones, mantiene los saldos del grupo, simplifica deudas y permite saldarlas. También admite gastos recurrentes. Si en un viaje, una cena o un hogar la pregunta principal es «¿quién debe reembolsar a quién?», ofrece justo las herramientas necesarias ([descripción general de Splitwise](https://secure.splitwise.com/)).
 
-Expense Budget Tracker **no** calcula quién debe a quién, no simplifica deudas, no escanea recibos, no se conecta a bancos ni permite importar Splitwise con un solo clic. Si alguna de estas funciones es imprescindible, conserva Splitwise o elige otra herramienta para controlar gastos en grupo.
+Nentaf **no** calcula quién debe a quién, no simplifica deudas, no escanea recibos, no se conecta a bancos ni permite importar Splitwise con un solo clic. Si alguna de estas funciones es imprescindible, conserva Splitwise o elige otra herramienta para controlar gastos en grupo.
 
-Expense Budget Tracker resulta útil cuando la gestión recurrente de las finanzas compartidas exige una visión completa: espacios de trabajo compartidos, varias cuentas reales, comparación entre presupuesto y gasto real, saldos calculados a partir de los movimientos registrados, transferencias como un tipo de movimiento propio, importes en su divisa original e informes en la divisa elegida. Es de código abierto y admite autoalojamiento para mantener el control total de los datos. El servicio gestionado ofrece un conector MCP alojado y una HTTP Agent API.
+Nentaf resulta útil cuando la gestión recurrente de las finanzas compartidas exige una visión completa: espacios de trabajo compartidos, varias cuentas reales, comparación entre presupuesto y gasto real, saldos calculados a partir de los movimientos registrados, transferencias como un tipo de movimiento propio, importes en su divisa original e informes en la divisa elegida. Es de código abierto y admite autoalojamiento para mantener el control total de los datos. El servicio gestionado ofrece un conector MCP alojado y una HTTP Agent API.
 
 Una **alternativa a Splitwise para parejas** puede significar, por tanto, dos cosas muy distintas. Algunas parejas necesitan una herramienta de gastos compartidos con mejores reglas para saldar cuentas. Para otras, saber quién debe reembolsar a quién ya no es la pregunta principal: necesitan una app de presupuesto compartido.
 
@@ -53,7 +53,7 @@ La [guía para repartir los gastos con tu pareja](/blog/how-to-split-expenses-wi
 
 ## En qué destaca cada producto
 
-| Necesidad | Splitwise | Expense Budget Tracker |
+| Necesidad | Splitwise | Nentaf |
 | --- | --- | --- |
 | Repartir un gasto entre varias personas | Repartos iguales, desiguales, por porcentaje o por participaciones | No calcula deudas ni reparte gastos |
 | Mostrar quién debe reembolsar a quién | Los saldos y pagos para saldar cuentas son la función principal | No incluye un registro de deudas entre personas |
@@ -73,13 +73,13 @@ Imagina un grupo de viaje con facturas de restaurantes en EUR, un hotel cobrado 
 
 Esto resulta práctico cuando el objetivo es obtener un único importe que saldar al terminar un viaje. Una [herramienta compartida para controlar gastos de viaje](/blog/how-to-track-shared-travel-expenses/) también debe mostrar quién adelantó el dinero en cada gasto, así que Splitwise puede seguir siendo la mejor opción.
 
-Un hogar que mantiene cuentas en EUR, USD y GBP necesita algo distinto: cada cuenta debe poder conciliarse en su propia divisa. Expense Budget Tracker conserva el importe y la divisa originales de cada movimiento. Al consultar los datos, los tipos de cambio diarios convierten los registros a la divisa elegida para los informes del espacio de trabajo, sin sobrescribir el importe original. Así puedes cotejar la cuenta en USD con su extracto y, a la vez, consultar un informe conjunto en EUR.
+Un hogar que mantiene cuentas en EUR, USD y GBP necesita algo distinto: cada cuenta debe poder conciliarse en su propia divisa. Nentaf conserva el importe y la divisa originales de cada movimiento. Al consultar los datos, los tipos de cambio diarios convierten los registros a la divisa elegida para los informes del espacio de trabajo, sin sobrescribir el importe original. Así puedes cotejar la cuenta en USD con su extracto y, a la vez, consultar un informe conjunto en EUR.
 
 Ningún modelo es mejor en todos los casos. Convertir al tipo de cambio vigente funciona bien para saldar las cuentas de un grupo temporal. Conservar los importes en su divisa original encaja mejor en un registro continuo cuyas cuentas de origen deben seguir cuadrando meses después.
 
 ## Un espacio de trabajo compartido no cambia la titularidad de las cuentas
 
-Expense Budget Tracker permite que varias personas trabajen en el mismo espacio de trabajo y compartan presupuesto, movimientos, cuentas e informes. La seguridad a nivel de fila de Postgres (Row-Level Security) aísla ese espacio de trabajo de los demás.
+Nentaf permite que varias personas trabajen en el mismo espacio de trabajo y compartan presupuesto, movimientos, cuentas e informes. La seguridad a nivel de fila de Postgres (Row-Level Security) aísla ese espacio de trabajo de los demás.
 
 Acceder a un espacio de trabajo no convierte el dinero de cuentas separadas en dinero legalmente conjunto. Tampoco decide qué gastos son justos, cuánto debería aportar cada miembro de la pareja ni quién es titular de la cuenta bancaria. Esas decisiones siguen dependiendo de las personas implicadas, de los contratos de sus cuentas y de la legislación aplicable.
 
@@ -87,7 +87,7 @@ La ventaja es práctica y más concreta: todas las personas del espacio de traba
 
 ## Cómo migrar una exportación CSV de Splitwise sin duplicar gastos
 
-Expense Budget Tracker no permite importar Splitwise con un solo clic. Una migración segura empieza por separar las compras reales de las deudas y los reembolsos que esas compras generaron.
+Nentaf no permite importar Splitwise con un solo clic. Una migración segura empieza por separar las compras reales de las deudas y los reembolsos que esas compras generaron.
 
 ### 1. Exporta un grupo o los gastos compartidos con un contacto
 
@@ -150,7 +150,7 @@ Conserva intactos la exportación de Splitwise y el grupo antiguo hasta que cuad
 
 ## Un sistema híbrido suele ser la opción adecuada
 
-Una sola app no tiene por qué servir para todos los grupos. Conserva Splitwise para viajes, compañeros de piso, cenas y cualquier grupo que necesite reglas de reparto flexibles o simplificación de deudas. Usa Expense Budget Tracker para el grupo más reducido de personas que gestionan juntas ingresos recurrentes, saldos de cuentas, planes por categoría, movimientos de ahorro e informes del hogar.
+Una sola app no tiene por qué servir para todos los grupos. Conserva Splitwise para viajes, compañeros de piso, cenas y cualquier grupo que necesite reglas de reparto flexibles o simplificación de deudas. Usa Nentaf para el grupo más reducido de personas que gestionan juntas ingresos recurrentes, saldos de cuentas, planes por categoría, movimientos de ahorro e informes del hogar.
 
 En un sistema híbrido, una misma compra compartida durante un viaje puede aparecer una vez en Splitwise para saldar cuentas y otra en el registro del hogar para incluirla en el presupuesto. Es lo esperado: cada sistema refleja un aspecto distinto del mismo hecho. Hay duplicación cuando el registro del hogar añade también las partes de Splitwise o el saldo IOU como gastos nuevos.
 
@@ -168,7 +168,7 @@ Conserva Splitwise cuando necesites:
 
 Elige una alternativa del mismo tipo que Splitwise cuando esas tareas sigan siendo importantes, pero prefieras otro producto para gastos compartidos.
 
-Prueba Expense Budget Tracker cuando necesites:
+Prueba Nentaf cuando necesites:
 
 - un único presupuesto compartido que compare lo planificado con lo real
 - varias cuentas reales con saldos calculados a partir de los movimientos registrados
@@ -179,4 +179,4 @@ Prueba Expense Budget Tracker cuando necesites:
 
 En pareja, separa el criterio de reparto justo de la forma de registrarlo. Acuerda la regla de aportación, deja clara la titularidad legal de las cuentas y elige el registro que responda a las preguntas que de verdad surgen cada mes.
 
-[Abre Expense Budget Tracker](https://app.expense-budget-tracker.com/) y pruébalo con un mes ya cerrado sin modificar tu grupo de Splitwise. Migra solo cuando el nuevo registro cuadre, y conserva Splitwise después si todavía necesitas que calcule quién debe a quién.
+[Abre Nentaf](https://app.nentaf.com/) y pruébalo con un mes ya cerrado sin modificar tu grupo de Splitwise. Migra solo cuando el nuevo registro cuadre, y conserva Splitwise después si todavía necesitas que calcule quién debe a quién.

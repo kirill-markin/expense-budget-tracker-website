@@ -107,8 +107,8 @@ keywords:
 
 אם גם קצב ההכנסה עצמו הוא חלק מהבעיה, המאמרים המשלים האלה נכנסים יותר לעומק:
 
-- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-biweekly-paychecks/)
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://nentaf.com/he/blog/how-to-budget-biweekly-paychecks/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## משקי בית עם הכנסה אחת צריכים קרנות יעד אפילו יותר ממשקי בית עם שתי הכנסות
 
@@ -131,7 +131,7 @@ keywords:
 
 אם אתם רוצים את הצד המלא של קרנות היעד במערכת כזו, התחילו כאן:
 
-- [איך לעקוב אחרי קרנות יעד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות יעד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## הכנסה אחת לא אומרת שאדם אחד צריך לשאת את כל העומס המנטלי
 
@@ -152,7 +152,7 @@ keywords:
 
 למבנה ביתי משותף, המאמר הזה גם מתאים:
 
-- [אפליקציית התקציב הטובה ביותר לזוגות ב-2026](https://expense-budget-tracker.com/he/blog/best-budget-app-for-couples/)
+- [אפליקציית התקציב הטובה ביותר לזוגות ב-2026](https://nentaf.com/he/blog/best-budget-app-for-couples/)
 
 ## כרית הביטחון הראשונה לא צריכה להיות מרשימה
 
@@ -171,8 +171,8 @@ keywords:
 
 אם אתם מנסים להבין איך כרית הביטחון הזאת קשורה לחוב ולמזומן חירום אמיתי, אלה יעזרו:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
-- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-credit-card-debt-payoff/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-track-credit-card-debt-payoff/)
 
 ## תהליך העבודה שאני באמת הייתי משתמש בו
 
@@ -192,9 +192,9 @@ keywords:
 
 בלי להעמיד פנים שהכנסה אחת נעשית קלה אם רק צבעי הגיליון רגועים מספיק.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד כ-**אפליקציית תקציב להכנסה אחת** כי המוצר כבר תומך בחלקים שבדרך כלל גורמים למבנה הזה להחזיק:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד כ-**אפליקציית תקציב להכנסה אחת** כי המוצר כבר תומך בחלקים שבדרך כלל גורמים למבנה הזה להחזיק:
 
 - תקציב חודשי לפי קטגוריות עם שקיפות של תכנון מול ביצוע
 - יתרות אמיתיות על פני כמה חשבונות, לא רק אופטימיות של קטגוריות
@@ -207,7 +207,7 @@ keywords:
 
 אם גם הצד של פרטיות חשוב לכם, המאמר המשלים הזה יושב ממש לידו:
 
-- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://expense-budget-tracker.com/he/blog/budget-app-without-bank-linking/)
+- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://nentaf.com/he/blog/budget-app-without-bank-linking/)
 
 ## הכלל השימושי
 

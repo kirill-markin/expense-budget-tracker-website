@@ -96,11 +96,11 @@ keywords:
 
 如果你是一年一次或一年两次自己付整笔保费，这套方法和专项预留金的思路会高度重合：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 如果你同时还在处理多种不均匀出现的房主支出，更大的年度视角也会更有帮助：
 
-- [2026 年如何制定年度预算](https://expense-budget-tracker.com/zh/blog/how-to-make-an-annual-budget/)
+- [2026 年如何制定年度预算](https://nentaf.com/zh/blog/how-to-make-an-annual-budget/)
 
 ## 保费上涨和免赔额选择，其实是两个不同的问题
 
@@ -127,7 +127,7 @@ keywords:
 
 这也是保险和房屋维护必须分开的地方。屋顶免赔额、风灾理赔免赔额，或漏水事故免赔额，都不是普通维护。日常房屋开销应该放进你的维护计划，而不是混进保险数学里：
 
-- [2026 年如何为房屋维护做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-home-maintenance/)
+- [2026 年如何为房屋维护做预算](https://nentaf.com/zh/blog/how-to-budget-for-home-maintenance/)
 
 ## 续保季不是只用来续保的，它更适合拿来重做预算
 
@@ -163,9 +163,9 @@ keywords:
 
 不是因为这个估算没用，而是因为第一年的住房数字，往往比第二年的住房数字乐观。[CFPB 的购房指导](https://www.consumerfinance.gov/owning-a-home/prepare/figure-out-how-much-you-want-to-spend/)也提醒，房产税和保险这类成本会随着时间上升。落实到预算里，这通常意味着：新房主最好预期，在第一次续保或第一次托管账户复核之后，至少会经历一次真正的预算调整。
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 适合这类场景，因为房主保险从来不只是一张账单。它更像是月度规划、账户可见性，以及多条储蓄任务同时存在的一组工作。
+[Nentaf](https://nentaf.com/zh/features/) 适合这类场景，因为房主保险从来不只是一张账单。它更像是月度规划、账户可见性，以及多条储蓄任务同时存在的一组工作。
 
 这里真正有帮助的是：
 

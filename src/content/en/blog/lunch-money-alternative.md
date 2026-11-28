@@ -73,7 +73,7 @@ That sounds boring.
 
 It is also where trust comes from.
 
-That is why [Expense Budget Tracker](https://expense-budget-tracker.com/) is a stronger fit once the finance system stops being casual. It is built around accounts, balances, categories, transfers, and reporting in one model instead of asking the interface to smooth over the messy parts.
+That is why [Nentaf](https://nentaf.com/) is a stronger fit once the finance system stops being casual. It is built around accounts, balances, categories, transfers, and reporting in one model instead of asking the interface to smooth over the messy parts.
 
 I spend a lot of time around personal finance software, and the weird part is how often people think they have a design problem when they actually have a data model problem.
 
@@ -105,11 +105,11 @@ The useful workflow is much less glamorous:
 
 That is why import quality matters so much. Once your finances span more than one account and more than one habit, import is not a convenience feature anymore. It is part of whether the product deserves to be trusted.
 
-Expense Budget Tracker fits that workflow better because statement imports can end in real bookkeeping instead of "uploaded successfully" followed by half an hour of cleanup.
+Nentaf fits that workflow better because statement imports can end in real bookkeeping instead of "uploaded successfully" followed by half an hour of cleanup.
 
 If that is the main reason you are looking around, this goes deeper:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Multi-currency is where a lot of flexible finance tools start bluffing
 
@@ -132,13 +132,13 @@ The calmer model is stricter:
 - keep balances tied to the real account
 - convert later for reporting
 
-Expense Budget Tracker follows that logic. The original transaction truth stays intact, and reporting happens on top of that instead of flattening the data too early.
+Nentaf follows that logic. The original transaction truth stays intact, and reporting happens on top of that instead of flattening the data too early.
 
 That sounds technical. It is also why the numbers stay believable when life gets less tidy.
 
 If multi-currency life is the main reason the current tool feels thin, read this next:
 
-- [Multi-Currency Budgeting for Expats in 2026](https://expense-budget-tracker.com/blog/multi-currency-budgeting-for-expats/)
+- [Multi-Currency Budgeting for Expats in 2026](https://nentaf.com/blog/multi-currency-budgeting-for-expats/)
 
 ## Ownership matters more than people expect
 
@@ -156,7 +156,7 @@ That is a healthier long-term deal.
 
 If ownership matters most, this goes further:
 
-- [Self-Hosted Open Source Budget Tracker for Developers](https://expense-budget-tracker.com/blog/self-hosted-open-source-budget-tracker-for-developers/)
+- [Self-Hosted Open Source Budget Tracker for Developers](https://nentaf.com/blog/self-hosted-open-source-budget-tracker-for-developers/)
 
 ## Shared workspaces are underrated until money stops being a solo project
 
@@ -170,7 +170,7 @@ One person pays rent. Another handles groceries. Savings move around. Somebody w
 
 That is why shared workspaces matter. The useful system is not only a private budgeting tool with collaboration taped on later. It is a finance model where more than one person can look at the same numbers and trust the same source of truth.
 
-Expense Budget Tracker already fits that better through shared workspaces, invites, and account-level clarity.
+Nentaf already fits that better through shared workspaces, invites, and account-level clarity.
 
 That makes it a stronger fit not only for solo finance nerds, but for households and small shared setups that have outgrown the "one person keeps the money spreadsheet alive" phase.
 
@@ -182,10 +182,10 @@ If you now want stricter imports, clearer balance truth, multi-currency reportin
 
 It is a different foundation.
 
-That is why [Expense Budget Tracker](https://expense-budget-tracker.com/) is a stronger **Lunch Money alternative** in 2026. Not because it imitates Lunch Money perfectly. Because it is built around the parts that start mattering more once the system becomes real infrastructure instead of a nice interface on top of financial ambiguity.
+That is why [Nentaf](https://nentaf.com/) is a stronger **Lunch Money alternative** in 2026. Not because it imitates Lunch Money perfectly. Because it is built around the parts that start mattering more once the system becomes real infrastructure instead of a nice interface on top of financial ambiguity.
 
 If you want to explore that direction:
 
-- [Open the app](https://app.expense-budget-tracker.com/)
-- [Read the getting started guide](https://expense-budget-tracker.com/docs/getting-started/)
+- [Open the app](https://app.nentaf.com/)
+- [Read the getting started guide](https://nentaf.com/docs/getting-started/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

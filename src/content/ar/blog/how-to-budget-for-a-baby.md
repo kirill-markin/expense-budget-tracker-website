@@ -57,7 +57,7 @@ keywords:
 
 إذا كان التوقيت هو الجزء الذي يربك بيتك عادة، فهذا الدليل المكمّل مفيد:
 
-- [كيف تستخدم تقويم الفواتير لوضع الميزانية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير لوضع الميزانية في 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## سعّر تكاليف الولادة وفق وضع التأمين الفعلي لديك
 
@@ -78,7 +78,7 @@ keywords:
 
 إذا كان الجانب الطبي يحتاج إلى تقسيم أعمق للفئات، فهذه المقالة تتوسع أكثر:
 
-- [كيف تضع ميزانية للمصاريف الطبية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-for-medical-expenses/)
+- [كيف تضع ميزانية للمصاريف الطبية في 2026](https://nentaf.com/ar/blog/how-to-budget-for-medical-expenses/)
 
 ## الإجازة هي غالبًا السطر الذي يكسر الخطة فعليًا
 
@@ -103,7 +103,7 @@ keywords:
 
 إذا كان أحد الوالدين سيتحمل جزءًا أكبر من مصروفات الأسرة خلال التعافي أو الإجازة، فمن المفيد أيضًا الاتفاق على ذلك بصراحة بدل الارتجال لاحقًا:
 
-- [كيف تقسّم المصروفات مع شريكك في 2026](https://expense-budget-tracker.com/ar/blog/how-to-split-expenses-with-your-partner/)
+- [كيف تقسّم المصروفات مع شريكك في 2026](https://nentaf.com/ar/blog/how-to-split-expenses-with-your-partner/)
 
 ## اشترِ مستلزمات الطفل على مراحل
 
@@ -139,7 +139,7 @@ keywords:
 
 إذا كنت تريد منع هذه النفقات غير المنتظمة من إرباك شهر عشوائي في كل مرة، فتعامل معها مثل أي صندوق ادخار عادي:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## يجب تسعير رعاية الطفل قبل انتهاء الإجازة
 
@@ -164,7 +164,7 @@ keywords:
 
 هذه المقالة أوسع من موضوع رعاية الطفل وحده. إذا كانت الرعاية ستكون التكلفة المستمرة الأساسية بعد الإجازة، فهذا هو الدليل الأعمق للفئة:
 
-- [كيف تضع ميزانية لمصاريف رعاية الطفل في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-for-childcare-expenses/)
+- [كيف تضع ميزانية لمصاريف رعاية الطفل في 2026](https://nentaf.com/ar/blog/how-to-budget-for-childcare-expenses/)
 
 ## مثال بسيط على مخطط ميزانية لطفل
 
@@ -196,9 +196,9 @@ keywords:
 
 ستظل بحاجة لاحقًا إلى العربون، ورسوم التسجيل، وأول دفعة رسوم. سعّرها بينما لا يزال لديك وقت للادخار لها مسبقًا.
 
-## أين يأتي دور Expense Budget Tracker
+## أين يأتي دور Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/features/) يناسب هذا الأسلوب لأن الجزء الصعب ليس العثور على آلة حاسبة مخصصة للأطفال فقط. الجزء الصعب هو إبقاء عدة جوانب من مال الأسرة واضحة في الوقت نفسه:
+[Nentaf](https://nentaf.com/ar/features/) يناسب هذا الأسلوب لأن الجزء الصعب ليس العثور على آلة حاسبة مخصصة للأطفال فقط. الجزء الصعب هو إبقاء عدة جوانب من مال الأسرة واضحة في الوقت نفسه:
 
 - فئات شهرية للولادة، وفجوة الإجازة، والحفاضات، ورعاية الطفل، ومصاريف دعم المنزل
 - تتبّع الميزانية المخططة مقابل الفعلية، حتى تتم مقارنة الاحتياطي والفواتير الحقيقية بصدق
@@ -211,7 +211,7 @@ keywords:
 
 إذا كان سجل المعاملات المستورد هو القطعة الناقصة، فابدأ من هنا:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## الإعداد الذي سأستخدمه فعلًا
 

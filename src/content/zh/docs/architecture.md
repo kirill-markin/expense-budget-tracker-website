@@ -46,6 +46,6 @@ Worker（汇率抓取器）--------------------------------------^
 
 对于程序化客户端，公开的发现入口为 `GET /v1/`。面向智能体的接入流程会在认证域名上完成邮箱 OTP 验证，返回长期有效的 `ApiKey`，之后再通过 API Gateway 后方的机器 API 执行 SQL。
 
-MCP 客户端通过另一条路径连接到 `https://mcp.expense-budget-tracker.com/mcp`。专用的 API Gateway HTTP API 和 MCP Lambda 负责处理该路径，交互式授权则在认证域名上通过浏览器 OAuth 完成。
+MCP 客户端通过另一条路径连接到 `https://mcp.nentaf.com/mcp`。专用的 API Gateway HTTP API 和 MCP Lambda 负责处理该路径，交互式授权则在认证域名上通过浏览器 OAuth 完成。
 
 每个用户都会得到隔离的工作区。RLS 策略会在每次查询时检查成员身份，包括面向程序化客户端发出的 SQL 请求。

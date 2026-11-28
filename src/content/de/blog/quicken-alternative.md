@@ -1,6 +1,6 @@
 ---
 title: "5 Quicken-Alternativen für 2026 im Vergleich"
-description: "Vergleiche Moneydance, Monarch Money, GnuCash, Actual Budget und Expense Budget Tracker nach Bankanbindung, Geldanlagen, Desktop-Nutzung, Datenschutz und Importmöglichkeiten."
+description: "Vergleiche Moneydance, Monarch Money, GnuCash, Actual Budget und Nentaf nach Bankanbindung, Geldanlagen, Desktop-Nutzung, Datenschutz und Importmöglichkeiten."
 date: "2026-03-17"
 updated: "2026-09-12"
 image: "/blog/quicken-alternatives-migration-readers.png"
@@ -21,7 +21,7 @@ Diese fünf **Quicken-Alternativen** setzen unterschiedliche Schwerpunkte.
 - **Monarch Money** passt zu Haushalten, die ein gehostetes Dashboard mit Bankanbindung möchten.
 - **GnuCash** eignet sich für kostenlose Open-Source-Buchhaltung am Desktop, wenn du mit doppelter Buchführung arbeiten möchtest.
 - **Actual Budget** setzt auf Umschlagbudgets und lokale Datenhaltung. Es importiert viele Transaktionsformate und kann sich optional über Anbieter mit Banken verbinden.
-- **Expense Budget Tracker** eignet sich, wenn du ein nachvollziehbares Buchungsjournal mit Beträgen in ihrer ursprünglichen Währung, gemeinsame Arbeitsbereiche und Agentenzugriff brauchst und deine Bankdaten gezielt selbst importieren möchtest. Eine automatische Banksynchronisierung gibt es nicht.
+- **Nentaf** eignet sich, wenn du ein nachvollziehbares Buchungsjournal mit Beträgen in ihrer ursprünglichen Währung, gemeinsame Arbeitsbereiche und Agentenzugriff brauchst und deine Bankdaten gezielt selbst importieren möchtest. Eine automatische Banksynchronisierung gibt es nicht.
 
 Keine der Alternativen deckt alles ab, was Quicken kann. Schau zuerst, welche Anwendung zu deinen Aufgaben passt, und prüfe dann die Exporttabelle, bevor du Daten überträgst.
 
@@ -35,7 +35,7 @@ Keine der Alternativen deckt alles ab, was Quicken kann. Schau zuerst, welche An
 | [Monarch Money](https://help.monarch.com/hc/en-us/articles/360048393352-Connection-issues) (auf Englisch) | Verwaltetes Haushalts-Dashboard mit Anbindung von Finanzinstituten und weniger Aufwand für lokale Software | Anbindung über Aggregationsanbieter. Getrennte CSV-Importe für Transaktionen und frühere Kontostände. | Automatisch übernommene Positionen. Manuelle Erfassung von Positionen oder Kontoständen bei unvollständiger Anbindung. | Gehosteter Dienst im Browser und als mobile App | Benötigte Daten in CSV-Dateien für Transaktionen und Kontostände umwandeln. Anlagepositionen separat einrichten. |
 | [GnuCash](https://gnucash.org/features.phtml?lang=de_DE) | Kostenlose Open-Source-Desktop-Buchhaltung mit Kontenabgleich, Berichten, Anlagen und mehreren Währungen | Dateiimporte in QIF, OFX/QFX und CSV. Online-Banking wird separat eingerichtet. | Aktien- und Fondsdepots, Portfolioberichte und Kursabruf | Lokale Desktop-App für Windows, macOS und Linux | QIF-Export von Quicken und QIF-Importassistenten von GnuCash nutzen. Anlagedaten separat prüfen. |
 | [Actual Budget](https://actualbudget.org/) (auf Englisch) | Open-Source-Umschlagbudgets mit lokaler Datenhaltung | Import von QIF, OFX, QFX, CSV und CAMT. Optionale Synchronisierung über Anbieter auf `actual-server`, manuell ausgelöst. | Keine Anlageverwaltung wie bei Quicken | Lokale App, optional synchronisiert über einen Actual-Server | Den Transaktionsverlauf per QIF importieren oder aktuelle OFX/QFX-Dateien je Konto verwenden |
-| [Expense Budget Tracker](/de/features/) | Programmierbares Buchungsjournal mit Buchungen in ursprünglicher Währung und gemeinsamen Arbeitsbereichen, verwaltet oder selbst gehostet | Manuelle Erfassung oder Import von Auszügen mit einem Agenten. Keine automatische Banksynchronisierung. | Keine Anlageverwaltung oder Altersvorsorgeplanung | Verwaltete Web-App oder selbst gehostete Open-Source-Installation | Einen Quicken-Bericht oder aktuellen Bank- oder Kartenexport prüfen und als Eingabe verwenden. Quicken-Dateien lassen sich nicht direkt importieren. |
+| [Nentaf](/de/features/) | Programmierbares Buchungsjournal mit Buchungen in ursprünglicher Währung und gemeinsamen Arbeitsbereichen, verwaltet oder selbst gehostet | Manuelle Erfassung oder Import von Auszügen mit einem Agenten. Keine automatische Banksynchronisierung. | Keine Anlageverwaltung oder Altersvorsorgeplanung | Verwaltete Web-App oder selbst gehostete Open-Source-Installation | Einen Quicken-Bericht oder aktuellen Bank- oder Kartenexport prüfen und als Eingabe verwenden. Quicken-Dateien lassen sich nicht direkt importieren. |
 
 Die Tabelle vergleicht Einsatzbereiche. Eine Desktop-Buchhaltung und ein verwaltetes Haushalts-Dashboard lösen unterschiedliche Aufgaben, auch wenn beide den Kontostand eines Girokontos anzeigen können.
 
@@ -92,13 +92,13 @@ Actual dokumentiert hier die meisten Transaktionsformate: [QIF, OFX, QFX, CSV un
 
 Wähle Actual, wenn ein lokales Umschlagbudget und flexible Importe wichtiger sind als Quickens Funktionen für Geldanlagen, Steuern und Rechnungsverwaltung.
 
-### Expense Budget Tracker für ein nachvollziehbares Buchungsjournal
+### Nentaf für ein nachvollziehbares Buchungsjournal
 
-Expense Budget Tracker speichert jede Buchung in ihrer ursprünglichen Währung und rechnet Beträge erst beim Abruf in die Berichtswährung um. Umbuchungen zwischen deinen eigenen Konten werden als eigener Transaktionstyp erfasst. Dazu kommen gemeinsame Arbeitsbereiche, ein gehosteter [MCP-Konnektor](/de/docs/mcp-connector/), die direkte Agent-API und die Möglichkeit, die Open-Source-App selbst zu hosten.
+Nentaf speichert jede Buchung in ihrer ursprünglichen Währung und rechnet Beträge erst beim Abruf in die Berichtswährung um. Umbuchungen zwischen deinen eigenen Konten werden als eigener Transaktionstyp erfasst. Dazu kommen gemeinsame Arbeitsbereiche, ein gehosteter [MCP-Konnektor](/de/docs/mcp-connector/), die direkte Agent-API und die Möglichkeit, die Open-Source-App selbst zu hosten.
 
 Die App bietet weder automatische Banksynchronisierung noch Anlageverwaltung und kann QDF-, QXF- oder QIF-Dateien nicht direkt importieren. Du kannst Transaktionen manuell erfassen oder einem Agenten einen Kontoauszug oder Kartenexport geben. Prüfe die vorgeschlagenen Zeilen und gib die Änderungen frei. Die [Anleitung zum Import von Kontoauszügen](/blog/how-to-import-bank-statements-into-an-expense-tracker/) (auf Englisch) erklärt die Prüfung und den Kontenabgleich. [Budget-Apps ohne Bankanbindung](/blog/budget-app-without-bank-linking/) (auf Englisch) geht auf Datenschutz und den Aufwand für die Pflege der Daten ein.
 
-Wähle Expense Budget Tracker, wenn nachvollziehbare Buchungen, Buchungen in ihrer jeweiligen Originalwährung, gemeinsame Arbeitsbereiche, Abläufe mit Agenten oder Selbsthosting für dich wichtig sind. Lies vor dem Einstieg in den eigenen Betrieb die [Anleitung zum Selbsthosting für Entwickler](/blog/self-hosted-open-source-budget-tracker-for-developers/) (auf Englisch).
+Wähle Nentaf, wenn nachvollziehbare Buchungen, Buchungen in ihrer jeweiligen Originalwährung, gemeinsame Arbeitsbereiche, Abläufe mit Agenten oder Selbsthosting für dich wichtig sind. Lies vor dem Einstieg in den eigenen Betrieb die [Anleitung zum Selbsthosting für Entwickler](/blog/self-hosted-open-source-budget-tracker-for-developers/) (auf Englisch).
 
 ## Welche Quicken-Exporte sich wo importieren lassen
 
@@ -108,7 +108,7 @@ Die offiziellen Importanleitungen für diese fünf Alternativen beschreiben kein
 
 Diese Exportregeln gelten für Quicken Classic unter Windows. Quicken Classic für Mac hat andere Menüs und unterstützt andere Formate. Prüfe vor dem Umstieg, was deine installierte Version exportieren kann.
 
-| Quelle aus Quicken oder vom Finanzinstitut | Moneydance | Monarch Money | GnuCash | Actual Budget | Expense Budget Tracker |
+| Quelle aus Quicken oder vom Finanzinstitut | Moneydance | Monarch Money | GnuCash | Actual Budget | Nentaf |
 |---|---|---|---|---|---|
 | `.QDF`-Arbeitsdatei | [Moneydance kann Quickens Originaldatei nicht lesen](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif) (auf Englisch). Exportiere zuerst aus Quicken. | Kein direkter Import dokumentiert | Kein direkter Import dokumentiert | Kein direkter Import dokumentiert | Kein direkter Import |
 | `.QXF`-Transferdatei | [Moneydance kann laut Dokumentation kein QXF lesen](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif) (auf Englisch). Nutze einen QIF-Export, falls verfügbar. | Kein direkter Import dokumentiert. Stelle die benötigten Daten per CSV zusammen. | Kein direkter Import dokumentiert. Nutze QIF oder Transaktionsdateien. | Kein direkter Import dokumentiert. Nutze QIF oder Transaktionsdateien. | Kein direkter Import |
@@ -128,7 +128,7 @@ Halte dir beim Test den Rückweg offen, auch wenn der Import im Ziel nicht rück
 2. **Aufgaben rund ums Buchungsjournal auflisten.** Erfasse angebundene Konten, Anlagen, geplante Transaktionen, Rechnungsabläufe, Anhänge, Steuerberichte, eigene Berichte, Währungen sowie Geschäfts- und Mietdaten. Lege für jeden Punkt ein Ziel fest oder lass ihn in Quicken.
 3. **Ein geschlossenes Konto ohne Anlagen wählen.** Ein Giro- oder Kreditkartenkonto mit Rückerstattung und Umbuchung verrät mehr als ein ungewöhnlich einfacher Auszug.
 4. **Eine Quelle wählen.** Verwende für einen Auszugszeitraum entweder einen Quicken-Export oder einen aktuellen Export vom Finanzinstitut. Notiere Anfangssaldo, Schlusssaldo und Transaktionszahl.
-5. **Eine separate Testumgebung nutzen.** Lege eine neue Datei in Moneydance oder GnuCash an, ein Testkonto, ein separates Budget in Actual, ein vorläufiges manuelles Konto in Monarch oder einen neuen Arbeitsbereich in Expense Budget Tracker. Teste getrennt von den Daten, auf die du dich im Alltag verlässt.
+5. **Eine separate Testumgebung nutzen.** Lege eine neue Datei in Moneydance oder GnuCash an, ein Testkonto, ein separates Budget in Actual, ein vorläufiges manuelles Konto in Monarch oder einen neuen Arbeitsbereich in Nentaf. Teste getrennt von den Daten, auf die du dich im Alltag verlässt.
 6. **Erst eine kleine Menge importieren.** Zehn bis zwanzig unterschiedliche Transaktionen reichen, um falsche Vorzeichen, fehlerhafte Datumsangaben, fehlende Zahlungsempfänger, Kategorieprobleme und das Verhalten bei Duplikaten zu erkennen.
 7. **Prüfen, was jede Transaktion bedeutet.** Kontrolliere Vorzeichen, Buchungsdaten, Währungen, aufgeteilte Transaktionen, Rückerstattungen und Umbuchungen. Zwei fehlerhafte Zeilen können sich gegenseitig aufheben, sodass der Schlusssaldo trotzdem plausibel aussieht.
 8. **Den ganzen Zeitraum abgleichen.** Vergleiche den Schlusssaldo im Ziel mit der gewählten Quelle und kläre jede Abweichung. Vergleiche danach die Berichte oder Budgetansichten, die du im Alltag wirklich nutzt.
@@ -140,6 +140,6 @@ Wenn du mehrere Währungen nutzt, nimm eine tatsächliche Umbuchung zwischen zwe
 
 Wähle Moneydance für einen möglichst ähnlichen Desktop-Ersatz mit dokumentiertem QIF-Import. Monarch passt zu einer verwalteten Kontenanbindung mit Haushalts-Dashboard. GnuCash bietet quelloffene Desktop-Buchhaltung mit einem gut dokumentierten QIF-Import. Actual eignet sich für lokal gespeicherte Umschlagbudgets und flexible Transaktionsimporte.
 
-Wähle Expense Budget Tracker, wenn du ein transparentes Buchungsjournal, Buchungen in ihrer ursprünglichen Währung, gemeinsame Arbeitsbereiche und programmierbaren Zugriff brauchst. Als Nutzer startest du in der [verwalteten App](https://app.expense-budget-tracker.com/). Ein Terminal- oder KI-Agent beginnt bei [`https://app.expense-budget-tracker.com/api/agent`](https://app.expense-budget-tracker.com/api/agent). Die Discovery-Antwort liefert die aktuelle Basisadresse der Agent-API, den Anmeldeweg, den MCP-Endpunkt und die unterstützten Aktionen.
+Wähle Nentaf, wenn du ein transparentes Buchungsjournal, Buchungen in ihrer ursprünglichen Währung, gemeinsame Arbeitsbereiche und programmierbaren Zugriff brauchst. Als Nutzer startest du in der [verwalteten App](https://app.nentaf.com/). Ein Terminal- oder KI-Agent beginnt bei [`https://app.nentaf.com/api/agent`](https://app.nentaf.com/api/agent). Die Discovery-Antwort liefert die aktuelle Basisadresse der Agent-API, den Anmeldeweg, den MCP-Endpunkt und die unterstützten Aktionen.
 
 Die passende Alternative deckt deine tatsächlichen Arbeitsabläufe mit möglichst wenigen Lücken ab. Behalte die ursprüngliche Quicken-Datei, bis die neue Lösung für einen abgeschlossenen Zeitraum dieselben Ergebnisse liefert und du weißt, wo du alle übrigen Aufgaben erledigst.

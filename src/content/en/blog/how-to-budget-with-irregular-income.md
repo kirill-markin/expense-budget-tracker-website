@@ -155,7 +155,7 @@ Balances should stay readable per account.
 
 If income arrives in another currency, the system should keep the original transaction honest and only convert when reporting. If this part is currently making the budget feel slippery, this companion piece goes deeper:
 
-- [Multi-Currency Budgeting for Expats in 2026](https://expense-budget-tracker.com/blog/multi-currency-budgeting-for-expats/)
+- [Multi-Currency Budgeting for Expats in 2026](https://nentaf.com/blog/multi-currency-budgeting-for-expats/)
 
 ## I only care about automation if it removes admin work
 
@@ -177,7 +177,7 @@ That is where automation earns its keep. If the result is simply "now you can ch
 
 If imports are the main pain, start here too:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## What I would want from a budget app for irregular income
 
@@ -192,9 +192,9 @@ I would keep the requirements boring.
 
 That is the product shape I trust more than another finance app that mainly assumes payroll simplicity.
 
-## Why Expense Budget Tracker fits this better than most budget tools
+## Why Nentaf fits this better than most budget tools
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a better fit for **budget with irregular income** than a lot of consumer budgeting tools because the product already has the right bones:
+[Nentaf](https://nentaf.com/) is a better fit for **budget with irregular income** than a lot of consumer budgeting tools because the product already has the right bones:
 
 - monthly budget planning
 - balance tracking by account
@@ -204,7 +204,7 @@ That is the product shape I trust more than another finance app that mainly assu
 
 That matters because variable income usually stops being one problem. It becomes three problems at once: planning, timing, and bookkeeping. If those live in separate tools, the system gets fragile fast.
 
-Expense Budget Tracker keeps those parts in one place instead.
+Nentaf keeps those parts in one place instead.
 
 ## The rule I keep coming back to
 

@@ -114,7 +114,7 @@ keywords:
 
 Саме тому резерви на майбутні витрати так добре поєднуються з бюджетом із нульовим залишком. Якщо хочете розібрати цю частину окремо, ось корисний матеріал:
 
-- [Як відстежувати резерви на майбутні витрати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
+- [Як відстежувати резерви на майбутні витрати у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
 
 ## Найпростіший спосіб зіпсувати цей метод
 
@@ -172,7 +172,7 @@ keywords:
 
 Якщо вам ближчий саме конвертний підхід, ось споріднений матеріал:
 
-- [Як вести цифровий конвертний бюджет у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-do-digital-cash-stuffing/)
+- [Як вести цифровий конвертний бюджет у 2026 році](https://nentaf.com/uk/blog/how-to-do-digital-cash-stuffing/)
 
 ## Цей метод стає простішим, коли весь місяць видно в одному місці
 
@@ -189,7 +189,7 @@ keywords:
 
 Якщо хочете окремо заглибитись у роботу з категоріями, почніть тут:
 
-- [Як вести особистий бюджет за категоріями витрат](https://expense-budget-tracker.com/uk/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Як вести особистий бюджет за категоріями витрат](https://nentaf.com/uk/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## Метод працює і тоді, коли дохід нерівний
 
@@ -208,12 +208,12 @@ keywords:
 
 Якщо головна проблема у вас саме в ритмі надходжень, кориснішими будуть ось ці матеріали:
 
-- [Як планувати бюджет при зарплаті раз на два тижні у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-biweekly-paychecks/)
-- [Як планувати бюджет за нерегулярного доходу у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-irregular-income/)
+- [Як планувати бюджет при зарплаті раз на два тижні у 2026 році](https://nentaf.com/uk/blog/how-to-budget-biweekly-paychecks/)
+- [Як планувати бюджет за нерегулярного доходу у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-irregular-income/)
 
-## Де тут стає в пригоді Expense Budget Tracker
+## Де тут стає в пригоді Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для бюджету із нульовим залишком, бо вже підтримує ті речі, без яких цей метод зазвичай починає розсипатися в реальному житті:
+[Nentaf](https://nentaf.com/uk/) добре підходить для бюджету із нульовим залишком, бо вже підтримує ті речі, без яких цей метод зазвичай починає розсипатися в реальному житті:
 
 - щомісячне бюджетування за категоріями з видимістю плану та факту
 - фактичні залишки на різних рахунках і в різних валютах
@@ -226,7 +226,7 @@ keywords:
 
 Якщо для вас важливіша приватність, ніж автоматична синхронізація з банком, поруч добре лягає ще й цей матеріал:
 
-- [Застосунок для бюджету без підключення банку у 2026 році](https://expense-budget-tracker.com/uk/blog/budget-app-without-bank-linking/)
+- [Застосунок для бюджету без підключення банку у 2026 році](https://nentaf.com/uk/blog/budget-app-without-bank-linking/)
 
 ## Корисне правило
 
@@ -246,7 +246,7 @@ keywords:
 
 Якщо вам потрібен саме такий підхід, почніть тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Прочитати гайд із самостійного розгортання](https://expense-budget-tracker.com/uk/docs/self-hosting/)
-- [Прочитати документацію API](https://expense-budget-tracker.com/uk/docs/api/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Прочитати гайд із самостійного розгортання](https://nentaf.com/uk/docs/self-hosting/)
+- [Прочитати документацію API](https://nentaf.com/uk/docs/api/)
 - [Подивитися код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

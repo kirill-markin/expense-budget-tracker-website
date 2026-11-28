@@ -1,6 +1,6 @@
 ---
 title: Panduan Hosting Mandiri
-description: Jalankan Expense Budget Tracker di server Anda sendiri dengan Docker Compose dan Postgres.
+description: Jalankan Nentaf di server Anda sendiri dengan Docker Compose dan Postgres.
 ---
 
 ## Persyaratan

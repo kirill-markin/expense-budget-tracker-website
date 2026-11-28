@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_PL = {
   locale: "pl",
-  title: "Expense Budget Tracker – aplikacja open source do finansów osobistych",
+  title: "Nentaf – aplikacja open source do finansów osobistych",
   description:
     "Aplikacja z otwartym kodem źródłowym do śledzenia wydatków i planowania budżetu. Obsługuje wiele walut i oferuje panele finansowe, serwer MCP w chmurze oraz API dla agentów.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_PL = {
         "Aplikacja z otwartym kodem źródłowym do finansów osobistych. Obsługuje wiele walut i oferuje planowanie budżetu, panele finansowe oraz konfigurację przez agenta. Podaj Claude Code, Codex lub OpenClaw adres dokumentu z opisem API i przekaż kod weryfikacyjny z e-maila. Agent zajmie się resztą.",
       primaryLink: {
         label: "Zacznij korzystać",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "Zobacz na GitHubie",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_PL = {
       },
       hintText: "Podaj ten adres klientowi obsługującemu zdalne połączenia MCP i OAuth",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_PL = {
         {
           title: "MCP i API dla agentów",
           description:
-            "Połącz klienta obsługującego zdalne połączenia MCP i OAuth. Do odczytu danych finansowych potrzebny jest zakres expenses:read. Klient może też poprosić o opcjonalny zakres expenses:write, który pojawia się na ekranie zgody OAuth i pozwala dodawać, zmieniać i usuwać dane. Agent działający w terminalu lub wysyłający bezpośrednie żądania HTTP zaczyna od GET https://api.expense-budget-tracker.com/v1/, a następnie korzysta z API dla agentów z kluczem ApiKey.",
+            "Połącz klienta obsługującego zdalne połączenia MCP i OAuth. Do odczytu danych finansowych potrzebny jest zakres expenses:read. Klient może też poprosić o opcjonalny zakres expenses:write, który pojawia się na ekranie zgody OAuth i pozwala dodawać, zmieniać i usuwać dane. Agent działający w terminalu lub wysyłający bezpośrednie żądania HTTP zaczyna od GET https://api.nentaf.com/v1/, a następnie korzysta z API dla agentów z kluczem ApiKey.",
         },
         {
           title: "Izolacja obszarów roboczych",

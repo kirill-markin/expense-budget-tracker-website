@@ -1,13 +1,13 @@
 ---
 title: MCP 连接器
-description: 使用 OAuth 将 MCP 客户端连接到 Expense Budget Tracker，安全查询或更新财务数据。
+description: 使用 OAuth 将 MCP 客户端连接到 Nentaf，安全查询或更新财务数据。
 ---
 
 ## 概览
 
-Expense Budget Tracker 提供托管的 Model Context Protocol（MCP）连接器，地址为：
+Nentaf 提供托管的 Model Context Protocol（MCP）连接器，地址为：
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 该端点使用 Streamable HTTP 和 OAuth。请将此 URL 提供给支持远程 Streamable HTTP 服务器和 OAuth 发现的 MCP 客户端。授权流程会打开浏览器，让你登录并批准访问权限。
 
@@ -17,15 +17,15 @@ Expense Budget Tracker 提供托管的 Model Context Protocol（MCP）连接器�
 
 托管连接器在以下地址发布受保护资源元数据：
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 该元数据会将客户端引导到授权服务器。授权服务器元数据位于：
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 兼容的客户端会按以下流程连接：
 
-1. 连接到 `https://mcp.expense-budget-tracker.com/mcp`，并发现受保护资源元数据。
+1. 连接到 `https://mcp.nentaf.com/mcp`，并发现受保护资源元数据。
 2. 以公共 OAuth 客户端的身份完成动态注册，不使用客户端密钥。
 3. 启动 Authorization Code 流程，并在用户的浏览器中打开授权 URL。
 4. 每次授权请求都使用 PKCE。唯一支持的代码质询方法是 `S256`。
@@ -84,4 +84,4 @@ Expense Budget Tracker 提供托管的 Model Context Protocol（MCP）连接器�
 
 获得授权的 MCP 客户端可以读取财务数据；取得 `expenses:write` 后还可以修改数据。连接前，请查看[隐私政策](/zh/privacy/)以及客户端自身的数据处理政策。
 
-上述托管 URL 仅适用于 Expense Budget Tracker 的托管服务。自行部署时，请先阅读[自托管指南](/zh/docs/self-hosting/)，并为自己的域名配置 MCP 端点和 OAuth 元数据。实现代码位于[源代码仓库](https://github.com/kirill-markin/expense-budget-tracker)。
+上述托管 URL 仅适用于 Nentaf 的托管服务。自行部署时，请先阅读[自托管指南](/zh/docs/self-hosting/)，并为自己的域名配置 MCP 端点和 OAuth 元数据。实现代码位于[源代码仓库](https://github.com/kirill-markin/expense-budget-tracker)。

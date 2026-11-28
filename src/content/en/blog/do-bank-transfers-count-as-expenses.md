@@ -58,7 +58,7 @@ This matrix prevents two different mistakes: calling every outgoing transfer an 
 
 A checking-to-savings move is the cleanest case. Checking falls by $500, savings rises by $500, and the total inside the boundary does not change. Record both sides. With only the withdrawal, cash appears to vanish; with only the deposit, savings looks like new income.
 
-That paired-account approach also scales when you [budget with multiple bank accounts](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/). A savings transfer is not an expense when both accounts are tracked. A spending category called “Transfers” cannot connect their balances and makes the expense report less useful.
+That paired-account approach also scales when you [budget with multiple bank accounts](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/). A savings transfer is not an expense when both accounts are tracked. A spending category called “Transfers” cannot connect their balances and makes the expense report less useful.
 
 ### A card payment settles earlier spending
 
@@ -66,11 +66,11 @@ A credit card has an extra step. Suppose you buy $84 of groceries on the card an
 
 [Monarch’s transfer guidance](https://help.monarch.com/hc/en-us/articles/360048393292-Transfers-and-Credit-Card-Payments) documents the original card charge as the expense and the later payment as a transfer. Chase likewise says [transfers and payments between accounts included in its budgeting tool are not included in the budget](https://www.chase.com/personal/financial-tools/build/spending-budget).
 
-If the card sits outside your tracked accounts, the classification still depends on what you already recorded. Manually entered card purchases should not be counted again at payment. If you record no purchase detail, the payment is a real cash outflow, but one lump sum will hide the groceries, travel, and subscriptions behind it. Split or import the card activity when category accuracy matters. [How to Budget With Credit Cards](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/) covers the full workflow.
+If the card sits outside your tracked accounts, the classification still depends on what you already recorded. Manually entered card purchases should not be counted again at payment. If you record no purchase detail, the payment is a real cash outflow, but one lump sum will hide the groceries, travel, and subscriptions behind it. Split or import the card activity when category accuracy matters. [How to Budget With Credit Cards](https://nentaf.com/blog/how-to-budget-with-credit-cards/) covers the full workflow.
 
 ### Choose one method for cash
 
-Cash gives you a similar choice. With a tracked cash wallet, a $100 ATM withdrawal is a transfer into cash and the later cash purchases are expenses. Without that wallet, you can treat the withdrawal as a coarse cash expense or later break it into actual uses. Keeping both records would double count the same money. [How to Track Cash Expenses](https://expense-budget-tracker.com/blog/how-to-track-cash-expenses/) compares those two methods.
+Cash gives you a similar choice. With a tracked cash wallet, a $100 ATM withdrawal is a transfer into cash and the later cash purchases are expenses. Without that wallet, you can treat the withdrawal as a coarse cash expense or later break it into actual uses. Keeping both records would double count the same money. [How to Track Cash Expenses](https://nentaf.com/blog/how-to-track-cash-expenses/) compares those two methods.
 
 ## P2P payments are classified by purpose
 
@@ -78,7 +78,7 @@ Sending money through a bank or payment app does not make it an internal transfe
 
 In the other direction, if you paid the full $72 and receive $36 back, recording the receipt as salary would inflate income. A category-based budget can offset the original dining expense so your reported share remains $36. Another consistent reimbursement method can also work; the important detail is that the receipt remains connected to the original cost.
 
-This treatment applies to reimbursements, not every payment between friends. Repaying money you borrowed is a balance settlement, while paying your share of a purchase records the underlying expense. [How to Track Reimbursable Expenses](https://expense-budget-tracker.com/blog/how-to-track-reimbursable-expenses/) has more examples.
+This treatment applies to reimbursements, not every payment between friends. Repaying money you borrowed is a balance settlement, while paying your share of a purchase records the underlying expense. [How to Track Reimbursable Expenses](https://nentaf.com/blog/how-to-track-reimbursable-expenses/) has more examples.
 
 ## Planned outflow does not always mean expense
 
@@ -96,11 +96,11 @@ Suppose €1,000 leaves a euro account and $1,080 arrives in a dollar account. I
 
 Each leg should match its own statement. Do not copy the source number into the destination or overwrite either original amount with a converted reporting value. If the provider posts a separate €6 conversion fee, record that as spending. If no separate charge appears, do not invent one; the difference between the two legs may already reflect the quoted rate or spread.
 
-Reports can translate both legs into one reporting currency under a consistent date-based FX policy while retaining the original entries. [Multi-Currency Budgeting for Expats](https://expense-budget-tracker.com/blog/multi-currency-budgeting-for-expats/) explains that reporting layer in more detail.
+Reports can translate both legs into one reporting currency under a consistent date-based FX policy while retaining the original entries. [Multi-Currency Budgeting for Expats](https://nentaf.com/blog/multi-currency-budgeting-for-expats/) explains that reporting layer in more detail.
 
-## How to record bank transfers in Expense Budget Tracker
+## How to record bank transfers in Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) stores one ledger row per account movement. Negative amounts leave an account; positive amounts enter it. That sign convention applies throughout the example below.
+[Nentaf](https://nentaf.com/) stores one ledger row per account movement. Negative amounts leave an account; positive amounts enter it. That sign convention applies throughout the example below.
 
 | Event | Account | Amount | `kind` | `category` | `event_id` |
 |---|---|---:|---|---|---|
@@ -119,7 +119,7 @@ The shared event explains why two account statements describe one transfer. Spen
 
 ## Check an ambiguous transfer before saving it
 
-When a line appears during a [bank statement import](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/), check five details:
+When a line appears during a [bank statement import](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/), check five details:
 
 1. Identify the source and destination, not just the bank’s label.
 2. Decide whether each side is inside your tracked boundary.
@@ -127,6 +127,6 @@ When a line appears during a [bank statement import](https://expense-budget-trac
 4. Preserve one movement for every tracked account, using actual amounts in each currency.
 5. Separate interest and explicit fees from principal or transfer legs.
 
-Pairing two statements may require allowing for posting delays, but it should not require equal numbers across currencies. If the balances still disagree after classification, use a separate [budget reconciliation](https://expense-budget-tracker.com/blog/how-to-reconcile-your-budget-with-your-bank-balance/) workflow to find missing or duplicate entries.
+Pairing two statements may require allowing for posting delays, but it should not require equal numbers across currencies. If the balances still disagree after classification, use a separate [budget reconciliation](https://nentaf.com/blog/how-to-reconcile-your-budget-with-your-bank-balance/) workflow to find missing or duplicate entries.
 
 To **track transfers between accounts** cleanly, preserve the movement in the ledger and keep two questions separate: how much cash must leave, and how much cost should the expense report count?

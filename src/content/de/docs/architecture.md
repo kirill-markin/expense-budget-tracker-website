@@ -46,6 +46,6 @@ Die Umgebungsvariable `AUTH_MODE` unterstützt zwei Modi.
 
 Für programmatische Clients ist `GET /v1/` der öffentliche Discovery-Endpunkt. Agenten melden sich per E-Mail-Einmalcode auf der Auth-Domain an und erhalten einen langfristig gültigen ApiKey. Danach führen sie SQL über die programmatische Schnittstelle in API Gateway aus.
 
-MCP-fähige Clients verbinden sich separat mit `https://mcp.expense-budget-tracker.com/mcp`. Der Pfad hat eine eigene HTTP-API in API Gateway und eine eigene Lambda-Funktion für MCP. Die interaktive Autorisierung erfolgt über OAuth im Browser auf der Auth-Domain.
+MCP-fähige Clients verbinden sich separat mit `https://mcp.nentaf.com/mcp`. Der Pfad hat eine eigene HTTP-API in API Gateway und eine eigene Lambda-Funktion für MCP. Die interaktive Autorisierung erfolgt über OAuth im Browser auf der Auth-Domain.
 
 Jeder Nutzer erhält einen getrennten Arbeitsbereich. RLS-Richtlinien prüfen bei jeder Abfrage die Mitgliedschaft, auch bei SQL-Anfragen von Programmen.

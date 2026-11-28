@@ -195,9 +195,9 @@ The opinion says Covered EWA is not credit under federal Regulation Z. It does n
 
 This advisory opinion is interpretive guidance and says it does not have the force or effect of law. Product mechanics, other federal law, state law, and later legal changes can still matter. The budgeting method in this article does not classify any specific product.
 
-## Record advances in Expense Budget Tracker without double counting
+## Record advances in Nentaf without double counting
 
-[Expense Budget Tracker](/features/) uses signed ledger movements for income, spending, and transfers. To keep wage income and provider charges accurate, create an account named `EWA clearing`. This is a synthetic bookkeeping account, not a bank account and not a legal classification of the transaction.
+[Nentaf](/features/) uses signed ledger movements for income, spending, and transfers. To keep wage income and provider charges accurate, create an account named `EWA clearing`. This is a synthetic bookkeeping account, not a bank account and not a legal classification of the transaction.
 
 For the employer-integrated example, enter these manual movements:
 

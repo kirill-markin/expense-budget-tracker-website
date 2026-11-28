@@ -106,8 +106,8 @@ El calendario cambia. La preparación mensual no debería cambiar.
 
 Esta configuración encaja especialmente bien junto con:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Uno resuelve la lógica del ahorro. El otro se asegura de que la fecha de vencimiento no aparezca por sorpresa en la cuenta equivocada.
 
@@ -135,8 +135,8 @@ Si vives en un estado o condado que emite una liquidación complementaria más a
 
 Para la parte más amplia de ser propietario, estas dos guías combinan bien:
 
-- [Cómo presupuestar el seguro de hogar en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-homeowners-insurance/)
-- [Cómo presupuestar el mantenimiento del hogar en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-home-maintenance/)
+- [Cómo presupuestar el seguro de hogar en 2026](https://nentaf.com/es/blog/how-to-budget-for-homeowners-insurance/)
+- [Cómo presupuestar el mantenimiento del hogar en 2026](https://nentaf.com/es/blog/how-to-budget-for-home-maintenance/)
 
 ## Lee el aviso antes de que cambie el pago
 
@@ -165,7 +165,7 @@ Si piensas recurrir una valoración, yo seguiría presupuestando con la factura 
 
 Ese último problema de coordinación entre cuentas importa si repartes las facturas anuales entre cuenta corriente y ahorro. Si el calendario se te empieza a enredar, esta guía ayuda:
 
-- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## No mezcles los impuestos sobre la propiedad con el fondo de emergencia
 
@@ -185,11 +185,11 @@ Si todo eso se mezcla, el presupuesto empieza a mentir sobre el colchón de segu
 
 Este artículo es útil si esa línea ya se ha vuelto borrosa:
 
-- [Cómo llevar el control de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo llevar el control de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/features/) encaja en este flujo porque los impuestos sobre la propiedad no son solo un pago. Son un objetivo por categoría, un problema de saldo entre cuentas y, a veces, una cuestión de coordinación entre varias personas en casa.
+[Nentaf](https://nentaf.com/es/features/) encaja en este flujo porque los impuestos sobre la propiedad no son solo un pago. Son un objetivo por categoría, un problema de saldo entre cuentas y, a veces, una cuestión de coordinación entre varias personas en casa.
 
 Lo que realmente ayuda aquí:
 
@@ -203,7 +203,7 @@ Eso basta para llevar en serio el objetivo de **fondo para impuestos sobre la pr
 
 Si estás montando todo el año en lugar de una sola categoría, esta guía también viene bien:
 
-- [Cómo hacer un presupuesto anual en 2026](https://expense-budget-tracker.com/es/blog/how-to-make-an-annual-budget/)
+- [Cómo hacer un presupuesto anual en 2026](https://nentaf.com/es/blog/how-to-make-an-annual-budget/)
 
 ## La configuración que yo usaría de verdad
 

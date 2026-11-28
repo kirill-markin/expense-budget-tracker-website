@@ -44,7 +44,7 @@ export const PRICING_PAGE_CONTENT_ES: PageContent = {
           ],
           cta: {
             label: "Crear cuenta",
-            href: "https://app.expense-budget-tracker.com",
+            href: "https://app.nentaf.com",
           },
         },
       ],

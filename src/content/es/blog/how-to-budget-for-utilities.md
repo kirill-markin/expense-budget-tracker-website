@@ -91,7 +91,7 @@ Aquí hay dos formas prácticas de hacerlo.
 
 Si tu presupuesto gestiona bien los saldos acumulados, los meses tranquilos pueden dejar margen para los más caros. Si prefieres separar mejor las cosas, crea un pequeño colchón para picos de suministros y fináncialo antes de que empiece la temporada cara.
 
-Es una versión más concreta del sistema general que explico en [Cómo presupuestar gastos variables en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-variable-expenses/). Los suministros merecen su propia configuración porque sus subidas son lo bastante estacionales como para planificarlas, no lo bastante aleatorias como para fingir que no existen.
+Es una versión más concreta del sistema general que explico en [Cómo presupuestar gastos variables en 2026](https://nentaf.com/es/blog/how-to-budget-variable-expenses/). Los suministros merecen su propia configuración porque sus subidas son lo bastante estacionales como para planificarlas, no lo bastante aleatorias como para fingir que no existen.
 
 ## Las facturas estacionales de suministros suelen seguir un patrón
 
@@ -164,14 +164,14 @@ No hace falta vigilar los suministros cada día. Sí conviene revisarlos rápido
 
 Si la parte complicada es más bien el calendario de pagos, eso es un problema distinto al de las cifras de la categoría. En ese caso, estos artículos complementarios encajan mejor:
 
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 La categoría responde a cuánto. El calendario y la estructura de cuentas responden a cuándo y desde dónde.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/features/) encaja en este flujo de trabajo porque lo útil aquí no son trucos específicos para suministros. Son las herramientas básicas que mantienen la categoría bajo control:
+[Nentaf](https://nentaf.com/es/features/) encaja en este flujo de trabajo porque lo útil aquí no son trucos específicos para suministros. Son las herramientas básicas que mantienen la categoría bajo control:
 
 - importes planificados frente al gasto real en la cuadrícula del presupuesto
 - seguimiento de saldos de cuentas para mantener visible desde qué cuenta se paga

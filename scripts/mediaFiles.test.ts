@@ -23,7 +23,7 @@ test("marketing paths resolve to imported media and missing assets fail explicit
   assert.ok(marketingMediaManifest.length > 0);
   for (const media of marketingMediaManifest) {
     assert.equal(resolveMarketingMediaUrl(media.publicPath), media.url);
-    assert.equal(resolveMarketingMediaUrl(`https://expense-budget-tracker.com${media.publicPath}`), media.url);
+    assert.equal(resolveMarketingMediaUrl(`https://nentaf.com${media.publicPath}`), media.url);
     assert.equal(resolveMarketingMediaUrl(media.url), media.url);
   }
   assert.equal(resolveMarketingMediaUrl("/logo.svg"), "/logo.svg");

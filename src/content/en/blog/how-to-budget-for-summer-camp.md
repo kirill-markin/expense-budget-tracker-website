@@ -47,7 +47,7 @@ A lower weekly rate can still become the more expensive option once you add:
 
 If the bigger childcare category is already muddy, this companion article is the better foundation:
 
-- [How to Budget for Childcare Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-childcare-expenses/)
+- [How to Budget for Childcare Expenses in 2026](https://nentaf.com/blog/how-to-budget-for-childcare-expenses/)
 
 ## Start with the real summer calendar, not the brochure
 
@@ -106,7 +106,7 @@ If you are reading this late, the idea still works. The horizon just gets shorte
 
 For the mechanics behind that setup:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Separate care weeks from premium weeks
 
@@ -179,7 +179,7 @@ Best when you prefer fewer lines but still want visibility.
 
 If category design is the real problem underneath the stress, start here:
 
-- [How to Manage a Personal Budget with Expense Categories](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [How to Manage a Personal Budget with Expense Categories](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## Hidden camp costs are where the budget starts lying
 
@@ -221,7 +221,7 @@ Once that is clear, the workflow gets simpler:
 
 If the account setup itself is part of the stress:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## A tax refund can pre-fund the expensive part of summer
 
@@ -237,11 +237,11 @@ That is usually better than letting the refund disappear into general checking a
 
 If that is the money source you are working with:
 
-- [How to Budget Your Tax Refund in 2026](https://expense-budget-tracker.com/blog/how-to-budget-your-tax-refund/)
+- [How to Budget Your Tax Refund in 2026](https://nentaf.com/blog/how-to-budget-your-tax-refund/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because summer camp budgeting is mostly a visibility problem:
+[Nentaf](https://nentaf.com/features/) fits this workflow because summer camp budgeting is mostly a visibility problem:
 
 - a monthly budget grid for planned versus actual categories
 - category structure that can keep camp separate from regular childcare

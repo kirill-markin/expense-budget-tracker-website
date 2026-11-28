@@ -69,9 +69,9 @@ keywords:
 
 إذا كان الشهر نفسه ما يزال غير مستقر، فهذه المقالات المرافقة هي نقطة البداية الأفضل:
 
-- [كيف تضع ميزانية تقشّف أساسية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-make-a-bare-bones-budget/)
-- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
-- [كيف تسبق ميزانيتك بشهر في 2026](https://expense-budget-tracker.com/ar/blog/how-to-get-a-month-ahead/)
+- [كيف تضع ميزانية تقشّف أساسية في 2026](https://nentaf.com/ar/blog/how-to-make-a-bare-bones-budget/)
+- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://nentaf.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
+- [كيف تسبق ميزانيتك بشهر في 2026](https://nentaf.com/ar/blog/how-to-get-a-month-ahead/)
 
 ## أعد البناء على مراحل حتى يظل الهدف قابلًا للاستخدام
 
@@ -87,7 +87,7 @@ keywords:
 
 المكسب الأول عملي، لا مبهر. إذا هبط الصندوق من 9,000 دولار إلى 6,200 دولار، فقد تكون العتبة المفيدة التالية هي مبلغ تحمّل واحد، أو شهر واحد من الأساسيات، أو أي رقم يجعل المفاجأة التالية أقل كلفة. وإذا اقترب الصندوق من الصفر، تصبح هذه الوسادة الأولى أهم من أي شيء آخر.
 
-إذا لم تكن قد حددت الهدف الطويل الأجل بوضوح بعد، فاقرأ بعد ذلك [كم يجب أن يكون حجم صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-much-emergency-fund-should-i-have/).
+إذا لم تكن قد حددت الهدف الطويل الأجل بوضوح بعد، فاقرأ بعد ذلك [كم يجب أن يكون حجم صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-much-emergency-fund-should-i-have/).
 
 ## افصل إعادة بناء الطوارئ الحقيقية عن التكاليف المستقبلية المتوقعة
 
@@ -112,8 +112,8 @@ keywords:
 
 هذه المقالات المرافقة مفيدة إذا كانت هذه الضبابية هي أصل المشكلة:
 
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
-- [كيف تتابع الصناديق المخصصة في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع الصناديق المخصصة في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## اختر طريقة واحدة لإعادة التعبئة تستطيع تكرارها
 
@@ -162,7 +162,7 @@ keywords:
 
 هذا يبقي إعادة البناء مستمرة حتى خلال الأشهر الأضعف.
 
-إذا كان تقلب الدخل هو المشكلة الأساسية، فمقالة [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-irregular-income/) تتوسع أكثر.
+إذا كان تقلب الدخل هو المشكلة الأساسية، فمقالة [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://nentaf.com/ar/blog/how-to-budget-with-irregular-income/) تتوسع أكثر.
 
 ## يجب أن يأتي المال من مصدر محدد
 
@@ -210,7 +210,7 @@ keywords:
 - عدم تجويع البقالة أو المرافق أو النقل من أجل الوصول إلى هدف ادخار
 - استخدام مساهمة أصغر إذا لزم الأمر، بشرط أن تبقى فعلًا في مكانها
 
-إذا كان التوتر الحقيقي هو بين الدين والادخار، فالمقالة المرافقة الأفضل هي [هل تسدد الديون أم تبني صندوق طوارئ أولًا في 2026](https://expense-budget-tracker.com/ar/blog/pay-off-debt-or-build-emergency-fund-first/).
+إذا كان التوتر الحقيقي هو بين الدين والادخار، فالمقالة المرافقة الأفضل هي [هل تسدد الديون أم تبني صندوق طوارئ أولًا في 2026](https://nentaf.com/ar/blog/pay-off-debt-or-build-emergency-fund-first/).
 
 ## إذا كان الصندوق غطى فواتير عادية، فاعتبر ذلك إشارة من الميزانية
 
@@ -235,7 +235,7 @@ keywords:
 - نقل التكاليف السنوية إلى صناديق مخصصة
 - إعادة توزيع مواعيد الفواتير عبر الرواتب
 
-إذا كان السبب هو انقطاع في العمل، فمقالة [كيف تضع ميزانية بعد تسريح من العمل في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-after-a-layoff/) هي على الأرجح المقالة الأنسب أولًا.
+إذا كان السبب هو انقطاع في العمل، فمقالة [كيف تضع ميزانية بعد تسريح من العمل في 2026](https://nentaf.com/ar/blog/how-to-budget-after-a-layoff/) هي على الأرجح المقالة الأنسب أولًا.
 
 ## امنح خطة إعادة البناء خط توقف واضحًا
 
@@ -270,9 +270,9 @@ keywords:
 
 خمس دقائق تكفي إذا كانت الفئات والأرصدة كلها موجودة في مكان واحد أصلًا.
 
-## أين يأتي دور Expense Budget Tracker
+## أين يأتي دور Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مفيد في سيناريو **كيف تعيد بناء صندوق الطوارئ** لأن هذه ليست مجرد مسألة حساب ادخار. بل هي مسألة وضوح كامل للميزانية.
+[Nentaf](https://nentaf.com/ar/) مفيد في سيناريو **كيف تعيد بناء صندوق الطوارئ** لأن هذه ليست مجرد مسألة حساب ادخار. بل هي مسألة وضوح كامل للميزانية.
 
 الأجزاء المفيدة هنا عملية جدًا:
 
@@ -285,12 +285,12 @@ keywords:
 
 إذا كانت البيانات الأساسية فوضوية، فابدأ أولًا باستيراد الحسابات بشكل نظيف:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 وإذا كنت تريد إعداد المنتج بشكل أشمل، فهذه الصفحات الأساسية موجودة أيضًا:
 
-- [المزايا](https://expense-budget-tracker.com/ar/features/)
-- [البدء](https://expense-budget-tracker.com/ar/docs/getting-started/)
+- [المزايا](https://nentaf.com/ar/features/)
+- [البدء](https://nentaf.com/ar/docs/getting-started/)
 
 ## القاعدة الأفضل
 

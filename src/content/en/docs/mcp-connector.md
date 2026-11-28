@@ -1,13 +1,13 @@
 ---
 title: MCP Connector
-description: Connect an MCP client to Expense Budget Tracker with OAuth and safely query or update financial data.
+description: Connect an MCP client to Nentaf with OAuth and safely query or update financial data.
 ---
 
 ## Overview
 
-Expense Budget Tracker provides a hosted Model Context Protocol (MCP) connector at:
+Nentaf provides a hosted Model Context Protocol (MCP) connector at:
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 The endpoint uses Streamable HTTP and OAuth. Give this URL to an MCP client that supports remote Streamable HTTP servers and OAuth discovery. The authorization flow opens a browser so you can sign in and approve access.
 
@@ -17,15 +17,15 @@ The connector does not use an API key. OAuth access and refresh tokens are the M
 
 The hosted connector publishes its protected-resource metadata at:
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 That metadata points clients to the authorization server. Its metadata is available at:
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 A compatible client follows this flow:
 
-1. Connect to `https://mcp.expense-budget-tracker.com/mcp` and discover the protected-resource metadata.
+1. Connect to `https://mcp.nentaf.com/mcp` and discover the protected-resource metadata.
 2. Register dynamically as a public OAuth client. A client secret is not used.
 3. Start the Authorization Code flow and open the authorization URL in the user's browser.
 4. Use PKCE for every authorization request. The only supported code challenge method is `S256`.
@@ -84,4 +84,4 @@ The server restricts the SQL surface and exposed relations. These controls compl
 
 An authorized MCP client can read financial data and, with `expenses:write`, change it. Review the [Privacy Policy](/privacy/) and the client's own data-handling policy before connecting it.
 
-The hosted URLs above apply only to the managed Expense Budget Tracker service. For your own deployment, start with the [Self-Hosting Guide](/docs/self-hosting/) and configure the MCP endpoint and OAuth metadata for your domains. The implementation is available in the [source repository](https://github.com/kirill-markin/expense-budget-tracker).
+The hosted URLs above apply only to the managed Nentaf service. For your own deployment, start with the [Self-Hosting Guide](/docs/self-hosting/) and configure the MCP endpoint and OAuth metadata for your domains. The implementation is available in the [source repository](https://github.com/kirill-markin/expense-budget-tracker).

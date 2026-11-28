@@ -81,7 +81,7 @@ This monthly review is where the real insight happens. You'll spot patterns you 
 
 ## A real-world example
 
-Kirill Markin, the maintainer of Expense Budget Tracker, has been using this exact methodology for over five years — for both his companies and personal finances. He wrote a detailed article about his setup: [How I Use AI to Handle My Expenses from Bank Accounts and Budget](https://kirill-markin.com/articles/ai-expense-tracking-bank-accounts-budget/).
+Kirill Markin, the maintainer of Nentaf, has been using this exact methodology for over five years — for both his companies and personal finances. He wrote a detailed article about his setup: [How I Use AI to Handle My Expenses from Bank Accounts and Budget](https://kirill-markin.com/articles/ai-expense-tracking-bank-accounts-budget/).
 
 The short version: he drops bank statements into an AI agent once a week, the agent categorizes everything and checks balances, and he maintains a 12-month rolling forecast that he uses to make actual financial decisions. The method started when a financial advisor showed him how companies do budgeting — and he just applied the same approach to his personal money.
 
@@ -89,6 +89,6 @@ The short version: he drops bank statements into an AI agent once a week, the ag
 
 You can start with a spreadsheet. Create the rows (categories), columns (months), and start filling in numbers. That alone will change how you think about money.
 
-If you want the AI integration and multi-currency support out of the box, [Expense Budget Tracker](https://expense-budget-tracker.com/) is free and open source. You can use the hosted version or [self-host it](https://github.com/kirill-markin/expense-budget-tracker) on your own servers.
+If you want the AI integration and multi-currency support out of the box, [Nentaf](https://nentaf.com/) is free and open source. You can use the hosted version or [self-host it](https://github.com/kirill-markin/expense-budget-tracker) on your own servers.
 
 The tool matters less than the habit. Pick something, categorize every transaction, maintain a forecast, and review it monthly. That's the whole system.

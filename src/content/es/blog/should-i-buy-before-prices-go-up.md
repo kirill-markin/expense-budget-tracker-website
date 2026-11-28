@@ -214,11 +214,11 @@ Tanto el BLS como el USDA apuntan a la misma realidad general a mediados de 2026
 
 Si las categorías que se están desviando son la electricidad, el combustible y los costes domésticos del verano, la solución más duradera es recalcular el mes y actualizar el plan. [Cómo presupuestar los suministros en 2026](/es/blog/how-to-budget-for-utilities/), [Cómo ajustar el presupuesto ante la subida de la gasolina en 2026](/es/blog/how-to-budget-for-higher-gas-prices/) y [Cómo hacer una auditoría de gastos en 2026](/es/blog/how-to-do-a-spending-audit/) son más útiles que otra carrera de pánico para comprar productos de papel.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
 Este tipo de decisión es más fácil cuando el presupuesto muestra con claridad el calendario y el dinero disponible, en lugar de limitarse a enseñar totales por categoría.
 
-[Expense Budget Tracker](/es/) resulta útil aquí por varias razones prácticas:
+[Nentaf](/es/) resulta útil aquí por varias razones prácticas:
 
 - puedes mantener una categoría separada para compras domésticas al por mayor en vez de dejar que distorsionen la compra
 - la cuadrícula del presupuesto muestra el gasto previsto frente al real, lo que hace más fácil ver si abastecerte de verdad ahorró dinero o solo adelantó gasto

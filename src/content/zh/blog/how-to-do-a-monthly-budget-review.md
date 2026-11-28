@@ -40,7 +40,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 就这些。
 
-如果你的交易记录现在还是一团乱，先做更深一层的清理。这篇文章默认你的系统大致能用，现在缺的是一套稳定的月末关账流程。如果你先需要做诊断，可以从这篇开始：[2026 年如何做支出审计](https://expense-budget-tracker.com/zh/blog/how-to-do-a-spending-audit/)。
+如果你的交易记录现在还是一团乱，先做更深一层的清理。这篇文章默认你的系统大致能用，现在缺的是一套稳定的月末关账流程。如果你先需要做诊断，可以从这篇开始：[2026 年如何做支出审计](https://nentaf.com/zh/blog/how-to-do-a-spending-audit/)。
 
 ## 开始前先把这些东西打开
 
@@ -69,7 +69,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 如果你的数据现在散落在银行应用、PDF 和 CSV 里，先把它们收拢起来。用对账单导入流程先把基础打好，会比靠记忆倒推这个月轻松得多：
 
-- [2026 年如何把银行对账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行对账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 月度预算复盘清单
 
@@ -96,9 +96,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 如果工资到账时间总是在扭曲你的月份判断，直接看对应发薪频率的那篇会更有用：
 
-- [2026 年如何为双周发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-biweekly-paychecks/)
-- [2026 年如何为每周发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-weekly-paychecks/)
-- [2026 年如何为按月发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-monthly-paychecks/)
+- [2026 年如何为双周发薪做预算](https://nentaf.com/zh/blog/how-to-budget-biweekly-paychecks/)
+- [2026 年如何为每周发薪做预算](https://nentaf.com/zh/blog/how-to-budget-weekly-paychecks/)
+- [2026 年如何为按月发薪做预算](https://nentaf.com/zh/blog/how-to-budget-monthly-paychecks/)
 
 ### 3. 在相信分类总额之前，先把余额对上
 
@@ -116,7 +116,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 如果问题本身就出在余额对不上，这篇完整指南更适合先看：
 
-- [2026 年如何让预算和银行余额对上](https://expense-budget-tracker.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [2026 年如何让预算和银行余额对上](https://nentaf.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 ### 4. 把那些看起来像支出、其实不是的项目剥出去
 
@@ -135,8 +135,8 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 相关指南：
 
-- [2026 年如何在预算里记录退款](https://expense-budget-tracker.com/zh/blog/how-to-track-refunds-in-your-budget/)
-- [2026 年如何记录可报销支出](https://expense-budget-tracker.com/zh/blog/how-to-track-reimbursable-expenses/)
+- [2026 年如何在预算里记录退款](https://nentaf.com/zh/blog/how-to-track-refunds-in-your-budget/)
+- [2026 年如何记录可报销支出](https://nentaf.com/zh/blog/how-to-track-reimbursable-expenses/)
 
 ### 5. 按分类比较计划值和实际值
 
@@ -162,7 +162,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 如果你的分类本身太模糊，根本解释不了行为，那就先修分类系统，再谈改习惯：
 
-- [2026 年如何用支出分类管理个人预算](https://expense-budget-tracker.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [2026 年如何用支出分类管理个人预算](https://nentaf.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ### 6. 把一次性偏差和重复出现的模式分开
 
@@ -204,9 +204,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 适合继续看的相关文章：
 
-- [2026 年如何追踪订阅支出](https://expense-budget-tracker.com/zh/blog/how-to-track-subscriptions/)
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何追踪订阅支出](https://nentaf.com/zh/blog/how-to-track-subscriptions/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ### 8. 在关掉页面之前，先把下个月的数字设好
 
@@ -223,7 +223,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 如果这个月糟到你需要重置，下一步直接看这篇：
 
-- [2026 年超支后如何重置预算](https://expense-budget-tracker.com/zh/blog/how-to-reset-your-budget-after-overspending/)
+- [2026 年超支后如何重置预算](https://nentaf.com/zh/blog/how-to-reset-your-budget-after-overspending/)
 
 ### 9. 写下三条决定，然后到此为止
 
@@ -290,9 +290,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 如果其中有几条你觉得很熟悉，也没关系，这很正常。大多数时候，修正它们并不需要大动作。
 
-## Expense Budget Tracker 在这套流程里适合扮演什么角色
+## Nentaf 在这套流程里适合扮演什么角色
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合这种**每月预算复盘**，因为月末关账需要的东西都能待在一个地方，而不是分散在四个工具里：
+[Nentaf](https://nentaf.com/zh/) 很适合这种**每月预算复盘**，因为月末关账需要的东西都能待在一个地方，而不是分散在四个工具里：
 
 - 分类和实际支出
 - 账户余额
@@ -302,7 +302,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 这个组合很重要，因为一旦支出、余额和未来计划分散在不同地方，月度复盘里的数字就会越来越难让人信服。
 
-如果你不想把银行数据交给一个封闭黑箱，它也很合适。Expense Budget Tracker 是开源的，支持自托管，更适合那些偏好导入对账单、显式对账，而不是依赖自动银行连接去“猜”发生了什么的人。
+如果你不想把银行数据交给一个封闭黑箱，它也很合适。Nentaf 是开源的，支持自托管，更适合那些偏好导入对账单、显式对账，而不是依赖自动银行连接去“猜”发生了什么的人。
 
 落到实际使用上，这意味着你可以在同一个地方复盘这个月、清掉噪音，并把下个月先设好，不用再在银行应用、电子表格和备忘录之间来回切换，只为了搞明白为什么现金余额看起来怪怪的。
 

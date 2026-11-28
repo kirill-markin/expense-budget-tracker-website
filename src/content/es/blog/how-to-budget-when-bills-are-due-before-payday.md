@@ -37,7 +37,7 @@ Puedes estar gestionando el mes bastante bien y aun así verte apretado cuando:
 
 Por eso este tema es más concreto que un presupuesto general de sueldo en sueldo. Puede que el mes entero no esté roto. El estrés está concentrado en un hueco corto entre ingresos, salidas y fechas de vencimiento.
 
-Si también te pasa la versión más amplia, lee [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/). Este artículo va del problema más concreto: cómo evitar que un grupo de vencimientos mal colocado convierta los últimos días antes de cobrar en una adivinanza.
+Si también te pasa la versión más amplia, lee [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/). Este artículo va del problema más concreto: cómo evitar que un grupo de vencimientos mal colocado convierta los últimos días antes de cobrar en una adivinanza.
 
 ## Monta un presupuesto entre nóminas antes de tocar el resto del mes
 
@@ -64,7 +64,7 @@ Eso deja 5 $.
 
 No es una cifra agradable. Sigue siendo una cifra útil. Dice la verdad con tiempo, que es justo la idea.
 
-Si ahora mismo te cuesta ver con claridad las fechas de vencimiento, [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/) encaja mejor como artículo complementario para ordenar la parte del calendario.
+Si ahora mismo te cuesta ver con claridad las fechas de vencimiento, [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/) encaja mejor como artículo complementario para ordenar la parte del calendario.
 
 ## ¿Cuánto puedes gastar antes de cobrar?
 
@@ -126,7 +126,7 @@ El dinero que tiene que sobrevivir los próximos cinco días tiene un trabajo m�
 
 Además, así el mes se siente más tranquilo. El estrés antes de cobrar empeora cuando hay categorías futuras que parecen financiadas mientras los próximos vencimientos siguen siendo frágiles.
 
-Si esta presión se repite todos los meses, la solución a largo plazo puede ser un pequeño colchón que te acerque a ir un mes por delante. Ese es otro proyecto, y [Cómo ir un mes por delante en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/) lo explica mejor.
+Si esta presión se repite todos los meses, la solución a largo plazo puede ser un pequeño colchón que te acerque a ir un mes por delante. Ese es otro proyecto, y [Cómo ir un mes por delante en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/) lo explica mejor.
 
 ## El saldo de la cuenta importa más que la confianza en la categoría
 
@@ -143,7 +143,7 @@ Aquí es donde mucha gente se tropieza. Puede que el dinero total sea suficiente
 
 La pregunta útil no es solo "¿me llega?". También es "¿está el dinero en la cuenta que tiene que aguantar hasta el vencimiento?".
 
-Si tu sistema usa varias cuentas, [Cómo hacer presupuesto con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/) entra más a fondo en esa parte.
+Si tu sistema usa varias cuentas, [Cómo hacer presupuesto con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/) entra más a fondo en esa parte.
 
 ## Las transferencias deberían aclarar el mes
 
@@ -158,7 +158,7 @@ Quiero ver esas cosas separadas porque, si no, el mes se vuelve ruidoso enseguid
 - los mismos dólares empiezan a hacer dos trabajos
 - el problema real queda enterrado bajo ruido contable
 
-Esto importa todavía más si estás usando una tarjeta de crédito para aguantar los últimos días antes de cobrar. Puede que la presión no haya desaparecido. Puede que solo se haya movido al siguiente vencimiento. Si eso te suena, [Cómo salir del desfase de caja con la tarjeta de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-off-the-credit-card-float/) es el siguiente artículo más útil.
+Esto importa todavía más si estás usando una tarjeta de crédito para aguantar los últimos días antes de cobrar. Puede que la presión no haya desaparecido. Puede que solo se haya movido al siguiente vencimiento. Si eso te suena, [Cómo salir del desfase de caja con la tarjeta de crédito en 2026](https://nentaf.com/es/blog/how-to-get-off-the-credit-card-float/) es el siguiente artículo más útil.
 
 ## En un hogar compartido hace falta una cifra honesta antes de cobrar
 
@@ -186,11 +186,11 @@ El presupuesto hace casi todo el trabajo aquí, pero unos cuantos cambios operat
 
 Ese último punto importa más de lo que parece. Cuando el mes se pone tenso, la memoria se vuelve optimista. El extracto bancario suele ser mejor.
 
-Si tu proceso todavía empieza con archivos o extractos exportados, [Cómo importar extractos bancarios a un gestor de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) es la lectura práctica que sigue.
+Si tu proceso todavía empieza con archivos o extractos exportados, [Cómo importar extractos bancarios a un gestor de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) es la lectura práctica que sigue.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) resulta útil aquí porque las facturas que vencen antes de cobrar no son solo un problema de categorías. También son un problema de calendario, de saldos por cuenta y, a veces, de coordinación entre personas.
+[Nentaf](https://nentaf.com/es/) resulta útil aquí porque las facturas que vencen antes de cobrar no son solo un problema de categorías. También son un problema de calendario, de saldos por cuenta y, a veces, de coordinación entre personas.
 
 El producto encaja directamente con las partes prácticas:
 
@@ -202,7 +202,7 @@ El producto encaja directamente con las partes prácticas:
 
 Eso basta para que el tramo antes de cobrar sea más legible sin fingir que la herramienta arregla por sí sola el calendario de ingresos.
 
-Si estás evaluando el sistema, la [página de funcionalidades](https://expense-budget-tracker.com/es/features/) y la [guía de introducción](https://expense-budget-tracker.com/es/docs/getting-started/) son los siguientes enlaces útiles.
+Si estás evaluando el sistema, la [página de funcionalidades](https://nentaf.com/es/features/) y la [guía de introducción](https://nentaf.com/es/docs/getting-started/) son los siguientes enlaces útiles.
 
 ## La regla que sí merece quedarse
 

@@ -143,7 +143,7 @@ That cleanup is often easier than fighting every tiny discretionary purchase one
 
 If recurring charges are the bigger problem, start here too:
 
-- [How to Track Subscriptions in 2026](https://expense-budget-tracker.com/blog/how-to-track-subscriptions/)
+- [How to Track Subscriptions in 2026](https://nentaf.com/blog/how-to-track-subscriptions/)
 
 ## Sinking funds make the whole thing less silly
 
@@ -167,7 +167,7 @@ If you already know some spending is coming, it should not have to sneak in thro
 
 This companion article goes deeper on that part:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Shared households make rule-writing more complicated
 
@@ -210,9 +210,9 @@ Did spending shift from impulse shopping to takeout instead?
 
 If you cannot see that, the challenge stays emotionally intense and financially blurry.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for this kind of challenge because it keeps the no-buy rules attached to real financial behavior:
+[Nentaf](https://nentaf.com/) is a strong fit for this kind of challenge because it keeps the no-buy rules attached to real financial behavior:
 
 - categories that make banned versus allowed spending visible
 - account balances that show whether the challenge is helping
@@ -224,7 +224,7 @@ That matters because a **no-buy tracker** should not live in isolation. It shoul
 
 If you want a privacy-first setup while doing this, this article fits well too:
 
-- [Budget App Without Bank Linking in 2026](https://expense-budget-tracker.com/blog/budget-app-without-bank-linking/)
+- [Budget App Without Bank Linking in 2026](https://nentaf.com/blog/budget-app-without-bank-linking/)
 
 ## The better rule for a no-buy year
 
@@ -234,4 +234,4 @@ Turn it into a clearer budgeting period with stricter rules.
 
 That is the version of **no-buy year** I think actually helps: define what counts, track what happened, review the drift, and keep the whole thing grounded in real balances instead of internet moral theater.
 
-If that is what you want, [Expense Budget Tracker](https://expense-budget-tracker.com/) gives you the practical structure: categories, transactions, balances, and enough visibility to tell whether your no-buy year is changing your finances or only giving you new things to argue with yourself about.
+If that is what you want, [Nentaf](https://nentaf.com/) gives you the practical structure: categories, transactions, balances, and enough visibility to tell whether your no-buy year is changing your finances or only giving you new things to argue with yourself about.

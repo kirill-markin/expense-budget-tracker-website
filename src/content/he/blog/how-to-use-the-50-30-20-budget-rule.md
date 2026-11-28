@@ -132,9 +132,9 @@ keywords:
 
 אם החזר חוב הוא כרגע המשימה המרכזית, המאמרים האלה נכנסים עמוק יותר:
 
-- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-credit-card-debt-payoff/)
-- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-credit-cards/)
-- [איך לצאת מגלגול הוצאות בכרטיס אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-off-the-credit-card-float/)
+- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-track-credit-card-debt-payoff/)
+- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-budget-with-credit-cards/)
+- [איך לצאת מגלגול הוצאות בכרטיס אשראי ב-2026](https://nentaf.com/he/blog/how-to-get-off-the-credit-card-float/)
 
 ## עלויות דיור גבוהות לא שוברות את הכלל. הן משנות את אופן השימוש בו.
 
@@ -227,9 +227,9 @@ keywords:
 
 אם זו באמת הבעיה, המאמרים המשלימים האלה מתאימים במיוחד:
 
-- [איך לנהל תקציב להוצאות משתנות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-variable-expenses/)
-- [איך לעקוב אחרי קרנות יעד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
-- [איך לנהל תקציב עם גלגול יתרה בין חודשים ב-2026](https://expense-budget-tracker.com/he/blog/how-to-do-rollover-budgeting/)
+- [איך לנהל תקציב להוצאות משתנות ב-2026](https://nentaf.com/he/blog/how-to-budget-variable-expenses/)
+- [איך לעקוב אחרי קרנות יעד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
+- [איך לנהל תקציב עם גלגול יתרה בין חודשים ב-2026](https://nentaf.com/he/blog/how-to-do-rollover-budgeting/)
 
 ## תהליך עבודה חודשי ומעשי לכלל התקציב 50/30/20
 
@@ -264,11 +264,11 @@ keywords:
 
 אם מבנה החשבונות הוא חלק מהבלגן, המאמר הזה יעזור:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד לתהליך עבודה מעשי של **כלל התקציב 50/30/20** כי המוצר כבר תומך בדברים שבדרך כלל קובעים אם השיטה הזאת באמת מחזיקה במציאות:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד לתהליך עבודה מעשי של **כלל התקציב 50/30/20** כי המוצר כבר תומך בדברים שבדרך כלל קובעים אם השיטה הזאת באמת מחזיקה במציאות:
 
 - תקציב חודשי לפי קטגוריות עם נראות ברורה של מתוכנן מול ביצוע
 - יתרות אמיתיות בין חשבונות, כדי שהאחוזים יישארו מחוברים לכסף שבאמת קיים
@@ -281,7 +281,7 @@ keywords:
 
 אם סדר העדיפויות הראשון שלכם בתוך קטגוריית ה-20% הוא רזרבות מזומן ולא החזר חוב, כדאי להתחיל גם כאן:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
 
 ## הכלל השימושי
 

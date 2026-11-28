@@ -58,7 +58,7 @@ keywords:
 
 从活期账户转到储蓄账户，是最直接的情况。活期余额减少 $500，储蓄余额增加 $500，预算边界内的总额没有变化。两端都要记录：只记转出，现金看起来像凭空消失；只记转入，储蓄又会像是多了一笔新收入。
 
-当你[使用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)时，这种配对方式同样适用。只要两个账户都在追踪范围内，转入储蓄就不算支出。把“转账”建成支出分类，既不能关联两端的账户余额，还会让支出报表失真。
+当你[使用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)时，这种配对方式同样适用。只要两个账户都在追踪范围内，转入储蓄就不算支出。把“转账”建成支出分类，既不能关联两端的账户余额，还会让支出报表失真。
 
 ### 信用卡还款只是结清已经发生的消费
 
@@ -66,11 +66,11 @@ keywords:
 
 [Monarch 关于转账的说明](https://help.monarch.com/hc/en-us/articles/360048393292-Transfers-and-Credit-Card-Payments)将原始信用卡消费记录为支出，将之后的还款记录为转账。Chase 也明确表示，[其预算工具中已纳入账户之间的转账和还款不会计入预算](https://www.chase.com/personal/financial-tools/build/spending-budget)。
 
-如果信用卡不在追踪范围内，如何分类仍取决于你之前记录了什么。已经手动录入的信用卡消费，不应在还款时再算一次。如果没有记录任何消费明细，这笔还款确实是实际现金流出；但只记一笔总额，会把食品杂货、旅行和订阅全都藏在其中。需要准确分类时，应拆分或导入信用卡交易。[如何用信用卡做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-credit-cards/)介绍了完整流程。
+如果信用卡不在追踪范围内，如何分类仍取决于你之前记录了什么。已经手动录入的信用卡消费，不应在还款时再算一次。如果没有记录任何消费明细，这笔还款确实是实际现金流出；但只记一笔总额，会把食品杂货、旅行和订阅全都藏在其中。需要准确分类时，应拆分或导入信用卡交易。[如何用信用卡做预算](https://nentaf.com/zh/blog/how-to-budget-with-credit-cards/)介绍了完整流程。
 
 ### 现金记账方法要二选一
 
-现金也有同样的选择。如果你追踪现金钱包，从 ATM 取出 $100 就是一笔转入现金的转账，之后用现金购物时才记录支出。如果不追踪现金钱包，可以把取现粗略记作现金支出，也可以之后按实际用途拆分。两套记录不能同时保留，否则同一笔钱会被计算两次。[如何记录现金支出](https://expense-budget-tracker.com/zh/blog/how-to-track-cash-expenses/)对比了这两种方法。
+现金也有同样的选择。如果你追踪现金钱包，从 ATM 取出 $100 就是一笔转入现金的转账，之后用现金购物时才记录支出。如果不追踪现金钱包，可以把取现粗略记作现金支出，也可以之后按实际用途拆分。两套记录不能同时保留，否则同一笔钱会被计算两次。[如何记录现金支出](https://nentaf.com/zh/blog/how-to-track-cash-expenses/)对比了这两种方法。
 
 ## P2P 转账应按实际用途分类
 
@@ -78,7 +78,7 @@ keywords:
 
 反过来，如果你先支付全部 $72，之后收到对方转回的 $36，把这笔收款记作工资会虚增收入。采用按分类管理的预算时，可以用这笔回款冲减原来的餐饮分类，让报表最终只保留你承担的 $36。也可以采用其他始终一致的报销款记账方式；关键是让这笔回款与原始支出保持关联。
 
-这种处理适用于报销和费用分摊，不能套用到朋友之间的每一笔转账。归还借款是在结清债务余额；支付自己那部分购物款，才是在记录这笔钱实际对应的支出。[如何记录可报销支出](https://expense-budget-tracker.com/zh/blog/how-to-track-reimbursable-expenses/)提供了更多例子。
+这种处理适用于报销和费用分摊，不能套用到朋友之间的每一笔转账。归还借款是在结清债务余额；支付自己那部分购物款，才是在记录这笔钱实际对应的支出。[如何记录可报销支出](https://nentaf.com/zh/blog/how-to-track-reimbursable-expenses/)提供了更多例子。
 
 ## 计划中的现金流出，不一定是支出
 
@@ -96,11 +96,11 @@ keywords:
 
 每一端都应与对应的银行账单一致。不要把转出端的数字照抄到转入端，也不要用换算后的报表数值覆盖任何一端的原始金额。如果服务商单独列出 €6 兑换手续费，就将它记录为支出。如果账单没有单独列出费用，就不要凭空添加；两端金额的差异可能已经体现在报价汇率或点差中。
 
-报表可以按照一套统一、基于日期的汇率规则，将两端换算为同一种报表货币，同时保留原始记录。[外籍人士如何做多币种预算](https://expense-budget-tracker.com/zh/blog/multi-currency-budgeting-for-expats/)进一步介绍了这种报表换算方式。
+报表可以按照一套统一、基于日期的汇率规则，将两端换算为同一种报表货币，同时保留原始记录。[外籍人士如何做多币种预算](https://nentaf.com/zh/blog/multi-currency-budgeting-for-expats/)进一步介绍了这种报表换算方式。
 
-## 如何在 Expense Budget Tracker 中记录银行转账
+## 如何在 Nentaf 中记录银行转账
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/)会为每一笔账户资金变动保存一行总账记录。负数表示资金离开账户，正数表示资金进入账户。下面所有例子都遵循这套正负号规则。
+[Nentaf](https://nentaf.com/zh/)会为每一笔账户资金变动保存一行总账记录。负数表示资金离开账户，正数表示资金进入账户。下面所有例子都遵循这套正负号规则。
 
 | 事件 | 账户 | 金额 | `kind` | `category` | `event_id` |
 |---|---|---:|---|---|---|
@@ -119,7 +119,7 @@ keywords:
 
 ## 难以判断的转账，保存前先检查
 
-在[导入银行账单](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)时看到一笔难以判断的记录，可以检查以下五点：
+在[导入银行账单](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)时看到一笔难以判断的记录，可以检查以下五点：
 
 1. 确认资金从哪里来、到哪里去，不要只看银行给出的交易名称。
 2. 判断转账两端是否分别位于你的预算边界内。
@@ -127,6 +127,6 @@ keywords:
 4. 为每个已追踪账户保留一条资金变动记录，并使用该账户对应币种的实际金额。
 5. 将利息和明确单列的手续费从本金或转账两端中拆出。
 
-配对转账两端的账单流水时，可能需要考虑入账时间差，但跨币种的两端金额本来就不必相等。如果完成分类后余额仍不一致，可以采用单独的[预算与银行余额对账](https://expense-budget-tracker.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)流程，找出缺失或重复的记录。
+配对转账两端的账单流水时，可能需要考虑入账时间差，但跨币种的两端金额本来就不必相等。如果完成分类后余额仍不一致，可以采用单独的[预算与银行余额对账](https://nentaf.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)流程，找出缺失或重复的记录。
 
 要想清楚地**追踪账户之间的转账**，应在总账中保留每一端的实际资金变动，并始终分开回答两个问题：现金流计划需要安排多少资金流出，支出报表又应该计入多少成本？

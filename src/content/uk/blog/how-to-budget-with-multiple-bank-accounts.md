@@ -234,9 +234,9 @@ keywords:
 
 Якщо система показує лише транзакції назад у часі, операційний тиск приходить пізніше, ніж мав би.
 
-## Де тут підходить Expense Budget Tracker
+## Де тут підходить Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить до запиту **бюджет із кількома банківськими рахунками**, бо вже закриває частини, які зазвичай ламаються першими:
+[Nentaf](https://nentaf.com/uk/) добре підходить до запиту **бюджет із кількома банківськими рахунками**, бо вже закриває частини, які зазвичай ламаються першими:
 
 - реальні баланси по рахунках
 - перекази, відокремлені від витрат
@@ -252,15 +252,15 @@ keywords:
 
 Якщо для вашого домогосподарства важча саме сторона таймінгу, добре підійде ще й цей матеріал:
 
-- [Як використовувати календар рахунків для бюджету у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Як використовувати календар рахунків для бюджету у 2026 році](https://nentaf.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Якщо справжня проблема в тому, що гроші категорій постійно змішуються з більшими запланованими витратами, ось ще один корисний текст:
 
-- [Як відстежувати sinking funds у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
+- [Як відстежувати sinking funds у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
 
 А якщо система настільки туга, що кожна зарплата досі відчувається навантаженою, почніть тут:
 
-- [Як планувати бюджет від зарплати до зарплати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-paycheck-to-paycheck/)
+- [Як планувати бюджет від зарплати до зарплати у 2026 році](https://nentaf.com/uk/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## Корисне правило
 
@@ -278,7 +278,7 @@ keywords:
 
 Якщо саме таку систему ви хочете, почніть тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Переглянути можливості](https://expense-budget-tracker.com/uk/features/)
-- [Відкрити застосунок](https://app.expense-budget-tracker.com/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Переглянути можливості](https://nentaf.com/uk/features/)
+- [Відкрити застосунок](https://app.nentaf.com/)
 - [Подивитися код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

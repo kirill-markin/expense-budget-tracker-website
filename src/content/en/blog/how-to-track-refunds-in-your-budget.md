@@ -35,9 +35,9 @@ Ask what the incoming amount represents before looking at its positive sign.
 
 The bank may label several of these rows as “credit.” That only describes the direction of money. It does not tell you whether the row is a refund, reimbursement, reward, or transfer.
 
-## How Expense Budget Tracker records a real refund
+## How Nentaf records a real refund
 
-Expense Budget Tracker stores every ledger entry with a signed `amount` and one of three `kind` values: `income`, `spend`, or `transfer`.
+Nentaf stores every ledger entry with a signed `amount` and one of three `kind` values: `income`, `spend`, or `transfer`.
 
 For a purchase refund, the signs work like this:
 
@@ -57,7 +57,7 @@ The budget grid negates amounts whose kind is `spend`. That makes the purchase `
 
 The positive refund amount does two jobs without pretending you earned money: it improves the real card balance and reduces actual spending in Clothing. Deleting the purchase would erase history. Recording the refund as `income` would leave Clothing overstated.
 
-This sign rule is specific to Expense Budget Tracker's ledger. If you use another app or spreadsheet, confirm its convention before copying the example.
+This sign rule is specific to Nentaf's ledger. If you use another app or spreadsheet, confirm its convention before copying the example.
 
 ## A credit card refund is not a card payment
 
@@ -121,7 +121,7 @@ If you choose not to track the restricted balance as an account, accept that it 
 
 Record the currency and amount that the receiving account actually shows. If a euro-denominated card shows a €90 purchase and a later €90 refund, keep both entries in euros even when your reporting currency is dollars. If a U.S. card statement instead shows converted USD amounts, record those posted USD movements rather than reconstructing euro entries from the receipt.
 
-Expense Budget Tracker stores transactions in their native currencies and converts them for reports at read time using daily exchange rates. Because the purchase and refund can have different dates, two equal euro amounts may not cancel perfectly in a dollar report. That is an exchange-rate effect, not evidence that the refund row should be backdated or rewritten in dollars.
+Nentaf stores transactions in their native currencies and converts them for reports at read time using daily exchange rates. Because the purchase and refund can have different dates, two equal euro amounts may not cancel perfectly in a dollar report. That is an exchange-rate effect, not evidence that the refund row should be backdated or rewritten in dollars.
 
 If the issuer credits a different amount or posts a separate conversion fee, preserve those real movements. Do not recreate the purchase-day exchange rate from memory. [Multi-Currency Budgeting for Expats](/blog/multi-currency-budgeting-for-expats/) explains the reporting layer in more detail.
 
@@ -147,7 +147,7 @@ If the issuer posts a provisional credit, record the positive account movement o
 
 ## Prevent duplicate refunds during statement work
 
-Expense Budget Tracker does not passively link bank accounts, provide a native statement uploader or importer, automatically match refunds to purchases, or automatically categorize statement rows.
+Nentaf does not passively link bank accounts, provide a native statement uploader or importer, automatically match refunds to purchases, or automatically categorize statement rows.
 
 It does provide manual web entry, a web AI chat, the budget grid, dashboards, balances, shared workspaces, multi-currency reporting, a hosted MCP connector, and an Agent API. An AI agent can process a file you deliberately supply and prepare ledger changes, but that is a user-directed workflow, not a passive feed or native importer. Keep the write under your control:
 
@@ -176,4 +176,4 @@ An account can reconcile while the category is wrong—for example, when a refun
 
 That is how to track refunds in your budget without fake income: preserve the purchase, wait for the real credit, enter a positive `spend` row in the original category, and reconcile it where the money actually arrived.
 
-You can do this manually in [Expense Budget Tracker](/), or use an agent to prepare a source-backed preview for approval. The [features overview](/features/) shows the available budgeting, balance, shared-workspace, multi-currency, and agent tools.
+You can do this manually in [Nentaf](/), or use an agent to prepare a source-backed preview for approval. The [features overview](/features/) shows the available budgeting, balance, shared-workspace, multi-currency, and agent tools.

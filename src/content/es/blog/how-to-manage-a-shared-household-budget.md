@@ -104,9 +104,9 @@ Son tres hechos financieros distintos. No deberían parecer todos simplemente "g
 | La guardería se pagó con tarjeta de crédito | Gasto compartido del hogar | Contarlo en cuidado infantil cuando ocurre el cargo |
 | La factura de la tarjeta se paga más tarde | Transferencia o pago de deuda | No contar el mismo gasto dos veces |
 
-Si las apps de pago forman parte del caos, lee [Cómo llevar Venmo y Cash App en tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-venmo-and-cash-app-in-your-budget/).
+Si las apps de pago forman parte del caos, lee [Cómo llevar Venmo y Cash App en tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-track-venmo-and-cash-app-in-your-budget/).
 
-Si el problema principal es que una persona cubre costes y luego le devuelven el dinero, lee [Cómo llevar el control de los gastos reembolsables en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-reimbursable-expenses/).
+Si el problema principal es que una persona cubre costes y luego le devuelven el dinero, lee [Cómo llevar el control de los gastos reembolsables en 2026](https://nentaf.com/es/blog/how-to-track-reimbursable-expenses/).
 
 ## Un buen presupuesto del hogar debería responder bien a unas cuantas preguntas aburridas
 
@@ -133,13 +133,13 @@ Me gusta combinar el presupuesto mensual con dos hábitos extra:
 - mantener visibles las facturas recurrentes con sus fechas de vencimiento
 - mantener unas cuantas categorías de fondo de reserva para los gastos irregulares
 
-Si el punto de dolor son las fechas de pago, [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/) entra más a fondo.
+Si el punto de dolor son las fechas de pago, [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/) entra más a fondo.
 
 Si la principal presión viene del cuidado infantil y los gastos escolares, estas son mejores lecturas siguientes:
 
-- [Cómo presupuestar los gastos de cuidado infantil en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-childcare-expenses/)
-- [Cómo presupuestar el campamento de verano en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-summer-camp/)
-- [Cómo presupuestar los gastos médicos en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-medical-expenses/)
+- [Cómo presupuestar los gastos de cuidado infantil en 2026](https://nentaf.com/es/blog/how-to-budget-for-childcare-expenses/)
+- [Cómo presupuestar el campamento de verano en 2026](https://nentaf.com/es/blog/how-to-budget-for-summer-camp/)
+- [Cómo presupuestar los gastos médicos en 2026](https://nentaf.com/es/blog/how-to-budget-for-medical-expenses/)
 
 ## Un sistema mensual funciona mejor que estar liquidando todo el tiempo
 
@@ -166,9 +166,9 @@ Los detalles cambian un poco según el hogar:
 - las familias con hijos suelen necesitar más categorías de gastos irregulares
 - los compañeros de piso suelen necesitar reglas de responsabilidad más estrictas y menos categorías realmente compartidas
 
-Si estás trabajando específicamente la parte de pareja, lee [Cómo dividir los gastos con tu pareja en 2026](https://expense-budget-tracker.com/es/blog/how-to-split-expenses-with-your-partner/).
+Si estás trabajando específicamente la parte de pareja, lee [Cómo dividir los gastos con tu pareja en 2026](https://nentaf.com/es/blog/how-to-split-expenses-with-your-partner/).
 
-Si en cambio gestionas un piso compartido, lee [Cómo dividir el alquiler y los suministros con compañeros de piso en 2026](https://expense-budget-tracker.com/es/blog/how-to-split-rent-and-utilities-with-roommates/).
+Si en cambio gestionas un piso compartido, lee [Cómo dividir el alquiler y los suministros con compañeros de piso en 2026](https://nentaf.com/es/blog/how-to-split-rent-and-utilities-with-roommates/).
 
 ## Señales de que el presupuesto compartido te está mintiendo
 
@@ -184,13 +184,13 @@ No son detalles menores de contabilidad. Son la razón por la que la gente deja 
 
 Si dos de esos problemas te suenan, estos artículos complementarios ayudan:
 
-- [Cómo presupuestar con tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-credit-cards/)
-- [Cómo conciliar tu presupuesto con el saldo bancario en 2026](https://expense-budget-tracker.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
-- [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo presupuestar con tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-budget-with-credit-cards/)
+- [Cómo conciliar tu presupuesto con el saldo bancario en 2026](https://nentaf.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Dónde encaja bien Expense Budget Tracker
+## Dónde encaja bien Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien en un **presupuesto compartido del hogar** porque el producto coincide con las partes con las que los hogares compartidos suelen tropezar en la práctica:
+[Nentaf](https://nentaf.com/es/) encaja muy bien en un **presupuesto compartido del hogar** porque el producto coincide con las partes con las que los hogares compartidos suelen tropezar en la práctica:
 
 - espacios de trabajo compartidos con invitaciones, para que más de un adulto pueda trabajar en el mismo sistema
 - una cuadrícula de presupuesto mensual para comparar lo planificado con el gasto real
@@ -203,10 +203,10 @@ Esa es la forma útil aquí. Un solo sistema para categorías, saldos, transfere
 
 Puntos de entrada útiles:
 
-- [Funciones](https://expense-budget-tracker.com/es/features/)
-- [Primeros pasos](https://expense-budget-tracker.com/es/docs/getting-started/)
-- [Guía de self-hosting](https://expense-budget-tracker.com/es/docs/self-hosting/)
-- [Abrir la app](https://app.expense-budget-tracker.com/)
+- [Funciones](https://nentaf.com/es/features/)
+- [Primeros pasos](https://nentaf.com/es/docs/getting-started/)
+- [Guía de self-hosting](https://nentaf.com/es/docs/self-hosting/)
+- [Abrir la app](https://app.nentaf.com/)
 
 ## La versión que merece la pena recordar
 

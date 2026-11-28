@@ -69,7 +69,7 @@ image: "/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png"
 
 זה נשמע מובן מאליו, אבל זה עוצר טעות נפוצה: לשלם את כל החשבון מהעו"ש ולקוות שחשבון החשמל כבר יסתדר איכשהו אחר כך.
 
-אם החודש היה צפוף עוד לפני התיקון, קראו אחר כך את [איך לסגור פיגור בחשבונות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-catch-up-on-bills/) ואת [איך להימנע מעמלות אוברדראפט ב-2026](https://expense-budget-tracker.com/he/blog/how-to-avoid-overdraft-fees/). שתי הבעיות האלה אוהבות להגיע מיד אחרי תיקון דחוף.
+אם החודש היה צפוף עוד לפני התיקון, קראו אחר כך את [איך לסגור פיגור בחשבונות ב-2026](https://nentaf.com/he/blog/how-to-catch-up-on-bills/) ואת [איך להימנע מעמלות אוברדראפט ב-2026](https://nentaf.com/he/blog/how-to-avoid-overdraft-fees/). שתי הבעיות האלה אוהבות להגיע מיד אחרי תיקון דחוף.
 
 ## השתמשו קודם בכסף שעושה הכי מעט נזק
 
@@ -83,7 +83,7 @@ image: "/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png"
 
 זה לא כישלון תקציבי. זו הקטגוריה שעושה בדיוק את מה שהיא אמורה לעשות.
 
-אם עדיין אין לכם רזרבה כזאת, [איך לבנות תקציב להוצאות רכב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-for-car-expenses/) ו-[איך לעקוב אחרי חיסכון ייעודי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/) הם קריאות ההמשך הנכונות ברגע שהבלגן הנוכחי יירגע.
+אם עדיין אין לכם רזרבה כזאת, [איך לבנות תקציב להוצאות רכב ב-2026](https://nentaf.com/he/blog/how-to-budget-for-car-expenses/) ו-[איך לעקוב אחרי חיסכון ייעודי ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/) הם קריאות ההמשך הנכונות ברגע שהבלגן הנוכחי יירגע.
 
 ### 2. כסף שאפשר לשחרר מ-30 הימים הקרובים בלי ליצור משבר חדש
 
@@ -134,7 +134,7 @@ image: "/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png"
 
 אם שילמתם על התיקון באשראי ואז נתתם לחודש הבא "לספוג את זה איכשהו", התיקון לא תוקצב. הוא רק נדחה.
 
-אם הדפוס הזה כבר נשמע מוכר, קראו אחר כך את [איך לצאת מגלגול הוצאות בכרטיס אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-off-the-credit-card-float/).
+אם הדפוס הזה כבר נשמע מוכר, קראו אחר כך את [איך לצאת מגלגול הוצאות בכרטיס אשראי ב-2026](https://nentaf.com/he/blog/how-to-get-off-the-credit-card-float/).
 
 ### אל תקראו לכל דבר בעיית קרן חירום אם הבעיה האמיתית היא קטגוריית רכב חלשה
 
@@ -181,7 +181,7 @@ image: "/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png"
 
 אם שתיהן יושבות באותה קטגוריה מטושטשת, החודש נעשה קשה יותר לקריאה. שישה שבועות אחר כך כבר אי אפשר לדעת אם הרכב עדיין יקר, או שאתם פשוט משלמים על הבעיה של החודש שעבר.
 
-כאן גם ייבוא תנועות עוזר מאוד. אם חשבונית התיקון, החיוב בכרטיס, התשלום החלקי והסגירה הסופית מופיעים בתאריכים שונים, הזיכרון נהיה מהר מאוד מבולגן. [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/) שימושי כאן אם החשבונות שלכם מפוזרים.
+כאן גם ייבוא תנועות עוזר מאוד. אם חשבונית התיקון, החיוב בכרטיס, התשלום החלקי והסגירה הסופית מופיעים בתאריכים שונים, הזיכרון נהיה מהר מאוד מבולגן. [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/) שימושי כאן אם החשבונות שלכם מפוזרים.
 
 ## עשו סבב ניקוי אחד לפני סוף החודש
 
@@ -197,11 +197,11 @@ image: "/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png"
 
 הסקירה הזאת משעממת. מצוין. משעמם הוא איך מונעים משבוע רע אחד להפוך לסיפור שחוזר על עצמו.
 
-אם כבר השתמשתם בחסכונות או נאלצתם לרוקן רזרבת רכב, שלבו עם זה את [איך לבנות מחדש את קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-rebuild-your-emergency-fund/) או את [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/), תלוי מאיזה מאגר משכתם.
+אם כבר השתמשתם בחסכונות או נאלצתם לרוקן רזרבת רכב, שלבו עם זה את [איך לבנות מחדש את קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-rebuild-your-emergency-fund/) או את [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/), תלוי מאיזה מאגר משכתם.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) עוזר בסוג כזה של תיקון כי החלק הקשה כאן הוא בדרך כלל לא החישוב עצמו. החלק הקשה הוא לראות את התיקון ואת שאר החודש באותו מקום.
+[Nentaf](https://nentaf.com/he/) עוזר בסוג כזה של תיקון כי החלק הקשה כאן הוא בדרך כלל לא החישוב עצמו. החלק הקשה הוא לראות את התיקון ואת שאר החודש באותו מקום.
 
 תהליך העבודה המעשי פשוט:
 
@@ -213,7 +213,7 @@ image: "/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png"
 
 זה רגוע יותר מאשר ללהטט בין הצעת המחיר באפליקציית פתקים, החיוב בכרטיס האשראי ושאר החודש רק בתוך הראש.
 
-אם אתם רוצים סקירה של המוצר, התחילו עם [פיצ'רים](https://expense-budget-tracker.com/he/features/) ו-[מדריך ההתחלה](https://expense-budget-tracker.com/he/docs/getting-started/).
+אם אתם רוצים סקירה של המוצר, התחילו עם [פיצ'רים](https://nentaf.com/he/features/) ו-[מדריך ההתחלה](https://nentaf.com/he/docs/getting-started/).
 
 ## הכלל שבאמת עוזר
 

@@ -241,9 +241,9 @@ keywords:
 
 Без этого "жить на доход прошлого месяца" превращается в одну из тех фраз, которые отлично выглядят в блокноте и разваливаются шестого числа.
 
-## Где здесь подходит Expense Budget Tracker
+## Где здесь подходит Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/) хорошо подходит к теме **как выйти на месяц вперед**, потому что продукт уже закрывает те части, которые обычно и определяют, настоящий ли этот буфер:
+[Nentaf](https://nentaf.com/ru/) хорошо подходит к теме **как выйти на месяц вперед**, потому что продукт уже закрывает те части, которые обычно и определяют, настоящий ли этот буфер:
 
 - месячное бюджетное планирование с будущими месяцами
 - прогнозные остатки в представлении бюджета
@@ -259,15 +259,15 @@ keywords:
 
 Если главная проблема в том, что каждый месяц все еще стартует с слишком маленьким запасом места, читайте дальше это:
 
-- [Как вести бюджет от зарплаты до зарплаты в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-paycheck-to-paycheck/)
+- [Как вести бюджет от зарплаты до зарплаты в 2026 году](https://nentaf.com/ru/blog/how-to-budget-paycheck-to-paycheck/)
 
 Если настоящее давление связано скорее со сроками по карте, чем со всей структурой месяца, подойдет и это:
 
-- [Как выйти из кассового разрыва по кредитной карте в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-get-off-the-credit-card-float/)
+- [Как выйти из кассового разрыва по кредитной карте в 2026 году](https://nentaf.com/ru/blog/how-to-get-off-the-credit-card-float/)
 
 А если нерегулярные траты продолжают ломать ваш прогресс, начинайте здесь:
 
-- [Как учитывать фонды на будущие расходы в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-sinking-funds/)
+- [Как учитывать фонды на будущие расходы в 2026 году](https://nentaf.com/ru/blog/how-to-track-sinking-funds/)
 
 ## Полезное правило
 
@@ -285,7 +285,7 @@ keywords:
 
 Если вам нужна именно такая система, начните здесь:
 
-- [Открыть Expense Budget Tracker](https://expense-budget-tracker.com/ru/)
-- [Посмотреть возможности](https://expense-budget-tracker.com/ru/features/)
-- [Открыть приложение](https://app.expense-budget-tracker.com/)
+- [Открыть Nentaf](https://nentaf.com/ru/)
+- [Посмотреть возможности](https://nentaf.com/ru/features/)
+- [Открыть приложение](https://app.nentaf.com/)
 - [Посмотреть исходники на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

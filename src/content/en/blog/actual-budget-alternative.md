@@ -1,6 +1,6 @@
 ---
 title: "Actual Budget Alternative in 2026: Multi-Currency, AI, and SQL Access"
-description: "Compare Actual's local-first envelope workflow with Expense Budget Tracker's native-currency ledger, shared workspaces, MCP, and HTTP SQL access—and test a move safely."
+description: "Compare Actual's local-first envelope workflow with Nentaf's native-currency ledger, shared workspaces, MCP, and HTTP SQL access—and test a move safely."
 date: "2026-08-27"
 image: "/blog/actual-budget-alternative.jpg"
 keywords:
@@ -16,7 +16,7 @@ Actual Budget can label accounts as EUR, USD, or GBP, but it still calculates th
 
 That doesn't make Actual a poor budget app. For a one-currency household that wants envelope budgeting, offline access, polished imports, and optional bank connections, it may be the better choice.
 
-The case for an **Actual Budget alternative in 2026** starts when the data model no longer fits: several native currencies must reconcile independently, two people need explicit workspace membership, or a remote agent or non-Node service needs HTTP access. [Expense Budget Tracker](/features/) is built for those jobs. It also gives up some of Actual's conveniences, including built-in financial-file imports and linked-bank sync.
+The case for an **Actual Budget alternative in 2026** starts when the data model no longer fits: several native currencies must reconcile independently, two people need explicit workspace membership, or a remote agent or non-Node service needs HTTP access. [Nentaf](/features/) is built for those jobs. It also gives up some of Actual's conveniences, including built-in financial-file imports and linked-bank sync.
 
 Neither product is a drop-in replacement for the other.
 
@@ -26,11 +26,11 @@ Neither product is a drop-in replacement for the other.
 
 Stay with Actual if envelope budgeting shapes how you manage money, a local copy on every device matters, or you rely on its imports, bank connections, rules, schedules, reports, or optional end-to-end encryption.
 
-Test Expense Budget Tracker if you need native multi-currency records, a shared SQL-backed workspace, hosted MCP, or a direct HTTP API. Go in with the main limitation understood: there is no bank feed. You enter transactions yourself or explicitly ask an agent to process a statement or file. Agent writes, transfer pairs, and resulting balances still need human verification.
+Test Nentaf if you need native multi-currency records, a shared SQL-backed workspace, hosted MCP, or a direct HTTP API. Go in with the main limitation understood: there is no bank feed. You enter transactions yourself or explicitly ask an agent to process a statement or file. Agent writes, transfer pairs, and resulting balances still need human verification.
 
-## Actual Budget vs. Expense Budget Tracker
+## Actual Budget vs. Nentaf
 
-| Requirement | Actual Budget | Expense Budget Tracker |
+| Requirement | Actual Budget | Nentaf |
 | --- | --- | --- |
 | Budgeting method | Local-first envelope budgeting by default, with an optional tracking budget | Monthly plan-versus-actual grid backed by a ledger and an audit trail of budget changes |
 | Data architecture | A budget copy lives on each device; a chosen Actual server adds sync and server-backed features | Hosted service or self-hosted web app with Postgres and workspace-level Row-Level Security |
@@ -67,7 +67,7 @@ Actual's official workaround is honest about what it does. You create rules for 
 
 That may be fine for a few occasional purchases abroad. It becomes awkward when a household regularly receives EUR income, saves in USD, spends from a GBP card, and needs each account to reconcile in its own currency.
 
-Expense Budget Tracker keeps the original amount and currency on each ledger entry. Daily rates from ECB, CBR, and NBS convert entries into the workspace's reporting currency when the data is read. The stored transaction isn't replaced by a pre-converted amount. Transfers between owned accounts are first-class ledger entries, including transfers across currencies.
+Nentaf keeps the original amount and currency on each ledger entry. Daily rates from ECB, CBR, and NBS convert entries into the workspace's reporting currency when the data is read. The stored transaction isn't replaced by a pre-converted amount. Transfers between owned accounts are first-class ledger entries, including transfers across currencies.
 
 This gives you three useful checks:
 
@@ -85,18 +85,18 @@ The official CLI is another useful route. It covers accounts, transactions, budg
 
 For Node automation around an existing Actual setup, both interfaces are capable. They just aren't generic HTTP endpoints.
 
-Expense Budget Tracker exposes two remote interfaces:
+Nentaf exposes two remote interfaces:
 
 - The [hosted MCP connector](/docs/mcp-connector/) uses Streamable HTTP and browser OAuth. `expenses:read` allows workspace discovery, schema inspection, and read-only queries. Mutations require the separate `expenses:write` scope.
 - The [SQL Agent API](/docs/api/) uses a long-lived ApiKey. A script can list and select workspaces, inspect the allowed schema, run one restricted read query, or send one approved `INSERT`, `UPDATE`, or `DELETE` statement over HTTP. Row-Level Security still applies to the selected workspace.
 
-Choose Actual's API when your goal is to automate Actual in Node. Choose Expense Budget Tracker when the requirement is remote MCP or direct HTTP from scripts and services in any language.
+Choose Actual's API when your goal is to automate Actual in Node. Choose Nentaf when the requirement is remote MCP or direct HTTP from scripts and services in any language.
 
 ## A bank connection and an agent import aren't the same workflow
 
 Actual supports linked-bank import through configured providers. It isn't a continuously refreshing feed: the current [bank-sync guide](https://actualbudget.org/docs/advanced/bank-sync/) says you trigger sync from an account or the All Accounts view. Even so, the connection removes the need to download and hand over a statement for every update.
 
-Expense Budget Tracker has no bank connection. Its AI chat, MCP connector, and Agent API can help with statement admin, but only after you start the job. You provide a CSV, PDF, screenshot, or statement; the agent inspects the existing schema and data; then it drafts or writes ledger rows with the access you authorize.
+Nentaf has no bank connection. Its AI chat, MCP connector, and Agent API can help with statement admin, but only after you start the job. You provide a CSV, PDF, screenshot, or statement; the agent inspects the existing schema and data; then it drafts or writes ledger rows with the access you authorize.
 
 That workflow gives you control over the source and date range, but it also leaves reconciliation with you. After any write, check transaction count, dates, signs, currencies, categories, both sides of transfers, and closing balances. A statement parser can produce plausible rows and still be wrong.
 
@@ -106,15 +106,15 @@ The [bank-statement import guide](/blog/how-to-import-bank-statements-into-an-ex
 
 Actual syncs a budget file across devices. Its current [multi-user documentation](https://actualbudget.org/docs/getting-started/sync/#multi-user-support) says two people can edit the same file, but recommends avoiding simultaneous use because conflicting edits can cause trouble. Sharing is possible; the budget file remains the collaboration unit.
 
-Expense Budget Tracker makes the workspace the boundary. Users join a shared workspace, while Postgres Row-Level Security keeps its data separate from other workspaces. This is useful when personal and household finances need explicit membership instead of a shared file.
+Nentaf makes the workspace the boundary. Users join a shared workspace, while Postgres Row-Level Security keeps its data separate from other workspaces. This is useful when personal and household finances need explicit membership instead of a shared file.
 
-Self-hosting doesn't settle the choice either. Actual is local-first, and a server extends that model with sync, browser access, mobile access, bank connections, and programmatic access. Expense Budget Tracker is a web application built around a central Postgres database; its [self-hosting guide](/docs/self-hosting/) uses Docker Compose for the application services, FX worker, and database.
+Self-hosting doesn't settle the choice either. Actual is local-first, and a server extends that model with sync, browser access, mobile access, bank connections, and programmatic access. Nentaf is a web application built around a central Postgres database; its [self-hosting guide](/docs/self-hosting/) uses Docker Compose for the application services, FX worker, and database.
 
-The operational cost is different. With Expense Budget Tracker, you own database backups, credentials, upgrades, and recovery. With Actual, you still need to operate and back up the sync server if you use one, while each device also has a local budget copy. Pick the architecture you want to recover at a bad moment, not the one that sounds more independent on a feature page.
+The operational cost is different. With Nentaf, you own database backups, credentials, upgrades, and recovery. With Actual, you still need to operate and back up the sync server if you use one, while each device also has a local budget copy. Pick the architecture you want to recover at a bad moment, not the one that sounds more independent on a feature page.
 
 ## A low-risk migration test
 
-Expense Budget Tracker has no direct Actual importer. Keep Actual as the source of truth while you run a small parallel test. The goal is to find mismatches before they spread across years of history.
+Nentaf has no direct Actual importer. Keep Actual as the source of truth while you run a small parallel test. The goal is to find mismatches before they spread across years of history.
 
 ### 1. Back up Actual and inventory what you'd lose
 
@@ -128,7 +128,7 @@ Choose one representative account and a month with a final statement. If it cont
 
 Create a small mapping table outside either system:
 
-| Actual data | Expense Budget Tracker destination | Decision to record |
+| Actual data | Nentaf destination | Decision to record |
 | --- | --- | --- |
 | Account | Ledger account | Stable ID, native currency, and opening boundary |
 | Category | Ledger category | Same name or one documented replacement |
@@ -179,7 +179,7 @@ Choose Actual Budget when you want:
 - optional end-to-end encryption for synced budget data
 - Node package or CLI automation around an Actual server
 
-Choose Expense Budget Tracker when you need:
+Choose Nentaf when you need:
 
 - native-currency ledger entries with read-time reporting conversion
 - first-class transfers and ledger-derived account balances
@@ -188,6 +188,6 @@ Choose Expense Budget Tracker when you need:
 - direct HTTP SQL access for agents, scripts, and services
 - hosted use or a Docker/Postgres self-hosting path
 
-For the first group, Actual is doing the right job. For the second, [open Expense Budget Tracker](https://app.expense-budget-tracker.com/) beside Actual and test one closed month. Keep the old system untouched until the numbers and the routine both hold up.
+For the first group, Actual is doing the right job. For the second, [open Nentaf](https://app.nentaf.com/) beside Actual and test one closed month. Keep the old system untouched until the numbers and the routine both hold up.
 
 If you're comparing a wider shortlist, the [YNAB alternative guide](/blog/ynab-alternative/) focuses on guided budgeting versus system control. The [Quicken alternative guide](/blog/quicken-alternative/) covers a broader desktop-finance move with more workflows to preserve.

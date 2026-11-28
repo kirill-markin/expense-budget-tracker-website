@@ -117,7 +117,7 @@ Bank of America 2026 年 5 月关于 Z 世代的研究还发现，81% 的 Z 世�
 
 这个顺序之所以有效，是因为它逼着你在真实数字面前做最贵的决定。它也能防止那种“我觉得我负担得起”的判断，不知不觉变成一项每个月都要承担的承诺。
 
-如果像 50/30/20 这样的宽泛框架对你有帮助，你可以把它当参考。想看更完整的版本，可以读这篇配套文章：[2026 年如何使用 50/30/20 预算规则](https://expense-budget-tracker.com/zh/blog/how-to-use-the-50-30-20-budget-rule/)。
+如果像 50/30/20 这样的宽泛框架对你有帮助，你可以把它当参考。想看更完整的版本，可以读这篇配套文章：[2026 年如何使用 50/30/20 预算规则](https://nentaf.com/zh/blog/how-to-use-the-50-30-20-budget-rule/)。
 
 对于刚开始工作的**应届毕业生预算**，我会把这些比例当成参考点，而不是及格线。入门级工资、城市房租、学生贷款和通勤成本，很快就会把比例拉歪。更有用的问题其实更简单：必要支出是否已覆盖，储蓄是否已经开始，开心钱这类分类是否足够小，以至于下个发薪周期你还能平静重复这套安排，而不是临时慌张。
 
@@ -164,7 +164,7 @@ Bank of America 2026 年 5 月关于 Z 世代的研究还发现，81% 的 Z 世�
 
 一笔不完整的首月工资，并不能作为长期的**第一份工作工资怎么做预算**基线。它只是一个过渡桥梁。把它当桥来用，等第一笔完整工资到账后，再把系统重搭一次。
 
-如果你的时间线比较乱，等于是在中途插入这套系统，这篇配套文章就很适合作为下一步：[2026 年如何在月中开始做预算](https://expense-budget-tracker.com/zh/blog/how-to-start-a-budget-in-the-middle-of-the-month/)。
+如果你的时间线比较乱，等于是在中途插入这套系统，这篇配套文章就很适合作为下一步：[2026 年如何在月中开始做预算](https://nentaf.com/zh/blog/how-to-start-a-budget-in-the-middle-of-the-month/)。
 
 ## 把前 90 天拿来养成习惯，不要拿来追求完美系统
 
@@ -219,15 +219,15 @@ MMI 那套 90 天框架，在这里也很有用，因为它把工作拆开了：
 
 如果你已经知道自己的发薪频率，最好直接用对应的方法，而不是硬套一套通用流程：
 
-- [2026 年如何为双周发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-biweekly-paychecks/)
-- [2026 年如何为按月发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-monthly-paychecks/)
-- [2026 年如何为每周发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-weekly-paychecks/)
+- [2026 年如何为双周发薪做预算](https://nentaf.com/zh/blog/how-to-budget-biweekly-paychecks/)
+- [2026 年如何为按月发薪做预算](https://nentaf.com/zh/blog/how-to-budget-monthly-paychecks/)
+- [2026 年如何为每周发薪做预算](https://nentaf.com/zh/blog/how-to-budget-weekly-paychecks/)
 
-如果更大的目标，是让一张晚到的账单不再把整个月搞得摇摇晃晃，那接着读这篇会更合适：[2026 年如何把预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)。
+如果更大的目标，是让一张晚到的账单不再把整个月搞得摇摇晃晃，那接着读这篇会更合适：[2026 年如何把预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)。
 
-## Expense Budget Tracker 在这里适合扮演什么角色
+## Nentaf 在这里适合扮演什么角色
 
-当你不想再把这套计划放在备忘录、截图和“我大概还剩多少钱”的模糊印象里时，[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 就很有用了。
+当你不想再把这套计划放在备忘录、截图和“我大概还剩多少钱”的模糊印象里时，[Nentaf](https://nentaf.com/zh/) 就很有用了。
 
 对于一套**第一份工资做预算**的工作流来说，它的实用点很直接：
 
@@ -239,7 +239,7 @@ MMI 那套 90 天框架，在这里也很有用，因为它把工作拆开了：
 
 这在你刚开始工作的前几笔工资尤其有用。第一笔是部分金额，第二笔多了你忘记的代扣，第三笔碰上了意外账单。到那时，单靠记忆已经承担了太多工作。
 
-如果你想先看产品长什么样，最适合先打开的是[功能页](https://expense-budget-tracker.com/zh/features/)。如果你想直接看上手路径，就从[入门指南](https://expense-budget-tracker.com/zh/docs/getting-started/)开始。
+如果你想先看产品长什么样，最适合先打开的是[功能页](https://nentaf.com/zh/features/)。如果你想直接看上手路径，就从[入门指南](https://nentaf.com/zh/docs/getting-started/)开始。
 
 实际上的好处很简单：当分类、余额和真实支出历史都放在同一个地方时，**到手工资预算**会容易很多。这在工作的前几个月尤其重要，因为那时计划还在稳定下来，而人也最容易把“我拿到工资了”和“我负担得起一个永久升级”混为一谈。
 

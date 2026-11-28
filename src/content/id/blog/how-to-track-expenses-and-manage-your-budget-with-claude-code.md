@@ -1,6 +1,6 @@
 ---
 title: "Cara Mencatat Pengeluaran dengan Claude Code dan Merekonsiliasi Saldo"
-description: "Hubungkan Claude Code ke Expense Budget Tracker dengan satu tautan. Tinjau dan setujui impor rekening koran, cocokkan saldo, lalu perbarui anggaran tanpa menghubungkan rekening bank."
+description: "Hubungkan Claude Code ke Nentaf dengan satu tautan. Tinjau dan setujui impor rekening koran, cocokkan saldo, lalu perbarui anggaran tanpa menghubungkan rekening bank."
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ Empat transaksi bisa menghasilkan selisih saldo `€0.00` saat dicocokkan dengan
 
 Pencatatan pengeluaran dengan Claude Code perlu dua pemeriksaan. Mutasi yang tercatat harus menjelaskan saldo akhir di bank. Kategori yang dipakai juga harus sesuai dengan hasil tinjauan rekening koran. Claude Code bisa membaca dan mengolah file, menghitung, serta memanggil API. Anda memilih rekening dan kategori, memeriksa usulan pencatatan, lalu menyetujui perubahan yang akan dijalankan.
 
-Expense Budget Tracker tidak menyimpan koneksi langsung ke bank atau menyediakan fitur unggah rekening koran untuk alur ini. Ekspor sendiri rekening korannya, simpan di lokasi yang boleh dibaca Claude Code, lalu kirim hanya catatan yang Anda setujui melalui API Agen terkelola. Jika Anda ingin menghindari akses bank yang terus aktif, baca [aplikasi anggaran tanpa menghubungkan rekening bank (bahasa Inggris)](/blog/budget-app-without-bank-linking/) untuk melihat kelebihan dan keterbatasan cara ini.
+Nentaf tidak menyimpan koneksi langsung ke bank atau menyediakan fitur unggah rekening koran untuk alur ini. Ekspor sendiri rekening korannya, simpan di lokasi yang boleh dibaca Claude Code, lalu kirim hanya catatan yang Anda setujui melalui API Agen terkelola. Jika Anda ingin menghindari akses bank yang terus aktif, baca [aplikasi anggaran tanpa menghubungkan rekening bank (bahasa Inggris)](/blog/budget-app-without-bank-linking/) untuk melihat kelebihan dan keterbatasan cara ini.
 
 ![Seorang konservator mosaik mengangkat ubin biru yang salah tempat dari jalur terakota, di samping timbangan kuningan yang seimbang](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Instal Claude Code dan masuk dengan mengikuti [panduan resmi Anthropic (bahasa I
 Buka `claude` di direktori yang menyimpan rekening koran, atau berikan akses ke direktori itu dengan cara yang didukung instalasi Anda. Lalu tempel prompt berikut.
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-[Tautan agen di domain aplikasi](https://app.expense-budget-tracker.com/api/agent) mengembalikan dokumen penemuan API yang berlaku. Saat ini, responsnya memberikan `https://api.expense-budget-tracker.com/v1/` sebagai URL dasar API, lengkap dengan URL tindakan untuk autentikasi dan SQL. Tempel tautan dari domain aplikasi agar Claude Code mengikuti URL yang diberikan layanan tanpa menetapkan urutan internal terlebih dahulu.
+[Tautan agen di domain aplikasi](https://app.nentaf.com/api/agent) mengembalikan dokumen penemuan API yang berlaku. Saat ini, responsnya memberikan `https://api.nentaf.com/v1/` sebagai URL dasar API, lengkap dengan URL tindakan untuk autentikasi dan SQL. Tempel tautan dari domain aplikasi agar Claude Code mengikuti URL yang diberikan layanan tanpa menetapkan urutan internal terlebih dahulu.
 
 Pendaftaran dan proses masuk menggunakan alur email yang sama. Setelah Anda memberikan kode verifikasi 8 digit, Claude Code menerima `ApiKey` yang berlaku untuk jangka panjang. Setujui lokasi penyimpanan tertentu, misalnya file rahasia yang dikecualikan dari kontrol versi. Jangan simpan kunci dalam `CLAUDE.md` atau memasukkannya ke riwayat repositori. [Penyiapan Agen AI](/id/docs/agent-setup/) menjelaskan urutan autentikasi dan pemilihan ruang kerja.
 
@@ -55,7 +55,7 @@ Istilah “pencatat pengeluaran Claude” bisa merujuk pada dua integrasi. Di ar
 | | Claude Code dengan API Agen | Claude atau Claude Desktop dengan MCP |
 |---|---|---|
 | Cocok untuk | Pekerjaan di terminal dengan file lokal yang dapat diakses dan HTTP langsung | Percakapan di klien Claude yang mendukung MCP |
-| Titik awal | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| Titik awal | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | Autentikasi | Kode verifikasi sekali pakai lewat email, lalu `ApiKey` yang berlaku untuk jangka panjang | OAuth melalui browser |
 | Akses data | URL penemuan API yang mengarah ke endpoint kueri dan eksekusi | Alat `sql_query` dan alat opsional `sql_execute` |
 | Akses rekening koran | File dan direktori yang dapat diakses sesi Claude Code tersebut | Konektor jarak jauh tidak memberikan akses ke file lokal |
@@ -64,7 +64,7 @@ Kredensial kedua integrasi tidak dapat saling dipertukarkan. Untuk Claude versi 
 
 Perhatikan juga dua batasan berikut.
 
-- Pemrosesan oleh penyedia model terpisah dari API dan penyimpanan Expense Budget Tracker. Sebelum membagikan data rekening koran, baca [dokumentasi penggunaan data Claude Code (bahasa Inggris)](https://code.claude.com/docs/en/data-usage) dan ketentuan penyedia yang dikonfigurasi di instalasi Anda.
+- Pemrosesan oleh penyedia model terpisah dari API dan penyimpanan Nentaf. Sebelum membagikan data rekening koran, baca [dokumentasi penggunaan data Claude Code (bahasa Inggris)](https://code.claude.com/docs/en/data-usage) dan ketentuan penyedia yang dikonfigurasi di instalasi Anda.
 - Docker Compose lokal dalam [panduan hosting mandiri](/id/docs/self-hosting/) menjalankan aplikasi web, layanan autentikasi, basis data, dan worker yang mengambil data kurs. Penyiapan ini tidak menyediakan API Agen terkelola yang digunakan di sini. Deployment AWS dari repositori merupakan penyiapan terpisah yang mencakup API publik untuk klien mesin.
 
 ## Tentukan cakupan impor
@@ -85,9 +85,9 @@ Tunda pencatatan transaksi yang masih tertunda sampai bank membukukannya. Biarka
 Anda bisa menyimpan aturan berikut dalam `CLAUDE.md` lokal di direktori keuangan.
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ Pengeluaran besar mungkin hanya terjadi sekali. Pengeluaran yang tampak melebihi
 
 Ikuti urutan ini setiap kali memproses rekening koran.
 
-1. Mulai dari `https://app.expense-budget-tracker.com/api/agent` dan ikuti respons penemuan API.
+1. Mulai dari `https://app.nentaf.com/api/agent` dan ikuti respons penemuan API.
 2. Muat konteks akun, konfirmasi ruang kerja, dan periksa skema yang berlaku.
 3. Berikan satu file rekening koran yang dapat diakses Claude Code serta saldo awal dan akhir yang jelas.
 4. Baca data buku besar pada periode yang sama dan siapkan pratinjau impor lengkap.

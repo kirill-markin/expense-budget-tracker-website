@@ -1,6 +1,6 @@
 ---
 title: راهنمای میزبانی شخصی
-description: Expense Budget Tracker را با Docker Compose و Postgres روی سرور خودتان اجرا کنید.
+description: Nentaf را با Docker Compose و Postgres روی سرور خودتان اجرا کنید.
 ---
 
 ## پیش‌نیازها

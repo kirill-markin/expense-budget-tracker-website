@@ -45,7 +45,7 @@ keywords:
 
 אם סכום ההכנסה שלכם באמת לא יציב, המדריך המשלים הזה יתאים יותר:
 
-- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-irregular-income/)
+- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://nentaf.com/he/blog/how-to-budget-with-irregular-income/)
 
 ## הטעות הגדולה היא להפוך חודש אחד לארבעה תקציבים זעירים
 
@@ -135,7 +135,7 @@ keywords:
 
 אם אתם רוצים להעמיק בצד של הקטגוריות, המדריך הזה משתלב מצוין עם תקצוב לפי שכר שבועי:
 
-- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://expense-budget-tracker.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://nentaf.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## הבדיקה השבועית צריכה להיות קצרה וקצת משעממת
 
@@ -183,9 +183,9 @@ keywords:
 
 אם אתם צריכים שימוש טוב יותר לחודשים עם משכורת נוספת, אלה המאמרים המשלימים שכדאי לפתוח:
 
-- [איך לעקוב אחרי קרנות יעד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
-- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-credit-card-debt-payoff/)
+- [איך לעקוב אחרי קרנות יעד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-track-credit-card-debt-payoff/)
 
 ## התקציב צריך לדעת להבדיל בין הוצאות לבין העברות
 
@@ -214,7 +214,7 @@ keywords:
 
 אם כמה חשבונות הם כבר החלק הלחוץ אצלכם, המאמר הזה יהיה קריאת המשך טובה יותר:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## הסיכון האמיתי הוא להוציא כסף כאילו כל יום שישי מאפס את החודש
 
@@ -234,8 +234,8 @@ keywords:
 
 אם כרטיסי אשראי הם חלק ממה שממשיך לעוות לכם את החודש, כדאי להתחיל גם כאן:
 
-- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-credit-cards/)
-- [איך לצאת מגלגול הוצאות בכרטיס אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-off-the-credit-card-float/)
+- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-budget-with-credit-cards/)
+- [איך לצאת מגלגול הוצאות בכרטיס אשראי ב-2026](https://nentaf.com/he/blog/how-to-get-off-the-credit-card-float/)
 
 ## שכר שבועי יכול לעזור לכם להתקדם חודש קדימה, אבל רק אם המערכת נשארת חודשית
 
@@ -255,11 +255,11 @@ keywords:
 
 אם בניית הכרית הזאת היא המטרה העיקרית כרגע, המאמר המשלים הזה נכנס לעומק:
 
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**איך לנהל תקציב כשמקבלים שכר כל שבוע** כי הוא כבר מכסה את החלקים שבדרך כלל שוברים את המבנה הזה.
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**איך לנהל תקציב כשמקבלים שכר כל שבוע** כי הוא כבר מכסה את החלקים שבדרך כלל שוברים את המבנה הזה.
 
 תקצוב לפי שכר שבועי הוא לא רק עניין של לתת לכסף של יום שישי תפקיד. הוא עניין של לשמור תוכנית חודשית אחת מחוברת ליתרות אמיתיות ולתנועה אמיתית.
 
@@ -292,4 +292,4 @@ keywords:
 
 זו הגרסה של **ניהול תקציב עם משכורות שבועיות** שאני באמת הייתי רוצה לחיות איתה. היא פשוטה מספיק כדי להמשיך להשתמש בה בחודש רגיל, וכנה מספיק כדי להחזיק גם כשמועדי החיוב מצטופפים ויום שישי פתאום מרגיש רחוק יותר ממה שנראה ביום שלישי.
 
-אם אתם רוצים לראות את המבנה הזה בפועל, אפשר להתחיל עם [Expense Budget Tracker](https://expense-budget-tracker.com/he/), [לקרוא על הפיצ'רים](https://expense-budget-tracker.com/he/features/), או [לצפות בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+אם אתם רוצים לראות את המבנה הזה בפועל, אפשר להתחיל עם [Nentaf](https://nentaf.com/he/), [לקרוא על הפיצ'רים](https://nentaf.com/he/features/), או [לצפות בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker).

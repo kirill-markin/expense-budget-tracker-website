@@ -286,9 +286,9 @@ image: "/blog/how-to-budget-after-a-pay-cut.png"
 
 如果局面之后真的变成彻底失业，再切换到 [2026 年被裁员后如何做预算：为补偿金、失业金和账单建立现金跑道预算](/zh/blog/how-to-budget-after-a-layoff/) 那种更防守型的流程。但只要你还在职，眼下第一件事就是先让这个“缩水收入版”的月份稳稳运转起来。
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](/zh/) 在这里很有用，因为减薪从来不只是一个数学问题。它同时也是时点问题，还是分类问题。
+[Nentaf](/zh/) 在这里很有用，因为减薪从来不只是一个数学问题。它同时也是时点问题，还是分类问题。
 
 最实用的工作流其实很简单：
 

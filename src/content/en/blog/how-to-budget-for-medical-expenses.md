@@ -66,7 +66,7 @@ That distinction matters. A recurring prescription or a predictable specialist v
 
 If you keep mixing those together, the whole cash picture gets blurry. This companion article goes deeper on the emergency-fund side:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## Copays, coinsurance, and prescriptions deserve separate lines
 
@@ -186,7 +186,7 @@ Now the month is carrying the truth earlier instead of waiting for one random Tu
 
 If this style of planning already works for annual bills in your budget, the same logic applies here:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Cash-flow timing is often the real problem
 
@@ -238,11 +238,11 @@ That is why I would import the real transactions and reconcile them instead of t
 
 If that is the messy part in your current workflow, start here:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits **how to budget for medical expenses** because the product already handles the pieces this workflow depends on:
+[Nentaf](https://nentaf.com/) fits **how to budget for medical expenses** because the product already handles the pieces this workflow depends on:
 
 - monthly category planning for premiums, copays, prescriptions, and reserves
 - future-month visibility, so medical reserves do not have to live only in the current month

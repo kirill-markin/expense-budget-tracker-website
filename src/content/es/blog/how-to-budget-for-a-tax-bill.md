@@ -189,11 +189,11 @@ Un plan de pago resuelve la factura vieja. No corrige la retención futura, los 
 
 Si la cifra parece incorrecta, si hay declaraciones pendientes detrás del problema o si el saldo es lo bastante grande como para afectar decisiones importantes del hogar, busca ayuda directa. El IRS dice que se abren más opciones de alivio y de pago una vez que se presentan las declaraciones que faltan, y también dice que llames si no estás de acuerdo con el saldo.
 
-## Dónde ayuda Expense Budget Tracker
+## Dónde ayuda Nentaf
 
 Este tipo de problema se vuelve más difícil cuando la factura de impuestos sigue siendo difusa. Se queda rondando en segundo plano y, de repente, roba dinero que estaba destinado a otra cosa.
 
-[Expense Budget Tracker](/es/) ayuda aquí porque el flujo práctico es muy directo:
+[Nentaf](/es/) ayuda aquí porque el flujo práctico es muy directo:
 
 - crear una categoría específica para la factura de impuestos en vez de esconder el pago dentro de gastos varios
 - añadir el pago mensual al IRS a la cuadrícula del presupuesto para que los meses futuros muestren con claridad la presión

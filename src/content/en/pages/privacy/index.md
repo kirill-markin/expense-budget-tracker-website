@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-description: Privacy policy for Expense Budget Tracker.
+description: Privacy policy for Nentaf.
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ When you use the cloud version, we store the financial data you enter (transacti
 
 ## Operator
 
-The hosted Expense Budget Tracker service is operated by SAMO DANNI EOOD (VAT: BG207395566). Expense Budget Tracker was created by Kirill Markin, and [kirill-markin.com](https://kirill-markin.com/) is the related personal website for the same creator and product ecosystem.
+The hosted Nentaf service is operated by SAMO DANNI EOOD (VAT: BG207395566). Nentaf was created by Kirill Markin, and [kirill-markin.com](https://kirill-markin.com/) is the related personal website for the same creator and product ecosystem.
 
 This policy applies to the hosted website, app, API, and remote MCP service operated by us. Self-hosted instances remain under their operator's control.
 
@@ -22,7 +22,7 @@ Your financial data is used solely to provide the service. We do not sell it or 
 
 ## MCP and Third-Party AI Clients
 
-When you connect an AI client to the hosted MCP service, Expense Budget Tracker processes the OAuth authorization request, the requested tool and its arguments, the selected workspace, and the financial records needed to fulfill a read request or apply an approved write. Writes made through MCP become part of the same hosted financial data as changes made in the web app.
+When you connect an AI client to the hosted MCP service, Nentaf processes the OAuth authorization request, the requested tool and its arguments, the selected workspace, and the financial records needed to fulfill a read request or apply an approved write. Writes made through MCP become part of the same hosted financial data as changes made in the web app.
 
 The service stores the registered client's name and redirect URLs, connection and scope metadata, creation, activity, and revocation timestamps, and one-way hashes of OAuth authorization codes and access and refresh tokens. It does not store the raw OAuth tokens. The MCP service does not store the AI client's conversation as a product conversation, although it receives each tool request and returns the requested result.
 

@@ -15,7 +15,7 @@ keywords:
 
 Intuit's [current Mint page](https://mint.intuit.com/how-mint-works) points people looking for familiar Mint features to Credit Karma. That covers one managed path. It does not answer the question many technical former Mint users are asking: where should years of budget data live next, and how do you move it without quietly changing the balances?
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a credible **self hosted Mint alternative** when ownership, an inspectable ledger, and deliberate imports matter more than automatic bank linking. It is not a drop-in Mint clone. There is no passive bank connection or Mint sync. You record transactions explicitly, or import data you already retained and review the result.
+[Nentaf](https://nentaf.com/) is a credible **self hosted Mint alternative** when ownership, an inspectable ledger, and deliberate imports matter more than automatic bank linking. It is not a drop-in Mint clone. There is no passive bank connection or Mint sync. You record transactions explicitly, or import data you already retained and review the result.
 
 That tradeoff is the whole decision. If you want accounts to update without your involvement, choose a product built around bank aggregation. If you want a finance system you can run on your own Postgres database, inspect row by row, and automate on your terms, this route makes more sense.
 
@@ -25,10 +25,10 @@ That tradeoff is the whole decision. If you want accounts to update without your
 
 | What matters most | Better direction | Why |
 |---|---|---|
-| Automatic bank linking with little routine input | A managed aggregator | Expense Budget Tracker does not passively sync banks |
-| A local or self-hosted database | Expense Budget Tracker | The Docker Compose setup runs the web app and Postgres on infrastructure you control |
-| A managed app without operating a server | Hosted Expense Budget Tracker | The hosted app provides managed access to the ledger and budgeting features without local setup |
-| Inspectable balances and transfers | Expense Budget Tracker | Account balances are sums of ledger entries, and transfers remain explicit ledger movements |
+| Automatic bank linking with little routine input | A managed aggregator | Nentaf does not passively sync banks |
+| A local or self-hosted database | Nentaf | The Docker Compose setup runs the web app and Postgres on infrastructure you control |
+| A managed app without operating a server | Hosted Nentaf | The hosted app provides managed access to the ledger and budgeting features without local setup |
+| Inspectable balances and transfers | Nentaf | Account balances are sums of ledger entries, and transfers remain explicit ledger movements |
 | A one-click recreation of every old Mint feature | Neither assumption is safe | Test the workflows you actually used before moving all your history |
 
 This is why an **open source Mint alternative** is not automatically the best Mint alternative for everyone. Self-hosting gives you control, but it also gives you upgrades, backups, security, and recovery to manage. The [self-hosting guide](/docs/self-hosting/) starts with Docker Compose and also documents the production AWS path.
@@ -37,7 +37,7 @@ This is why an **open source Mint alternative** is not automatically the best Mi
 
 The safest migration begins with the destination model, not the CSV columns.
 
-Expense Budget Tracker stores finance data in Postgres. Its `accounts` view is derived from ledger entries rather than maintained as a separate list of balances. Each ledger entry has an account, signed amount, native currency, and one of three kinds: `income`, `spend`, or `transfer`.
+Nentaf stores finance data in Postgres. Its `accounts` view is derived from ledger entries rather than maintained as a separate list of balances. Each ledger entry has an account, signed amount, native currency, and one of three kinds: `income`, `spend`, or `transfer`.
 
 That has a useful consequence: the current balance is not a number you type over whenever the dashboard looks wrong. It is the sum of what happened in the ledger. A bad import therefore remains visible and fixable, but it also means a missing opening balance will stay missing.
 
@@ -51,7 +51,7 @@ If you retained a Mint export, work from a copy and keep the original unchanged.
 
 Write down the mapping before an agent or script receives write access:
 
-| Source concept | Expense Budget Tracker destination | Decision to make |
+| Source concept | Nentaf destination | Decision to make |
 |---|---|---|
 | Mint account | Stable `account_id` used by ledger entries | Choose one ID and native currency per real account; do not rename it halfway through the import |
 | Transaction | One `ledger_entries` row | Normalize the date, signed amount, currency, and `income` or `spend` kind |
@@ -79,7 +79,7 @@ This is the cleanest option and usually the slowest one. A long export can conta
 
 For most migrations, one closed statement period is a better pilot. Choose the statement's opening date and record the source balance at that boundary.
 
-Expense Budget Tracker has no separate opening-balance field or ledger kind. If you need the tracker to show the real balance from day one, one option is a clearly labeled synthetic ledger entry immediately before the first imported transaction. A positive asset balance can be a positive `income` entry; a negative card or liability balance can be a negative `spend` entry.
+Nentaf has no separate opening-balance field or ledger kind. If you need the tracker to show the real balance from day one, one option is a clearly labeled synthetic ledger entry immediately before the first imported transaction. A positive asset balance can be a positive `income` entry; a negative card or liability balance can be a negative `spend` entry.
 
 That row still counts as income or spending in reports that include its date. Put it immediately before the cutover, use a category such as `Opening balance`, add a note with the source statement and date, and begin normal income and spending analysis after it. The label makes the bridge auditable; it does not automatically exclude the entry from reports. If you need clean reporting across the earlier date too, importing complete history is the safer model.
 
@@ -180,13 +180,13 @@ The hosted product now has two separate machine interfaces. They solve similar j
 
 ### Use the hosted MCP connector when your client supports it
 
-Connect an OAuth-capable remote MCP client to `https://mcp.expense-budget-tracker.com/mcp`. The required `expenses:read` scope covers workspace discovery, schema inspection, and queries. Request the optional `expenses:write` scope only when the client must change data.
+Connect an OAuth-capable remote MCP client to `https://mcp.nentaf.com/mcp`. The required `expenses:read` scope covers workspace discovery, schema inspection, and queries. Request the optional `expenses:write` scope only when the client must change data.
 
 This is a useful safety boundary for a migration: inspect the schema and existing rows with read access first, then approve write access for the reviewed batch. The [MCP connector guide](/docs/mcp-connector/) documents the connection and tool flow.
 
 ### Use the Agent API for terminal agents or direct HTTP
 
-Start at `GET https://api.expense-budget-tracker.com/v1/`. The discovery response guides the agent through email verification, workspace selection, schema inspection, and the restricted SQL endpoints. Authenticated requests use a long-lived `ApiKey`.
+Start at `GET https://api.nentaf.com/v1/`. The discovery response guides the agent through email verification, workspace selection, schema inspection, and the restricted SQL endpoints. Authenticated requests use a long-lived `ApiKey`.
 
 The [Agent API setup guide](/docs/agent-setup/) is the shortest onboarding route, while the [API reference](/docs/api/) covers the read and write endpoints. Ask the agent to show the proposed mapping and exact batch before it writes, then query the inserted rows and balances afterward.
 
@@ -196,7 +196,7 @@ The basic local Docker Compose setup starts Postgres, migrations, the web app, t
 
 ## Where this open-source Mint alternative fits
 
-Expense Budget Tracker is a good fit when you want:
+Nentaf is a good fit when you want:
 
 - Postgres as the source of truth
 - a hosted option or your own deployment
@@ -214,7 +214,7 @@ If you are still comparing models rather than products, [Budget App Without Bank
 
 ## Frequently asked questions
 
-### Is Expense Budget Tracker a direct Mint replacement?
+### Is Nentaf a direct Mint replacement?
 
 No. It covers accounts, ledger entries, budgets, transfers, multi-currency reporting, a hosted app, and self-hosting. It does not reproduce Mint's passive bank aggregation or provide a live Mint connection.
 
@@ -240,4 +240,4 @@ A **Mint.com local alternative** is useful only when the ledger remains trustwor
 
 Those problems are manageable when the migration has clear boundaries: preserve the source, map the model, import one account, reconcile in native currency, and stop whenever the numbers disagree.
 
-If that workflow matches what you want from a **Mint alternative in 2026**, [open the hosted app](https://app.expense-budget-tracker.com/) for a managed test or follow the [self-hosting guide](/docs/self-hosting/) to run the system yourself. The [source code](https://github.com/kirill-markin/expense-budget-tracker) is available to inspect before you trust it with any data.
+If that workflow matches what you want from a **Mint alternative in 2026**, [open the hosted app](https://app.nentaf.com/) for a managed test or follow the [self-hosting guide](/docs/self-hosting/) to run the system yourself. The [source code](https://github.com/kirill-markin/expense-budget-tracker) is available to inspect before you trust it with any data.

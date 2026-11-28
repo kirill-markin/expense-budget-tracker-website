@@ -8,7 +8,7 @@ keywords:
   - "رهگیر هزینه برای Claude Code"
   - "رهگیر هزینه برای OpenClaw"
   - "اتصال ایجنت هوش مصنوعی به بودجه"
-  - "API Expense Budget Tracker"
+  - "API Nentaf"
 ---
 
 اگر می‌خواهید برای پیگیری هزینه‌ها از یک ایجنت هوش مصنوعی استفاده کنید، معمولاً دردسر اصلی همان راه‌اندازی اولیه است.
@@ -24,9 +24,9 @@ keywords:
 
 این روش شدنی است، اما برای کار با ایجنت‌ها طراحی نشده است.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) حالا یک نشانی عمومی برای معرفی سرویس به ایجنت‌های ترمینالی مثل [Claude Code](https://docs.anthropic.com/en/docs/claude-code)، OpenAI Codex و OpenClaw ارائه می‌کند:
+[Nentaf](https://nentaf.com/fa/) حالا یک نشانی عمومی برای معرفی سرویس به ایجنت‌های ترمینالی مثل [Claude Code](https://docs.anthropic.com/en/docs/claude-code)، OpenAI Codex و OpenClaw ارائه می‌کند:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 کاربر فقط همین یک لینک را به ایجنت می‌دهد و بعد به دو سؤال جواب می‌دهد:
 
@@ -47,7 +47,7 @@ keywords:
 این دقیقاً همان نشانی است:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 این نشانی یک سند معرفی ماشین‌خوان برمی‌گرداند. ایجنت می‌تواند از آن بفهمد:
@@ -62,7 +62,7 @@ https://api.expense-budget-tracker.com/v1/
 ## نمونه پرامپت برای Claude Code
 
 ```text
-Connect to Expense Budget Tracker using https://api.expense-budget-tracker.com/v1/.
+Connect to Nentaf using https://api.nentaf.com/v1/.
 Ask me for the account email, wait for the 8-digit code from my inbox, finish the setup,
 save the returned ApiKey outside chat memory, then import transactions from ~/Downloads/chase-march-2026.csv and verify the final balance.
 ```
@@ -70,7 +70,7 @@ save the returned ApiKey outside chat memory, then import transactions from ~/Do
 ## نمونه پرامپت برای Codex
 
 ```text
-Use https://api.expense-budget-tracker.com/v1/ to connect to my Expense Budget Tracker account.
+Use https://api.nentaf.com/v1/ to connect to my Nentaf account.
 When you need login information, ask me for the email and then the 8-digit code.
 After setup, save the key, inspect /schema, and show me my latest 20 transactions and total grocery spend this month.
 ```
@@ -78,7 +78,7 @@ After setup, save the key, inspect /schema, and show me my latest 20 transaction
 ## نمونه پرامپت برای OpenClaw
 
 ```text
-Connect yourself to Expense Budget Tracker through https://api.expense-budget-tracker.com/v1/.
+Connect yourself to Nentaf through https://api.nentaf.com/v1/.
 After login, save my personal workspace as the default for this key and import the CSV file I uploaded.
 Use existing categories when possible, and tell me if any balance does not match.
 ```
@@ -92,7 +92,7 @@ Use existing categories when possible, and tell me if any balance does not match
 ایجنت از اینجا شروع می‌کند:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 پاسخ به آن می‌گوید کار را با `send_code` شروع کند، نشانی آغاز احراز هویت را روی دامنهٔ احراز هویت می‌دهد و به شِمای زمان اجرا و پیوندهای پیاده‌سازی متن‌باز اشاره می‌کند.
@@ -102,7 +102,7 @@ curl https://api.expense-budget-tracker.com/v1/
 ایجنت آدرس ایمیل را به سرویس احراز هویت می‌فرستد:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
+curl -X POST https://auth.nentaf.com/api/agent/send-code \
   -H "Content-Type: application/json" \
   -d '{"email":"user@example.com"}'
 ```
@@ -118,7 +118,7 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
 بعد از آن، ایجنت این درخواست را ارسال می‌کند:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
+curl -X POST https://auth.nentaf.com/api/agent/verify-code \
   -H "Content-Type: application/json" \
   -d '{
     "code":"12345678",
@@ -136,21 +136,21 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
 بعد از تأیید، ایجنت با `Authorization: ApiKey <key>` اطلاعات حساب را می‌خواند:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/me \
+curl https://api.nentaf.com/v1/me \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 بعد، فهرست فضاهای کاری را می‌گیرد:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/workspaces \
+curl https://api.nentaf.com/v1/workspaces \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 اگر لازم باشد، می‌تواند یک فضای کاری تازه بسازد یا با `POST /v1/workspaces/{workspaceId}/select` یکی از فضاهای کاری موجود را به‌طور صریح ذخیره کند.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/select \
+curl -X POST https://api.nentaf.com/v1/workspaces/workspace_123/select \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
@@ -159,7 +159,7 @@ curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/
 بعد از آن، کارهای معمول داده‌ای از طریق دامنهٔ برنامه انجام می‌شود:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql \
+curl -X POST https://api.nentaf.com/v1/sql \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ" \
   -H "X-Workspace-Id: workspace_123" \
   -H "Content-Type: application/json" \
@@ -214,13 +214,13 @@ Also list the largest transactions in categories where spending increased.
 
 ## رهگیر هزینهٔ متن‌باز با راه‌اندازی مخصوص ایجنت
 
-Expense Budget Tracker تحت مجوز MIT منتشر شده و کاملاً متن‌باز است:
+Nentaf تحت مجوز MIT منتشر شده و کاملاً متن‌باز است:
 
-- [وب‌سایت پروژه](https://expense-budget-tracker.com/fa/)
+- [وب‌سایت پروژه](https://nentaf.com/fa/)
 - [مخزن GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 - [README روی GitHub](https://github.com/kirill-markin/expense-budget-tracker/blob/main/README.md)
-- [مستندات راه‌اندازی ایجنت هوش مصنوعی](https://expense-budget-tracker.com/fa/docs/agent-setup/)
-- [مرجع API](https://expense-budget-tracker.com/fa/docs/api/)
+- [مستندات راه‌اندازی ایجنت هوش مصنوعی](https://nentaf.com/fa/docs/agent-setup/)
+- [مرجع API](https://nentaf.com/fa/docs/api/)
 
 اگر می‌خواهید آن را روی زیرساخت خودتان میزبانی کنید، از اینجا شروع کنید:
 
@@ -233,7 +233,7 @@ make up
 اگر می‌خواهید از نسخهٔ میزبانی‌شده استفاده کنید، این نشانی را به ایجنت خود بدهید:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 همین برای Claude Code، Codex یا OpenClaw کافی است تا فرایند ورود را خودشان شروع کنند.

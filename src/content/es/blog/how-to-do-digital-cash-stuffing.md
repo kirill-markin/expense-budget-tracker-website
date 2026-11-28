@@ -208,7 +208,7 @@ No son sobres del día a día, pero en el fondo funcionan igual. El dinero se as
 
 Si quieres profundizar en esa parte, este artículo complementario encaja muy bien:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## No necesitas conectar el banco para que funcione
 
@@ -227,7 +227,7 @@ Eso no tiene nada que ver con activar una sincronización permanente y esperar q
 
 Si te interesa esto sobre todo por privacidad, empieza también por aquí:
 
-- [App de presupuesto sin conectar el banco en 2026](https://expense-budget-tracker.com/es/blog/budget-app-without-bank-linking/)
+- [App de presupuesto sin conectar el banco en 2026](https://nentaf.com/es/blog/budget-app-without-bank-linking/)
 
 ## Sobres físicos frente a sobres digitales
 
@@ -239,9 +239,9 @@ Si te interesa esto sobre todo por privacidad, empieza también por aquí:
 
 Por eso creo que las búsquedas de **app de presupuesto por sobres** siguen creciendo. La gente quiere la fuerza psicológica de los sobres sin tener que ir arrastrando efectivo a todas partes como si siguiéramos en 2004.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien con un **presupuesto por sobres sin efectivo** porque el producto ya cubre las piezas que este sistema necesita:
+[Nentaf](https://nentaf.com/es/) encaja muy bien con un **presupuesto por sobres sin efectivo** porque el producto ya cubre las piezas que este sistema necesita:
 
 - presupuesto mensual por categorías
 - saldos reales en varias cuentas
@@ -254,7 +254,7 @@ Esa combinación importa porque usar sobres digitales no va solo de poner topes 
 
 Si lo que más te interesa es volver a importar transacciones al presupuesto, este artículo entra más a fondo:
 
-- [Cómo importar extractos bancarios a un gestor de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un gestor de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## La forma más sencilla de entenderlo
 
@@ -278,7 +278,7 @@ Y entonces te quedas con lo único que de verdad importa: límites más claros, 
 
 Si eso es lo que buscas, puedes empezar aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Leer la guía de autoalojamiento](https://expense-budget-tracker.com/es/docs/self-hosting/)
-- [Leer la documentación de la API](https://expense-budget-tracker.com/es/docs/api/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Leer la guía de autoalojamiento](https://nentaf.com/es/docs/self-hosting/)
+- [Leer la documentación de la API](https://nentaf.com/es/docs/api/)
 - [Ver el código fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

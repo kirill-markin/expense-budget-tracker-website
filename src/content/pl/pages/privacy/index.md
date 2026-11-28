@@ -1,6 +1,6 @@
 ---
 title: Polityka prywatności
-description: Polityka prywatności Expense Budget Tracker.
+description: Polityka prywatności Nentaf.
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ Gdy korzystasz z wersji w chmurze, przechowujemy wprowadzone przez Ciebie dane f
 
 ## Operator
 
-Operatorem usługi Expense Budget Tracker w chmurze jest SAMO DANNI EOOD (VAT: BG207395566). Expense Budget Tracker stworzył Kirill Markin. [kirill-markin.com](https://kirill-markin.com/) to jego osobista strona związana z projektem Expense Budget Tracker i powiązanymi narzędziami.
+Operatorem usługi Nentaf w chmurze jest SAMO DANNI EOOD (VAT: BG207395566). Nentaf stworzył Kirill Markin. [kirill-markin.com](https://kirill-markin.com/) to jego osobista strona związana z projektem Nentaf i powiązanymi narzędziami.
 
 Ta polityka dotyczy obsługiwanej przez nas witryny, aplikacji w chmurze, API i zdalnej usługi MCP. Instancje uruchomione samodzielnie pozostają pod kontrolą swoich operatorów.
 
@@ -22,9 +22,9 @@ Danych finansowych używamy wyłącznie do świadczenia usługi. Nie sprzedajemy
 
 ## MCP i klienci AI innych dostawców
 
-Gdy połączysz klienta AI z hostowaną usługą MCP, Expense Budget Tracker przetwarza żądanie autoryzacji OAuth, wybrane narzędzie i jego argumenty, wybrany obszar roboczy oraz dane finansowe niezbędne do obsługi odczytu lub wprowadzenia zatwierdzonej zmiany. Zmiany z MCP trafiają do tego samego zbioru danych finansowych w chmurze co zmiany wprowadzone w aplikacji.
+Gdy połączysz klienta AI z hostowaną usługą MCP, Nentaf przetwarza żądanie autoryzacji OAuth, wybrane narzędzie i jego argumenty, wybrany obszar roboczy oraz dane finansowe niezbędne do obsługi odczytu lub wprowadzenia zatwierdzonej zmiany. Zmiany z MCP trafiają do tego samego zbioru danych finansowych w chmurze co zmiany wprowadzone w aplikacji.
 
-Usługa przechowuje nazwę i adresy przekierowań zarejestrowanego klienta, metadane połączenia i zakresów uprawnień, znaczniki czasu utworzenia, aktywności i cofnięcia dostępu oraz jednokierunkowe skróty kodów autoryzacji OAuth, tokenów dostępu i tokenów odświeżania. Nie przechowuje tokenów OAuth w oryginalnej postaci. Usługa MCP odbiera poszczególne wywołania narzędzi i zwraca żądane wyniki. Rozmowy prowadzone w kliencie AI nie są zapisywane jako rozmowy w Expense Budget Tracker.
+Usługa przechowuje nazwę i adresy przekierowań zarejestrowanego klienta, metadane połączenia i zakresów uprawnień, znaczniki czasu utworzenia, aktywności i cofnięcia dostępu oraz jednokierunkowe skróty kodów autoryzacji OAuth, tokenów dostępu i tokenów odświeżania. Nie przechowuje tokenów OAuth w oryginalnej postaci. Usługa MCP odbiera poszczególne wywołania narzędzi i zwraca żądane wyniki. Rozmowy prowadzone w kliencie AI nie są zapisywane jako rozmowy w Nentaf.
 
 Za klienta AI odpowiada niezależny dostawca, który może przetwarzać lub przechowywać polecenia, argumenty narzędzi i zwrócone dane finansowe zgodnie z własnym regulaminem i polityką prywatności. Przed połączeniem sprawdź politykę prywatności dostawcy. Połączenie MCP możesz unieważnić w dowolnym momencie w sekcji **Ustawienia > Dostęp dla agentów i programów**. W sekcji „Usuwanie danych” poniżej opisujemy, jak złożyć wniosek o usunięcie konta w usłudze w chmurze.
 

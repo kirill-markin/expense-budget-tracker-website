@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_ID: Omit<PageContent, "locale"> & { readonly locale: "id" } = {
   locale: "id",
-  title: "Expense Budget Tracker - Aplikasi Keuangan Pribadi Sumber Terbuka",
+  title: "Nentaf - Aplikasi Keuangan Pribadi Sumber Terbuka",
   description:
     "Aplikasi sumber terbuka untuk mencatat pengeluaran dan mengelola anggaran, dengan dukungan berbagai mata uang, dasbor keuangan, server MCP terkelola, dan API Agen.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_ID: Omit<PageContent, "locale"> & { readonly loca
         "Catat keuangan pribadi dalam berbagai mata uang, susun anggaran, dan pantau saldo lewat dasbor di aplikasi sumber terbuka ini. Untuk menyiapkan akses agen, cukup berikan URL penemuan API ke Claude Code, Codex, atau OpenClaw dan konfirmasikan kode verifikasi dari email. Agen akan menangani sisanya.",
       primaryLink: {
         label: "Mulai",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "Lihat di GitHub",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_ID: Omit<PageContent, "locale"> & { readonly loca
       },
       hintText: "Hubungkan klien MCP jarak jauh yang mendukung OAuth:",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_ID: Omit<PageContent, "locale"> & { readonly loca
         {
           title: "MCP dan API Agen",
           description:
-            "Hubungkan klien MCP jarak jauh yang mendukung OAuth untuk mengakses data keuangan dengan cakupan akses wajib expenses:read. Untuk menambah, mengubah, atau menghapus data, klien perlu meminta cakupan opsional expenses:write, yang akan ditampilkan di layar persetujuan OAuth. Untuk agen CLI atau klien HTTP langsung, mulai dari GET https://api.expense-budget-tracker.com/v1/ lalu gunakan API Agen dengan ApiKey.",
+            "Hubungkan klien MCP jarak jauh yang mendukung OAuth untuk mengakses data keuangan dengan cakupan akses wajib expenses:read. Untuk menambah, mengubah, atau menghapus data, klien perlu meminta cakupan opsional expenses:write, yang akan ditampilkan di layar persetujuan OAuth. Untuk agen CLI atau klien HTTP langsung, mulai dari GET https://api.nentaf.com/v1/ lalu gunakan API Agen dengan ApiKey.",
         },
         {
           title: "Isolasi Ruang Kerja",

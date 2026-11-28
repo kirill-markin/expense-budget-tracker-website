@@ -155,7 +155,7 @@ Si un mes viene más ligero y el siguiente más cargado, un colchón con saldo a
 
 Si quieres profundizar en esa parte, este artículo complementario lo desarrolla con más detalle:
 
-- [Cómo hacer un presupuesto con saldo acumulado en 2026](https://expense-budget-tracker.com/blog/how-to-do-rollover-budgeting/)
+- [Cómo hacer un presupuesto con saldo acumulado en 2026](https://nentaf.com/blog/how-to-do-rollover-budgeting/)
 
 ### 3. Usa fondos de previsión para los gastos no mensuales pero previsibles
 
@@ -180,7 +180,7 @@ Es gasto futuro con peores modales.
 
 Para esa parte, empieza aquí:
 
-- [Cómo seguir tus fondos de previsión en 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [Cómo seguir tus fondos de previsión en 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## La parte más difícil no son las matemáticas. Es la honestidad.
 
@@ -238,9 +238,9 @@ Eso no es ineficiencia.
 
 Ese es precisamente el sentido.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) encaja bien en un flujo de trabajo de **presupuestar gastos variables** porque el producto ya te da las piezas que importan:
+[Nentaf](https://nentaf.com/) encaja bien en un flujo de trabajo de **presupuestar gastos variables** porque el producto ya te da las piezas que importan:
 
 - una tabla de presupuesto mensual con visibilidad por categoría de lo planificado frente a lo real
 - vistas de meses futuros, para que los costes irregulares no se queden atrapados en el mes actual
@@ -259,11 +259,11 @@ Quieres ver al mismo tiempo tanto el plan como la posición de caja.
 
 Si el calendario de pagos forma parte del desorden, este artículo encaja bien como siguiente paso:
 
-- [Cómo usar un calendario de facturas para presupuestar en 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de facturas para presupuestar en 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Si todo el mes ya se siente demasiado ajustado de entrada, empieza mejor por aquí:
 
-- [Cómo adelantar tu presupuesto un mes en 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [Cómo adelantar tu presupuesto un mes en 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 ## La regla útil
 

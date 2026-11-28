@@ -21,7 +21,7 @@ AUTH_MODE=none make up
 
 这个小细节恰好点出了自托管个人财务软件的关键。运行容器并不难，真正需要考虑的是谁能访问这些服务、备份放在哪里，以及哪些可选服务可能收到财务数据。
 
-[Expense Budget Tracker](https://github.com/kirill-markin/expense-budget-tracker) 是一款采用 MIT 许可证的开源预算管理工具，基于 Next.js 和 Postgres 构建。本指南以代码仓库目前的实际运行方式为准：供一名技术用户使用的本地 Docker 方案、文档中说明的 AWS/CDK 生产部署方案，以及托管 UI、MCP 和 Agent API 各自独立的托管端点。
+[Nentaf](https://github.com/kirill-markin/expense-budget-tracker) 是一款采用 MIT 许可证的开源预算管理工具，基于 Next.js 和 Postgres 构建。本指南以代码仓库目前的实际运行方式为准：供一名技术用户使用的本地 Docker 方案、文档中说明的 AWS/CDK 生产部署方案，以及托管 UI、MCP 和 Agent API 各自独立的托管端点。
 
 ![一名技术人员维护自成一体的雨水收集系统，旁边设有备用水箱和未连接的水管](/blog/self-hosted-open-source-budget-tracker-for-developers-v2.png)
 
@@ -33,11 +33,11 @@ AUTH_MODE=none make up
 | --- | --- | --- | --- |
 | 本地 Docker Compose | 你电脑上 Docker 卷内的 Postgres | 容器、更新、本地访问和备份 | 主要只想在一台电脑上使用 Web UI 的技术用户 |
 | 使用文档所述 CDK 栈部署到你自己的 AWS 账户 | 你 AWS 账户中的 RDS 和应用服务 | AWS、Cloudflare、域名、证书、邮件发送、密钥、监控和备份 | 需要公开访问或多用户支持，且愿意承担基础设施运维工作 |
-| 托管 Web 应用 | Expense Budget Tracker 的托管环境 | 你的账户和数据录入流程 | 希望使用 UI，但不想运维服务器的用户 |
+| 托管 Web 应用 | Nentaf 的托管环境 | 你的账户和数据录入流程 | 希望使用 UI，但不想运维服务器的用户 |
 | 托管 MCP 连接器 | 通过 MCP 服务访问的托管工作区 | OAuth 授权和客户端连接 | 支持 MCP，且需要限定范围的读取或写入权限的智能体 |
 | 托管 Agent API | 通过 API 服务访问的托管工作区 | 长期有效的 ApiKey、工作区选择和经审核的 SQL | 可以直接发送 HTTP 请求的脚本和终端智能体 |
 
-本地 Compose 命令**不会**创建 `api.your-domain.com` 或 `mcp.your-domain.com`。这些供程序访问的接口属于 AWS 架构和托管服务。将托管客户端指向 `https://mcp.expense-budget-tracker.com/mcp`，意味着使用托管工作区，而不是访问你笔记本电脑里的 Postgres 容器。
+本地 Compose 命令**不会**创建 `api.your-domain.com` 或 `mcp.your-domain.com`。这些供程序访问的接口属于 AWS 架构和托管服务。将托管客户端指向 `https://mcp.nentaf.com/mcp`，意味着使用托管工作区，而不是访问你笔记本电脑里的 Postgres 容器。
 
 因此，在选择任何自托管预算管理工具时，首先要明确：你想在本地掌控 Web 应用和数据库，还是需要通过更大规模的部署来实现远程集成？
 
@@ -156,12 +156,12 @@ CDK 栈包含托管式数据库备份基础设施。你仍需判断其保留策�
 
 ### 托管 UI、托管 MCP 与托管 Agent API
 
-托管 UI 的入口是 [app.expense-budget-tracker.com](https://app.expense-budget-tracker.com)。这是运维负担最小的方案，但服务运营方和托管服务提供商都属于数据边界的一部分。存入真实财务数据前，请阅读 [隐私政策](/zh/privacy/)。
+托管 UI 的入口是 [app.nentaf.com](https://app.nentaf.com)。这是运维负担最小的方案，但服务运营方和托管服务提供商都属于数据边界的一部分。存入真实财务数据前，请阅读 [隐私政策](/zh/privacy/)。
 
 支持 MCP 的客户端可以连接到：
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 托管 MCP 连接器使用浏览器 OAuth。必需的 `expenses:read` 作用域允许发现工作区、检查 schema 和执行只读查询。`expenses:write` 是独立作用域，执行 `sql_execute` 时需要它。除非客户端确实需要新增、修改或删除财务记录，否则请从只读权限开始。MCP 客户端也可能接收到工具返回的数据，因此其自身的隐私政策同样重要。完整流程请参阅 [MCP 连接器指南](/zh/docs/mcp-connector/)。
@@ -170,7 +170,7 @@ https://mcp.expense-budget-tracker.com/mcp
 
 ```bash
 curl --fail --silent --show-error \
-  https://api.expense-budget-tracker.com/v1/
+  https://api.nentaf.com/v1/
 ```
 
 通过电子邮件验证码完成接入流程并获得长期有效的密钥后，直接请求使用：

@@ -140,7 +140,7 @@ Then verify the account balance against the statement instead of rebuilding your
 
 If statement cleanup is currently the exhausting part, start here too:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Debt payoff gets harder when future months stay blank
 
@@ -161,7 +161,7 @@ If the planning view cannot show those future months, the system keeps making yo
 
 This matters even more if your income is uneven. If that is also part of your problem, this companion piece is the better fit:
 
-- [How to Budget With Irregular Income in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
+- [How to Budget With Irregular Income in 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
 
 ## A budget app for debt payoff should answer a few boring questions very clearly
 
@@ -179,9 +179,9 @@ I do not need inspirational confetti. I do not need fake complexity. I do not ne
 
 I want a system that behaves like an honest ledger with a planning surface attached.
 
-## Why Expense Budget Tracker fits this better than most consumer budget apps
+## Why Nentaf fits this better than most consumer budget apps
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a good fit for **how to track credit card debt payoff** because the product already has the pieces this workflow needs:
+[Nentaf](https://nentaf.com/) is a good fit for **how to track credit card debt payoff** because the product already has the pieces this workflow needs:
 
 - running balances per account
 - monthly budget planning across current and future months
@@ -205,9 +205,9 @@ Less motivation-poster energy. More honest numbers.
 
 If that is what you want, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [Read the self-hosting guide](https://expense-budget-tracker.com/docs/self-hosting/)
-- [Read the API docs](https://expense-budget-tracker.com/docs/api/)
+- [Open Nentaf](https://nentaf.com/)
+- [Read the self-hosting guide](https://nentaf.com/docs/self-hosting/)
+- [Read the API docs](https://nentaf.com/docs/api/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 Snowball or avalanche can both work.

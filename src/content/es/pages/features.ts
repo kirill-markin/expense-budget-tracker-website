@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_ES: PageContent = {
         {
           title: "API para agentes",
           description:
-            "Una vía independiente para agentes de CLI y HTTP directo. Empieza con GET https://api.expense-budget-tracker.com/v1/ y usa la API para agentes autenticada mediante ApiKey para ejecutar SQL restringido con RLS, selección de espacio de trabajo, límites de uso y trazabilidad.",
+            "Una vía independiente para agentes de CLI y HTTP directo. Empieza con GET https://api.nentaf.com/v1/ y usa la API para agentes autenticada mediante ApiKey para ejecutar SQL restringido con RLS, selección de espacio de trabajo, límites de uso y trazabilidad.",
         },
         {
           title: "Servidor MCP alojado",
           description:
-            "Los clientes MCP remotos compatibles con OAuth pueden conectarse a https://mcp.expense-budget-tracker.com/mcp y consultar tus datos financieros con el permiso obligatorio expenses:read. El cliente también puede solicitar el permiso opcional expenses:write, que aparece en la pantalla de consentimiento OAuth y es necesario para modificar datos.",
+            "Los clientes MCP remotos compatibles con OAuth pueden conectarse a https://mcp.nentaf.com/mcp y consultar tus datos financieros con el permiso obligatorio expenses:read. El cliente también puede solicitar el permiso opcional expenses:write, que aparece en la pantalla de consentimiento OAuth y es necesario para modificar datos.",
         },
         {
           title: "Chat con IA",

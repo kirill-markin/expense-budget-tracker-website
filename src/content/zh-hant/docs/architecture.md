@@ -46,6 +46,6 @@ Worker (FX fetchers) ---------------------------------------^
 
 程式用戶端的公開探索入口是 `GET /v1/`。設定代理程式時，先在驗證網域使用電子郵件一次性驗證碼，取得長期有效的 ApiKey，接著透過 API Gateway 提供的 API 執行 SQL。
 
-支援 MCP 的用戶端另行連到 `https://mcp.expense-budget-tracker.com/mcp`。這條路徑由專用的 API Gateway HTTP API 和 MCP Lambda 處理，互動式授權則在瀏覽器中透過驗證網域的 OAuth 完成。
+支援 MCP 的用戶端另行連到 `https://mcp.nentaf.com/mcp`。這條路徑由專用的 API Gateway HTTP API 和 MCP Lambda 處理，互動式授權則在瀏覽器中透過驗證網域的 OAuth 完成。
 
 每位使用者都有獨立的工作空間。每次查詢都會由 RLS 檢查使用者是否為該工作空間的成員，程式用戶端發出的 SQL 請求也一樣。

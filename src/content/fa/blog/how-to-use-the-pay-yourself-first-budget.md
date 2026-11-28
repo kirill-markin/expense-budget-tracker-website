@@ -115,8 +115,8 @@ MyMoney.gov هنوز هم توصیه می‌کند اول به خودتان پر
 
 اگر مشکل واقعی همین بخش است، این مطلب‌ها قدم بعدی بهتری هستند:
 
-- [چطور در سال ۲۰۲۶ از تقویم قبض‌ها برای بودجه‌بندی استفاده کنیم](https://expense-budget-tracker.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [چطور در ۲۰۲۶ حقوق‌های دو‌هفته‌یک‌بار را بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-biweekly-paychecks/)
+- [چطور در سال ۲۰۲۶ از تقویم قبض‌ها برای بودجه‌بندی استفاده کنیم](https://nentaf.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [چطور در ۲۰۲۶ حقوق‌های دو‌هفته‌یک‌بار را بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-biweekly-paychecks/)
 
 ## ممکن است دسته‌بندی‌ها خوب به نظر برسند اما خودِ حساب دارد به دردسر می‌افتد
 
@@ -164,9 +164,9 @@ MyMoney.gov هنوز هم توصیه می‌کند اول به خودتان پر
 
 این مقاله‌های مکمل همین جداسازی را با جزئیات بیشتری توضیح می‌دهند:
 
-- [چطور در سال ۲۰۲۶ صندوق اضطراری‌تان را پیگیری کنید](https://expense-budget-tracker.com/fa/blog/how-to-track-your-emergency-fund/)
-- [چطور در سال ۲۰۲۶ پس‌اندازهای هدف‌دار را پیگیری کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
-- [چطور در ۲۰۲۶ یک ماه جلو بیفتیم](https://expense-budget-tracker.com/fa/blog/how-to-get-a-month-ahead/)
+- [چطور در سال ۲۰۲۶ صندوق اضطراری‌تان را پیگیری کنید](https://nentaf.com/fa/blog/how-to-track-your-emergency-fund/)
+- [چطور در سال ۲۰۲۶ پس‌اندازهای هدف‌دار را پیگیری کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در ۲۰۲۶ یک ماه جلو بیفتیم](https://nentaf.com/fa/blog/how-to-get-a-month-ahead/)
 
 ## وقتی چند حساب دارید، بودجه اول به خودت پرداخت کن حساس‌تر می‌شود
 
@@ -185,7 +185,7 @@ MyMoney.gov هنوز هم توصیه می‌کند اول به خودتان پر
 
 اگر ساختار حساب‌ها بخشی از استرس شماست، این مقاله نزدیک‌تر به مسئلهٔ شماست:
 
-- [چطور در ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-multiple-bank-accounts/)
+- [چطور در ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## یک روش عملی برای راه‌اندازی روش «اول به خودت پرداخت کن» در ۲۰۲۶
 
@@ -275,8 +275,8 @@ MyMoney.gov هنوز هم توصیه می‌کند اول به خودتان پر
 
 اگر چیزی که واقعاً نیاز دارید کنترلِ دقیق‌تر روی هر دسته‌بندی است، این‌ها نقطهٔ شروع بهتری هستند:
 
-- [چطور در ۲۰۲۶ از قانون بودجه‌بندی 50/30/20 استفاده کنیم](https://expense-budget-tracker.com/fa/blog/how-to-use-the-50-30-20-budget-rule/)
-- [چطور در ۲۰۲۶ بودجه‌بندی صفرمبنا انجام دهیم](https://expense-budget-tracker.com/fa/blog/how-to-do-zero-based-budgeting/)
+- [چطور در ۲۰۲۶ از قانون بودجه‌بندی 50/30/20 استفاده کنیم](https://nentaf.com/fa/blog/how-to-use-the-50-30-20-budget-rule/)
+- [چطور در ۲۰۲۶ بودجه‌بندی صفرمبنا انجام دهیم](https://nentaf.com/fa/blog/how-to-do-zero-based-budgeting/)
 
 ## بودجه اول به خودت پرداخت کن وقتی بهتر جواب می‌دهد که این گزاره‌ها از قبل تا حد زیادی درست باشند
 
@@ -299,9 +299,9 @@ MyMoney.gov هنوز هم توصیه می‌کند اول به خودتان پر
 
 یعنی این روش بیشتر از چیزی که اینترنت معمولاً قبول می‌کند، به ساختار نیاز دارد.
 
-## Expense Budget Tracker کجای این ماجرا قرار می‌گیرد
+## Nentaf کجای این ماجرا قرار می‌گیرد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای **بودجه اول به خودت پرداخت کن** انتخاب مناسبی است، چون همان بخش‌هایی را پوشش می‌دهد که معمولاً تعیین می‌کنند این روشِ ساده واقعاً ساده بماند یا نه:
+[Nentaf](https://nentaf.com/fa/) برای **بودجه اول به خودت پرداخت کن** انتخاب مناسبی است، چون همان بخش‌هایی را پوشش می‌دهد که معمولاً تعیین می‌کنند این روشِ ساده واقعاً ساده بماند یا نه:
 
 - بودجه‌بندی دسته‌ای وقتی برای خرج‌های در حال انحراف به چند محافظ سبک نیاز دارید
 - مانده‌حساب واقعی در چند حساب، تا برنامهٔ اول-پس‌انداز به پول واقعی وصل بماند
@@ -330,7 +330,7 @@ MyMoney.gov هنوز هم توصیه می‌کند اول به خودتان پر
 
 اگر دقیقاً چنین چیدمانی می‌خواهید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [راهنمای شروع را بخوانید](https://expense-budget-tracker.com/fa/docs/getting-started/)
-- [مستندات API را بخوانید](https://expense-budget-tracker.com/fa/docs/api/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [راهنمای شروع را بخوانید](https://nentaf.com/fa/docs/getting-started/)
+- [مستندات API را بخوانید](https://nentaf.com/fa/docs/api/)
 - [سورس را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)

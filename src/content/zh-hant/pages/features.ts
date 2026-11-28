@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_ZH_HANT = {
         {
           title: "Agent API",
           description:
-            "供命令列或直接發送 HTTP 請求的代理程式使用。從 GET https://api.expense-budget-tracker.com/v1/ 開始，再以 ApiKey 驗證身分並透過 Agent API 執行受限制的 SQL。所有請求都受資料列層級安全性（RLS）約束，並支援工作空間選擇、請求頻率限制和稽核。",
+            "供命令列或直接發送 HTTP 請求的代理程式使用。從 GET https://api.nentaf.com/v1/ 開始，再以 ApiKey 驗證身分並透過 Agent API 執行受限制的 SQL。所有請求都受資料列層級安全性（RLS）約束，並支援工作空間選擇、請求頻率限制和稽核。",
         },
         {
           title: "託管 MCP 伺服器",
           description:
-            "支援 OAuth 的遠端 MCP 用戶端可連到 https://mcp.expense-budget-tracker.com/mcp，並使用必要的 expenses:read 權限查詢財務資料。用戶端也可加選 expenses:write 權限。這項權限會顯示在 OAuth 授權畫面上，新增、修改或刪除資料時均須取得。",
+            "支援 OAuth 的遠端 MCP 用戶端可連到 https://mcp.nentaf.com/mcp，並使用必要的 expenses:read 權限查詢財務資料。用戶端也可加選 expenses:write 權限。這項權限會顯示在 OAuth 授權畫面上，新增、修改或刪除資料時均須取得。",
         },
         {
           title: "AI 聊天",

@@ -209,9 +209,9 @@ image: "/blog/how-to-budget-after-a-raise.png"
 
 如果年度支出现在还是那个藏得最深的问题，最适合接着看的通常是 [2026 年如何追踪专项预留金：为年度支出做预算，而不是动用紧急备用金](/zh/blog/how-to-track-sinking-funds/) 和 [2026 年如何追踪订阅支出并避免被周期性扣费吞掉预算](/zh/blog/how-to-track-subscriptions/)。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](/zh/features/) 很适合这套流程，因为加薪带来的变化从来不只是一件事：
+[Nentaf](/zh/features/) 很适合这套流程，因为加薪带来的变化从来不只是一件事：
 
 - 月度分类目标需要更新
 - 真实账户余额仍然必须保持可见
@@ -229,7 +229,7 @@ image: "/blog/how-to-budget-after-a-raise.png"
 - 一两项单独看并没有问题的生活质量升级
 - 在最初的新鲜感过去之后，没有做月度复盘
 
-Expense Budget Tracker 的价值就在这里：你可以更新分类目标，对照计划和实际支出，让余额保持诚实，并检查这次加薪是不是正在完成你交给它的任务。
+Nentaf 的价值就在这里：你可以更新分类目标，对照计划和实际支出，让余额保持诚实，并检查这次加薪是不是正在完成你交给它的任务。
 
 如果你想在拿到第一轮加薪后的完整月份之后，做一次清理和复盘，最适合配着读的是 [2026 年每月预算复盘怎么做：一份真正有用的月末检查清单](/zh/blog/how-to-do-a-monthly-budget-review/)。
 

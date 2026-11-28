@@ -56,7 +56,7 @@ keywords:
 
 如果这些支出散落在几张卡或几个账户里，把历史记录导进来，通常比靠记忆重建快得多：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 你不需要一份完美重建出来的历史。
 
@@ -120,7 +120,7 @@ keywords:
 
 如果你的预算里，本来就很容易让可变分类到处漂，这篇配套文章会很贴近：
 
-- [2026 年如何为可变支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-variable-expenses/)
+- [2026 年如何为可变支出做预算](https://nentaf.com/zh/blog/how-to-budget-variable-expenses/)
 
 ## 学校假期和暑期看护，要在“开始着急之前”就先做好安排
 
@@ -142,11 +142,11 @@ keywords:
 
 如果你总是输在时间点上，把这些到期日放到一个看得见的地方：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 如果你想让夏令营费用和假期项目，不再每次都把某一个月份打穿，那就把它们慢慢存起来：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 刚开始上日托？第一版估算要按完整照护周来算
 
@@ -199,9 +199,9 @@ keywords:
 
 月度账单只是故事的一部分。注册费、夏令营订金和学校假期项目，通常才是把年度总额一路抬高的东西。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 很适合这类工作流，因为真正有用的不是某个“儿童照护专用模块”，而是预算结构本身：
+[Nentaf](https://nentaf.com/zh/features/) 很适合这类工作流，因为真正有用的不是某个“儿童照护专用模块”，而是预算结构本身：
 
 - 为日托、保姆、夏令营和学校假期看护分开建分类
 - 对比计划金额和实际支出，让季节性高峰保持可见

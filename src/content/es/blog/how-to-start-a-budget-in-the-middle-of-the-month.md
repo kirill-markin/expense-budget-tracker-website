@@ -70,7 +70,7 @@ Si usas más de una cuenta, deja explícita la vista de partida:
 
 Si la parte de las cuentas ya viene desordenada, esta guía encaja justo aquí:
 
-- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026: mantén facturas, gasto y transferencias en orden sin que una hoja de cálculo se te vaya de las manos](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026: mantén facturas, gasto y transferencias en orden sin que una hoja de cálculo se te vaya de las manos](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 No estás intentando demostrar que el mes venía organizado. Estás intentando construir a partir de los saldos que existen de verdad hoy.
 
@@ -90,7 +90,7 @@ Si te saltas esto y empiezas a presupuestar de memoria, las categorías van a pa
 
 Si el historial de movimientos está repartido entre extractos o exportaciones, tráelo primero:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026: categorización con IA sin limpiar hojas de cálculo](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026: categorización con IA sin limpiar hojas de cálculo](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 No necesitas una reconstrucción histórica perfecta. Necesitas cargar suficiente del mes real para que los saldos, los totales de gasto y las obligaciones que vienen dejen de contradecirse entre sí.
 
@@ -118,7 +118,7 @@ La regla sigue siendo simple:
 
 La principal complicación son las tarjetas de crédito. Una compra puede quedar ya registrada este mes mientras la salida de efectivo aparece después como pago de la tarjeta. Mantén conectadas la compra y el pago posterior en vez de tratar ese pago como una factura sorpresa:
 
-- [Cómo hacer un presupuesto con tarjetas de crédito en 2026: paga el total sin contar el mismo gasto dos veces](https://expense-budget-tracker.com/es/blog/how-to-budget-with-credit-cards/)
+- [Cómo hacer un presupuesto con tarjetas de crédito en 2026: paga el total sin contar el mismo gasto dos veces](https://nentaf.com/es/blog/how-to-budget-with-credit-cards/)
 
 Montar un presupuesto a mitad de mes se vuelve mucho más fácil cuando el mismo dinero deja de hacer dos trabajos.
 
@@ -171,7 +171,7 @@ Son las cosas que todavía pueden afectar al mes:
 
 Si las fechas de vencimiento son parte del estrés, mete también la vista de calendario:
 
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026: ve vencimientos, cobros y saldos reales antes de que el mes se ponga cuesta arriba](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026: ve vencimientos, cobros y saldos reales antes de que el mes se ponga cuesta arriba](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Esa división hace dos cosas útiles. Evita que asignes dinero al pasado y te enseña si tu posición actual de efectivo alcanza para el resto del mes sin pensamiento mágico.
 
@@ -195,7 +195,7 @@ Pregúntate:
 
 Si los saldos y el presupuesto siguen peleándose, corrígelo cuanto antes:
 
-- [Cómo conciliar tu presupuesto con tu saldo bancario en 2026](https://expense-budget-tracker.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [Cómo conciliar tu presupuesto con tu saldo bancario en 2026](https://nentaf.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 No es un trabajo glamuroso. Es lo que convierte un presupuesto a mitad de mes de "buena idea" en algo de lo que te puedes seguir fiando la semana que viene.
 
@@ -227,13 +227,13 @@ Antes de que cierre el mes actual, decide:
 
 Si tu objetivo mayor es dejar de entrar en cada mes con todo ya a medias, este es el siguiente artículo que encaja:
 
-- [Cómo ir un mes por delante en 2026: construye un colchón de un mes sin convertir el presupuesto en ficción](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo ir un mes por delante en 2026: construye un colchón de un mes sin convertir el presupuesto en ficción](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
 
 Ese artículo va de ganar aire. Este va de poner el mes actual bajo control sin reescribir la primera mitad.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien para **cómo empezar un presupuesto a mitad de mes** porque este proceso necesita dos cosas al mismo tiempo:
+[Nentaf](https://nentaf.com/es/) encaja bien para **cómo empezar un presupuesto a mitad de mes** porque este proceso necesita dos cosas al mismo tiempo:
 
 - una vista clara de lo que ya pasó
 - una forma práctica de cubrir lo que todavía tiene que pasar

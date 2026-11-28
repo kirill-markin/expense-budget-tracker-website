@@ -1,6 +1,6 @@
 ---
 title: 利用規約
-description: Expense Budget Tracker の利用規約です。
+description: Nentaf の利用規約です。
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## サービス
 
-Expense Budget Tracker は、オープンソースの家計管理ツールです。ベータ期間中、当社はホスト型のウェブサイト、アプリ、API、MCP サービスを現状のまま無償で提供します。
+Nentaf は、オープンソースの家計管理ツールです。ベータ期間中、当社はホスト型のウェブサイト、アプリ、API、MCP サービスを現状のまま無償で提供します。
 
 ## サービス提供者
 
-クラウド版の Expense Budget Tracker は、SAMO DANNI EOOD（VAT 登録番号：BG207395566）が提供しています。[kirill-markin.com](https://kirill-markin.com/) は、Expense Budget Tracker の開発者である Kirill Markin の個人サイトです。
+クラウド版の Nentaf は、SAMO DANNI EOOD（VAT 登録番号：BG207395566）が提供しています。[kirill-markin.com](https://kirill-markin.com/) は、Nentaf の開発者である Kirill Markin の個人サイトです。
 
 ## お客様のデータ
 

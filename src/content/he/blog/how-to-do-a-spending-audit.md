@@ -60,7 +60,7 @@ keywords:
 
 אם הנתונים שלכם מפוזרים, ייבאו קודם את דפי החשבון. המאמר הזה נכנס עמוק יותר לצד הייבוא:
 
-- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 לביקורת עצמה, הכלל פשוט: אל תעריכו משהו שאפשר לייבא.
 
@@ -121,7 +121,7 @@ keywords:
 
 אם מערכת הקטגוריות היא נקודת החולשה העיקרית שלכם, המאמר המשלים הזה מכסה את ההגדרה בפירוט רב יותר:
 
-- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://expense-budget-tracker.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://nentaf.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 לביקורת, הישארו מעשיים. רשימת הקטגוריות הטובה ביותר היא זו שהופכת את ההחלטה הבאה לברורה.
 
@@ -207,8 +207,8 @@ keywords:
 
 אם החזרים או כסף משותף הם חלק גדול מהרעש, אלה המשכים שימושיים:
 
-- [איך לעקוב אחר הוצאות שמגיע עליהן החזר ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-reimbursable-expenses/)
-- [איך לחלק הוצאות עם בן או בת הזוג ב-2026](https://expense-budget-tracker.com/he/blog/how-to-split-expenses-with-your-partner/)
+- [איך לעקוב אחר הוצאות שמגיע עליהן החזר ב-2026](https://nentaf.com/he/blog/how-to-track-reimbursable-expenses/)
+- [איך לחלק הוצאות עם בן או בת הזוג ב-2026](https://nentaf.com/he/blog/how-to-split-expenses-with-your-partner/)
 
 הביקורת צריכה להגיד לכם איזה סוג בעיה יש לכם לפני שאתם מנסים לפתור אותה.
 
@@ -277,13 +277,13 @@ keywords:
 
 אם אתם רוצים לחבר סוכן למנהל ההוצאות, התחילו כאן:
 
-- [איך להשתמש ב-AI כדי לעקוב אחר הוצאות ולנהל תקציב](https://expense-budget-tracker.com/he/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
-- [הגדרת מעקב הוצאות עם AI עבור Claude Code, Codex ו-OpenClaw](https://expense-budget-tracker.com/he/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
-- [תיעוד הגדרת סוכני בינה מלאכותית](https://expense-budget-tracker.com/he/docs/agent-setup/)
+- [איך להשתמש ב-AI כדי לעקוב אחר הוצאות ולנהל תקציב](https://nentaf.com/he/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
+- [הגדרת מעקב הוצאות עם AI עבור Claude Code, Codex ו-OpenClaw](https://nentaf.com/he/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
+- [תיעוד הגדרת סוכני בינה מלאכותית](https://nentaf.com/he/docs/agent-setup/)
 
-## איך Expense Budget Tracker משתלב בביקורת הוצאות
+## איך Nentaf משתלב בביקורת הוצאות
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) שימושי כאן כי נתוני הביקורת לא חיים בגיליון מנותק.
+[Nentaf](https://nentaf.com/he/) שימושי כאן כי נתוני הביקורת לא חיים בגיליון מנותק.
 
 אותה מערכת יכולה להחזיק:
 
@@ -308,7 +308,7 @@ keywords:
 
 בלי לולאת ניקוי גיליונות. בלי קובץ ביקורת נפרד שיתיישן מחר. רק אותו ספר תנועות, אותן קטגוריות, אותן יתרות ואותה תוכנית תקציב שנשארים מחוברים.
 
-אם אתם רוצים לנסות את תהליך העבודה הזה, התחילו עם [Expense Budget Tracker](https://expense-budget-tracker.com/he/), קראו את [מדריך ההתחלה](https://expense-budget-tracker.com/he/docs/getting-started/), או בדקו את פרויקט הקוד הפתוח ב-[GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+אם אתם רוצים לנסות את תהליך העבודה הזה, התחילו עם [Nentaf](https://nentaf.com/he/), קראו את [מדריך ההתחלה](https://nentaf.com/he/docs/getting-started/), או בדקו את פרויקט הקוד הפתוח ב-[GitHub](https://github.com/kirill-markin/expense-budget-tracker).
 
 ## הביקורת מצליחה כשהחודש הבא נעשה ברור יותר
 

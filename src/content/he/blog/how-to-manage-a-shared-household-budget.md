@@ -188,9 +188,9 @@ keywords:
 - [איך ליישב את התקציב עם יתרת הבנק שלכם ב-2026](/he/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 - [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## איפה Expense Budget Tracker מתאים היטב
+## איפה Nentaf מתאים היטב
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**תקציב משק בית משותף** כי המוצר בנוי סביב החלקים שמשקי בית משותפים נוטים להסתבך בהם בפועל:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**תקציב משק בית משותף** כי המוצר בנוי סביב החלקים שמשקי בית משותפים נוטים להסתבך בהם בפועל:
 
 - מרחבי עבודה משותפים עם הזמנות, כך שיותר ממבוגר אחד יכול לעבוד באותה מערכת
 - טבלת תקציב חודשית להשוואה בין תכנון לביצוע
@@ -206,7 +206,7 @@ keywords:
 - [פיצ'רים](/he/features/)
 - [מדריך ההתחלה](/he/docs/getting-started/)
 - [מדריך האירוח העצמי](/he/docs/self-hosting/)
-- [פתחו את האפליקציה](https://app.expense-budget-tracker.com/)
+- [פתחו את האפליקציה](https://app.nentaf.com/)
 
 ## הגרסה שבאמת שווה לזכור
 

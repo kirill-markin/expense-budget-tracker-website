@@ -60,7 +60,7 @@ Treinta días muestran el mes actual. Noventa días muestran patrones sin conver
 
 Si tus datos están dispersos, importa primero los extractos. Este artículo entra más a fondo en la parte de importación:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Para la auditoría en sí, la regla es simple: no estimes lo que puedes importar.
 
@@ -121,7 +121,7 @@ No necesitas 60 categorías. Demasiadas categorías hacen que la revisión sea l
 
 Si tu sistema de categorías es el punto débil principal, este artículo complementario cubre esa configuración con más detalle:
 
-- [Cómo gestionar un presupuesto personal con categorías de gastos](https://expense-budget-tracker.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Cómo gestionar un presupuesto personal con categorías de gastos](https://nentaf.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 Para la auditoría, quédate en lo práctico. La mejor lista de categorías es la que deja clara tu siguiente decisión.
 
@@ -207,8 +207,8 @@ Recortar es un posible resultado. No es el único. A veces la auditoría dice qu
 
 Si los reembolsos o el dinero compartido son una gran parte del ruido, estos artículos te pueden ayudar:
 
-- [Cómo llevar el control de los gastos reembolsables en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-reimbursable-expenses/)
-- [Cómo dividir gastos con tu pareja en 2026](https://expense-budget-tracker.com/es/blog/how-to-split-expenses-with-your-partner/)
+- [Cómo llevar el control de los gastos reembolsables en 2026](https://nentaf.com/es/blog/how-to-track-reimbursable-expenses/)
+- [Cómo dividir gastos con tu pareja en 2026](https://nentaf.com/es/blog/how-to-split-expenses-with-your-partner/)
 
 La auditoría debería decirte qué tipo de problema tienes antes de que intentes resolverlo.
 
@@ -277,13 +277,13 @@ Esa última frase importa. Durante una auditoría quieres análisis primero. Los
 
 Si quieres conectar un agente al rastreador, empieza aquí:
 
-- [Cómo usar la IA para registrar gastos y gestionar tu presupuesto](https://expense-budget-tracker.com/es/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
-- [Configuración del rastreador de gastos con IA para Claude Code, Codex y OpenClaw](https://expense-budget-tracker.com/es/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
-- [Documentación de configuración del agente de IA](https://expense-budget-tracker.com/es/docs/agent-setup/)
+- [Cómo usar la IA para registrar gastos y gestionar tu presupuesto](https://nentaf.com/es/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
+- [Configuración del rastreador de gastos con IA para Claude Code, Codex y OpenClaw](https://nentaf.com/es/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
+- [Documentación de configuración del agente de IA](https://nentaf.com/es/docs/agent-setup/)
 
-## Cómo encaja Expense Budget Tracker en una auditoría de gastos
+## Cómo encaja Nentaf en una auditoría de gastos
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) es útil aquí porque los datos de la auditoría no viven en una hoja de cálculo desconectada.
+[Nentaf](https://nentaf.com/es/) es útil aquí porque los datos de la auditoría no viven en una hoja de cálculo desconectada.
 
 El mismo sistema puede guardar:
 
@@ -308,7 +308,7 @@ Un flujo de trabajo práctico se ve así:
 
 Sin entrar en un bucle de limpieza de hojas de cálculo. Sin archivo de auditoría separado que mañana ya estará desactualizado. Solo el mismo libro mayor, categorías, saldos y plan de presupuesto conectados.
 
-Si quieres probar ese flujo, empieza con [Expense Budget Tracker](https://expense-budget-tracker.com/es/), lee la [guía de primeros pasos](https://expense-budget-tracker.com/es/docs/getting-started/) o revisa el proyecto de código abierto en [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+Si quieres probar ese flujo, empieza con [Nentaf](https://nentaf.com/es/), lee la [guía de primeros pasos](https://nentaf.com/es/docs/getting-started/) o revisa el proyecto de código abierto en [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
 
 ## La auditoría tiene éxito cuando el mes siguiente queda más claro
 

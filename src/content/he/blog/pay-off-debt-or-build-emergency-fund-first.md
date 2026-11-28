@@ -67,8 +67,8 @@ keywords:
 
 אם זאת הבעיה כרגע, אלה המאמרים שכדאי לקרוא קודם:
 
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
-- [איך לבנות תקציב הישרדותי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-make-a-bare-bones-budget/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך לבנות תקציב הישרדותי ב-2026](https://nentaf.com/he/blog/how-to-make-a-bare-bones-budget/)
 
 ## קרן חירום התחלתית בדרך כלל קודמת להחזר חוב אגרסיבי
 
@@ -88,7 +88,7 @@ keywords:
 
 כאן אנשים מתחילים לאמץ גישה הירואית מדי כלפי חוב. הם דוחפים הכול ליתרה, מרגישים בשליטה לשבועיים, ואז מגיעה הוצאה מעצבנת אחת והכרטיס שוב גדל. זה לא מומנטום. זו לולאה.
 
-אם אתם רוצים את צד המעקב של כרית המזומן הזאת, קראו את [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/).
+אם אתם רוצים את צד המעקב של כרית המזומן הזאת, קראו את [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/).
 
 ## הפשרה האמיתית היא שבריריות קודם, ריבית אחר כך
 
@@ -127,8 +127,8 @@ keywords:
 
 שני מאמרי המשך מועילים כאן:
 
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
-- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
+- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## מתי הייתי נוטה חזק יותר לכיוון סילוק החוב
 
@@ -151,7 +151,7 @@ keywords:
 - שיטת המפולת אם אתם רוצים מתמטיקה מהירה יותר
 - שיטת כדור השלג אם התנהגות ומומנטום חשובים לכם יותר
 
-אם צד המעקב אחר החוב הוא צוואר הבקבוק, קראו את [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-credit-card-debt-payoff/).
+אם צד המעקב אחר החוב הוא צוואר הבקבוק, קראו את [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-track-credit-card-debt-payoff/).
 
 ## תשובת 100/0 בדרך כלל דרמטית מדי
 
@@ -200,8 +200,8 @@ keywords:
 
 אם זאת הבעיה האמיתית, תקנו קודם את הלחץ התזרימי:
 
-- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-credit-cards/)
-- [איך לנהל תקציב עם משכורת חודשית ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-monthly-paychecks/)
+- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-budget-with-credit-cards/)
+- [איך לנהל תקציב עם משכורת חודשית ב-2026](https://nentaf.com/he/blog/how-to-budget-monthly-paychecks/)
 
 ## דוגמה מעשית
 
@@ -228,9 +228,9 @@ keywords:
 
 על הנייר זה יכול להרגיש איטי יותר. בחיים האמיתיים זה לעיתים קרובות מהיר יותר, כי התוכנית מפסיקה לקרוס בכל פעם שהחודש נעשה לא נעים.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) שימושי כאן כי השאלה **לסגור חוב או לבנות קודם קרן חירום** היא קודם כול בעיית בהירות, ורק אחר כך בעיית התנהגות.
+[Nentaf](https://nentaf.com/he/) שימושי כאן כי השאלה **לסגור חוב או לבנות קודם קרן חירום** היא קודם כול בעיית בהירות, ורק אחר כך בעיית התנהגות.
 
 צריך לראות את אותו חודש מכמה זוויות בבת אחת:
 
@@ -240,9 +240,9 @@ keywords:
 - תשלומי חוב והוצאות רגילות באותה תצוגת תפעול
 - לוחות מחוונים שמראים איך יתרות והוצאות זזות לאורך זמן
 
-בגלל זה גם [עמוד הפיצ'רים](https://expense-budget-tracker.com/he/features/) חשוב. המוצר חזק במיוחד כשאתם מנסים להחליט אם הדולר הפנוי הבא צריך להגן על החודש או לתקוף את החוב, ואתם לא רוצים שהתשובה הזו תהיה מפוזרת בין שלוש אפליקציות ושתי לשוניות בנק.
+בגלל זה גם [עמוד הפיצ'רים](https://nentaf.com/he/features/) חשוב. המוצר חזק במיוחד כשאתם מנסים להחליט אם הדולר הפנוי הבא צריך להגן על החודש או לתקוף את החוב, ואתם לא רוצים שהתשובה הזו תהיה מפוזרת בין שלוש אפליקציות ושתי לשוניות בנק.
 
-אם אתם רוצים להשתמש בו, התחילו עם [אפליקציית הווב](https://app.expense-budget-tracker.com/). אם אתם רוצים קודם לבדוק את הקוד, קוד המקור נמצא ב-[GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+אם אתם רוצים להשתמש בו, התחילו עם [אפליקציית הווב](https://app.nentaf.com/). אם אתם רוצים קודם לבדוק את הקוד, קוד המקור נמצא ב-[GitHub](https://github.com/kirill-markin/expense-budget-tracker).
 
 ## הכלל שהייתי שומר
 

@@ -1,13 +1,13 @@
 ---
 title: מחבר MCP
-description: חברו לקוח MCP ל-Expense Budget Tracker באמצעות OAuth כדי לקרוא או לעדכן נתונים פיננסיים באופן בטוח.
+description: חברו לקוח MCP ל-Nentaf באמצעות OAuth כדי לקרוא או לעדכן נתונים פיננסיים באופן בטוח.
 ---
 
 ## סקירה כללית
 
-Expense Budget Tracker מספקת מחבר Model Context Protocol ‏(MCP) מתארח בכתובת:
+Nentaf מספקת מחבר Model Context Protocol ‏(MCP) מתארח בכתובת:
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 נקודת החיבור משתמשת ב-Streamable HTTP וב-OAuth. הזינו את הכתובת הזו בלקוח MCP שתומך בשרתי Streamable HTTP מרוחקים ובגילוי OAuth. תהליך ההרשאה פותח דפדפן כדי שתוכלו להתחבר ולאשר את הגישה.
 
@@ -17,15 +17,15 @@ Expense Budget Tracker מספקת מחבר Model Context Protocol ‏(MCP) מת�
 
 המחבר המתארח מפרסם את המטא-נתונים של המשאב המוגן בכתובת:
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 המטא-נתונים האלה מפנים את הלקוח לשרת ההרשאה. המטא-נתונים של השרת זמינים בכתובת:
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 לקוח תואם פועל לפי התהליך הבא:
 
-1. מתחבר אל `https://mcp.expense-budget-tracker.com/mcp` ומגלה את המטא-נתונים של המשאב המוגן.
+1. מתחבר אל `https://mcp.nentaf.com/mcp` ומגלה את המטא-נתונים של המשאב המוגן.
 2. נרשם דינמית כלקוח OAuth ציבורי. לא נעשה שימוש בסוד לקוח.
 3. מתחיל תהליך Authorization Code ופותח את כתובת ההרשאה בדפדפן של המשתמש.
 4. משתמש ב-PKCE בכל בקשת הרשאה. שיטת אתגר הקוד היחידה שנתמכת היא `S256`.
@@ -84,4 +84,4 @@ Expense Budget Tracker מספקת מחבר Model Context Protocol ‏(MCP) מת�
 
 לקוח MCP מורשה יכול לקרוא נתונים פיננסיים, ועם `expenses:write` גם לשנות אותם. עיינו ב-[מדיניות הפרטיות](/he/privacy/) ובמדיניות הטיפול בנתונים של הלקוח עצמו לפני החיבור.
 
-הכתובות המתארחות שמופיעות למעלה חלות רק על השירות המנוהל של Expense Budget Tracker. לפריסה משלכם, התחילו ב-[מדריך לאירוח עצמי](/he/docs/self-hosting/) והגדירו את נקודת החיבור של MCP ואת המטא-נתונים של OAuth עבור הדומיינים שלכם. המימוש זמין ב-[מאגר קוד המקור](https://github.com/kirill-markin/expense-budget-tracker).
+הכתובות המתארחות שמופיעות למעלה חלות רק על השירות המנוהל של Nentaf. לפריסה משלכם, התחילו ב-[מדריך לאירוח עצמי](/he/docs/self-hosting/) והגדירו את נקודת החיבור של MCP ואת המטא-נתונים של OAuth עבור הדומיינים שלכם. המימוש זמין ב-[מאגר קוד המקור](https://github.com/kirill-markin/expense-budget-tracker).

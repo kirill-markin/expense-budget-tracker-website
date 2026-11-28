@@ -84,7 +84,7 @@ keywords:
 
 اگر بیش از یک حساب استفاده می‌کنید، این وضعیت خیلی سریع شلوغ می‌شود. این مقاله عمیق‌تر توضیح می‌دهد:
 
-- [چطور در ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-multiple-bank-accounts/)
+- [چطور در ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### ۲. خرج کارت وارد بودجه شده، اما پول هنوز از حساب جاری خارج نشده است
 
@@ -98,7 +98,7 @@ keywords:
 
 اگر منبع اصلی سردرگمی، زمان‌بندی کارت است، از اینجا هم شروع کنید:
 
-- [چطور در ۲۰۲۶ با کارت اعتباری بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-credit-cards/)
+- [چطور در ۲۰۲۶ با کارت اعتباری بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-credit-cards/)
 
 ### ۳. تراکنش‌های در انتظار باعث شده‌اند مانده‌حساب اشتباه به نظر برسد
 
@@ -146,7 +146,7 @@ keywords:
 
 اگر پیگیری پول نقد بخشی از این آشفتگی است، این مطلب هم مرتبط است:
 
-- [چطور در ۲۰۲۶ هزینه‌های نقدی را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-cash-expenses/)
+- [چطور در ۲۰۲۶ هزینه‌های نقدی را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-cash-expenses/)
 
 ## یک روند عملی برای مغایرت‌گیری که به شغل دوم تبدیل نشود
 
@@ -228,7 +228,7 @@ keywords:
 
 اگر مشکل واقعی این است که نیمی از ماه اصلاً وارد بودجه نشده، احتمالاً اول به یک روند بهتر برای ورود داده نیاز دارید. اینجاست که وارد کردن صورت‌حساب کمک می‌کند:
 
-- [چطور در ۲۰۲۶ صورت‌حساب بانکی را به یک ابزار ثبت هزینه وارد کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [چطور در ۲۰۲۶ صورت‌حساب بانکی را به یک ابزار ثبت هزینه وارد کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 این مقاله دربارهٔ قدم بعدی است.
 
@@ -248,11 +248,11 @@ keywords:
 
 اگر زمان‌بندی قبض‌ها همچنان سردرگمی ایجاد می‌کند، یک تقویم آینده‌نگر خیلی کمک می‌کند:
 
-- [چطور در ۲۰۲۶ از تقویم پرداخت قبض‌ها برای بودجه‌بندی استفاده کنیم](https://expense-budget-tracker.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [چطور در ۲۰۲۶ از تقویم پرداخت قبض‌ها برای بودجه‌بندی استفاده کنیم](https://nentaf.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
-## Expense Budget Tracker دقیقاً کجای این ماجرا قرار می‌گیرد
+## Nentaf دقیقاً کجای این ماجرا قرار می‌گیرد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای این نوع **بودجه‌بندی بر اساس ماندهٔ حساب بانکی** مفید است، چون بخش‌هایی را که معمولاً از هم فاصله می‌گیرند، داخل یک سیستم نگه می‌دارد:
+[Nentaf](https://nentaf.com/fa/) برای این نوع **بودجه‌بندی بر اساس ماندهٔ حساب بانکی** مفید است، چون بخش‌هایی را که معمولاً از هم فاصله می‌گیرند، داخل یک سیستم نگه می‌دارد:
 
 - مانده‌حساب‌ها
 - بودجه‌بندی دسته‌بندی‌ها

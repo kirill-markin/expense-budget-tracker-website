@@ -67,8 +67,8 @@ Si la respuesta a la primera o la segunda es no, el problema real no es la estra
 
 Si ese es el problema actual, estos son los artículos más útiles para leer primero:
 
-- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
-- [Cómo hacer un presupuesto de supervivencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-make-a-bare-bones-budget/)
+- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo hacer un presupuesto de supervivencia en 2026](https://nentaf.com/es/blog/how-to-make-a-bare-bones-budget/)
 
 ## Un fondo de emergencia inicial suele ir antes que una amortización agresiva
 
@@ -88,7 +88,7 @@ Si cualquiera de esas cosas vuelve al instante a la tarjeta, tu plan de amortiza
 
 Aquí es donde la gente se pone extrañamente heroica con la deuda. Manda todo al saldo, se siente responsable durante dos semanas y luego llega un gasto molesto y la tarjeta vuelve a crecer. Eso no es avance. Es un bucle.
 
-Si quieres la parte de seguimiento de ese colchón de efectivo, lee [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/).
+Si quieres la parte de seguimiento de ese colchón de efectivo, lee [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/).
 
 ## La disyuntiva real es fragilidad primero, intereses después
 
@@ -127,8 +127,8 @@ Esa última parte importa más de lo que la gente cree. Si el seguro anual, el m
 
 Dos lecturas complementarias útiles aquí:
 
-- [Cómo ir un mes por delante en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
-- [Cómo hacer seguimiento de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo ir un mes por delante en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo hacer seguimiento de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## Cuándo me inclinaría más por amortizar la deuda
 
@@ -151,7 +151,7 @@ Ahí también importa más el método de amortización:
 - avalancha si quieres optimizar mejor los números
 - bola de nieve si para ti pesan más el comportamiento y el impulso
 
-Si el cuello de botella está en el seguimiento de la deuda, lee [Cómo seguir el pago de la deuda de tu tarjeta de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-credit-card-debt-payoff/).
+Si el cuello de botella está en el seguimiento de la deuda, lee [Cómo seguir el pago de la deuda de tu tarjeta de crédito en 2026](https://nentaf.com/es/blog/how-to-track-credit-card-debt-payoff/).
 
 ## Una respuesta 100/0 suele ser demasiado dramática
 
@@ -200,8 +200,8 @@ También existe un punto intermedio feo: el gasto habitual va a la tarjeta, el p
 
 Si ese es el problema real, arregla primero la tensión operativa:
 
-- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-credit-cards/)
-- [Cómo hacer un presupuesto con sueldos mensuales en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-monthly-paychecks/)
+- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-budget-with-credit-cards/)
+- [Cómo hacer un presupuesto con sueldos mensuales en 2026](https://nentaf.com/es/blog/how-to-budget-monthly-paychecks/)
 
 ## Un ejemplo práctico
 
@@ -228,9 +228,9 @@ Una vez que ese primer colchón sea real, cambiaría la mezcla:
 
 Sobre el papel puede parecer más lento. En la vida real, muchas veces es más rápido, porque el plan deja de derrumbarse cada vez que el mes se pone desagradable.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://app.expense-budget-tracker.com/) resulta útil aquí porque **pagar deudas o crear primero un fondo de emergencia** es, ante todo, un problema de visibilidad antes de convertirse en un problema de comportamiento.
+[Nentaf](https://app.nentaf.com/) resulta útil aquí porque **pagar deudas o crear primero un fondo de emergencia** es, ante todo, un problema de visibilidad antes de convertirse en un problema de comportamiento.
 
 Necesitas ver el mismo mes desde varios ángulos a la vez:
 
@@ -240,9 +240,9 @@ Necesitas ver el mismo mes desde varios ángulos a la vez:
 - pagos de deuda y gasto ordinario en la misma vista operativa
 - paneles que muestren cómo se mueven los saldos y el gasto con el tiempo
 
-Por eso también importa la [página de características](https://expense-budget-tracker.com/es/features/). El producto encaja mejor cuando intentas decidir si el próximo dólar extra debe proteger el mes o atacar la deuda, y no quieres tener esa respuesta repartida entre tres apps y dos pestañas del banco.
+Por eso también importa la [página de características](https://nentaf.com/es/features/). El producto encaja mejor cuando intentas decidir si el próximo dólar extra debe proteger el mes o atacar la deuda, y no quieres tener esa respuesta repartida entre tres apps y dos pestañas del banco.
 
-Si quieres usarlo, empieza por la [aplicación web](https://app.expense-budget-tracker.com/). Si antes prefieres revisar el código, el repositorio está en [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+Si quieres usarlo, empieza por la [aplicación web](https://app.nentaf.com/). Si antes prefieres revisar el código, el repositorio está en [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
 
 ## La regla que yo mantendría
 

@@ -84,7 +84,7 @@ keywords:
 
 אם אתם משתמשים ביותר מחשבון אחד, הבלגן נהיה מסובך מהר מאוד. המאמר הזה נכנס עמוק יותר:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### 2. הוצאה בכרטיס נכנסה לתקציב לפני שהמזומן יצא מהעו"ש
 
@@ -98,7 +98,7 @@ keywords:
 
 אם תזמון כרטיסים הוא מקור הבלבול העיקרי, התחילו גם כאן:
 
-- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-credit-cards/)
+- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-budget-with-credit-cards/)
 
 ### 3. תנועות בהמתנה גורמות ליתרה להיראות שגויה
 
@@ -146,7 +146,7 @@ keywords:
 
 אם מעקב אחרי מזומן הוא חלק מהבלגן, המאמר הזה רלוונטי:
 
-- [איך לעקוב אחרי הוצאות במזומן ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-cash-expenses/)
+- [איך לעקוב אחרי הוצאות במזומן ב-2026](https://nentaf.com/he/blog/how-to-track-cash-expenses/)
 
 ## תהליך יישוב מעשי שלא הופך למשרה שנייה
 
@@ -228,7 +228,7 @@ keywords:
 
 אם הבעיה האמיתית היא שחצי מהחודש בכלל לא נכנס לתקציב, כנראה שקודם כול צריך תהליך טוב יותר להזנת נתונים. כאן ייבוא דפי חשבון עוזר:
 
-- [איך לייבא דפי חשבון בנקאיים למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנקאיים למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 המאמר הזה עוסק בשלב הבא.
 
@@ -248,11 +248,11 @@ keywords:
 
 אם תזמון חשבונות ממשיך ליצור בלבול, לוח חשבונות צופה קדימה עוזר מאוד:
 
-- [איך להשתמש בלוח חשבונות לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח חשבונות לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים לסוג הזה של **תקצוב לפי יתרת בנק** כי הוא מחזיק במערכת אחת את החלקים שבדרך כלל מתפזרים:
+[Nentaf](https://nentaf.com/he/) מתאים לסוג הזה של **תקצוב לפי יתרת בנק** כי הוא מחזיק במערכת אחת את החלקים שבדרך כלל מתפזרים:
 
 - יתרות חשבון
 - תקצוב לפי קטגוריות

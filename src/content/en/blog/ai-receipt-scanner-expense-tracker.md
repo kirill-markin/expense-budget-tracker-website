@@ -1,6 +1,6 @@
 ---
 title: "AI Receipt Scanner Expense Tracker: A Claude and Codex Workflow"
-description: "Use Claude or Codex as an AI receipt scanner for Expense Budget Tracker: extract totals, preview an exact write, approve it, and verify the ledger entry."
+description: "Use Claude or Codex as an AI receipt scanner for Nentaf: extract totals, preview an exact write, approve it, and verify the ledger entry."
 date: "2026-09-01"
 image: "/blog/ai-receipt-scanner-expense-tracker.png"
 keywords:
@@ -16,7 +16,7 @@ A café receipt says `$27.82`, the card notification still says “pending,” a
 
 Claude or Codex can turn that photo into a draft while the receipt is still in front of you. The agent reads the visible details, compares the proposed transaction with the accounts, categories, and recent entries in your ledger, and shows the exact write for review. Nothing changes until you approve that specific write.
 
-The product boundary matters here. **Expense Budget Tracker has no native camera or receipt scanner, and it does not store the receipt image.** Claude, Codex, or the model provider in your setup interprets the image you supply. The tracker stores only the approved structured ledger data.
+The product boundary matters here. **Nentaf has no native camera or receipt scanner, and it does not store the receipt image.** Claude, Codex, or the model provider in your setup interprets the image you supply. The tracker stores only the approved structured ledger data.
 
 The image-reading capability comes from the chosen AI setup. [Anthropic documents that Claude can process and analyze visual input](https://platform.claude.com/docs/en/intro), while the [OpenAI Responses API accepts text, image, or file inputs](https://developers.openai.com/api/reference/cli/resources/responses/methods/create). That does not mean every Claude or Codex client can automatically open a local photo. The client still needs a supported attachment or an accessible file path, plus your permission. Image understanding is useful, but the numbers still need human review.
 
@@ -26,13 +26,13 @@ The image-reading capability comes from the chosen AI setup. [Anthropic document
 
 This is an AI-assisted receipt-to-ledger workflow, not a built-in camera feature.
 
-Think of it as a receipt-to-expense-tracker handoff: the model handles the supplied image, while Expense Budget Tracker handles the approved ledger data.
+Think of it as a receipt-to-expense-tracker handoff: the model handles the supplied image, while Nentaf handles the approved ledger data.
 
 | Stage | What happens |
 |---|---|
 | Capture | You take a photo or save a scan in a location Claude or Codex can access. |
 | Interpretation | The model reads visible fields such as merchant, date, subtotal, discount, tax, tip, total, currency, and payment clues. It marks anything uncertain. |
-| Ledger inspection | The agent reads the selected Expense Budget Tracker workspace, live schema, accounts, categories, and possible duplicate entries. |
+| Ledger inspection | The agent reads the selected Nentaf workspace, live schema, accounts, categories, and possible duplicate entries. |
 | Preview | The agent shows the extracted facts, uncertainties, category decision, and exact proposed write. |
 | Approval | You approve that specific write, or correct it and request a new preview. |
 | Verification | The agent writes one structured transaction and reads it back from the ledger. |
@@ -40,18 +40,18 @@ Think of it as a receipt-to-expense-tracker handoff: the model handles the suppl
 
 That last step is what makes an **AI receipt scanner expense tracker** useful for an auditable ledger. Reading `$27.82` correctly is only the beginning. The entry also needs the right workspace, account, sign, currency, category, and duplicate decision.
 
-If you specifically need an app with a native camera inbox and stored receipt attachments, this is not that product. Expense Budget Tracker is the structured-finance destination. Your normal file system, document archive, or another service remains the home for receipt images you need to retain.
+If you specifically need an app with a native camera inbox and stored receipt attachments, this is not that product. Nentaf is the structured-finance destination. Your normal file system, document archive, or another service remains the home for receipt images you need to retain.
 
 ## Use the direct Agent API or the remote MCP connector
 
-Expense Budget Tracker supports two connection paths. They reach the same kind of financial data, but their credentials and client behavior are different.
+Nentaf supports two connection paths. They reach the same kind of financial data, but their credentials and client behavior are different.
 
 ### Direct Agent API for Claude Code, Codex, and HTTP-capable agents
 
 The current direct path begins at:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 An agent starts with `GET /v1/`, follows the discovery response, completes email-code onboarding, and stores the returned long-lived `ApiKey` outside chat memory. It then calls `/v1/me`, lists and selects a workspace, inspects `/v1/schema`, reads through `/v1/sql/query`, and sends one approved mutation through `/v1/sql/execute`.
@@ -63,7 +63,7 @@ This path is a natural fit when Claude Code or Codex can already open the receip
 An MCP-capable client can instead connect to:
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 This route authorizes through browser OAuth. It uses MCP access and refresh tokens, not the Agent API’s `ApiKey`. Reads use tools such as `list_workspaces`, `get_schema`, and `sql_query`; writes require the separate `expenses:write` scope and use `sql_execute`.
@@ -106,7 +106,7 @@ For this example, assume the user confirms workspace `Personal` with ID `workspa
 The agent should call:
 
 ```text
-GET https://api.expense-budget-tracker.com/v1/schema
+GET https://api.nentaf.com/v1/schema
 ```
 
 The schema response is the source of truth for the relations, columns, constraints, and write semantics available now. Examples in an article can go stale; `/v1/schema` is what the agent should follow before generating SQL. For the current ledger schema, an `INSERT` must include the confirmed `workspace_id` explicitly. Saving a workspace on the API key sets the request context, but it does not remove that column from the row being inserted.
@@ -227,7 +227,7 @@ This is still a preview. The agent should state the expected effect—one new le
 After approval, the direct Agent API sends the exact statement to:
 
 ```text
-POST https://api.expense-budget-tracker.com/v1/sql/execute
+POST https://api.nentaf.com/v1/sql/execute
 ```
 
 Then the agent verifies it through `/v1/sql/query`:
@@ -272,8 +272,8 @@ The same restraint applies to tax labels. A receipt can support recordkeeping, b
 Paste this after the agent is connected, then replace the bracketed values. It works best with one receipt at a time while you are learning the workflow.
 
 ```text
-Use the receipt image at [exact file path or attachment] and Expense Budget Tracker.
-For the direct API, start from https://api.expense-budget-tracker.com/v1/ and follow
+Use the receipt image at [exact file path or attachment] and Nentaf.
+For the direct API, start from https://api.nentaf.com/v1/ and follow
 the discovery response. Use the stored ApiKey outside chat memory. If this connection
 uses MCP instead, use the MCP workspace/schema/query tools and keep the same approval
 boundary below.
@@ -316,9 +316,9 @@ No bank link does not mean no data leaves your computer. Each part of this workf
 | Boundary | Data involved |
 |---|---|
 | Your device or client | The receipt starts as a photo or file. The client gets only the file access you provide. |
-| Claude, Codex, and the chosen model provider | Receipt contents and your instructions are processed according to that provider and client’s terms and settings. Review those terms for your setup; Expense Budget Tracker cannot add privacy guarantees on Anthropic’s or OpenAI’s behalf. |
+| Claude, Codex, and the chosen model provider | Receipt contents and your instructions are processed according to that provider and client’s terms and settings. Review those terms for your setup; Nentaf cannot add privacy guarantees on Anthropic’s or OpenAI’s behalf. |
 | Direct Agent API or MCP connector | The agent sends the specific workspace/schema reads, ledger queries, and approved structured writes required for the task. The receipt image is not needed by either tracker connection. |
-| Expense Budget Tracker storage | For this workflow, the tracker stores approved structured finance data such as amount, currency, account, category, counterparty, and note. It does not store the receipt image. |
+| Nentaf storage | For this workflow, the tracker stores approved structured finance data such as amount, currency, account, category, counterparty, and note. It does not store the receipt image. |
 | Your receipt archive | If you need the original image for returns, warranties, reimbursements, or records, you keep it in a separate location you choose. |
 
 This can be a good fit when you want a [budget app without bank linking](/blog/budget-app-without-bank-linking/): no persistent bank feed is required for the receipt workflow, and each proposed ledger change stays visible. You still choose an AI provider, grant file access, and send selected financial reads and writes through the tracker connection.
@@ -336,6 +336,6 @@ Use this workflow if you want:
 - duplicate candidates instead of silent assumptions
 - a verified structured ledger entry you can later reconcile
 
-Expense Budget Tracker does not try to replace a searchable receipt archive.
+Nentaf does not try to replace a searchable receipt archive.
 
 Start with one clear receipt, one confirmed account, and one familiar category. Review the arithmetic, approve one exact entry, read it back, and match it when the charge posts. That short loop leaves an audit trail you can understand later.

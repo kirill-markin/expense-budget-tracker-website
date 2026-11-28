@@ -58,9 +58,9 @@ Trae el historial real de movimientos de cada cuenta que tocó ese mes:
 
 Si los datos están dispersos, impórtalos primero. Esta parte es bastante más fácil cuando miras movimientos reales en lugar de intentar reconstruir el mes de memoria:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
-Si quieres un flujo de diagnóstico más amplio, [Cómo hacer una auditoría de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-do-a-spending-audit/) entra más a fondo en la parte de revisión. La diferencia aquí es que un **reajuste presupuestario** no solo pregunta adónde se fue el dinero. También decide cómo debería recuperarse el próximo mes.
+Si quieres un flujo de diagnóstico más amplio, [Cómo hacer una auditoría de gastos en 2026](https://nentaf.com/es/blog/how-to-do-a-spending-audit/) entra más a fondo en la parte de revisión. La diferencia aquí es que un **reajuste presupuestario** no solo pregunta adónde se fue el dinero. También decide cómo debería recuperarse el próximo mes.
 
 ## Separa los desajustes puntuales de las fugas recurrentes
 
@@ -109,7 +109,7 @@ Aquí es donde los presupuestos se vuelven ficción. La cuadrícula dice que el 
 
 Si tu "colchón" en realidad es dinero de emergencia, conviene ser igual de honesto. Tirar del fondo de emergencia para cubrir gasto normal a veces es necesario, pero debería verse como una decisión explícita, no como una limpieza invisible:
 
-- [Cómo seguir tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo seguir tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
 
 Creo que esta es la regla más limpia en un **reajuste presupuestario después de gastar de más**: el exceso debe cubrirse con dinero real, ajustarse en el plan o reconocerse como presión de deuda.
 
@@ -139,7 +139,7 @@ Algunas categorías ni siquiera son de "gastar de más". Son categorías variabl
 
 Ahí es donde ayuda esta guía complementaria:
 
-- [Cómo presupuestar los gastos variables en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-variable-expenses/)
+- [Cómo presupuestar los gastos variables en 2026](https://nentaf.com/es/blog/how-to-budget-variable-expenses/)
 
 El objetivo de un **reajuste mensual del presupuesto** no es volver todas las categorías más estrictas. Es volverlas más honestas.
 
@@ -177,13 +177,13 @@ Con eso basta. No necesitas reinventarlo todo porque te hayas pasado de presupue
 
 Si el objetivo mayor es ganar más margen para que los meses malos no se encadenen, lee esto después:
 
-- [Cómo adelantarte un mes en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo adelantarte un mes en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
 
 Ese artículo va de construir colchón. Este va de estabilizar el mes inmediatamente después del golpe.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien en un flujo de **reajuste presupuestario** porque el producto ya te da las piezas que hacen que las decisiones de recuperación sean más fiables:
+[Nentaf](https://nentaf.com/es/) encaja bien en un flujo de **reajuste presupuestario** porque el producto ya te da las piezas que hacen que las decisiones de recuperación sean más fiables:
 
 - una cuadrícula de presupuesto mensual con visibilidad de plan frente a realidad por categoría
 - saldos de tus cuentas, para que el presupuesto siga conectado con la posición de efectivo

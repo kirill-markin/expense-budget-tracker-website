@@ -97,8 +97,8 @@ keywords:
 
 Якщо сам таймінг доходу теж проблемний, ці матеріали добре доповнюють тему:
 
-- [Як планувати бюджет за нерегулярного доходу у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-irregular-income/)
-- [Як планувати бюджет при зарплаті раз на два тижні у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-biweekly-paychecks/)
+- [Як планувати бюджет за нерегулярного доходу у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-irregular-income/)
+- [Як планувати бюджет при зарплаті раз на два тижні у 2026 році](https://nentaf.com/uk/blog/how-to-budget-biweekly-paychecks/)
 
 ## Баланс це правда. План по категоріях, це інтерпретація.
 
@@ -155,8 +155,8 @@ keywords:
 
 Якщо ви намагаєтеся вирішити, де цей буфер має стояти відносно інших цілей, допоможуть ці тексти:
 
-- [Як відстежувати emergency fund у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-your-emergency-fund/)
-- [Як відстежувати погашення боргу за кредитною карткою у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-credit-card-debt-payoff/)
+- [Як відстежувати emergency fund у 2026 році](https://nentaf.com/uk/blog/how-to-track-your-emergency-fund/)
+- [Як відстежувати погашення боргу за кредитною карткою у 2026 році](https://nentaf.com/uk/blog/how-to-track-credit-card-debt-payoff/)
 
 ## Корисне правило: "спочатку закрий наступне, потім вирішуй решту"
 
@@ -196,9 +196,9 @@ keywords:
 
 Сенс не в досконалості. Сенс у тому, щоб прибрати панічну імпровізацію, яка зазвичай робить поганий тиждень іще дорожчим.
 
-## Чому Expense Budget Tracker підходить для цього краще, ніж більшість бюджетних застосунків
+## Чому Nentaf підходить для цього краще, ніж більшість бюджетних застосунків
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить як **застосунок для бюджету від зарплати до зарплати**, бо вже закриває ті частини, які такі місяці роблять болючими:
+[Nentaf](https://nentaf.com/uk/) добре підходить як **застосунок для бюджету від зарплати до зарплати**, бо вже закриває ті частини, які такі місяці роблять болючими:
 
 - місячне планування бюджету з майбутніми місяцями
 - реальні баланси по рахунках
@@ -231,7 +231,7 @@ keywords:
 
 Якщо саме це ви намагаєтеся вирішити, почніть тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Переглянути можливості](https://expense-budget-tracker.com/uk/features/)
-- [Відкрити застосунок](https://app.expense-budget-tracker.com/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Переглянути можливості](https://nentaf.com/uk/features/)
+- [Відкрити застосунок](https://app.nentaf.com/)
 - [Подивитися код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

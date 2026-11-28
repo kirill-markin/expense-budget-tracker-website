@@ -174,9 +174,9 @@ keywords:
 
 不是因为它优雅，而是因为它能避免那些很蠢的报表错误。
 
-## Expense Budget Tracker 为什么更适合这类场景
+## Nentaf 为什么更适合这类场景
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合做**报销追踪器**，因为这类问题依赖的财务部件，它本来就能处理：
+[Nentaf](https://nentaf.com/zh/) 很适合做**报销追踪器**，因为这类问题依赖的财务部件，它本来就能处理：
 
 - 真实分类，而不是模糊的支出桶
 - 建立在总账之上的账户余额
@@ -216,11 +216,11 @@ keywords:
 
 如果旅行正是你这类问题的主要来源，这篇配套文章会更深入：
 
-- [2026 年如何追踪共享旅行开销](https://expense-budget-tracker.com/zh/blog/how-to-track-shared-travel-expenses/)
+- [2026 年如何追踪共享旅行开销](https://nentaf.com/zh/blog/how-to-track-shared-travel-expenses/)
 
 如果更大的问题是多币种混用，这篇也很适合：
 
-- [2026 年外籍人士如何做多币种预算](https://expense-budget-tracker.com/zh/blog/multi-currency-budgeting-for-expats/)
+- [2026 年外籍人士如何做多币种预算](https://nentaf.com/zh/blog/multi-currency-budgeting-for-expats/)
 
 ## 所以，2026 年追踪可报销支出的最好方法是什么？
 
@@ -236,4 +236,4 @@ keywords:
 - 不重写历史
 - 每周快速检查一次，别让任何报销长期开着口子
 
-如果你想要的正是这种工作流，[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 会很合适。它提供的都是这里真正重要的那些无聊部件：分类、余额、转账、共享 workspace，以及一种在你暂时替别人垫付款时仍然说真话的预算结构。
+如果你想要的正是这种工作流，[Nentaf](https://nentaf.com/zh/) 会很合适。它提供的都是这里真正重要的那些无聊部件：分类、余额、转账、共享 workspace，以及一种在你暂时替别人垫付款时仍然说真话的预算结构。

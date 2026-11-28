@@ -66,7 +66,7 @@ keywords:
 
 如果你一直把它们混在一起，整个现金流图景就会慢慢失焦。这篇配套文章更深入讲了紧急备用金那一侧：
 
-- [2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪紧急备用金](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## 共付额、共同保险和处方药，最好分开列
 
@@ -186,7 +186,7 @@ FSA 更像是一笔必须按计划规则安排使用的钱。雇主的计划可�
 
 如果这种规划方式在你预算里的年度账单上已经有效，那同样的逻辑也适用于这里：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## 真正的问题，往往出在现金流时点
 
@@ -238,11 +238,11 @@ FSA 更像是一笔必须按计划规则安排使用的钱。雇主的计划可�
 
 如果这正是你现在流程里最乱的一部分，可以先从这里开始：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
-## Expense Budget Tracker 在这套流程里适合做什么
+## Nentaf 在这套流程里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) 之所以适合解决**如何为医疗支出做预算**这个问题，是因为这个产品已经能处理这套流程真正依赖的部分：
+[Nentaf](https://nentaf.com/) 之所以适合解决**如何为医疗支出做预算**这个问题，是因为这个产品已经能处理这套流程真正依赖的部分：
 
 - 为保费、共付额、处方药和储备金做月度分类规划
 - 可以看到未来月份，所以医疗储备金不必只停留在当前这个月里

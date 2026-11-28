@@ -91,7 +91,7 @@ There are two practical ways to do this.
 
 If your budget handles rollover well, lighter months can leave extra room behind for the louder ones. If you prefer clearer separation, create a small utility-spike reserve and fund it before the expensive season starts.
 
-That is a narrower version of the broader system in [How to Budget Variable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/). Utilities deserve their own setup because the swings are seasonal enough to plan for, not random enough to dismiss.
+That is a narrower version of the broader system in [How to Budget Variable Expenses in 2026](https://nentaf.com/blog/how-to-budget-variable-expenses/). Utilities deserve their own setup because the swings are seasonal enough to plan for, not random enough to dismiss.
 
 ## Seasonal utility bills usually have a shape
 
@@ -164,14 +164,14 @@ You do not need to stare at utilities every day. You do want a quick review afte
 
 If the timing side is also messy, that is a separate issue from the category math. In that case, these companion articles are more relevant:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 The category answers how much. The calendar and account setup answer when and from where.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because the useful parts are not utility-specific gimmicks. They are the basic tools that keep the category honest:
+[Nentaf](https://nentaf.com/features/) fits this workflow because the useful parts are not utility-specific gimmicks. They are the basic tools that keep the category honest:
 
 - planned amounts versus actual spending in the budget grid
 - account balance tracking so the paying account stays visible

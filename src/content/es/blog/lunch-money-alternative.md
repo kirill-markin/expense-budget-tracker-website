@@ -73,7 +73,7 @@ Suena aburrido.
 
 También es de ahí de donde sale la confianza.
 
-Por eso [Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja mejor una vez que el sistema financiero deja de ser algo casual. Está construido alrededor de cuentas, saldos, categorías, transferencias e informes dentro de un mismo modelo, en lugar de pedirle a la interfaz que disimule las partes desordenadas.
+Por eso [Nentaf](https://nentaf.com/es/) encaja mejor una vez que el sistema financiero deja de ser algo casual. Está construido alrededor de cuentas, saldos, categorías, transferencias e informes dentro de un mismo modelo, en lugar de pedirle a la interfaz que disimule las partes desordenadas.
 
 Paso bastante tiempo alrededor del software de finanzas personales, y lo extraño es la frecuencia con la que la gente cree que tiene un problema de diseño cuando en realidad tiene un problema de modelo de datos.
 
@@ -105,11 +105,11 @@ El flujo útil es bastante menos glamuroso:
 
 Por eso la calidad de la importación importa tanto. En cuanto tus finanzas abarcan más de una cuenta y más de un hábito, importar deja de ser una función cómoda. Pasa a formar parte de si el producto merece o no tu confianza.
 
-Expense Budget Tracker encaja mejor en ese flujo porque las importaciones de extractos pueden terminar en una contabilidad real, y no en un "archivo subido correctamente" seguido de media hora de limpieza manual.
+Nentaf encaja mejor en ese flujo porque las importaciones de extractos pueden terminar en una contabilidad real, y no en un "archivo subido correctamente" seguido de media hora de limpieza manual.
 
 Si esa es la razón principal por la que estás buscando alternativas, aquí lo desarrollo más:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## El soporte multidivisa es donde muchas herramientas flexibles empiezan a fingir
 
@@ -132,13 +132,13 @@ El modelo más tranquilo es más estricto:
 - mantener los saldos vinculados a la cuenta real
 - convertir más tarde para los informes
 
-Expense Budget Tracker sigue esa lógica. La verdad original de la transacción se mantiene intacta, y los informes se construyen encima de eso en lugar de aplastar los datos demasiado pronto.
+Nentaf sigue esa lógica. La verdad original de la transacción se mantiene intacta, y los informes se construyen encima de eso en lugar de aplastar los datos demasiado pronto.
 
 Suena técnico. También es la razón por la que los números siguen siendo creíbles cuando la vida deja de estar tan ordenada.
 
 Si la vida en varias divisas es la razón principal por la que tu herramienta actual se te queda corta, lee esto después:
 
-- [Presupuesto multidivisa para expatriados en 2026](https://expense-budget-tracker.com/es/blog/multi-currency-budgeting-for-expats/)
+- [Presupuesto multidivisa para expatriados en 2026](https://nentaf.com/es/blog/multi-currency-budgeting-for-expats/)
 
 ## La propiedad de los datos importa más de lo que parece
 
@@ -156,7 +156,7 @@ Ese es un acuerdo mucho más sano a largo plazo.
 
 Si lo que más te importa es la propiedad de los datos, esto va más a fondo:
 
-- [Rastreador de presupuesto Open Source autoalojado para desarrolladores](https://expense-budget-tracker.com/es/blog/self-hosted-open-source-budget-tracker-for-developers/)
+- [Rastreador de presupuesto Open Source autoalojado para desarrolladores](https://nentaf.com/es/blog/self-hosted-open-source-budget-tracker-for-developers/)
 
 ## Los espacios de trabajo compartidos se infravaloran hasta que el dinero deja de ser un proyecto en solitario
 
@@ -170,7 +170,7 @@ Una persona paga el alquiler. Otra se ocupa de la compra. Los ahorros se mueven.
 
 Por eso importan los espacios de trabajo compartidos. El sistema útil no es solo una herramienta privada de presupuesto a la que le añadieron colaboración al final. Es un modelo financiero en el que más de una persona puede mirar los mismos números y confiar en la misma fuente de verdad.
 
-Expense Budget Tracker ya encaja mejor ahí gracias a los espacios de trabajo compartidos, las invitaciones y la claridad a nivel de cuenta.
+Nentaf ya encaja mejor ahí gracias a los espacios de trabajo compartidos, las invitaciones y la claridad a nivel de cuenta.
 
 Eso hace que encaje mejor no solo para quienes llevan sus finanzas en solitario con mucho detalle, sino también para hogares y pequeñas configuraciones compartidas que ya han superado la fase de "una persona mantiene viva la hoja de cálculo del dinero".
 
@@ -182,10 +182,10 @@ Si ahora necesitas importaciones más sólidas, una verdad más clara sobre los 
 
 Es una base distinta.
 
-Por eso [Expense Budget Tracker](https://expense-budget-tracker.com/es/) es una alternativa a **Lunch Money** más sólida en 2026. No porque imite a Lunch Money a la perfección, sino porque está construido alrededor de las partes que pasan a importar más cuando el sistema se convierte en infraestructura real en lugar de ser una interfaz agradable por encima de una ambigüedad financiera.
+Por eso [Nentaf](https://nentaf.com/es/) es una alternativa a **Lunch Money** más sólida en 2026. No porque imite a Lunch Money a la perfección, sino porque está construido alrededor de las partes que pasan a importar más cuando el sistema se convierte en infraestructura real en lugar de ser una interfaz agradable por encima de una ambigüedad financiera.
 
 Si quieres explorar esa dirección:
 
-- [Abrir la app](https://app.expense-budget-tracker.com/)
-- [Leer la guía de introducción](https://expense-budget-tracker.com/es/docs/getting-started/)
+- [Abrir la app](https://app.nentaf.com/)
+- [Leer la guía de introducción](https://nentaf.com/es/docs/getting-started/)
 - [Ver el código fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

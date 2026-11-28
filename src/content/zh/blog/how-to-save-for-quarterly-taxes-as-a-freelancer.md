@@ -51,7 +51,7 @@ keywords:
 
 如果你反复卡在到期日这件事上，下面这篇配套文章会很适合一起看：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 还有一个小提醒：联邦灾害减免政策和各州的预估税规则有时会带来例外情况，所以要把这些特殊情况和你的常规资金安排分开看。
 
@@ -110,7 +110,7 @@ keywords:
 
 如果你本来就同时用多个账户，下面这篇会把这一层讲得更细：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## 税款预留，不是换了个说法的应急基金
 
@@ -124,11 +124,11 @@ keywords:
 
 如果你总把这两个桶混在一起，下面这篇文章会帮助你把它们分开：
 
-- [2026 年如何追踪你的应急基金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪你的应急基金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
 
 如果更难的问题其实是客户收入本身就不稳定，那更适合接着看这篇：
 
-- [2026 年如何为不固定收入做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-irregular-income/)
+- [2026 年如何为不固定收入做预算](https://nentaf.com/zh/blog/how-to-budget-with-irregular-income/)
 
 ## 一套真正扛得住的季度税流程
 
@@ -159,11 +159,11 @@ keywords:
 
 如果你现在最薄弱的一环就是导入，下面这篇会是下一步很有用的配套阅读：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
-## Expense Budget Tracker 为什么比很多预算工具更适合这套做法
+## Nentaf 为什么比很多预算工具更适合这套做法
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合这类流程，因为产品本身已经支持自由职业者税款预留最依赖的那些基础能力：
+[Nentaf](https://nentaf.com/zh/) 很适合这类流程，因为产品本身已经支持自由职业者税款预留最依赖的那些基础能力：
 
 - 月度预算网格，可以查看分类的计划值与实际值
 - 跨真实账户的余额追踪，帮助你确认预留现金是否还在

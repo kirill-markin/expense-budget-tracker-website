@@ -215,9 +215,9 @@ Es la misma regla de limpieza que aparece en [Cómo registrar reembolsos en tu p
 
 Las compras del propietario necesitan la misma disciplina. No dejes que electrodomésticos, iluminación, herrajes de cajón, pintura o esa heroica visita a la ferretería desaparezcan dentro de compras genéricas. Si pertenece a la reforma, mándalo al presupuesto de la reforma.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-Este tipo de proyecto funciona mejor cuando lo tratas como un sistema planificado de flujo de caja y no como una pila de recibos. En [Expense Budget Tracker](/es/features/), la configuración útil es deliberadamente simple:
+Este tipo de proyecto funciona mejor cuando lo tratas como un sistema planificado de flujo de caja y no como una pila de recibos. En [Nentaf](/es/features/), la configuración útil es deliberadamente simple:
 
 - dale a la reforma sus propias categorías en lugar de esconderla dentro de casa o varios
 - mantén visible la reserva de la reforma frente a los saldos reales de tus cuentas
@@ -226,7 +226,7 @@ Este tipo de proyecto funciona mejor cuando lo tratas como un sistema planificad
 - revisa las transacciones importadas del banco y la tarjeta para que los cargos de proveedores caigan en la categoría correcta
 - actualiza el presupuesto el mismo día en que se aprueba una orden de cambio, no dos semanas después
 
-Ahí es donde ayuda la lógica de Expense Budget Tracker. Las categorías enseñan qué se está comiendo el proyecto. La reserva enseña si el dinero realmente está ahí. La vista de flujo de caja enseña si el resto del mes sigue en pie cuando llega el siguiente pago de obra.
+Ahí es donde ayuda la lógica de Nentaf. Las categorías enseñan qué se está comiendo el proyecto. La reserva enseña si el dinero realmente está ahí. La vista de flujo de caja enseña si el resto del mes sigue en pie cuando llega el siguiente pago de obra.
 
 ## Un presupuesto de reforma que deja el mes en pie
 

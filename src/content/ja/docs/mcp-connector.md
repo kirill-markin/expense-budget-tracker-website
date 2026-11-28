@@ -1,13 +1,13 @@
 ---
 title: MCP コネクタ
-description: OAuth で MCP クライアントを Expense Budget Tracker に接続し、家計データを安全に照会・更新する方法です。
+description: OAuth で MCP クライアントを Nentaf に接続し、家計データを安全に照会・更新する方法です。
 ---
 
 ## 概要
 
-Expense Budget Tracker は、ホスト型の Model Context Protocol（MCP）コネクタを提供しています。接続先は次のとおりです。
+Nentaf は、ホスト型の Model Context Protocol（MCP）コネクタを提供しています。接続先は次のとおりです。
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 このエンドポイントは Streamable HTTP と OAuth を使います。Streamable HTTP 経由のリモート MCP と OAuth ディスカバリーに対応する MCP クライアントに、この URL を渡してください。認可の際は、ブラウザでログインしてアクセスを許可します。
 
@@ -17,15 +17,15 @@ Expense Budget Tracker は、ホスト型の Model Context Protocol（MCP）コ�
 
 ホスト型コネクタは、保護対象リソースのメタデータを次の URL で公開しています。
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 このメタデータから認可サーバーを特定できます。認可サーバーのメタデータは、次の URL にあります。
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 対応するクライアントは、次の手順で接続します。
 
-1. `https://mcp.expense-budget-tracker.com/mcp` に接続し、保護対象リソースのメタデータを検出します。
+1. `https://mcp.nentaf.com/mcp` に接続し、保護対象リソースのメタデータを検出します。
 2. パブリック OAuth クライアントとして動的に登録します。クライアントシークレットは使いません。
 3. 認可コードフローを開始し、ユーザーのブラウザで認可 URL を開きます。
 4. すべての認可リクエストに PKCE を使います。コードチャレンジ方式は `S256` のみです。
@@ -84,4 +84,4 @@ MCP サーバーは `sql_execute` を通じた書き込みにも対応してい�
 
 認可済みの MCP クライアントは家計データを読み取れます。`expenses:write` を付与すると、データの作成・変更・削除もできます。接続前に [プライバシーポリシー](/ja/privacy/) とクライアント側のデータ取り扱いポリシーを確認してください。
 
-上記のホスト型 URL は、運営元が提供する Expense Budget Tracker サービス専用です。ご自身で運用する場合は [セルフホスティングガイド](/ja/docs/self-hosting/) を参照し、ご自身のドメインに合わせて MCP エンドポイントと OAuth のメタデータを設定してください。実装は [ソースリポジトリ（英語）](https://github.com/kirill-markin/expense-budget-tracker) で公開しています。
+上記のホスト型 URL は、運営元が提供する Nentaf サービス専用です。ご自身で運用する場合は [セルフホスティングガイド](/ja/docs/self-hosting/) を参照し、ご自身のドメインに合わせて MCP エンドポイントと OAuth のメタデータを設定してください。実装は [ソースリポジトリ（英語）](https://github.com/kirill-markin/expense-budget-tracker) で公開しています。

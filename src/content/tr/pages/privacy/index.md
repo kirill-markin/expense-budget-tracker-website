@@ -1,6 +1,6 @@
 ---
 title: Gizlilik Politikası
-description: Expense Budget Tracker gizlilik politikası.
+description: Nentaf gizlilik politikası.
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ Bulut sürümünü kullandığınızda girdiğiniz finansal verileri (işlemler,
 
 ## İşletmeci
 
-Barındırılan Expense Budget Tracker hizmetini SAMO DANNI EOOD (KDV No BG207395566) işletir. [kirill-markin.com](https://kirill-markin.com/), Expense Budget Tracker'ı geliştiren Kirill Markin'in ürünle bağlantılı kişisel sitesidir.
+Barındırılan Nentaf hizmetini SAMO DANNI EOOD (KDV No BG207395566) işletir. [kirill-markin.com](https://kirill-markin.com/), Nentaf'ı geliştiren Kirill Markin'in ürünle bağlantılı kişisel sitesidir.
 
 Bu politika, barındırıp işlettiğimiz web sitesi, uygulama, API ve uzak MCP hizmeti için geçerlidir. Uygulamayı kendi sunucusunda barındıranlar kurulumlarını kendileri yönetir.
 
@@ -22,7 +22,7 @@ Finansal verilerinizi yalnızca hizmeti sunmak için kullanırız. Verilerinizi 
 
 ## MCP ve üçüncü taraf yapay zekâ istemcileri
 
-Barındırılan MCP hizmetine bir yapay zekâ istemcisi bağladığınızda Expense Budget Tracker, OAuth yetkilendirme isteğini, istenen aracı ve araca gönderilen parametreleri, seçili çalışma alanını ve okuma isteğini karşılamak veya onaylanan yazma işlemini gerçekleştirmek için gereken finansal kayıtları işler. MCP üzerinden yaptığınız değişiklikler, web uygulamasında yaptığınız değişikliklerle aynı bulut verilerine işlenir.
+Barındırılan MCP hizmetine bir yapay zekâ istemcisi bağladığınızda Nentaf, OAuth yetkilendirme isteğini, istenen aracı ve araca gönderilen parametreleri, seçili çalışma alanını ve okuma isteğini karşılamak veya onaylanan yazma işlemini gerçekleştirmek için gereken finansal kayıtları işler. MCP üzerinden yaptığınız değişiklikler, web uygulamasında yaptığınız değişikliklerle aynı bulut verilerine işlenir.
 
 Hizmet, kayıtlı istemcinin adını ve yönlendirme URL'lerini, bağlantıya ve izin kapsamına ait meta verileri, oluşturma, etkinlik ve iptal zamanlarını saklar. OAuth yetkilendirme kodlarını ve erişim ile yenileme belirteçlerini tek yönlü özet olarak saklar. Ham OAuth belirteçlerini saklamaz. MCP hizmeti her araç isteğini alır ve istenen sonucu döndürür. İstemcide geçen konuşmayı uygulamanın sohbet geçmişine kaydetmez.
 

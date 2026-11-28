@@ -39,7 +39,7 @@ keywords:
 
 这也是为什么，这个话题比一般的月光预算更窄。整个月未必有问题。真正把压力集中起来的，通常只是收入和义务之间那一小段时间差。
 
-如果你还有更广义上的月光压力，可以接着读[2026 年月光族怎么做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)。这篇文章处理的是更小、也更尖锐的问题：怎么让摆得不巧的一串到期日，不至于把发薪前最后几天变成靠猜来过。
+如果你还有更广义上的月光压力，可以接着读[2026 年月光族怎么做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)。这篇文章处理的是更小、也更尖锐的问题：怎么让摆得不巧的一串到期日，不至于把发薪前最后几天变成靠猜来过。
 
 ## 先做一份两次发薪之间的预算，再看整个月
 
@@ -70,7 +70,7 @@ keywords:
 
 因为它足够早，也足够诚实。这才是重点。
 
-如果你总觉得各个到期日看不清，[2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)更适合处理日历这一层的问题。
+如果你总觉得各个到期日看不清，[2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)更适合处理日历这一层的问题。
 
 ## 发薪日前到底还能花多少？
 
@@ -132,7 +132,7 @@ keywords:
 
 这样做也会让整个月的体感更平静。明明后面的分类看上去都“已分配”，眼前几个到期日却还很脆弱，这种反差最容易把发薪前的焦虑越拱越高。
 
-如果这种压力每个月都重复出现，长期解法也许是先攒出一个小缓冲，让自己慢慢接近“提前一个月”。那是另一个项目，[2026 年如何把预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)会讲得更完整。
+如果这种压力每个月都重复出现，长期解法也许是先攒出一个小缓冲，让自己慢慢接近“提前一个月”。那是另一个项目，[2026 年如何把预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)会讲得更完整。
 
 ## 账户余额比分类上的“已覆盖”更重要
 
@@ -149,7 +149,7 @@ keywords:
 
 真正有用的问题，不只是“我总共够不够”，还包括“要撑过这个到期日的钱，是不是已经在那个必须撑住的账户里”。
 
-如果你的资金本来就分散在多个账户里，[2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)会把这一层讲得更深一点。
+如果你的资金本来就分散在多个账户里，[2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)会把这一层讲得更深一点。
 
 ## 转账应该让这个月更清楚
 
@@ -166,7 +166,7 @@ keywords:
 - 同一笔钱好像做了两份工作
 - 真正的问题被记账杂音埋掉
 
-如果你正在用信用卡去桥接发薪前最后几天，这一点更关键。压力不一定消失了，很可能只是被挪到了下一次还款日。如果这听起来很熟悉，更该接着看[2026 年如何摆脱信用卡账期周转](https://expense-budget-tracker.com/zh/blog/how-to-get-off-the-credit-card-float/)。
+如果你正在用信用卡去桥接发薪前最后几天，这一点更关键。压力不一定消失了，很可能只是被挪到了下一次还款日。如果这听起来很熟悉，更该接着看[2026 年如何摆脱信用卡账期周转](https://nentaf.com/zh/blog/how-to-get-off-the-credit-card-float/)。
 
 ## 共同生活时，需要一个对发薪日前诚实的数字
 
@@ -194,11 +194,11 @@ keywords:
 
 最后这一点比听上去更重要。一个月越紧张，人的记忆就越容易替自己乐观。账单流水通常更可靠。
 
-如果你的流程还是经常从文件或导出的银行流水开始，[2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)会是更实用的下一篇。
+如果你的流程还是经常从文件或导出的银行流水开始，[2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)会是更实用的下一篇。
 
-## Expense Budget Tracker 在这里能做什么
+## Nentaf 在这里能做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/)在这个场景里有用，是因为**发薪日前账单到期**不只是分类问题。
+[Nentaf](https://nentaf.com/zh/)在这个场景里有用，是因为**发薪日前账单到期**不只是分类问题。
 
 它通常同时还是时间点问题、账户余额问题，有时还是家庭协同问题。
 
@@ -212,7 +212,7 @@ keywords:
 
 这已经足够让发薪前那几天更容易被读懂，同时也不会假装工具本身就能解决收入到账时点的问题。
 
-如果你正在评估这套方式，接下来最值得看的链接是[功能页](https://expense-budget-tracker.com/zh/features/)和[入门指南](https://expense-budget-tracker.com/zh/docs/getting-started/)。
+如果你正在评估这套方式，接下来最值得看的链接是[功能页](https://nentaf.com/zh/features/)和[入门指南](https://nentaf.com/zh/docs/getting-started/)。
 
 ## 真正值得留下的那条规则
 

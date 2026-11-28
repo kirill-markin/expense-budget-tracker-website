@@ -232,9 +232,9 @@ keywords:
 
 وإذا كان النظام يعرض المعاملات السابقة فقط، فسيصل الضغط التشغيلي متأخرًا عما يجب.
 
-## أين يناسب Expense Budget Tracker هذا الاحتياج
+## أين يناسب Nentaf هذا الاحتياج
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لمسألة **الميزانية مع عدة حسابات بنكية** لأن المنتج يغطي أصلًا الأجزاء التي تنكسر أولًا عادة:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لمسألة **الميزانية مع عدة حسابات بنكية** لأن المنتج يغطي أصلًا الأجزاء التي تنكسر أولًا عادة:
 
 - أرصدة حقيقية عبر الحسابات
 - تحويلات منفصلة عن الإنفاق
@@ -250,15 +250,15 @@ keywords:
 
 إذا كان التوقيت هو الجزء الأصعب في أسرتك، فهذه المقالة المكملة مناسبة أيضًا:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 وإذا كانت المشكلة الحقيقية هي اختلاط مال الفئات مع المصاريف المخطط لها الأكبر، فهذه تساعد:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 وإذا كان إعدادك مشدودًا لدرجة أن كل يوم راتب ما زال محمّلًا بالتوتر، فابدأ هنا:
 
-- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
+- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://nentaf.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## القاعدة المفيدة
 
@@ -276,7 +276,7 @@ keywords:
 
 إذا كان هذا هو الإعداد الذي تريده، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اطلع على المزايا](https://expense-budget-tracker.com/ar/features/)
-- [افتح التطبيق](https://app.expense-budget-tracker.com/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اطلع على المزايا](https://nentaf.com/ar/features/)
+- [افتح التطبيق](https://app.nentaf.com/)
 - [شاهد الشيفرة على GitHub](https://github.com/kirill-markin/expense-budget-tracker)

@@ -177,7 +177,7 @@ Las fechas deben adaptarse al ciclo real de cobro y a los vencimientos del hogar
 
 ## Registra cada operación una sola vez, aunque el dinero se mueva dos veces
 
-Una estructura con varias cuentas genera movimientos entre ellas. El registro contable debe explicar por qué se movió el dinero sin inventar una segunda compra. En Expense Budget Tracker, los únicos tipos de registro disponibles son `income`, `spend` y `transfer`; términos como reembolso y pago de tarjeta explican el motivo de una operación, pero no son tipos de transacción adicionales.
+Una estructura con varias cuentas genera movimientos entre ellas. El registro contable debe explicar por qué se movió el dinero sin inventar una segunda compra. En Nentaf, los únicos tipos de registro disponibles son `income`, `spend` y `transfer`; términos como reembolso y pago de tarjeta explican el motivo de una operación, pero no son tipos de transacción adicionales.
 
 | Qué ocurrió | Tratamiento en el libro contable | Qué no hacer |
 |---|---|---|
@@ -193,7 +193,7 @@ El ahorro necesita ambas perspectivas. El plan del hogar puede reservar $600 par
 
 La misma regla se aplica a las tarjetas de crédito. Registra el cargo original del supermercado, el combustible o el seguro en su categoría real. Pagar la tarjeta más adelante cambia los saldos; no vuelve a generar esas compras.
 
-La fila del reembolso presupone que las cuentas de pago de ambas personas están incluidas en el registro del hogar. La compra completa ya figura como gasto doméstico, así que el reembolso solo mueve dinero dentro del mismo perímetro. Si el registro solo incluye la cuenta de quien pagó, utiliza un método coherente que compense el reembolso entrante en la categoría correspondiente. Expense Budget Tracker no tiene un tipo de reembolso independiente.
+La fila del reembolso presupone que las cuentas de pago de ambas personas están incluidas en el registro del hogar. La compra completa ya figura como gasto doméstico, así que el reembolso solo mueve dinero dentro del mismo perímetro. Si el registro solo incluye la cuenta de quien pagó, utiliza un método coherente que compense el reembolso entrante en la categoría correspondiente. Nentaf no tiene un tipo de reembolso independiente.
 
 Para los casos límite —retiradas de efectivo, cuentas de inversión externas, comisiones de transferencia e intereses de tarjetas—, consulta [¿Las transferencias bancarias cuentan como gastos?](/blog/do-bank-transfers-count-as-expenses/).
 
@@ -233,9 +233,9 @@ Usa esta lista de comprobación:
 
 Esta revisión puede ser breve cuando el sistema está ordenado. La [lista detallada para la revisión mensual del presupuesto](/blog/how-to-do-a-monthly-budget-review/) explica la conciliación y la planificación del mes siguiente cuando necesitas un cierre más completo.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-Las [funciones de Expense Budget Tracker](/features/) ayudan a gestionar el presupuesto sin decidir la titularidad bancaria ni qué significa «justo» para una pareja:
+Las [funciones de Nentaf](/features/) ayudan a gestionar el presupuesto sin decidir la titularidad bancaria ni qué significa «justo» para una pareja:
 
 - los espacios de trabajo compartidos y las invitaciones permiten que ambas personas vean el mismo presupuesto
 - la gestión de varias cuentas permite ver dónde está realmente el dinero

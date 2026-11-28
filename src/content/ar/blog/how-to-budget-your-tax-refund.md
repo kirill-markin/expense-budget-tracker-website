@@ -85,7 +85,7 @@ keywords:
 
 إذا كنت تحاول المفاضلة بين سداد الديون وحماية السيولة، فهذه المقالة تتوسع أكثر في هذا التوازن:
 
-- [هل تسدد الديون أم تبني صندوق طوارئ أولًا في 2026؟](https://expense-budget-tracker.com/ar/blog/pay-off-debt-or-build-emergency-fund-first/)
+- [هل تسدد الديون أم تبني صندوق طوارئ أولًا في 2026؟](https://nentaf.com/ar/blog/pay-off-debt-or-build-emergency-fund-first/)
 
 ## إذا كان الاسترداد مال تقدّم، فأعطه عددًا أقل من الوظائف لكنها أكبر
 
@@ -136,7 +136,7 @@ keywords:
 
 إذا كنت تحتاج إلى فصل أوضح بين مال الطوارئ وبقية أهداف الادخار، فهذه هي المقالة المرافقة المناسبة:
 
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
 
 ### 3. سداد الديون مرتفعة الفائدة
 
@@ -146,7 +146,7 @@ keywords:
 
 إذا كان الإنفاق العادي ما يزال يعتمد على البطاقات بين الرواتب، فاقرأ هذه المقالة قبل أن تستخدم الاسترداد في خطة سداد هجومية:
 
-- [كيف تتخلص من تعويم البطاقة الائتمانية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-get-off-the-credit-card-float/)
+- [كيف تتخلص من تعويم البطاقة الائتمانية في 2026](https://nentaf.com/ar/blog/how-to-get-off-the-credit-card-float/)
 
 ### 4. المصروفات المعروفة القادمة
 
@@ -163,7 +163,7 @@ keywords:
 
 ولهذا ينسجم الاسترداد جيدًا مع هذه المقالة:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 فالاسترداد يمكنه أن يموّل الفئات التي تتحول لاحقًا عادة إلى "مفاجآت".
 
@@ -229,11 +229,11 @@ keywords:
 
 إذا كانت هذه هي نقطة الألم الحقيقية، فهذه هي المقالة التالية التي يجدر بك قراءتها:
 
-- [كيف تسبق ميزانيتك بشهر في 2026](https://expense-budget-tracker.com/ar/blog/how-to-get-a-month-ahead/)
+- [كيف تسبق ميزانيتك بشهر في 2026](https://nentaf.com/ar/blog/how-to-get-a-month-ahead/)
 
-## أين يناسب Expense Budget Tracker هذا كله
+## أين يناسب Nentaf هذا كله
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مفيد هنا لأن مبلغ الاسترداد يلمس عادة عدة أجزاء من النظام في الوقت نفسه:
+[Nentaf](https://nentaf.com/ar/) مفيد هنا لأن مبلغ الاسترداد يلمس عادة عدة أجزاء من النظام في الوقت نفسه:
 
 - دخل جديد يصل
 - جزء من المال يبقى في الحساب الجاري

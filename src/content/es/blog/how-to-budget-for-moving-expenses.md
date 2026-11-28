@@ -176,7 +176,7 @@ Yo mapearía cuatro cosas:
 
 Si ya sabes que el calendario de pagos es donde tu presupuesto se vuelve resbaladizo, este artículo encaja muy bien con la mudanza:
 
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Un fondo para la mudanza funciona mejor que fingir que esto es "varios"
 
@@ -195,7 +195,7 @@ Si la mudanza ya está en marcha, crea la categoría igualmente. Incluso un bloq
 
 Si la parte que necesitas primero es cómo planificar ese fondo, empieza aquí:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## Los reembolsos y los repartos con compañeros de piso deben ir por separado
 
@@ -220,11 +220,11 @@ Usa un flujo de reembolsos para los importes que esperas recuperar. Si no, la mu
 
 Esta es la pieza complementaria correcta si parte del lío es cuándo vuelve ese dinero:
 
-- [Cómo llevar el control de los gastos reembolsables en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-reimbursable-expenses/)
+- [Cómo llevar el control de los gastos reembolsables en 2026](https://nentaf.com/es/blog/how-to-track-reimbursable-expenses/)
 
 Si la mudanza también implica a dos personas gestionando varias cuentas, esta otra importa:
 
-- [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## El alta de suministros y las compras de la primera semana suman rápido
 
@@ -245,7 +245,7 @@ Una mudanza no está financieramente terminada cuando firmas el contrato. Está 
 
 Si quieres más detalle sobre la parte de suministros, este artículo profundiza más:
 
-- [Cómo presupuestar los suministros del hogar en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-utilities/)
+- [Cómo presupuestar los suministros del hogar en 2026](https://nentaf.com/es/blog/how-to-budget-for-utilities/)
 
 Suele haber además una segunda capa:
 
@@ -277,9 +277,9 @@ A veces la respuesta honesta es que la mudanza necesita una furgoneta más peque
 
 No es divertido. Sigue siendo útil.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien si buscas una **app de presupuesto para mudanzas** porque una mudanza toca varias capas a la vez:
+[Nentaf](https://nentaf.com/es/) encaja bien si buscas una **app de presupuesto para mudanzas** porque una mudanza toca varias capas a la vez:
 
 - la **Budget Grid** mensual para comparar gasto planificado y gasto real por categoría
 - **Balance Tracking** para ver qué cuenta va a absorber el siguiente cargo
@@ -289,7 +289,7 @@ No es divertido. Sigue siendo útil.
 
 Ese es exactamente el tipo de situación en el que un presupuesto se desmorona si las categorías viven en un sitio, los saldos en otro y la lista de la mudanza en tu app de notas.
 
-Dentro de Expense Budget Tracker, yo mantendría el flujo sencillo:
+Dentro de Nentaf, yo mantendría el flujo sencillo:
 
 1. crea un grupo temporal de categorías de mudanza o un fondo para la mudanza
 2. divide los costes entre búsqueda, salida, semana de la mudanza y puesta en marcha

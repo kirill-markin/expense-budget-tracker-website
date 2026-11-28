@@ -1,6 +1,6 @@
 ---
 title: Руководство по самостоятельному развертыванию
-description: Разверните Expense Budget Tracker на собственном сервере с помощью Docker Compose и Postgres.
+description: Разверните Nentaf на собственном сервере с помощью Docker Compose и Postgres.
 ---
 
 ## Требования

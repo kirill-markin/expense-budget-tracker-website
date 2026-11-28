@@ -171,7 +171,7 @@ Bosqueja el mes de la compra antes de firmar un contrato. Todavía no necesitas 
 
 ## Usa un único sistema presupuestario para toda la mudanza, no una hoja aparte que dejas de abrir
 
-Aquí es donde Expense Budget Tracker encaja de forma natural. Lo útil no es ningún asistente mágico para comprar vivienda. Lo útil es que la meta de compra puede vivir dentro del mismo sistema presupuestario que el alquiler, las facturas y tu fondo de emergencia.
+Aquí es donde Nentaf encaja de forma natural. Lo útil no es ningún asistente mágico para comprar vivienda. Lo útil es que la meta de compra puede vivir dentro del mismo sistema presupuestario que el alquiler, las facturas y tu fondo de emergencia.
 
 En la práctica, eso significa:
 

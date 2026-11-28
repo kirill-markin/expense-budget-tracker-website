@@ -43,7 +43,7 @@ export const PRICING_PAGE_CONTENT_ID: Omit<PageContent, "locale"> & { readonly l
           ],
           cta: {
             label: "Mulai",
-            href: "https://app.expense-budget-tracker.com",
+            href: "https://app.nentaf.com",
           },
         },
       ],

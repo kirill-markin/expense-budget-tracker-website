@@ -107,8 +107,8 @@ Esto es especialmente importante cuando estás viendo **cómo vivir con un solo 
 
 Si el ritmo de los ingresos también forma parte del problema, estos artículos complementarios entran más a fondo:
 
-- [Cómo presupuestar los cheques de pago quincenales en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-biweekly-paychecks/)
-- [Cómo presupuestar sueldo a sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo presupuestar los cheques de pago quincenales en 2026](https://nentaf.com/es/blog/how-to-budget-biweekly-paychecks/)
+- [Cómo presupuestar sueldo a sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## Los hogares con un solo ingreso necesitan fondos para gastos previstos incluso más que los de dos ingresos
 
@@ -131,7 +131,7 @@ Por eso prefiero quedarme corto en algunas categorías agradables antes que fing
 
 Si quieres profundizar en esa parte del sistema, empieza aquí:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## Un solo ingreso no significa que una sola persona deba cargar con todo el trabajo mental
 
@@ -152,7 +152,7 @@ Si las dos personas tocan el dinero del hogar, el acceso compartido suele ser m�
 
 Para hogares donde el dinero se gestiona entre varias personas, este artículo también encaja bien:
 
-- [Mejor aplicación de presupuesto para parejas en 2026](https://expense-budget-tracker.com/es/blog/best-budget-app-for-couples/)
+- [Mejor aplicación de presupuesto para parejas en 2026](https://nentaf.com/es/blog/best-budget-app-for-couples/)
 
 ## El primer colchón no tiene por qué impresionar a nadie
 
@@ -171,8 +171,8 @@ La idea no es sentirte rico. La idea es que la casa sea menos frágil.
 
 Si estás decidiendo cómo encaja ese colchón con la deuda y con el fondo de emergencia de verdad, estos artículos ayudan:
 
-- [Cómo realizar un seguimiento de su fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
-- [Cómo realizar un seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-credit-card-debt-payoff/)
+- [Cómo realizar un seguimiento de su fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo realizar un seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-track-credit-card-debt-payoff/)
 
 ## El flujo de trabajo que yo usaría de verdad
 
@@ -192,9 +192,9 @@ Sin jerga presupuestaria de fantasía.
 
 Sin fingir que vivir con un solo ingreso se vuelve fácil porque la hoja de cálculo tenga colores tranquilos.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien como **app de presupuesto con un solo ingreso** porque ya resuelve varias de las piezas que normalmente sostienen este tipo de organización:
+[Nentaf](https://nentaf.com/es/) encaja muy bien como **app de presupuesto con un solo ingreso** porque ya resuelve varias de las piezas que normalmente sostienen este tipo de organización:
 
 - presupuesto mensual por categorías con visibilidad entre lo planificado y lo real
 - saldos reales entre cuentas, no solo optimismo por categorías
@@ -207,7 +207,7 @@ Esa combinación importa porque **gestionar el presupuesto familiar con un solo 
 
 Si también te importa la parte de privacidad, este artículo complementario encaja justo al lado:
 
-- [Aplicación de presupuesto sin vinculación bancaria en 2026](https://expense-budget-tracker.com/es/blog/budget-app-without-bank-linking/)
+- [Aplicación de presupuesto sin vinculación bancaria en 2026](https://nentaf.com/es/blog/budget-app-without-bank-linking/)
 
 ## La regla útil
 

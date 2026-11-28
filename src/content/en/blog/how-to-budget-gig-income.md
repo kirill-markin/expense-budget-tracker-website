@@ -162,7 +162,7 @@ The week's $225 of actual work payments answers a cash-flow question. Tax profit
 
 The two can differ because the applicable rules may allow, limit, allocate, capitalize, or disallow particular costs. Vehicle deductions make the difference especially visible. The budget should preserve actual payments, while the tax process uses the records and method required for the return.
 
-Expense Budget Tracker does not calculate business profit or decide deductions. A qualified tax process must do that from the formal books and supporting records.
+Nentaf does not calculate business profit or decide deductions. A qualified tax process must do that from the formal books and supporting records.
 
 ## The 2026 mileage rate is not your car's cash cost
 
@@ -249,9 +249,9 @@ The personal budget may use the transfer as its available inflow. A combined led
 
 Budget comments are useful reconciliation notes. They are not platform statements, receipts, mileage logs, formal business books, or tax workpapers.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can handle the ledger and household-planning side of this workflow:
+[Nentaf](/features/) can handle the ledger and household-planning side of this workflow:
 
 - store transactions in their native currencies
 - keep business checking, tax savings, personal checking, and cash as distinct accounts with ledger-derived running balances

@@ -106,8 +106,8 @@ keywords:
 
 Особливо добре ця схема поєднується з такими матеріалами:
 
-- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
-- [Як користуватися календарем платежів для бюджету у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
+- [Як користуватися календарем платежів для бюджету у 2026 році](https://nentaf.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Один матеріал відповідає за логіку накопичення. Інший - за те, щоб у день сплати гроші були саме на тому рахунку, з якого підуть.
 
@@ -135,8 +135,8 @@ keywords:
 
 Для ширшого сценарію власника житла добре підходять і ці матеріали:
 
-- [Як скласти бюджет на страхування житла у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-for-homeowners-insurance/)
-- [Як закласти в бюджет витрати на утримання житла у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-for-home-maintenance/)
+- [Як скласти бюджет на страхування житла у 2026 році](https://nentaf.com/uk/blog/how-to-budget-for-homeowners-insurance/)
+- [Як закласти в бюджет витрати на утримання житла у 2026 році](https://nentaf.com/uk/blog/how-to-budget-for-home-maintenance/)
 
 ## Читайте повідомлення до того, як зміниться платіж
 
@@ -165,7 +165,7 @@ keywords:
 
 Остання проблема зі строками особливо важлива, якщо ви розподіляєте річні платежі між поточним і ощадним рахунками. Якщо саме це все ускладнює, допоможе цей матеріал:
 
-- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Не змішуйте податок на нерухомість із фінансовою подушкою
 
@@ -185,11 +185,11 @@ keywords:
 
 Якщо ця межа вже розмита, допоможе такий матеріал:
 
-- [Як відстежувати фінансову подушку у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-your-emergency-fund/)
+- [Як відстежувати фінансову подушку у 2026 році](https://nentaf.com/uk/blog/how-to-track-your-emergency-fund/)
 
-## Де тут допомагає Expense Budget Tracker
+## Де тут допомагає Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/features/) добре підходить для цього сценарію, бо податок на нерухомість - це не просто один платіж. Це і ціль по категорії, і проблема залишку на рахунку, і часом ще й координація всередині домогосподарства.
+[Nentaf](https://nentaf.com/uk/features/) добре підходить для цього сценарію, бо податок на нерухомість - це не просто один платіж. Це і ціль по категорії, і проблема залишку на рахунку, і часом ще й координація всередині домогосподарства.
 
 Що тут справді допомагає:
 
@@ -203,7 +203,7 @@ keywords:
 
 Якщо ви будуєте весь річний план, а не лише одну категорію, доречний і цей матеріал:
 
-- [Як скласти річний бюджет у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-make-an-annual-budget/)
+- [Як скласти річний бюджет у 2026 році](https://nentaf.com/uk/blog/how-to-make-an-annual-budget/)
 
 ## Ось якою схемою я б реально користувався
 

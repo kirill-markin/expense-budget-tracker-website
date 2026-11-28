@@ -98,7 +98,7 @@ Or, when attendance doesn't fit:
 
 You don't need to send the couple your worksheet. Reply by their deadline, and tell anyone sharing bookings before they commit money on your behalf.
 
-Expense Budget Tracker supports monthly category plans, actual spending, account balances, and transfers. Plan expenses in the months you expect to pay them and compare the actual amounts as bookings happen. Keep the reserve, reimbursement dates, and cancellation terms in your separate worksheet; the expense grid doesn't reserve cash or enforce your limit. The [getting started guide](/docs/getting-started/) explains the basic setup.
+Nentaf supports monthly category plans, actual spending, account balances, and transfers. Plan expenses in the months you expect to pay them and compare the actual amounts as bookings happen. Keep the reserve, reimbursement dates, and cancellation terms in your separate worksheet; the expense grid doesn't reserve cash or enforce your limit. The [getting started guide](/docs/getting-started/) explains the basic setup.
 
 Setting aside a monthly contribution isn't itself a wedding expense. If you move that money between your own accounts, record a transfer; count the expense when you pay for the booking, gift, or other purchase. Keep your friend's share separate when comparing your personal costs with the plan.
 

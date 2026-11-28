@@ -189,11 +189,11 @@ A payment plan handles the old bill. It does not fix future withholding, side-in
 
 If the number looks wrong, if there are missing filings behind it, or if the balance is large enough to affect major household decisions, get direct help. The IRS says more relief and payment options open up once missing returns are filed, and it also says to call if you do not agree with the balance.
 
-## Where Expense Budget Tracker helps
+## Where Nentaf helps
 
 This kind of problem gets harder when the tax bill stays fuzzy. It sits in the back of your mind, then suddenly steals money that was meant for something else.
 
-[Expense Budget Tracker](/) is useful here because the practical workflow is very plain:
+[Nentaf](/) is useful here because the practical workflow is very plain:
 
 - create a dedicated tax-bill category instead of hiding the payment inside miscellaneous spending
 - add the monthly IRS payment to the budget grid so future months show the pressure clearly

@@ -99,7 +99,7 @@ keywords:
 
 但它很有用。
 
-旅行资金通常更适合作为一个提前规划的资金池，而不是混在普通的月度弹性支出里。如果你想看更完整的系统做法，可以读这篇：[2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)。
+旅行资金通常更适合作为一个提前规划的资金池，而不是混在普通的月度弹性支出里。如果你想看更完整的系统做法，可以读这篇：[2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)。
 
 基础设置其实可以很简单：
 
@@ -135,7 +135,7 @@ keywords:
 
 如果你把旅行资金放在单独的储蓄账户里，这一点尤其重要。储蓄余额告诉你旅行是否已经被备足。分类支出则告诉你这趟旅行实际花了多少。
 
-如果你的钱分散在几个账户里，导致这里特别容易乱，那更适合读这篇配套文章：[2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)。
+如果你的钱分散在几个账户里，导致这里特别容易乱，那更适合读这篇配套文章：[2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)。
 
 ## 把已经承诺出去的钱，和之后大概率还会发生的钱分开看
 
@@ -190,7 +190,7 @@ keywords:
 
 重点是别让一笔普通的额外费用，把这趟旅行推成一笔你原本没打算滚进信用卡余额里的支出。
 
-如果信用卡本来就已经是问题的一部分，那在预订下一趟旅行前，更值得先读这篇：[2026 年如何摆脱信用卡账期周转](https://expense-budget-tracker.com/zh/blog/how-to-get-off-the-credit-card-float/)。
+如果信用卡本来就已经是问题的一部分，那在预订下一趟旅行前，更值得先读这篇：[2026 年如何摆脱信用卡账期周转](https://nentaf.com/zh/blog/how-to-get-off-the-credit-card-float/)。
 
 ## 国际旅行多一个规则：保留原始币种
 
@@ -203,7 +203,7 @@ keywords:
 
 不然这趟旅行最后会变成一道汇率题：信用卡 App、账单和预算里，显示的都是同一周开销的几个略有差别的版本。
 
-如果你最痛的就是多币种追踪，那这篇文章会更深入：[2026 年外籍人士多币种预算指南](https://expense-budget-tracker.com/zh/blog/multi-currency-budgeting-for-expats/)。
+如果你最痛的就是多币种追踪，那这篇文章会更深入：[2026 年外籍人士多币种预算指南](https://nentaf.com/zh/blog/multi-currency-budgeting-for-expats/)。
 
 ## 共享旅行真正先需要的，是预算清晰，而不是分账数学
 
@@ -220,13 +220,13 @@ keywords:
 - 哪些部分仍然是个人开销
 - 那些共享预订，是否装得进当月先垫付的人所面对的预算
 
-如果这趟旅行主要卡在共享支出本身，那更适合读这篇：[2026 年如何追踪共享旅行开销](https://expense-budget-tracker.com/zh/blog/how-to-track-shared-travel-expenses/)。
+如果这趟旅行主要卡在共享支出本身，那更适合读这篇：[2026 年如何追踪共享旅行开销](https://nentaf.com/zh/blog/how-to-track-shared-travel-expenses/)。
 
 这篇文章处理的是更前面的那个问题：这趟旅行能不能装进预算里，而不把剩下整个月压扁？
 
-## Expense Budget Tracker 在哪里能帮上忙
+## Nentaf 在哪里能帮上忙
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 很适合这个工作流，因为真正有用的部分其实都很直接：
+[Nentaf](https://nentaf.com/zh/features/) 很适合这个工作流，因为真正有用的部分其实都很直接：
 
 - 支持计划金额与实际金额对比的月度预算分类
 - 跨真实账户的余额追踪
@@ -262,8 +262,8 @@ keywords:
 
 如果你希望旅行是装进真实预算里的，而不是游离在预算旁边的，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能页面](https://expense-budget-tracker.com/zh/features/)
-- [打开应用](https://app.expense-budget-tracker.com/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能页面](https://nentaf.com/zh/features/)
+- [打开应用](https://app.nentaf.com/)
 
 这才是我最信任的一种**旅行预算**做法：先有一个覆盖整趟旅行的总数，预订前有一份明确的月度存钱任务，旅途中有诚实的支出追踪，回到家后也不会留下财务后遗症。

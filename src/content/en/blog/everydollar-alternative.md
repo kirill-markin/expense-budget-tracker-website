@@ -11,14 +11,14 @@ keywords:
   - "zero based budget app"
   - "EveryDollar export CSV"
   - "budget app without bank sync"
-  - "EveryDollar vs Expense Budget Tracker"
+  - "EveryDollar vs Nentaf"
 ---
 
 Open a closed month in EveryDollar and download the CSV. You get six fields—`Group`, `Item`, `Type`, `Date`, `Merchant`, and `Amount`—for transactions you already tracked. You do not get the whole year in one export, untracked activity, or an account field in the documented format ([EveryDollar export instructions](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/360040571391-Export-Tracked-Transactions)).
 
 That file can preserve category intent. It cannot, by itself, prove that a checking account or credit card is complete.
 
-This is the practical question behind choosing an **EveryDollar alternative in 2026**. EveryDollar packages zero-based budgeting with guidance and, in Premium, automatic transaction intake. Expense Budget Tracker gives you an open-source ledger, self-hosting, explicit transfers, native-currency records, and programmatic access. In return, you take responsibility for entering or reviewing the data and reconciling it.
+This is the practical question behind choosing an **EveryDollar alternative in 2026**. EveryDollar packages zero-based budgeting with guidance and, in Premium, automatic transaction intake. Nentaf gives you an open-source ledger, self-hosting, explicit transfers, native-currency records, and programmatic access. In return, you take responsibility for entering or reviewing the data and reconciling it.
 
 ![A stonemason fits one of six stones into a carefully measured test section of a wall](/blog/everydollar-alternative.png)
 
@@ -26,13 +26,13 @@ This is the practical question behind choosing an **EveryDollar alternative in 2
 
 Keep EveryDollar if its guided zero-based workflow already works for your household, or if Bank Connect removes work you would not consistently do by hand. Its free version includes monthly budgets, unlimited categories and lines, manual tracking, sinking funds, splits, and bill due dates. As of August 29, 2026, Premium follows a 14-day trial and costs $79.99 per year or $17.99 per month. It adds bank connection, paycheck planning, reports, CSV export, longer-term goals, coaching, projected net worth, and household sharing ([EveryDollar plans and pricing](https://www.ramseysolutions.com/money/everydollar/primary)).
 
-Test [Expense Budget Tracker](/features/) when the missing features are data control: an inspectable ledger, multiple native currencies, shared workspaces, hosted MCP, a direct HTTP Agent API, or self-hosting. It has a monthly planned-versus-actual budget grid, but it does not teach or enforce the Ramsey method, offer EveryDollar coaching, or reproduce its consumer guidance.
+Test [Nentaf](/features/) when the missing features are data control: an inspectable ledger, multiple native currencies, shared workspaces, hosted MCP, a direct HTTP Agent API, or self-hosting. It has a monthly planned-versus-actual budget grid, but it does not teach or enforce the Ramsey method, offer EveryDollar coaching, or reproduce its consumer guidance.
 
-The main loss is passive intake. Expense Budget Tracker has no automatic bank feed and no one-click EveryDollar importer. You enter transactions in the web app or ask a compatible terminal agent to map a file and submit reviewed writes through the Agent API. In both cases, you reconcile the result against the original statements.
+The main loss is passive intake. Nentaf has no automatic bank feed and no one-click EveryDollar importer. You enter transactions in the web app or ask a compatible terminal agent to map a file and submit reviewed writes through the Agent API. In both cases, you reconcile the result against the original statements.
 
-## EveryDollar vs. Expense Budget Tracker
+## EveryDollar vs. Nentaf
 
-| Decision | EveryDollar | Expense Budget Tracker |
+| Decision | EveryDollar | Nentaf |
 | --- | --- | --- |
 | Budgeting model | Guided zero-based budget: assign income before spending and watch what remains by category | Monthly planned-versus-actual grid with actuals derived from ledger entries |
 | Transaction intake | Manual entry in Free; automatic imports through Bank Connect in Premium | Manual web entry or a reviewed file workflow through a compatible terminal agent; no bank connection |
@@ -46,13 +46,13 @@ The main loss is passive intake. Expense Budget Tracker has no automatic bank fe
 
 EveryDollar defines zero-based budgeting as planning where every dollar goes before it is spent, so income minus expenses equals zero. Its [feature overview](https://www.ramseysolutions.com/money/everydollar/features) adds progress tracking, lessons, workshops, and expert support around that habit. Those features are part of the product's value, especially if you want the app to guide the method rather than expose its underlying machinery.
 
-Expense Budget Tracker can support a zero-based practice, but it does not coach one. You set planned income and spending, compare them with ledger-derived actuals, and decide what to change. If you need the method explained, start with [How to Do Zero-Based Budgeting](/blog/how-to-do-zero-based-budgeting/).
+Nentaf can support a zero-based practice, but it does not coach one. You set planned income and spending, compare them with ledger-derived actuals, and decide what to change. If you need the method explained, start with [How to Do Zero-Based Budgeting](/blog/how-to-do-zero-based-budgeting/).
 
 ## Bank connection and reviewed imports demand different habits
 
 EveryDollar Bank Connect is a Premium-only feature. Once connected, it automatically imports transactions into the budget; free users enter them manually ([EveryDollar bank connection guide](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/47421247285261-Getting-Started-with-Bank-Connection)). You still have to track the imported items into the budget, but the source data arrives without a monthly download.
 
-Expense Budget Tracker takes the opposite route. There is no persistent bank connection or browser upload flow. The web app supports manual entry. For a file-assisted workflow, a compatible terminal agent can read a CSV you explicitly provide, inspect the destination workspace and schema, propose the mapping, and send reviewed writes through the Agent API. The [agent setup guide](/docs/agent-setup/) explains the connection.
+Nentaf takes the opposite route. There is no persistent bank connection or browser upload flow. The web app supports manual entry. For a file-assisted workflow, a compatible terminal agent can read a CSV you explicitly provide, inspect the destination workspace and schema, propose the mapping, and send reviewed writes through the Agent API. The [agent setup guide](/docs/agent-setup/) explains the connection.
 
 That gives you a clear approval point, but it is not automatic bank sync with a different label. The terminal client or its AI provider may process the file, and an agent can create plausible-looking rows with the wrong sign, account, or transfer treatment. The [budget app without bank linking guide](/blog/budget-app-without-bank-linking/) explains the data path and review tradeoff.
 
@@ -76,7 +76,7 @@ This is why an **EveryDollar export CSV** should not be your only migration sour
 
 The two products can describe the same month differently. Write down the mapping before importing anything.
 
-| Financial event | Expense Budget Tracker record | Migration trap |
+| Financial event | Nentaf record | Migration trap |
 | --- | --- | --- |
 | Grocery purchase on a tracked card | One `spend` entry in the card account, assigned to Groceries | Importing the purchase and later card payment as two expenses |
 | Salary deposit | One `income` entry in the account that received it | Treating an incoming transfer between owned accounts as income |
@@ -90,7 +90,7 @@ Do not redesign the categories during the pilot. Preserve names such as Grocerie
 
 Define the account boundary at the same time. A card payment is an internal transfer only when the card and paying account are both represented in the ledger. If one side stays outside the system, do not invent a second owned account just to make the rows pair. Document what is in scope and review the one-sided movement against that boundary.
 
-Sinking funds need the same separation. The cash belongs to the account that holds it; the future purpose belongs to the plan. EveryDollar's fund behavior does not automatically reappear in Expense Budget Tracker. If a persistent category-level fund balance matters to your routine, test that exact behavior before switching.
+Sinking funds need the same separation. The cash belongs to the account that holds it; the future purpose belongs to the plan. EveryDollar's fund behavior does not automatically reappear in Nentaf. If a persistent category-level fund balance matters to your routine, test that exact behavior before switching.
 
 ## A safe one-month migration
 
@@ -118,7 +118,7 @@ Do not import the EveryDollar CSV and the statement as two independent transacti
 
 ### 3. Set the opening-balance policy before writing
 
-Expense Budget Tracker derives balances from ledger entries. The current schema has no separate opening-balance field or `opening` kind, so there is no neutral opening row to assume during migration.
+Nentaf derives balances from ledger entries. The current schema has no separate opening-balance field or `opening` kind, so there is no neutral opening row to assume during migration.
 
 For the pilot, you can avoid creating one. Reconcile the month's net movement instead: the sum of imported account movements must equal the statement's closing balance minus its opening balance. The account total inside the new app will not yet be the real-world balance, but the test can still prove that the month was mapped correctly.
 
@@ -172,7 +172,7 @@ Move another account or month only after the first one balances and the routine 
 
 ## What open source and self-hosting change
 
-A **self hosted budget app** changes who operates the application and database. Expense Budget Tracker can run with Docker Compose and Postgres on infrastructure you control. The managed version follows the same product model without asking you to run a server.
+A **self hosted budget app** changes who operates the application and database. Nentaf can run with Docker Compose and Postgres on infrastructure you control. The managed version follows the same product model without asking you to run a server.
 
 Self-hosting does not make a migration correct. You still need backups, upgrades, access control, and recovery. A duplicate transaction is still a duplicate in your own database. If an external AI client reads a statement, that client remains part of the data path even when the destination app is self-hosted.
 
@@ -187,7 +187,7 @@ Keep EveryDollar when you want:
 - paycheck planning, reports, goals, recommendations, training, or coaching
 - a managed consumer product that asks less technical work from the household
 
-Test Expense Budget Tracker when you need:
+Test Nentaf when you need:
 
 - an open-source ledger with hosted or self-hosted operation
 - account balances derived from inspectable entries
@@ -196,4 +196,4 @@ Test Expense Budget Tracker when you need:
 - shared workspaces, hosted MCP, or a direct HTTP Agent API
 - manual entry or reviewed imports instead of a persistent bank connection
 
-An **EveryDollar alternative** is useful only if the extra control earns its place in your routine. [Open Expense Budget Tracker](https://app.expense-budget-tracker.com/) beside EveryDollar and test one closed month. Keep the old budget and source files untouched until purchases, income, card payments, transfers, sinking-fund intent, and each account's movement all agree.
+An **EveryDollar alternative** is useful only if the extra control earns its place in your routine. [Open Nentaf](https://app.nentaf.com/) beside EveryDollar and test one closed month. Keep the old budget and source files untouched until purchases, income, card payments, transfers, sinking-fund intent, and each account's movement all agree.

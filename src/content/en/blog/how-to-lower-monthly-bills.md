@@ -194,11 +194,11 @@ If you need the simplest version, move the exact amount you saved as soon as the
 
 That is how the wins stop evaporating.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
 This workflow gets easier when recurring charges live in the same system as the rest of the budget.
 
-[Expense Budget Tracker](/features/) fits this workflow because it lets you review imported transactions, isolate recurring merchants, compare before-and-after category totals, and route the freed-up cash into a visible goal instead of leaving it loose in the month.
+[Nentaf](/features/) fits this workflow because it lets you review imported transactions, isolate recurring merchants, compare before-and-after category totals, and route the freed-up cash into a visible goal instead of leaving it loose in the month.
 
 The practical value is simple. You can see whether the cheaper phone plan actually stuck, whether insurance really came down after renewal, and whether the money you freed up is building an emergency buffer or quietly funding random weekends.
 

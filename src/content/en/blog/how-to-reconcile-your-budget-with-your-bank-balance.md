@@ -84,7 +84,7 @@ When a transfer gets labeled as groceries, bills, or some catch-all category, th
 
 If you use more than one account, this gets messy fast. This article goes deeper:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### 2. Card spending hit the budget before cash left checking
 
@@ -98,7 +98,7 @@ That is why I would reconcile each account on its own terms first, then look at 
 
 If card timing is the main source of confusion, start here too:
 
-- [How to Budget With Credit Cards in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
+- [How to Budget With Credit Cards in 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
 
 ### 3. Pending transactions are making the balance look wrong
 
@@ -146,7 +146,7 @@ None of these are conceptually hard. They just disappear easily when the budget 
 
 If cash tracking is part of the mess, this piece is relevant:
 
-- [How to Track Cash Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-track-cash-expenses/)
+- [How to Track Cash Expenses in 2026](https://nentaf.com/blog/how-to-track-cash-expenses/)
 
 ## A practical reconciliation workflow that does not become a second job
 
@@ -228,7 +228,7 @@ It is related, but it is not the same job.
 
 If the real problem is that half the month never made it into your budget, you probably need a better data-entry workflow first. That is where statement import helps:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 This article is about the next step.
 
@@ -248,11 +248,11 @@ I would rather keep it light and frequent:
 
 If bill timing keeps creating confusion, a forward-looking calendar helps a lot:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is useful for this kind of **bank balance budgeting** because it keeps the parts that usually drift apart in one system:
+[Nentaf](https://nentaf.com/) is useful for this kind of **bank balance budgeting** because it keeps the parts that usually drift apart in one system:
 
 - account balances
 - category budgeting

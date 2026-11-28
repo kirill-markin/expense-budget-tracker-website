@@ -155,11 +155,11 @@ Presupuesta al menos un mes futuro con la línea del préstamo estudiantil ya in
 
 Si el problema más amplio es que nunca te sobra dinero antes de que llegue el siguiente sueldo, este artículo ayuda más:
 
-- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
 
 Si estás intentando crear margen para que el siguiente mes quede financiado antes de empezar, este es el mejor artículo complementario:
 
-- [Cómo ir un mes por delante en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo ir un mes por delante en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
 
 ## El saldo bancario sigue importando más que la historia que cuentan las categorías
 
@@ -194,7 +194,7 @@ Normalmente eso significa alguna combinación de:
 
 Si aun así los números siguen demasiado ajustados, aquí es donde un presupuesto de mínimos resulta útil:
 
-- [Cómo hacer un presupuesto de mínimos en 2026](https://expense-budget-tracker.com/es/blog/how-to-make-a-bare-bones-budget/)
+- [Cómo hacer un presupuesto de mínimos en 2026](https://nentaf.com/es/blog/how-to-make-a-bare-bones-budget/)
 
 La idea no es dramatizar el pago del préstamo estudiantil. Es evitar que el presupuesto mienta sobre si el mes realmente funciona.
 
@@ -220,7 +220,7 @@ Los extractos importados te ayudan a verificar:
 
 Si ahora mismo tus cuentas están fragmentadas, empieza aquí:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## La visibilidad compartida ayuda si más de una persona absorbe el pago
 
@@ -239,9 +239,9 @@ No necesitas una gran teoría de finanzas compartidas. Solo necesitas que ambas 
 - el saldo de la cuenta de la que depende
 - si se espera que el importe cambie más adelante en el año
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien para **cómo presupuestar los pagos de préstamos estudiantiles** porque el producto ya cubre las partes que este flujo de trabajo necesita:
+[Nentaf](https://nentaf.com/es/) encaja bien para **cómo presupuestar los pagos de préstamos estudiantiles** porque el producto ya cubre las partes que este flujo de trabajo necesita:
 
 - una cuadrícula de presupuesto mensual en la que la línea del préstamo estudiantil queda junto al resto de obligaciones del mes
 - seguimiento de previsto frente a real para ver si el pago coincidió con el importe presupuestado

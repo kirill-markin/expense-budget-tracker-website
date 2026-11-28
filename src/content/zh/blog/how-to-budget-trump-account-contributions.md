@@ -243,9 +243,9 @@ Trump Account 于 2026 年 7 月 4 日开始接受供款。按照 2026 年 7 月
 
 IRS 在 [2026 年 7 月 1 日 Trump Accounts 网络研讨会](https://www.irs.gov/newsroom/understanding-trump-accounts-working-families-tax-cuts-youtube-video-text-script)中表示，预计还会发布更多指南、表格、说明、法规和程序更新。应在备注中记录每次规则判断所依据的日期与官方来源，不要假设一篇 2026 年的文章能够回答以后年度的问题。
 
-## Expense Budget Tracker 在这里的作用
+## Nentaf 在这里的作用
 
-[Expense Budget Tracker 的功能](/zh/features/)可以帮助家庭记录 Trump Account 供款相关账目：
+[Nentaf 的功能](/zh/features/)可以帮助家庭记录 Trump Account 供款相关账目：
 
 - 在预算表中设定月度计划金额，并与家庭实际出资的转账比较
 - 手动记录收入、支出和转账，不把外部存款当作家庭收入

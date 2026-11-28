@@ -1,6 +1,6 @@
 ---
 title: شرایط استفاده
-description: شرایط استفاده از Expense Budget Tracker.
+description: شرایط استفاده از Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## سرویس
 
-Expense Budget Tracker یک ابزار متن‌باز برای مدیریت مالی شخصی است. وب‌سایت، برنامه، API و سرویس MCP میزبانی‌شده در دوره بتا بدون هزینه و در وضعیت فعلی خود ارائه می‌شوند.
+Nentaf یک ابزار متن‌باز برای مدیریت مالی شخصی است. وب‌سایت، برنامه، API و سرویس MCP میزبانی‌شده در دوره بتا بدون هزینه و در وضعیت فعلی خود ارائه می‌شوند.
 
 ## ارائه‌دهنده سرویس
 
-سرویس میزبانی‌شده Expense Budget Tracker توسط SAMO DANNI EOOD (شناسه مالیات بر ارزش افزوده: BG207395566) ارائه می‌شود. Expense Budget Tracker توسط Kirill Markin ایجاد شده است و [kirill-markin.com](https://kirill-markin.com/) وب‌سایت شخصی مرتبط با همین سازنده و اکوسیستم محصول است.
+سرویس میزبانی‌شده Nentaf توسط SAMO DANNI EOOD (شناسه مالیات بر ارزش افزوده: BG207395566) ارائه می‌شود. Nentaf توسط Kirill Markin ایجاد شده است و [kirill-markin.com](https://kirill-markin.com/) وب‌سایت شخصی مرتبط با همین سازنده و اکوسیستم محصول است.
 
 ## داده‌های شما
 

@@ -172,9 +172,9 @@ That is why a separate reimbursement workflow is worth it.
 
 Not because it is elegant. Because it prevents stupid reporting mistakes.
 
-## Where Expense Budget Tracker fits this better
+## Where Nentaf fits this better
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **expense reimbursement tracker** workflows because the product already handles the finance pieces this problem depends on:
+[Nentaf](https://nentaf.com/) is a strong fit for **expense reimbursement tracker** workflows because the product already handles the finance pieces this problem depends on:
 
 - real categories instead of vague spending buckets
 - account balances that stay grounded in the ledger
@@ -214,11 +214,11 @@ That is why I would never let those transactions disappear into the normal trave
 
 If travel is your main version of this problem, this companion piece goes deeper:
 
-- [How to Track Shared Travel Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-track-shared-travel-expenses/)
+- [How to Track Shared Travel Expenses in 2026](https://nentaf.com/blog/how-to-track-shared-travel-expenses/)
 
 If the bigger issue is mixed currencies, this one fits too:
 
-- [Multi-Currency Budgeting for Expats in 2026](https://expense-budget-tracker.com/blog/multi-currency-budgeting-for-expats/)
+- [Multi-Currency Budgeting for Expats in 2026](https://nentaf.com/blog/multi-currency-budgeting-for-expats/)
 
 ## So what is the best way to track reimbursable expenses in 2026?
 
@@ -234,4 +234,4 @@ That is the version of **how to track reimbursements in a budget** I trust:
 - no rewritten history
 - a quick weekly check so nothing stays open forever
 
-If that is the workflow you want, [Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit. It gives you the boring pieces that actually matter here: categories, balances, transfers, shared workspaces, and a budget structure that still tells the truth when you are temporarily paying on someone else's behalf.
+If that is the workflow you want, [Nentaf](https://nentaf.com/) is a strong fit. It gives you the boring pieces that actually matter here: categories, balances, transfers, shared workspaces, and a budget structure that still tells the truth when you are temporarily paying on someone else's behalf.

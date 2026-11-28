@@ -17,7 +17,7 @@ A closed bank or card statement can look ready to import while still containing 
 
 The safe way to **import bank statements into an expense tracker** is to preserve the bank's source, let an AI agent prepare a reviewable draft, approve only the rows you understand, then reconcile every affected account.
 
-Expense Budget Tracker doesn't have a native one-click CSV or PDF upload wizard, and it doesn't keep a persistent connection to your bank. This workflow uses an external AI agent or script to read the statement and interact with the tracker. The agent handles the file; you review and control the exact ledger write.
+Nentaf doesn't have a native one-click CSV or PDF upload wizard, and it doesn't keep a persistent connection to your bank. This workflow uses an external AI agent or script to read the statement and interact with the tracker. The agent handles the file; you review and control the exact ledger write.
 
 ![A postal worker checks a parcel batch at a sorting gate, with one duplicate set aside](/blog/how-to-import-bank-statements-into-an-expense-tracker-v2.png)
 
@@ -66,7 +66,7 @@ The raw description and statement amount matter even after the agent produces cl
 For a terminal agent or direct HTTP script, begin with:
 
 ```text
-GET https://api.expense-budget-tracker.com/v1/
+GET https://api.nentaf.com/v1/
 ```
 
 Follow the discovery response, complete the email-code flow, and store the returned long-lived `ApiKey` outside chat memory. Authenticated requests use `Authorization: ApiKey <key>`. The [Agent Setup guide](/docs/agent-setup/) covers the complete onboarding sequence.
@@ -84,7 +84,7 @@ Do not copy a column list from this article into an import script. The live sche
 An MCP-capable client can instead connect to:
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 That path uses browser OAuth rather than an `ApiKey`. Request `expenses:read` to use `list_workspaces`, `get_schema`, and `sql_query`. Add the optional `expenses:write` scope only when the client is ready to call `sql_execute`. The [MCP Connector guide](/docs/mcp-connector/) explains the connection and approval model.
@@ -194,7 +194,7 @@ This is an **expense tracker without bank linking**, not a promise that the stat
 
 The AI client or model provider you choose may process the CSV or PDF and the financial text it contains. Review that provider's data-handling terms and give it only the file access needed for the job. In this documented workflow, the agent sends SQL requests and approved structured writes to the tracker, then receives selected structured rows in return. The original statement file is not uploaded to the tracker.
 
-Self-hosting Expense Budget Tracker doesn't automatically self-host the AI agent, OCR tool, or model provider. Those are separate systems with separate data boundaries. If avoiding persistent bank access is the priority, read [how a budget app can work without bank linking](/blog/budget-app-without-bank-linking/) and choose each part of the workflow accordingly.
+Self-hosting Nentaf doesn't automatically self-host the AI agent, OCR tool, or model provider. Those are separate systems with separate data boundaries. If avoiding persistent bank access is the priority, read [how a budget app can work without bank linking](/blog/budget-app-without-bank-linking/) and choose each part of the workflow accordingly.
 
 ## A prompt you can reuse
 
@@ -208,7 +208,7 @@ activity. Build the exact review table from this article, keeping a source refer
 raw description, original amount, normalized ledger amount, and uncertainty for every
 posted row.
 
-For direct HTTP, begin at https://api.expense-budget-tracker.com/v1/, follow its
+For direct HTTP, begin at https://api.nentaf.com/v1/, follow its
 discovery response, use the returned or stored long-lived ApiKey, confirm /me and the
 exact workspace, inspect /v1/schema, and read via /v1/sql/query. For MCP, use
 list_workspaces, get_schema, and sql_query with expenses:read; request expenses:write

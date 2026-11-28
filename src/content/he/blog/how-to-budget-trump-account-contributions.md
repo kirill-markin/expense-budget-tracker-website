@@ -243,9 +243,9 @@ image: "/blog/how-to-budget-trump-account-contributions.png"
 
 ⁦IRS⁩ אמר ב-[וובינר על חשבונות ⁦Trump Account⁩ מ-1 ביולי 2026](https://www.irs.gov/newsroom/understanding-trump-accounts-working-families-tax-cuts-youtube-video-text-script) שצפויים עוד הנחיות, טפסים, הוראות, תקנות ועדכוני נהלים. שמרו בהערות את התאריך ואת המקור הרשמי לכל החלטה הנוגעת לכללים, במקום להניח שמאמר משנת 2026 יענה על שאלה שנוגעת לשנה מאוחרת יותר.
 
-## איפה ⁦Expense Budget Tracker⁩ משתלב
+## איפה ⁦Nentaf⁩ משתלב
 
-[התכונות של ⁦Expense Budget Tracker⁩](/he/features/) תומכות בניהול הרשומות של משק הבית סביב הפקדה לחשבון ⁦Trump Account⁩:
+[התכונות של ⁦Nentaf⁩](/he/features/) תומכות בניהול הרשומות של משק הבית סביב הפקדה לחשבון ⁦Trump Account⁩:
 
 - לקבוע סכום חודשי מתוכנן ולהשוות אותו להעברה שמומנה בפועל מכספי משק הבית בטבלת התקציב
 - לרשום ידנית הכנסות, הוצאות והעברות בלי להתייחס להפקדות חיצוניות כהכנסה של משק הבית

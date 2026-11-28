@@ -241,9 +241,9 @@ You are looking for boring answers:
 
 This is where a short review loop helps more than another round of financial content. [How to Do a Monthly Budget Review in 2026](/blog/how-to-do-a-monthly-budget-review/) is the full version if your month-close process is still loose.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) fits this problem because price increases are easiest to manage when categories, balances, and future months live in one place.
+[Nentaf](/features/) fits this problem because price increases are easiest to manage when categories, balances, and future months live in one place.
 
 The practical value is not that the app magically makes prices lower.
 

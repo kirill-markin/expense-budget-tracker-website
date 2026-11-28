@@ -5,9 +5,9 @@ description: תהליך ההתחברות של סוכנים ומסמך עזר ל-
 
 ## סקירה כללית
 
-Expense Budget Tracker חושפת ממשק API ציבורי אחד לגישה תכנותית בכתובת:
+Nentaf חושפת ממשק API ציבורי אחד לגישה תכנותית בכתובת:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 אפשר להשתמש באותו ממשק בשתי דרכים:
 
@@ -16,13 +16,13 @@ Expense Budget Tracker חושפת ממשק API ציבורי אחד לגישה ת
 
 כל הבקשות נאכפות באמצעות אותה אבטחה ברמת שורה (RLS) של Postgres שבה משתמשת גם אפליקציית הווב.
 
-אם הלקוח שלכם תומך ב-MCP, השתמשו ב-[מחבר ה-MCP](/he/docs/mcp-connector/) המתארח ב-`https://mcp.expense-budget-tracker.com/mcp` ואשרו אותו דרך OAuth בדפדפן. דף זה מתעד את מסלול ה-Agent API הנפרד ואת חוזה ה-HTTP הישיר, המשתמשים ב-`ApiKey` ארוך-טווח.
+אם הלקוח שלכם תומך ב-MCP, השתמשו ב-[מחבר ה-MCP](/he/docs/mcp-connector/) המתארח ב-`https://mcp.nentaf.com/mcp` ואשרו אותו דרך OAuth בדפדפן. דף זה מתעד את מסלול ה-Agent API הנפרד ואת חוזה ה-HTTP הישיר, המשתמשים ב-`ApiKey` ארוך-טווח.
 
 ## גילוי, קוד מקור וסכמת זמן ריצה
 
 התחילו כאן:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 תגובת הגילוי מסבירה לסוכנים איך להתחיל את תהליך האימות ולאילו נקודות קצה לפנות אחר כך. היא גם מקשרת ל-README ולקוד המקור של המימוש. ה-API חושף:
 
@@ -37,20 +37,20 @@ Expense Budget Tracker חושפת ממשק API ציבורי אחד לגישה ת
 
 ### זרימת האימות
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. קראו את הפעולה `send_code` ואת `bootstrapUrl` שמוחזרים בתגובה
-3. שלחו `POST` עם כתובת האימייל של המשתמש אל `https://auth.expense-budget-tracker.com/api/agent/send-code`
+3. שלחו `POST` עם כתובת האימייל של המשתמש אל `https://auth.nentaf.com/api/agent/send-code`
 4. קבלו `otpSessionToken`
 5. בקשו מהמשתמש את הקוד בן 8 הספרות שנשלח באימייל
-6. שלחו `POST` עם `code`, `otpSessionToken` ו-`label` אל `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. שלחו `POST` עם `code`, `otpSessionToken` ו-`label` אל `https://auth.nentaf.com/api/agent/verify-code`
 7. קבלו `ApiKey` ארוך-טווח
 8. שמרו את המפתח הזה מחוץ לזיכרון הצ'אט
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. לפי הצורך, `POST https://api.expense-budget-tracker.com/v1/workspaces` כדי ליצור סביבת עבודה
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. קראו נתונים עם `POST https://api.expense-budget-tracker.com/v1/sql/query` ושלחו כתיבות שאושרו עם `POST https://api.expense-budget-tracker.com/v1/sql/execute`
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. לפי הצורך, `POST https://api.nentaf.com/v1/workspaces` כדי ליצור סביבת עבודה
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. קראו נתונים עם `POST https://api.nentaf.com/v1/sql/query` ושלחו כתיבות שאושרו עם `POST https://api.nentaf.com/v1/sql/execute`
 
 ### כותרת האימות
 
@@ -74,7 +74,7 @@ Expense Budget Tracker חושפת ממשק API ציבורי אחד לגישה ת
 שלחו את המפתח בכותרת אימות מסוג `ApiKey`:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

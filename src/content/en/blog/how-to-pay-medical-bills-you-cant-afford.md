@@ -189,7 +189,7 @@ Record the planned amount when you make the budget. Record the transaction only 
 
 Keep the provider's statement or portal as the source for its remaining balance, and reconcile it with your payment records. If the amount, fees, or status changes, ask for an explanation instead of silently editing the history.
 
-Expense Budget Tracker can support this cash-flow record without pretending to resolve the medical bill. Its monthly grid compares planned and actual category amounts; account balances come from ledger entries; transfers stay separate from spending; and transactions can be entered manually or through the statement-import agent workflow. The [bank-statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) shows that workflow, while the [features page](/features/) lists the supported budgeting tools.
+Nentaf can support this cash-flow record without pretending to resolve the medical bill. Its monthly grid compares planned and actual category amounts; account balances come from ledger entries; transfers stay separate from spending; and transactions can be entered manually or through the statement-import agent workflow. The [bank-statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) shows that workflow, while the [features page](/features/) lists the supported budgeting tools.
 
 The product does not connect to providers or insurers, negotiate bills, store medical documents, send bill reminders, monitor credit, or handle collections.
 

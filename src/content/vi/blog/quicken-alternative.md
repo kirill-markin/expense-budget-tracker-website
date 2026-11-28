@@ -1,6 +1,6 @@
 ---
 title: "5 lựa chọn thay thế Quicken năm 2026 theo nhu cầu sử dụng"
-description: "So sánh Moneydance, Monarch Money, GnuCash, Actual Budget và Expense Budget Tracker về đồng bộ ngân hàng, đầu tư, ứng dụng máy tính, quyền riêng tư và cách chuyển dữ liệu."
+description: "So sánh Moneydance, Monarch Money, GnuCash, Actual Budget và Nentaf về đồng bộ ngân hàng, đầu tư, ứng dụng máy tính, quyền riêng tư và cách chuyển dữ liệu."
 date: "2026-03-17"
 updated: "2026-09-12"
 image: "/blog/quicken-alternatives-migration-readers.png"
@@ -21,7 +21,7 @@ Dưới đây là các **lựa chọn thay thế Quicken** theo nhu cầu chính
 - **Monarch Money** phù hợp với gia đình muốn có bảng tổng quan hiện đại, do nhà cung cấp vận hành và có thể kết nối tài khoản.
 - **GnuCash** phù hợp nếu bạn muốn phần mềm kế toán miễn phí, mã nguồn mở trên máy tính và sẵn sàng dùng phương pháp ghi sổ kép.
 - **Actual Budget** phù hợp để chia ngân sách theo phong bì, ưu tiên dữ liệu cục bộ, hỗ trợ nhập nhiều định dạng giao dịch và có tùy chọn đồng bộ ngân hàng qua nhà cung cấp.
-- **Expense Budget Tracker** phù hợp nếu bạn muốn kiểm tra từng bút toán theo đồng tiền gốc, dùng chung không gian làm việc và cấp quyền truy cập cho tác nhân. Dữ liệu sao kê được nhập sau khi kiểm tra. Ứng dụng không tự đồng bộ ngân hàng.
+- **Nentaf** phù hợp nếu bạn muốn kiểm tra từng bút toán theo đồng tiền gốc, dùng chung không gian làm việc và cấp quyền truy cập cho tác nhân. Dữ liệu sao kê được nhập sau khi kiểm tra. Ứng dụng không tự đồng bộ ngân hàng.
 
 Mỗi công cụ phù hợp với một nhóm nhu cầu. Hãy xem bảng theo nhu cầu trước, rồi kiểm tra bảng định dạng xuất trước khi chuyển dữ liệu.
 
@@ -35,7 +35,7 @@ Mỗi công cụ phù hợp với một nhóm nhu cầu. Hãy xem bảng theo nh
 | [Monarch Money (tiếng Anh)](https://help.monarch.com/hc/en-us/articles/360048393352-Connection-issues) | Gia đình muốn có bảng tổng quan được quản lý, kết nối với tổ chức tài chính và giảm việc quản trị trên máy tính | Kết nối tài khoản qua nhà cung cấp dịch vụ tổng hợp dữ liệu. Nhập giao dịch và lịch sử số dư qua các quy trình CSV riêng | Theo dõi khoản đầu tư qua kết nối. Có thể nhập vị thế đầu tư hoặc theo dõi số dư thủ công khi kết nối thiếu dữ liệu | Dịch vụ web và di động được quản lý | Chuyển lịch sử cần giữ thành tệp CSV giao dịch và tệp CSV số dư. Thiết lập các khoản đầu tư riêng |
 | [GnuCash (tiếng Anh)](https://www.gnucash.org/features.phtml) | Kế toán miễn phí, mã nguồn mở trên máy tính với đối soát, báo cáo, đầu tư và nhiều loại tiền tệ | Nhập tệp QIF, OFX/QFX và CSV. Thiết lập ngân hàng trực tuyến tách riêng với việc nhập tệp | Tài khoản cổ phiếu và quỹ tương hỗ, báo cáo danh mục đầu tư và lấy dữ liệu giá | Ứng dụng cục bộ trên Windows, macOS và Linux | Xuất QIF từ Quicken, dùng trợ lý nhập QIF của GnuCash, rồi kiểm tra riêng dữ liệu đầu tư |
 | [Actual Budget (tiếng Anh)](https://actualbudget.org/) | Lập ngân sách theo phong bì bằng công cụ mã nguồn mở ưu tiên dữ liệu cục bộ | Nhập QIF, OFX, QFX, CSV và CAMT. Có thể dùng dịch vụ đồng bộ qua `actual-server` và chủ động chạy khi cần | Không có bộ công cụ đầu tư như Quicken | Ứng dụng cục bộ có thể đồng bộ qua máy chủ Actual | Nhập lịch sử giao dịch QIF hoặc dùng tệp OFX/QFX mới của từng tài khoản |
-| [Expense Budget Tracker](/vi/features/) | Sổ giao dịch truy cập được bằng chương trình, lưu theo loại tiền gốc, có không gian làm việc chung và tùy chọn dùng dịch vụ được quản lý hoặc tự lưu trữ | Nhập thủ công hoặc nhờ tác nhân nhập sao kê. Không tự đồng bộ ngân hàng | Không có bộ công cụ đầu tư hoặc lập kế hoạch hưu trí | Ứng dụng web được quản lý hoặc bản mã nguồn mở tự lưu trữ | Kiểm tra báo cáo Quicken hoặc dữ liệu mới xuất từ ngân hàng hay thẻ rồi dùng làm đầu vào. Không có trình nhập trực tiếp tệp Quicken |
+| [Nentaf](/vi/features/) | Sổ giao dịch truy cập được bằng chương trình, lưu theo loại tiền gốc, có không gian làm việc chung và tùy chọn dùng dịch vụ được quản lý hoặc tự lưu trữ | Nhập thủ công hoặc nhờ tác nhân nhập sao kê. Không tự đồng bộ ngân hàng | Không có bộ công cụ đầu tư hoặc lập kế hoạch hưu trí | Ứng dụng web được quản lý hoặc bản mã nguồn mở tự lưu trữ | Kiểm tra báo cáo Quicken hoặc dữ liệu mới xuất từ ngân hàng hay thẻ rồi dùng làm đầu vào. Không có trình nhập trực tiếp tệp Quicken |
 
 Dù cùng hiển thị số dư tài khoản thanh toán, ứng dụng kế toán trên máy tính và bảng tổng quan tài chính gia đình do nhà cung cấp vận hành phục vụ những nhu cầu khác nhau.
 
@@ -92,13 +92,13 @@ Trong nhóm này, tài liệu của Actual liệt kê nhiều định dạng t�
 
 Chọn Actual nếu ưu tiên ngân sách theo phong bì, dữ liệu cục bộ và nhập sao kê linh hoạt. Quicken phù hợp hơn nếu bạn cần bộ công cụ đầu tư, thuế và quản lý hóa đơn.
 
-### Expense Budget Tracker cho người muốn kiểm tra từng bút toán
+### Nentaf cho người muốn kiểm tra từng bút toán
 
-Expense Budget Tracker lưu từng bút toán bằng loại tiền gốc và quy đổi khi đọc dữ liệu để lập báo cáo. Tiền chuyển giữa các tài khoản của bạn được lưu thành giao dịch chuyển tiền riêng. Công cụ có không gian làm việc chung, [trình kết nối MCP](/vi/docs/mcp-connector/) do dịch vụ vận hành, Agent API trực tiếp và tùy chọn tự lưu trữ bằng mã nguồn mở.
+Nentaf lưu từng bút toán bằng loại tiền gốc và quy đổi khi đọc dữ liệu để lập báo cáo. Tiền chuyển giữa các tài khoản của bạn được lưu thành giao dịch chuyển tiền riêng. Công cụ có không gian làm việc chung, [trình kết nối MCP](/vi/docs/mcp-connector/) do dịch vụ vận hành, Agent API trực tiếp và tùy chọn tự lưu trữ bằng mã nguồn mở.
 
 Ứng dụng không tự đồng bộ ngân hàng, không có bộ công cụ đầu tư và không nhập trực tiếp tệp QDF, QXF hay QIF. Bạn có thể nhập giao dịch thủ công hoặc đưa sao kê ngân hàng hay dữ liệu xuất từ thẻ cho tác nhân, kiểm tra các dòng đề xuất rồi duyệt thao tác ghi. [Hướng dẫn nhập sao kê (tiếng Anh)](/blog/how-to-import-bank-statements-into-an-expense-tracker/) giải thích cách kiểm tra và đối soát. [Cách dùng ứng dụng ngân sách không liên kết ngân hàng (tiếng Anh)](/blog/budget-app-without-bank-linking/) phân tích ảnh hưởng đến quyền riêng tư và công sức duy trì.
 
-Chọn Expense Budget Tracker nếu bạn cần truy vết dữ liệu trong sổ giao dịch, lưu bằng nhiều loại tiền gốc, chia sẻ không gian làm việc, dùng tác nhân hoặc tự lưu trữ. Nếu muốn tự vận hành, hãy xem [hướng dẫn tự lưu trữ dành cho nhà phát triển (tiếng Anh)](/blog/self-hosted-open-source-budget-tracker-for-developers/) để biết các việc cần làm.
+Chọn Nentaf nếu bạn cần truy vết dữ liệu trong sổ giao dịch, lưu bằng nhiều loại tiền gốc, chia sẻ không gian làm việc, dùng tác nhân hoặc tự lưu trữ. Nếu muốn tự vận hành, hãy xem [hướng dẫn tự lưu trữ dành cho nhà phát triển (tiếng Anh)](/blog/self-hosted-open-source-budget-tracker-for-developers/) để biết các việc cần làm.
 
 ## Tệp xuất từ Quicken có thể nhập vào đâu?
 
@@ -108,7 +108,7 @@ Tài liệu nhập chính thức của cả năm lựa chọn không mô tả c�
 
 Đó là quy tắc xuất của Quicken Classic trên Windows. Quicken Classic trên Mac có menu và định dạng khác. Hãy xác nhận phiên bản đã cài có thể xuất định dạng nào trước khi chọn cách chuyển.
 
-| Nguồn từ Quicken hoặc tổ chức tài chính | Moneydance | Monarch Money | GnuCash | Actual Budget | Expense Budget Tracker |
+| Nguồn từ Quicken hoặc tổ chức tài chính | Moneydance | Monarch Money | GnuCash | Actual Budget | Nentaf |
 |---|---|---|---|---|---|
 | Tệp dữ liệu `.QDF` đang dùng | [Moneydance không đọc được tệp gốc của Quicken (tiếng Anh)](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif). Hãy xuất từ Quicken trước | Không có tài liệu về trình nhập trực tiếp | Không có tài liệu về trình nhập trực tiếp | Không có tài liệu về trình nhập trực tiếp | Không có trình nhập trực tiếp |
 | Tệp chuyển dữ liệu `.QXF` | [Moneydance cho biết không đọc được QXF (tiếng Anh)](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif). Nếu có thể, hãy xuất QIF | Không có tài liệu về trình nhập trực tiếp. Tạo lại phần lịch sử cần dùng qua CSV | Không có tài liệu về trình nhập trực tiếp. Dùng QIF hoặc tệp giao dịch | Không có tài liệu về trình nhập trực tiếp. Dùng QIF hoặc tệp giao dịch | Không có trình nhập trực tiếp |
@@ -128,7 +128,7 @@ Hãy giữ khả năng quay lại dữ liệu cũ, kể cả khi công cụ đí
 2. **Liệt kê các việc liên quan đến sổ giao dịch.** Ghi ra tài khoản có kết nối, khoản đầu tư, giao dịch đã lên lịch, cách xử lý hóa đơn, tệp đính kèm, báo cáo thuế, báo cáo tùy chỉnh, loại tiền tệ và dữ liệu kinh doanh hoặc cho thuê. Xác định mỗi mục sẽ chuyển đến đâu hoặc tiếp tục giữ trong Quicken.
 3. **Chọn một tài khoản đã đóng, ngoài tài khoản đầu tư.** Tài khoản thanh toán hoặc thẻ tín dụng từng có cả khoản hoàn tiền lẫn chuyển tiền sẽ giúp bạn kiểm tra được nhiều tình huống hơn.
 4. **Chọn một nguồn.** Dùng tệp xuất từ Quicken hoặc tệp mới xuất từ tổ chức tài chính cho một kỳ sao kê. Ghi lại số dư đầu kỳ, cuối kỳ và số giao dịch.
-5. **Dùng dữ liệu thử riêng.** Tạo tệp Moneydance hoặc GnuCash mới, một tài khoản thử, ngân sách riêng trong Actual, tài khoản nhập tay tạm thời trong Monarch hoặc không gian làm việc mới trong Expense Budget Tracker. Hãy giữ dữ liệu đang dùng hằng ngày ngoài đợt thử.
+5. **Dùng dữ liệu thử riêng.** Tạo tệp Moneydance hoặc GnuCash mới, một tài khoản thử, ngân sách riêng trong Actual, tài khoản nhập tay tạm thời trong Monarch hoặc không gian làm việc mới trong Nentaf. Hãy giữ dữ liệu đang dùng hằng ngày ngoài đợt thử.
 6. **Nhập một lô nhỏ trước.** Mười đến hai mươi giao dịch đa dạng đủ để phát hiện dấu bị đảo, ngày bị lỗi, thiếu tên bên nhận tiền, sai danh mục và cách công cụ xử lý giao dịch trùng.
 7. **Kiểm tra ý nghĩa từng giao dịch.** Xác nhận dấu, ngày, loại tiền tệ, giao dịch được tách thành nhiều khoản, hoàn tiền và chuyển tiền. Hai dòng sai có thể triệt tiêu nhau và khiến số dư cuối kỳ trông vẫn đúng.
 8. **Đối soát cả kỳ.** Đối chiếu số dư cuối kỳ ở công cụ đích với nguồn đã chọn và giải thích từng chênh lệch. Sau đó so sánh báo cáo hoặc bảng ngân sách bạn thực sự sẽ dùng.
@@ -140,6 +140,6 @@ Nếu quản lý nhiều loại tiền tệ, hãy đưa một giao dịch chuy�
 
 Chọn Moneydance nếu muốn một ứng dụng máy tính gần với Quicken nhất và có hướng dẫn chuyển dữ liệu qua QIF. Chọn Monarch nếu muốn có dịch vụ tổng hợp tài khoản được quản lý và bảng tổng quan gia đình. Chọn GnuCash nếu cần kế toán mã nguồn mở trên máy tính và hỗ trợ tốt QIF. Chọn Actual nếu muốn lập ngân sách theo phong bì, ưu tiên dữ liệu cục bộ và nhập giao dịch linh hoạt.
 
-Chọn Expense Budget Tracker nếu bạn cần sổ giao dịch có thể kiểm tra, bản ghi theo loại tiền gốc, không gian làm việc chung và truy cập qua chương trình. Người dùng có thể bắt đầu từ [ứng dụng đám mây](https://app.expense-budget-tracker.com/). Tác nhân chạy qua dòng lệnh hoặc tác nhân AI nên bắt đầu tại [`https://app.expense-budget-tracker.com/api/agent`](https://app.expense-budget-tracker.com/api/agent). Phản hồi khám phá cung cấp địa chỉ gốc của Agent API đang dùng, đường dẫn xác thực, điểm cuối MCP và các thao tác được hỗ trợ.
+Chọn Nentaf nếu bạn cần sổ giao dịch có thể kiểm tra, bản ghi theo loại tiền gốc, không gian làm việc chung và truy cập qua chương trình. Người dùng có thể bắt đầu từ [ứng dụng đám mây](https://app.nentaf.com/). Tác nhân chạy qua dòng lệnh hoặc tác nhân AI nên bắt đầu tại [`https://app.nentaf.com/api/agent`](https://app.nentaf.com/api/agent). Phản hồi khám phá cung cấp địa chỉ gốc của Agent API đang dùng, đường dẫn xác thực, điểm cuối MCP và các thao tác được hỗ trợ.
 
 Lựa chọn phù hợp là công cụ giữ được những công việc bạn thực sự cần và hạn chế bỏ sót dữ liệu hoặc tính năng. Hãy giữ tệp Quicken gốc cho đến khi công cụ thay thế đối soát khớp một kỳ đã chốt và bạn đã xác định được cách làm từng việc ngoài sổ giao dịch.

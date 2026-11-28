@@ -92,7 +92,7 @@ keywords:
 
 اگر صفحه‌گسترده فقط دست یک نفر باشد، کل بودجهٔ سفر بی‌سروصدا به منظم‌ماندن همان فرد وابسته می‌شود. بقیه بیشتر اسکرین‌شات می‌بینند و می‌پرسند آیا جمع کل به‌روز شده یا نه.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای این مدل برنامه‌ریزی سفر مسیر بهتری پیشنهاد می‌کند:
+[Nentaf](https://nentaf.com/fa/) برای این مدل برنامه‌ریزی سفر مسیر بهتری پیشنهاد می‌کند:
 
 - فضاهای کاری مشترک با امکان دعوت از دیگران
 - مانده‌حساب‌ها و انتقال‌ها در همان سیستم
@@ -144,9 +144,9 @@ keywords:
 
 اگر این وضعیت برایتان آشنا است، این مطالب مکمل عمیق‌تر وارد موضوع می‌شوند:
 
-- [بهترین اپ بودجه برای زوج‌ها در سال ۲۰۲۶](https://expense-budget-tracker.com/fa/blog/best-budget-app-for-couples/)
-- [بودجه‌بندی چندارزی برای مهاجران در سال ۲۰۲۶](https://expense-budget-tracker.com/fa/blog/multi-currency-budgeting-for-expats/)
-- [چطور در سال ۲۰۲۶ صورت‌حساب بانکی را به یک ردیاب هزینه وارد کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [بهترین اپ بودجه برای زوج‌ها در سال ۲۰۲۶](https://nentaf.com/fa/blog/best-budget-app-for-couples/)
+- [بودجه‌بندی چندارزی برای مهاجران در سال ۲۰۲۶](https://nentaf.com/fa/blog/multi-currency-budgeting-for-expats/)
+- [چطور در سال ۲۰۲۶ صورت‌حساب بانکی را به یک ردیاب هزینه وارد کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## بخش مفید هوش مصنوعی این‌جا ربات چت نیست
 
@@ -160,12 +160,12 @@ keywords:
 
 همین‌جا است که هوش مصنوعی واقعاً می‌تواند کمک کند.
 
-Expense Budget Tracker از قبل API منتشر‌شده و راهنمای راه‌اندازی آماده برای عامل‌ها در Claude Code، Codex و OpenClaw دارد؛ چیزی که از چسباندن برچسب «هوش مصنوعی» به یک داشبورد و اسمش را نوآوری گذاشتن، خیلی کاربردی‌تر است.
+Nentaf از قبل API منتشر‌شده و راهنمای راه‌اندازی آماده برای عامل‌ها در Claude Code، Codex و OpenClaw دارد؛ چیزی که از چسباندن برچسب «هوش مصنوعی» به یک داشبورد و اسمش را نوآوری گذاشتن، خیلی کاربردی‌تر است.
 
 اگر بخش فنی موضوع برایتان مهم است، از این‌جا شروع کنید:
 
-- [راه‌اندازی عامل](https://expense-budget-tracker.com/fa/docs/agent-setup/)
-- [مرجع API](https://expense-budget-tracker.com/fa/docs/api/)
+- [راه‌اندازی عامل](https://nentaf.com/fa/docs/agent-setup/)
+- [مرجع API](https://nentaf.com/fa/docs/api/)
 
 من یک **ردیاب هزینهٔ سفر** را صرفاً به‌خاطر داشتن یک جعبهٔ چت انتخاب نمی‌کنم. آن را وقتی انتخاب می‌کنم که بعد از یک روز معمولیِ رزروها، وعده‌های غذایی و بازپرداخت‌ها، حجم کار تمیزکاری را کم کند.
 
@@ -187,7 +187,7 @@ Expense Budget Tracker از قبل API منتشر‌شده و راهنمای ر�
 
 اما اگر می‌خواهید سفر داخل یک بودجهٔ واقعی جا بگیرد، روی حساب‌های واقعی، با انتقال‌های واقعی و چند ارز مختلف، آن‌وقت پاسخ بهتر یک سیستم مالی درست‌وحسابی است.
 
-اینجا است که [Expense Budget Tracker](https://expense-budget-tracker.com/fa/) معنا پیدا می‌کند.
+اینجا است که [Nentaf](https://nentaf.com/fa/) معنا پیدا می‌کند.
 
 من این تفاوت را این‌طور توضیح می‌دهم: اپ‌های تقسیم هزینه برای حساب‌کردن اینکه چه کسی چقدر بدهکار است خوب‌اند. اما یک ردیاب بودجهٔ مشترک وقتی ارزش بیشتری پیدا می‌کند که بخواهید بدانید سفر واقعاً چقدر هزینه داشته، پول دقیقاً کجا رفته و این خرج چه نسبتی با بقیهٔ وضعیت مالی شما دارد.
 
@@ -197,9 +197,9 @@ Expense Budget Tracker از قبل API منتشر‌شده و راهنمای ر�
 
 اگر دنبال راه آرام‌تری برای مدیریت **تقسیم هزینه‌های سفر** هستید، از این‌جا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [ویژگی‌ها را ببینید](https://expense-budget-tracker.com/fa/features/)
-- [اپ را باز کنید](https://app.expense-budget-tracker.com/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [ویژگی‌ها را ببینید](https://nentaf.com/fa/features/)
+- [اپ را باز کنید](https://app.nentaf.com/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)
 
 قرار است سفر برای شما عکس بسازد، خاطره بسازد و شاید هم یک شام کمی گران‌تر از چیزی که باید.

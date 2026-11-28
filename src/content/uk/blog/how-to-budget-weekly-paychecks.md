@@ -45,7 +45,7 @@ keywords:
 
 Якщо у вас насправді нестабільна саме сума доходу, краще підійде цей суміжний матеріал:
 
-- [Як планувати бюджет за нерегулярного доходу у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-irregular-income/)
+- [Як планувати бюджет за нерегулярного доходу у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-irregular-income/)
 
 ## Найбільша помилка - перетворювати один місяць на чотири маленькі бюджети
 
@@ -135,7 +135,7 @@ keywords:
 
 Якщо хочете глибше зануритися саме в категорійну сторону, цей матеріал добре доповнює тему:
 
-- [Як вести особистий бюджет за категоріями витрат](https://expense-budget-tracker.com/uk/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Як вести особистий бюджет за категоріями витрат](https://nentaf.com/uk/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## Щотижнева звірка має бути короткою і трохи нудною
 
@@ -183,9 +183,9 @@ keywords:
 
 Якщо хочете краще розподілити місяці з додатковою зарплатою, тут доречні такі суміжні теми:
 
-- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
-- [Як відстежувати фінансову подушку у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-your-emergency-fund/)
-- [Як відстежувати погашення боргу по кредитних картках у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-credit-card-debt-payoff/)
+- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
+- [Як відстежувати фінансову подушку у 2026 році](https://nentaf.com/uk/blog/how-to-track-your-emergency-fund/)
+- [Як відстежувати погашення боргу по кредитних картках у 2026 році](https://nentaf.com/uk/blog/how-to-track-credit-card-debt-payoff/)
 
 ## Бюджет має знати різницю між витратами і переказами
 
@@ -214,7 +214,7 @@ keywords:
 
 Якщо саме кілька рахунків уже створюють найбільше напруження, краще підійде цей матеріал:
 
-- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Справжній ризик у тому, що кожна п’ятниця починає виглядати як перезапуск місяця
 
@@ -234,8 +234,8 @@ keywords:
 
 Якщо саме кредитні картки зараз спотворюють вам місяць, починайте ще й із цих матеріалів:
 
-- [Як планувати бюджет із кредитними картками у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-credit-cards/)
-- [Як перестати жити за рахунок майбутнього платежу по кредитній картці у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-get-off-the-credit-card-float/)
+- [Як планувати бюджет із кредитними картками у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-credit-cards/)
+- [Як перестати жити за рахунок майбутнього платежу по кредитній картці у 2026 році](https://nentaf.com/uk/blog/how-to-get-off-the-credit-card-float/)
 
 ## Щотижнева зарплата може допомогти вийти на місяць уперед, але лише якщо система лишається місячною
 
@@ -255,11 +255,11 @@ keywords:
 
 Якщо головна мета саме в цьому, ось де тема розкрита глибше:
 
-- [Як вийти на місяць уперед у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-get-a-month-ahead/)
+- [Як вийти на місяць уперед у 2026 році](https://nentaf.com/uk/blog/how-to-get-a-month-ahead/)
 
-## Де тут може допомогти Expense Budget Tracker
+## Де тут може допомогти Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить до запиту **як планувати бюджет коли платять щотижня**, бо вже покриває ті частини, на яких така система найчастіше ламається.
+[Nentaf](https://nentaf.com/uk/) добре підходить до запиту **як планувати бюджет коли платять щотижня**, бо вже покриває ті частини, на яких така система найчастіше ламається.
 
 Бюджетування при щотижневій зарплаті - це не лише про те, щоб призначити п’ятничним грошам якусь роботу. Йдеться про те, щоб один місячний план залишався пов’язаним із реальними балансами й реальним рухом грошей.
 
@@ -292,4 +292,4 @@ keywords:
 
 Саме таку версію **бюджетування щотижневої зарплати** я б справді хотів використовувати в житті. Вона достатньо проста, щоб нею користуватися у звичайному місяці, і достатньо чесна, щоб не зламатися, коли строки платежів збиваються в купу, а п’ятниця раптом уже не так близько, як здавалося у вівторок.
 
-Якщо хочете подивитися, як це виглядає на практиці, почніть із [Expense Budget Tracker](https://expense-budget-tracker.com/uk/), перегляньте [сторінку можливостей](https://expense-budget-tracker.com/uk/features/) або [подивіться код на GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+Якщо хочете подивитися, як це виглядає на практиці, почніть із [Nentaf](https://nentaf.com/uk/), перегляньте [сторінку можливостей](https://nentaf.com/uk/features/) або [подивіться код на GitHub](https://github.com/kirill-markin/expense-budget-tracker).

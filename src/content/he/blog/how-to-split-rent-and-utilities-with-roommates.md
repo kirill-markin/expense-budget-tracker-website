@@ -116,7 +116,7 @@ keywords:
 
 אם מצרכים הם נקודת הכאב החוזרת, המאמר המשלים הזה עוזר בצד של הקטגוריות:
 
-- [איך לתקצב מצרכים ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-groceries/)
+- [איך לתקצב מצרכים ב-2026](https://nentaf.com/he/blog/how-to-budget-groceries/)
 
 ## החזרים לא אמורים להעמיד פנים שהם הכנסה
 
@@ -135,7 +135,7 @@ keywords:
 
 אם החזרים הם החלק שממשיך לשבור את החודש, כאן נכנסים לזה יותר לעומק:
 
-- [איך לעקוב אחרי הוצאות ברות-החזר ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-reimbursable-expenses/)
+- [איך לעקוב אחרי הוצאות ברות-החזר ב-2026](https://nentaf.com/he/blog/how-to-track-reimbursable-expenses/)
 
 ## בדיקת דירה חודשית אחת עדיפה על 19 התחשבנויות קטנות
 
@@ -174,15 +174,15 @@ keywords:
 
 בדיוק בגלל זה גם עיתוי החשבונות חשוב. שכר דירה, אינטרנט וחשבונות שוטפים יכולים להיות נוחים ברמה החודשית ועדיין ליצור לחץ אם אדם אחד משלם את הכול מהחשבון הלא נכון. אם תאריכי החיוב הם חלק מהבעיה, המאמר הזה משתלב היטב:
 
-- [איך להשתמש בלוח חשבונות לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח חשבונות לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ואם הכסף מפוזר בין כמה חשבונות עו"ש או כרטיסים:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## איפה Expense Budget Tracker מתאים טוב יותר למבנה של שותפים
+## איפה Nentaf מתאים טוב יותר למבנה של שותפים
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד למבנה כזה של בית משותף כי המוצר כבר תומך בחלקים החשבונאיים המשעממים שניהול תקציב עם שותפים תלוי בהם:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד למבנה כזה של בית משותף כי המוצר כבר תומך בחלקים החשבונאיים המשעממים שניהול תקציב עם שותפים תלוי בהם:
 
 - מרחבי עבודה משותפים והזמנות שנותנים שקיפות ברמת הדירה
 - טבלת תקציב חודשית שבה התכנון מול הביצוע יכולים להראות אם חשבונות, ציוד או מצרכים משותפים מתחילים לסטות

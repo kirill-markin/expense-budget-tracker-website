@@ -94,7 +94,7 @@ keywords:
 
 אם אתם צריכים פירוט מלא יותר של צד המעבר, המאמר הזה נכנס לזה לעומק:
 
-- [איך לתקצב הוצאות מעבר דירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-for-moving-expenses/)
+- [איך לתקצב הוצאות מעבר דירה ב-2026](https://nentaf.com/he/blog/how-to-budget-for-moving-expenses/)
 
 הנקודה פשוטה: אל תשוו עלייה חודשית בשכר הדירה למעבר דירה דמיוני וחינמי.
 
@@ -120,8 +120,8 @@ keywords:
 
 אם אתם רוצים דרך נקייה לראות אם הדיור אוכל את שאר התקציב, המדריכים האלה משתלבים כאן:
 
-- [איך להשתמש בכלל התקציב 50/30/20 ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-the-50-30-20-budget-rule/)
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך להשתמש בכלל התקציב 50/30/20 ב-2026](https://nentaf.com/he/blog/how-to-use-the-50-30-20-budget-rule/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
 ## בנו מחדש את החודש בסדר הזה
 
@@ -190,7 +190,7 @@ keywords:
 
 בדיוק לכן הייתי מצמיד את שכתוב שכר הדירה גם לזה:
 
-- [איך להשתמש בלוח חשבונות לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח חשבונות לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## הטעות הנפוצה היא למשוך כסף מקטגוריות יציבות שכבר עשו עבודה אמיתית
 
@@ -214,7 +214,7 @@ keywords:
 
 אם אתם באמת צריכים גרסה זמנית רזה יותר של החודש, השתמשו בתוכנית מצומצמת שנבנתה בכוונה:
 
-- [איך לבנות תקציב בסיסי בלבד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-make-a-bare-bones-budget/)
+- [איך לבנות תקציב בסיסי בלבד ב-2026](https://nentaf.com/he/blog/how-to-make-a-bare-bones-budget/)
 
 ## זה נהיה קל יותר כשהעלייה בשכר הדירה גלויה באותה מערכת כמו היתרות והעברות
 
@@ -230,7 +230,7 @@ keywords:
 
 זו מערכת לא טובה ל-**תקציב לחידוש חוזה שכירות**.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים לתהליך הזה היטב כי השינוי בשכר הדירה לא חייב להישאר תיאורטי:
+[Nentaf](https://nentaf.com/he/) מתאים לתהליך הזה היטב כי השינוי בשכר הדירה לא חייב להישאר תיאורטי:
 
 - מעדכנים את קטגוריית הדיור בטבלת התקציב
 - משווים בין המתוכנן לבין הביצוע אחרי חודש החידוש הראשון
@@ -241,7 +241,7 @@ keywords:
 
 אם הצד של משק הבית חשוב גם הוא, זה המאמר המשלים:
 
-- [איך לחלק שכר דירה וחשבונות עם שותפים לדירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-split-rent-and-utilities-with-roommates/)
+- [איך לחלק שכר דירה וחשבונות עם שותפים לדירה ב-2026](https://nentaf.com/he/blog/how-to-split-rent-and-utilities-with-roommates/)
 
 ## תהליך פשוט לחודש שלפני שהחידוש נכנס
 
@@ -274,9 +274,9 @@ keywords:
 
 אם אתם רוצים לבנות מחדש **תקציב לעלייה בעלויות הדיור** בלי להתחיל לנקות גיליונות, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [ראו את הפיצ'רים](https://expense-budget-tracker.com/he/features/)
-- [פתחו את האפליקציה](https://app.expense-budget-tracker.com/)
-- [קראו את מסמכי ההגדרה לסוכן](https://expense-budget-tracker.com/he/docs/agent-setup/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [ראו את הפיצ'רים](https://nentaf.com/he/features/)
+- [פתחו את האפליקציה](https://app.nentaf.com/)
+- [קראו את מסמכי ההגדרה לסוכן](https://nentaf.com/he/docs/agent-setup/)
 
 הזמן הכי טוב לתקן עלייה בשכר הדירה הוא לפני שהחוזה החדש מתחיל ללמד אתכם את הלקח בשפה של חשבון העו"ש.

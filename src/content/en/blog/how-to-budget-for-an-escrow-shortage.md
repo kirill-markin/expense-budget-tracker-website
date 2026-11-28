@@ -262,9 +262,9 @@ The [CFPB says](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortga
 
 That is not the same as "every shortage means hardship help." It just means waiting until you are already behind is a bad strategy.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) fits this problem because an escrow shortage is not one number. It is a before-and-after budgeting problem with balances, timing, and usually one temporary adjustment layered on top of a permanently higher housing cost.
+[Nentaf](/features/) fits this problem because an escrow shortage is not one number. It is a before-and-after budgeting problem with balances, timing, and usually one temporary adjustment layered on top of a permanently higher housing cost.
 
 What actually helps here:
 

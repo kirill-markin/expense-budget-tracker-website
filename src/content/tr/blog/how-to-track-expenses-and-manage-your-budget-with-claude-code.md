@@ -1,6 +1,6 @@
 ---
 title: "Claude Code ile gider takibi, ekstre aktarımı ve mutabakat"
-description: "Claude Code'u tek bağlantıyla Expense Budget Tracker'a bağlayın. Ekstreyi aktarmadan önce önerilen kayıtları inceleyip onaylayın, bakiye mutabakatı yapın ve banka bağlantısı kurmadan bütçenizi güncelleyin."
+description: "Claude Code'u tek bağlantıyla Nentaf'a bağlayın. Ekstreyi aktarmadan önce önerilen kayıtları inceleyip onaylayın, bakiye mutabakatı yapın ve banka bağlantısı kurmadan bütçenizi güncelleyin."
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ Dört satırlık bir ekstreyi aktarırken bakiye farkı `€0.00` çıkabilir ve
 
 Claude Code ile gider takibi yaparken iki ayrı kontrol gerekir. Hesap kayıtlarının toplamı banka bakiyesini açıklamalı. Her işlemin kategorisi de incelediğiniz ekstreyle uyuşmalı. Claude Code dosyayı okuyup ayrıştırabilir, hesaplamaları yapabilir ve API'yi çağırabilir. Hesabı ve kategorileri siz seçin. Önerilen kayıtları inceleyip yazılacak değişikliklerin tamamını onaylayın.
 
-Expense Budget Tracker bu kurulumda bankayla kalıcı bir bağlantı kurmaz ve ekstre yüklemek için bir ekran sunmaz. Ekstreyi kendiniz dışa aktarın, Claude Code'un okuyabileceği bir yere koyun ve yönetilen Ajan API'si üzerinden yalnızca onayladığınız kayıtları gönderin. Kalıcı banka erişiminden kaçınmak önceliğinizse [banka bağlantısı olmadan bütçe takibi yazısında](/blog/budget-app-without-bank-linking/) (İngilizce) bu seçimin getirdiklerini ayrıntılı inceleyebilirsiniz.
+Nentaf bu kurulumda bankayla kalıcı bir bağlantı kurmaz ve ekstre yüklemek için bir ekran sunmaz. Ekstreyi kendiniz dışa aktarın, Claude Code'un okuyabileceği bir yere koyun ve yönetilen Ajan API'si üzerinden yalnızca onayladığınız kayıtları gönderin. Kalıcı banka erişiminden kaçınmak önceliğinizse [banka bağlantısı olmadan bütçe takibi yazısında](/blog/budget-app-without-bank-linking/) (İngilizce) bu seçimin getirdiklerini ayrıntılı inceleyebilirsiniz.
 
 ![Bir mozaik restoratörü, dengedeki pirinç terazinin yanında, pişmiş toprak şeride yanlış yerleştirilmiş mavi bir parçayı kaldırıyor.](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Anthropic'in [resmî hızlı başlangıç kılavuzunu](https://code.claude.com/d
 Ekstrenin bulunduğu dizinde `claude` komutunu çalıştırın veya kurulumunuzun desteklediği bir yöntemle bu dizine erişim verin. Ardından aşağıdaki istemi yapıştırın.
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-[Ajanlar için uygulama bağlantısı](https://app.expense-budget-tracker.com/api/agent) güncel keşif belgesini döndürür. Belgede şu anda API taban adresi olarak `https://api.expense-budget-tracker.com/v1/` ve kimlik doğrulama ile SQL işlemlerinin adresleri bulunur. Uygulama alan adındaki bağlantıyı yapıştırın. Claude Code buradan hizmetin döndürdüğü adresleri izleyerek ilerlemeli.
+[Ajanlar için uygulama bağlantısı](https://app.nentaf.com/api/agent) güncel keşif belgesini döndürür. Belgede şu anda API taban adresi olarak `https://api.nentaf.com/v1/` ve kimlik doğrulama ile SQL işlemlerinin adresleri bulunur. Uygulama alan adındaki bağlantıyı yapıştırın. Claude Code buradan hizmetin döndürdüğü adresleri izleyerek ilerlemeli.
 
 E-postayla doğrulama adımları hem kayıt hem de oturum açma için aynıdır. 8 haneli doğrulama kodunu verdiğinizde Claude Code uzun süre geçerli bir `ApiKey` alır. Anahtarın nerede saklanacağını siz onaylayın. Örneğin sürüm kontrolü dışında tutulan bir gizli bilgi dosyası kullanabilirsiniz. Anahtarı asla `CLAUDE.md` dosyasına yazmayın veya sürüm kontrolüne eklemeyin. [Yapay zekâ ajanı kurulum rehberi](/tr/docs/agent-setup/) kimlik doğrulama ve çalışma alanı seçiminin ayrıntılarını açıklar.
 
@@ -55,7 +55,7 @@ E-postayla doğrulama adımları hem kayıt hem de oturum açma için aynıdır.
 | | Ajan API'si ile Claude Code | MCP ile Claude veya Claude Desktop |
 |---|---|---|
 | Uygun kullanım | Erişilebilir yerel dosyalarla terminalde ve doğrudan HTTP üzerinden çalışma | MCP destekli Claude istemcisinde sohbet |
-| Başlangıç noktası | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| Başlangıç noktası | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | Kimlik doğrulama | E-postayla tek kullanımlık doğrulama kodu, ardından uzun süre geçerli `ApiKey` | Tarayıcıda OAuth |
 | Veri erişimi | Sorgu ve yazma uç noktalarına yönlendiren keşif adresleri | `sql_query` ve isteğe bağlı `sql_execute` araçları |
 | Ekstreye erişim | Claude Code oturumunun erişebildiği dosya ve dizinler | Uzak bağlayıcı yerel dosyalara erişim sağlamaz |
@@ -64,7 +64,7 @@ Her entegrasyonun kendi kimlik bilgileri vardır. Claude web veya masaüstü uyg
 
 Veri paylaşımı ve kendi sunucunuzda barındırma da kuruluma göre değişir.
 
-- Model sağlayıcısı verileri, Expense Budget Tracker'ın API'sinden ve depolama sisteminden ayrı işler. Ekstre verilerini paylaşmadan önce [Claude Code veri kullanımı belgelerini](https://code.claude.com/docs/en/data-usage) ve kurulumunuzda seçili sağlayıcının koşullarını inceleyin.
+- Model sağlayıcısı verileri, Nentaf'ın API'sinden ve depolama sisteminden ayrı işler. Ekstre verilerini paylaşmadan önce [Claude Code veri kullanımı belgelerini](https://code.claude.com/docs/en/data-usage) ve kurulumunuzda seçili sağlayıcının koşullarını inceleyin.
 - [Kendi sunucunuzda barındırma rehberindeki](/tr/docs/self-hosting/) Docker Compose ile yerel kurulum web uygulamasını, kimlik doğrulama hizmetini, veritabanını ve döviz kurlarını alan arka plan sürecini başlatır. Burada kullanılan yönetilen Ajan API'si bu kuruluma dahil değildir. Depoda açıklanan ayrı AWS dağıtımı, programatik istemcilere açık API'yi de içerir.
 
 ## İçe aktarmanın kapsamını belirleyin
@@ -85,9 +85,9 @@ Bekleyen işlemleri ancak banka hesaba işledikten sonra aktarın. Kaynak dosyay
 Finans dosyalarının bulunduğu dizinde kullanabileceğiniz aşağıdaki kuralları `CLAUDE.md` dosyasına ekleyebilirsiniz.
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ Büyük bir gider tek seferlik olabilir. Bütçeyi aşmış gibi görünen bir h
 
 Her ekstreyi şu sırayla işleyin.
 
-1. `https://app.expense-budget-tracker.com/api/agent` adresinden başlayın ve keşif yanıtını izleyin.
+1. `https://app.nentaf.com/api/agent` adresinden başlayın ve keşif yanıtını izleyin.
 2. Hesap bilgilerini alın, çalışma alanını doğrulayın ve güncel şemayı inceleyin.
 3. Claude Code'a erişebildiği tek bir ekstre dosyası verin ve bakiye karşılaştırmasının sınırlarını açıkça belirtin.
 4. Aynı döneme ait hesap kayıtlarını okuyun ve eksiksiz bir içe aktarma önizlemesi hazırlayın.

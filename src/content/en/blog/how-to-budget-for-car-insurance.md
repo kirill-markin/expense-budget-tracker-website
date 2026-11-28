@@ -16,7 +16,7 @@ keywords:
 
 Your insurer will happily draft a four-figure renewal two days before rent and still call it routine. That is usually when people start searching **how to budget for car insurance**.
 
-This article stays narrowly on insurance: monthly vs. 6-month or annual premiums, renewal jumps, deductible cash, payment timing, and how to avoid a lapse because the money was technically saved but sitting in the wrong place. If you want the broader vehicle-cost version, [How to Budget for Car Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-car-expenses/) covers gas, repairs, registration, and the rest.
+This article stays narrowly on insurance: monthly vs. 6-month or annual premiums, renewal jumps, deductible cash, payment timing, and how to avoid a lapse because the money was technically saved but sitting in the wrong place. If you want the broader vehicle-cost version, [How to Budget for Car Expenses in 2026](https://nentaf.com/blog/how-to-budget-for-car-expenses/) covers gas, repairs, registration, and the rest.
 
 The timing matters in 2026 because this is not a tiny category anymore. Bankrate's [May 2026 average-cost analysis](https://www.bankrate.com/insurance/car/average-cost-of-car-insurance/) puts average full-coverage car insurance at $2,697 per year, or about $225 per month. Bankrate's [2025 true-cost report](https://www.bankrate.com/insurance/car/the-true-cost-of-auto-insurance/) put the average at $2,638 per year and noted full-coverage premiums were up 12% from 2024. That does not tell you what your next renewal will be, but it does tell you what kind of category this is: meaningful, volatile enough to watch, and annoying when the payment schedule is easy to ignore.
 
@@ -46,7 +46,7 @@ If your insurer bills monthly, the job is straightforward. The premium belongs i
 
 If your insurer bills every six months or once per year, the premium still belongs in the monthly budget. The only difference is that the money needs to accumulate before the bill arrives. That is a sinking-fund problem, not an "unexpected expense" problem:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 Here is the plain version:
 
@@ -68,7 +68,7 @@ Before choosing a payment schedule, I would check three things:
 
 This is less about abstract frugality and more about not turning the insurance bill into a timing ambush. If due dates are already tight, pair the category with a calendar view:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Plan for renewal jumps before they post
 
@@ -133,7 +133,7 @@ This matters because a lapse is not only an insurance problem. It becomes a futu
 
 If several accounts are involved, this companion piece is the better follow-up:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Review imported transactions after every renewal
 
@@ -150,7 +150,7 @@ You are checking for simple things:
 
 If the insurance data still lives in statements and cards, start there:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Shared households should assign the premium job clearly
 
@@ -172,9 +172,9 @@ This gets much easier when both adults can see:
 - the account that will be charged
 - the separate deductible savings target
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because car insurance is not only one transaction. It is a category, a future due date, an account-level cash-flow check, and sometimes a shared-household coordination problem.
+[Nentaf](https://nentaf.com/features/) fits this workflow because car insurance is not only one transaction. It is a category, a future due date, an account-level cash-flow check, and sometimes a shared-household coordination problem.
 
 What matters here is not fancy insurance logic. It is operational visibility:
 

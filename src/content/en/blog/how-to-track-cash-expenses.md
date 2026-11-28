@@ -171,11 +171,11 @@ If one of those parts goes missing, the budget gets flattering again.
 
 For the imported side of the workflow, this guide fits well too:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 If the bigger issue is privacy and you do not want bank linking at all, this one is relevant:
 
-- [Budget App Without Bank Linking in 2026](https://expense-budget-tracker.com/blog/budget-app-without-bank-linking/)
+- [Budget App Without Bank Linking in 2026](https://nentaf.com/blog/budget-app-without-bank-linking/)
 
 ## Weekly reconciliation is what keeps cash from turning into folklore
 
@@ -213,11 +213,11 @@ That keeps cash from becoming an untracked convenience bucket for "miscellaneous
 
 And if you are splitting travel or shared spending, this article helps on the adjacent problem:
 
-- [How to Track Shared Travel Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-track-shared-travel-expenses/)
+- [How to Track Shared Travel Expenses in 2026](https://nentaf.com/blog/how-to-track-shared-travel-expenses/)
 
-## Why Expense Budget Tracker fits this better than most budget apps
+## Why Nentaf fits this better than most budget apps
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **how to track cash expenses** because the workflow already needs the parts the product is built around:
+[Nentaf](https://nentaf.com/) is a strong fit for **how to track cash expenses** because the workflow already needs the parts the product is built around:
 
 - separate accounts and balances
 - transfers between accounts
@@ -249,10 +249,10 @@ That is the version of **how to track cash expenses** I actually trust.
 
 If you want a practical **cash envelope budget app** workflow without splitting your financial life into separate systems, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [Open the app](https://app.expense-budget-tracker.com/)
-- [Read the self-hosting guide](https://expense-budget-tracker.com/docs/self-hosting/)
-- [Read the API docs](https://expense-budget-tracker.com/docs/api/)
+- [Open Nentaf](https://nentaf.com/)
+- [Open the app](https://app.nentaf.com/)
+- [Read the self-hosting guide](https://nentaf.com/docs/self-hosting/)
+- [Read the API docs](https://nentaf.com/docs/api/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 Cash is not hard because the math is hard.

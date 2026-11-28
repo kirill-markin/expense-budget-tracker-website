@@ -155,11 +155,11 @@ keywords:
 
 אם הבעיה הרחבה יותר היא שפשוט אף פעם אין לכם מקום לפני שנכנסת המשכורת הבאה, המאמר הזה יעזור יותר:
 
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
 
 אם אתם מנסים לבנות מרווח נשימה כך שהחודש הבא יהיה ממומן עוד לפני שהוא מתחיל, זה המאמר המשלים המתאים יותר:
 
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
 ## יתרת הבנק עדיין חשובה יותר מהסיפור של הקטגוריות
 
@@ -194,7 +194,7 @@ keywords:
 
 אם גם אחרי זה המספרים עדיין צפופים מדי, כאן תקציב חירום מצומצם מתחיל להיות שימושי:
 
-- [איך לבנות תקציב הישרדותי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-make-a-bare-bones-budget/)
+- [איך לבנות תקציב הישרדותי ב-2026](https://nentaf.com/he/blog/how-to-make-a-bare-bones-budget/)
 
 הנקודה היא לא לעשות דרמה מתשלום הלוואת הסטודנטים. הנקודה היא לגרום לתקציב להפסיק לשקר לגבי השאלה אם החודש באמת עובד.
 
@@ -220,7 +220,7 @@ keywords:
 
 אם החשבונות שלכם כרגע מפוזרים בין כמה מקומות, התחילו כאן:
 
-- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## שקיפות משותפת עוזרת אם יותר מאדם אחד סופג את התשלום
 
@@ -239,9 +239,9 @@ keywords:
 - את יתרת החשבון שממנה התשלום אמור לרדת
 - האם הסכום צפוי להשתנות בהמשך השנה
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**איך לתקצב תשלומי הלוואות סטודנטים** כי המוצר כבר תומך בחלקים שתהליך העבודה הזה צריך:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**איך לתקצב תשלומי הלוואות סטודנטים** כי המוצר כבר תומך בחלקים שתהליך העבודה הזה צריך:
 
 - טבלת תקציב חודשית שבה סעיף הלוואת הסטודנטים יושב ליד שאר ההתחייבויות של החודש
 - מעקב תכנון מול ביצוע, כדי שתוכלו לראות אם התשלום התאים לסכום שתוקצב

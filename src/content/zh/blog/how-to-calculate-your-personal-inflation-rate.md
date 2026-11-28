@@ -84,7 +84,7 @@ CPI 没错。它只是一个平均值。[美国劳工统计局 BLS 表示](https
 - 杂货：$4,000 里有 $650 = 16.25%
 - 水电煤：$4,000 里有 $250 = 6.25%
 
-这也是为什么[支出分类](https://expense-budget-tracker.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)这么重要。如果你一半的消费都躲在 `shopping` 或 `miscellaneous` 这种大桶分类里，算出来的权重几乎不会告诉你任何有用的信息。
+这也是为什么[支出分类](https://nentaf.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)这么重要。如果你一半的消费都躲在 `shopping` 或 `miscellaneous` 这种大桶分类里，算出来的权重几乎不会告诉你任何有用的信息。
 
 ## 第三步：给今天的同一只消费篮子重新定价
 
@@ -105,7 +105,7 @@ CPI 没错。它只是一个平均值。[美国劳工统计局 BLS 表示](https
 
 对这些分类来说，目标不是完美，而是一致。比较干净的办法，是对平时波动较大的分类取最近 4 到 8 周的平均值，或者直接根据你自己的收据，给一份较短但可重复的清单重新报价。
 
-如果你正在手动收集这些数字，这也正是先做一次快速[支出审计](https://expense-budget-tracker.com/zh/blog/how-to-do-a-spending-audit/)的好时候。想测量各分类里的通胀，前提是分类本身先足够干净。
+如果你正在手动收集这些数字，这也正是先做一次快速[支出审计](https://nentaf.com/zh/blog/how-to-do-a-spending-audit/)的好时候。想测量各分类里的通胀，前提是分类本身先足够干净。
 
 ## 第四步：把价格上涨和行为变化拆开看
 
@@ -176,7 +176,7 @@ CPI 没错。它只是一个平均值。[美国劳工统计局 BLS 表示](https
 - 杂货需要一个更现实的基线
 - 保险应该变成一个清晰可见的专项预留金分类，而不是偶尔跳出来吓人的意外账单
 
-如果涨幅主要来自波动型分类，这时[如何为可变支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-variable-expenses/)和[如何为水电煤做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-utilities/)会比再看一条通胀新闻更有帮助。
+如果涨幅主要来自波动型分类，这时[如何为可变支出做预算](https://nentaf.com/zh/blog/how-to-budget-variable-expenses/)和[如何为水电煤做预算](https://nentaf.com/zh/blog/how-to-budget-for-utilities/)会比再看一条通胀新闻更有帮助。
 
 ## 不想再搭一个电子表格项目，怎么算会更省事
 
@@ -191,7 +191,7 @@ CPI 没错。它只是一个平均值。[美国劳工统计局 BLS 表示](https
 - 当前周期对比数据
 - 从支出里剔除的转账
 
-这正是 [Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 真正能帮上忙的地方。难点不是公式。难点是把分类历史保持得足够干净，让公式算出来的东西真的有意义。
+这正是 [Nentaf](https://nentaf.com/zh/features/) 真正能帮上忙的地方。难点不是公式。难点是把分类历史保持得足够干净，让公式算出来的东西真的有意义。
 
 比较实用的工作流通常长这样：
 
@@ -201,7 +201,7 @@ CPI 没错。它只是一个平均值。[美国劳工统计局 BLS 表示](https
 4. 对比当前周期和上一周期的分类报表
 5. 标记哪些上涨来自价格变化，哪些来自行为变化
 
-如果你的数据还卡在 PDF 和 CSV 导出文件里，就先从[把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)开始。一旦交易历史本来就已经分好类，计算个人通胀率这件事会容易很多。
+如果你的数据还卡在 PDF 和 CSV 导出文件里，就先从[把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)开始。一旦交易历史本来就已经分好类，计算个人通胀率这件事会容易很多。
 
 ## 有几个限制，最好顺手记住
 

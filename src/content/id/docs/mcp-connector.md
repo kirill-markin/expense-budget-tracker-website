@@ -1,13 +1,13 @@
 ---
 title: Konektor MCP
-description: Hubungkan klien MCP ke Expense Budget Tracker dengan OAuth untuk membaca atau memperbarui data keuangan dengan aman.
+description: Hubungkan klien MCP ke Nentaf dengan OAuth untuk membaca atau memperbarui data keuangan dengan aman.
 ---
 
 ## Ringkasan
 
-Expense Budget Tracker menyediakan konektor Model Context Protocol (MCP) terkelola di alamat berikut.
+Nentaf menyediakan konektor Model Context Protocol (MCP) terkelola di alamat berikut.
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 Endpoint ini menggunakan Streamable HTTP dan OAuth. Berikan URL ini kepada klien MCP yang mendukung server Streamable HTTP jarak jauh dan dapat menemukan metadata OAuth. Alur otorisasi membuka browser agar Anda dapat masuk dan menyetujui akses.
 
@@ -17,15 +17,15 @@ Konektor menggunakan token akses dan token penyegaran OAuth sebagai kredensial M
 
 Konektor terkelola memublikasikan metadata sumber daya yang dilindungi di alamat berikut.
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 Metadata itu mengarahkan klien ke server otorisasi. Metadata server otorisasi tersedia di alamat berikut.
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 Klien yang kompatibel mengikuti alur berikut.
 
-1. Hubungkan ke `https://mcp.expense-budget-tracker.com/mcp` dan temukan metadata sumber daya yang dilindungi.
+1. Hubungkan ke `https://mcp.nentaf.com/mcp` dan temukan metadata sumber daya yang dilindungi.
 2. Daftar secara dinamis sebagai klien OAuth publik tanpa menggunakan client secret.
 3. Mulai alur kode otorisasi (Authorization Code) dan buka URL otorisasi di browser pengguna.
 4. Gunakan PKCE untuk setiap permintaan otorisasi. Satu-satunya metode code challenge PKCE yang didukung adalah `S256`.
@@ -84,4 +84,4 @@ Server membatasi operasi SQL dan relasi yang tersedia. Tetap tinjau SQL yang dih
 
 Klien MCP yang diberi otorisasi dapat membaca data keuangan. Dengan `expenses:write`, klien juga dapat mengubahnya. Tinjau [Kebijakan Privasi](/id/privacy/) serta kebijakan klien tentang pengelolaan data sebelum menghubungkannya.
 
-URL di atas hanya berlaku untuk layanan terkelola Expense Budget Tracker. Jika Anda mengelola instalasi sendiri, baca [Panduan Hosting Mandiri](/id/docs/self-hosting/) dan konfigurasikan endpoint MCP dan metadata OAuth untuk domain Anda. Implementasinya tersedia di [repositori kode sumber](https://github.com/kirill-markin/expense-budget-tracker).
+URL di atas hanya berlaku untuk layanan terkelola Nentaf. Jika Anda mengelola instalasi sendiri, baca [Panduan Hosting Mandiri](/id/docs/self-hosting/) dan konfigurasikan endpoint MCP dan metadata OAuth untuk domain Anda. Implementasinya tersedia di [repositori kode sumber](https://github.com/kirill-markin/expense-budget-tracker).

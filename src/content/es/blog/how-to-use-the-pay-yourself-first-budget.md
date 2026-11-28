@@ -119,8 +119,8 @@ Significa que la cantidad ahorrada se eligió sin responder antes a la pregunta 
 
 Si ese es el problema real, lee esto a continuación:
 
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [Cómo hacer un presupuesto si cobras cada dos semanas en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-biweekly-paychecks/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo hacer un presupuesto si cobras cada dos semanas en 2026](https://nentaf.com/es/blog/how-to-budget-biweekly-paychecks/)
 
 ## Una categoría puede parecer sana mientras la cuenta ya se está metiendo en problemas
 
@@ -170,9 +170,9 @@ Si esa separación es borrosa, el presupuesto parece más sólido de lo que real
 
 Estos artículos complementarios desarrollan mejor esa división:
 
-- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
-- [Cómo ir un mes por delante en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo ir un mes por delante en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
 
 ## Tener varias cuentas hace que el pay-yourself-first budgeting sea más delicado
 
@@ -191,7 +191,7 @@ Esa última señal delata que el sistema está simulando responsabilidad en vez 
 
 Si la estructura de cuentas es parte del estrés, este artículo encaja mejor:
 
-- [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Una forma práctica de aplicar el método pay yourself first en 2026
 
@@ -285,8 +285,8 @@ Encaja mejor cuando el hogar necesita sobre todo disciplina de ahorro y una ruti
 
 Si lo que de verdad necesitas es más control sobre cada categoría, estos son mejores puntos de partida:
 
-- [Cómo usar la regla de presupuesto 50/30/20 en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-the-50-30-20-budget-rule/)
-- [Cómo hacer un presupuesto de base cero en 2026](https://expense-budget-tracker.com/es/blog/how-to-do-zero-based-budgeting/)
+- [Cómo usar la regla de presupuesto 50/30/20 en 2026](https://nentaf.com/es/blog/how-to-use-the-50-30-20-budget-rule/)
+- [Cómo hacer un presupuesto de base cero en 2026](https://nentaf.com/es/blog/how-to-do-zero-based-budgeting/)
 
 ## El pay-yourself-first budget funciona mejor cuando casi todo esto ya es cierto
 
@@ -309,9 +309,9 @@ Eso no significa que no puedas usar **reverse budgeting** en esos casos.
 
 Significa que el método necesita más estructura de la que internet suele admitir.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien con un **pay yourself first budget** porque cubre justo las piezas que suelen decidir si este método sencillo se mantiene realmente simple:
+[Nentaf](https://nentaf.com/es/) encaja muy bien con un **pay yourself first budget** porque cubre justo las piezas que suelen decidir si este método sencillo se mantiene realmente simple:
 
 - presupuesto por categorías cuando necesitas límites ligeros para un gasto que tiende a desviarse
 - saldos reales entre cuentas, para que el plan de ahorrar primero siga conectado al dinero real
@@ -340,7 +340,7 @@ Así es como el **reverse budgeting** sigue siendo sencillo sin volverse impreci
 
 Si esa es la configuración que buscas, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Leer la guía de introducción](https://expense-budget-tracker.com/es/docs/getting-started/)
-- [Leer la documentación de la API](https://expense-budget-tracker.com/es/docs/api/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Leer la guía de introducción](https://nentaf.com/es/docs/getting-started/)
+- [Leer la documentación de la API](https://nentaf.com/es/docs/api/)
 - [Ver el código en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

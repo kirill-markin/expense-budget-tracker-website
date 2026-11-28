@@ -134,9 +134,9 @@ keywords:
 
 إذا كان سداد الديون هو المهمة الرئيسية الآن، فهذه المقالات المرافقة تتوسع أكثر:
 
-- [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-credit-card-debt-payoff/)
-- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-credit-cards/)
-- [كيف تتخلص من تعويم البطاقة الائتمانية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-get-off-the-credit-card-float/)
+- [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://nentaf.com/ar/blog/how-to-track-credit-card-debt-payoff/)
+- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://nentaf.com/ar/blog/how-to-budget-with-credit-cards/)
+- [كيف تتخلص من تعويم البطاقة الائتمانية في 2026](https://nentaf.com/ar/blog/how-to-get-off-the-credit-card-float/)
 
 ## ارتفاع تكاليف السكن لا يكسر القاعدة، بل يغير طريقة استخدامها
 
@@ -229,9 +229,9 @@ keywords:
 
 إذا كانت هذه هي المشكلة الحقيقية، فهذه المقالات المرافقة مناسبة:
 
-- [كيف تضع ميزانية للمصاريف المتغيرة في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-variable-expenses/)
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
-- [كيف تطبق الميزانية المرحّلة في 2026](https://expense-budget-tracker.com/ar/blog/how-to-do-rollover-budgeting/)
+- [كيف تضع ميزانية للمصاريف المتغيرة في 2026](https://nentaf.com/ar/blog/how-to-budget-variable-expenses/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تطبق الميزانية المرحّلة في 2026](https://nentaf.com/ar/blog/how-to-do-rollover-budgeting/)
 
 ## سير عمل شهري عملي لتطبيق قاعدة ميزانية 50/30/20
 
@@ -266,11 +266,11 @@ keywords:
 
 إذا كانت بنية الحسابات جزءًا من الفوضى أصلًا، فهذه المقالة مفيدة:
 
-- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://nentaf.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## أين يأتي دور Expense Budget Tracker
+## أين يأتي دور Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لسير عمل **قاعدة ميزانية 50/30/20** العملية، لأن المنتج يدعم أصلًا الأجزاء التي تجعل هذه الطريقة تصمد عادة:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لسير عمل **قاعدة ميزانية 50/30/20** العملية، لأن المنتج يدعم أصلًا الأجزاء التي تجعل هذه الطريقة تصمد عادة:
 
 - إعداد ميزانية شهرية للفئات مع رؤية واضحة للمخطط مقابل الفعلي
 - الأرصدة الحقيقية عبر الحسابات، حتى تبقى النسب مرتبطة بالنقد الفعلي
@@ -283,7 +283,7 @@ keywords:
 
 إذا كانت الأولوية الأولى داخل سلة الـ 20% هي الاحتياطي النقدي لا سداد الديون، فابدأ أيضًا من هنا:
 
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
 
 ## القاعدة المفيدة
 

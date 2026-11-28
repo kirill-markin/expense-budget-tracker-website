@@ -172,7 +172,7 @@ keywords:
 
 Якщо головна проблема - це тиск строків платежів, цей матеріал добре доповнить тему:
 
-- [Як використовувати календар рахунків для бюджету у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Як використовувати календар рахунків для бюджету у 2026 році](https://nentaf.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Саме довший проміжок зазвичай і ламає бюджет при зарплаті двічі на місяць
 
@@ -215,7 +215,7 @@ keywords:
 
 Якщо більший біль у вас саме через кілька рахунків, краще читати ось це:
 
-- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Зарплата двічі на місяць стає простішою, коли майбутні місяці перестають здаватися необов'язковими
 
@@ -238,11 +238,11 @@ keywords:
 
 Якщо справжня ціль - це планування на місяць уперед, почніть ще й звідси:
 
-- [Як вийти на місяць уперед у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-get-a-month-ahead/)
+- [Як вийти на місяць уперед у 2026 році](https://nentaf.com/uk/blog/how-to-get-a-month-ahead/)
 
-## Чому Expense Budget Tracker підходить для бюджету при зарплаті двічі на місяць краще, ніж інструменти лише "від зарплати"
+## Чому Nentaf підходить для бюджету при зарплаті двічі на місяць краще, ніж інструменти лише "від зарплати"
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить до теми **як планувати бюджет при зарплаті двічі на місяць**, бо продукт уже закриває ті частини, які цей формат зазвичай ускладнює:
+[Nentaf](https://nentaf.com/uk/) добре підходить до теми **як планувати бюджет при зарплаті двічі на місяць**, бо продукт уже закриває ті частини, які цей формат зазвичай ускладнює:
 
 - місячні категорії замість кошиків лише під окремі зарплати
 - реальні баланси між рахунками
@@ -272,7 +272,7 @@ keywords:
 
 Якщо саме це ви й намагаєтеся вирішити, починайте тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Переглянути можливості](https://expense-budget-tracker.com/uk/features/)
-- [Відкрити застосунок](https://app.expense-budget-tracker.com/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Переглянути можливості](https://nentaf.com/uk/features/)
+- [Відкрити застосунок](https://app.nentaf.com/)
 - [Подивитися код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

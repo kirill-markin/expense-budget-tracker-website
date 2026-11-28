@@ -142,7 +142,7 @@ IRS در این مورد نسبتاً صریح است.
 
 اگر بازپرداخت‌ها به‌طور کلی در بودجهٔ شما شلوغ و گیج‌کننده‌اند، همان منطق تمیزکاری اینجا هم صدق می‌کند:
 
-- [چطور در سال ۲۰۲۶ هزینه‌های قابل بازپرداخت را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-reimbursable-expenses/)
+- [چطور در سال ۲۰۲۶ هزینه‌های قابل بازپرداخت را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-reimbursable-expenses/)
 
 ## رسیدهای HSA و FSA نباید در یک سطل ذهنی نگه داشته شوند
 
@@ -234,9 +234,9 @@ EOB به‌خصوص وقتی مفید می‌شود که قبض نهاییِ ا�
 
 به یک صفحه‌گستردهٔ ۱۴ تب نیاز ندارید. به یک جای روشن نیاز دارید که در آن بازپرداخت‌های با تأخیر دیگر به افسانه تبدیل نشوند.
 
-## Expense Budget Tracker کجای این گردش‌کار قرار می‌گیرد
+## Nentaf کجای این گردش‌کار قرار می‌گیرد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/features/) در این گردش‌کار برای بخش جابه‌جایی پول مفید است، نه برای انبارکردن اسناد و مدارک.
+[Nentaf](https://nentaf.com/fa/features/) در این گردش‌کار برای بخش جابه‌جایی پول مفید است، نه برای انبارکردن اسناد و مدارک.
 
 این تفاوت مهم است.
 
@@ -249,11 +249,11 @@ EOB به‌خصوص وقتی مفید می‌شود که قبض نهاییِ ا�
 - بازپرداخت‌هایی که نباید به‌عنوان درآمد حساب شوند
 - دید ماه‌به‌ماه وقتی عمداً بازپرداخت را به بعد موکول می‌کنید
 
-برای همین، Expense Budget Tracker جای خوبی برای نمای جریان نقدیِ پیگیری HSA است.
+برای همین، Nentaf جای خوبی برای نمای جریان نقدیِ پیگیری HSA است.
 
-فایل‌های رسید، PDFهای EOB و مدارک ارائه‌دهنده می‌توانند در سیستم فایل عادی خودتان بمانند. لازم نیست Expense Budget Tracker نقش خزانهٔ اسناد مالیاتی شما را بازی کند تا اینجا مفید باشد.
+فایل‌های رسید، PDFهای EOB و مدارک ارائه‌دهنده می‌توانند در سیستم فایل عادی خودتان بمانند. لازم نیست Nentaf نقش خزانهٔ اسناد مالیاتی شما را بازی کند تا اینجا مفید باشد.
 
-اگر هزینه‌های درمانی شما همین حالا بین چند کارت و حساب پخش شده‌اند، [چطور در ۲۰۲۶ صورت‌حساب بانکی را در یک اپ پیگیری هزینه وارد کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/) بهترین راهنمای مکمل است. اگر هم دارید محصول را از صفر راه می‌اندازید، از [راهنمای شروع](https://expense-budget-tracker.com/fa/docs/getting-started/) شروع کنید.
+اگر هزینه‌های درمانی شما همین حالا بین چند کارت و حساب پخش شده‌اند، [چطور در ۲۰۲۶ صورت‌حساب بانکی را در یک اپ پیگیری هزینه وارد کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/) بهترین راهنمای مکمل است. اگر هم دارید محصول را از صفر راه می‌اندازید، از [راهنمای شروع](https://nentaf.com/fa/docs/getting-started/) شروع کنید.
 
 اگر یک حساب HSA، یک گردش‌کار روشن برای درمان و یک منطق جدا برای بازپرداخت درون بودجه داشته باشید، اعتماد به بخش مالی این موضوع خیلی راحت‌تر می‌شود.
 
@@ -265,7 +265,7 @@ EOB به‌خصوص وقتی مفید می‌شود که قبض نهاییِ ا�
 
 ## راهنماهای مرتبط
 
-- [چطور در ۲۰۲۶ برای هزینه‌های درمانی بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-for-medical-expenses/)
-- [چطور در سال ۲۰۲۶ هزینه‌های قابل بازپرداخت را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-reimbursable-expenses/)
-- [چطور در ۲۰۲۶ صورت‌حساب بانکی را در یک اپ پیگیری هزینه وارد کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
-- [قابلیت‌ها](https://expense-budget-tracker.com/fa/features/)
+- [چطور در ۲۰۲۶ برای هزینه‌های درمانی بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-for-medical-expenses/)
+- [چطور در سال ۲۰۲۶ هزینه‌های قابل بازپرداخت را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-reimbursable-expenses/)
+- [چطور در ۲۰۲۶ صورت‌حساب بانکی را در یک اپ پیگیری هزینه وارد کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [قابلیت‌ها](https://nentaf.com/fa/features/)

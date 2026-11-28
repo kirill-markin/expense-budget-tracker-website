@@ -199,9 +199,9 @@ Moving overtime money from checking to savings is not a new expense. Record the 
 
 Compare the ledger with bank balances, confirm every paycheck and transfer, and carry no imaginary surplus into the next month. [How to Reconcile Your Budget With Your Bank Balance](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) provides a full process.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can keep the budgeting side of overtime visible without trying to make payroll or tax decisions:
+[Nentaf](/features/) can keep the budgeting side of overtime visible without trying to make payroll or tax decisions:
 
 - record each cleared paycheck as manual income
 - use comments to note the base amount, overtime surplus, pay period, or an unusual payroll deduction

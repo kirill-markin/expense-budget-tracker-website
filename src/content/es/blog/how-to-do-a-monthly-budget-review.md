@@ -38,7 +38,7 @@ Debería responder cinco preguntas simples:
 
 Eso es todo.
 
-Si tu historial de movimientos sigue siendo un caos, primero haz una limpieza más profunda. Esta guía parte de que tu sistema ya funciona más o menos bien y ahora necesita un cierre mensual estable. Si antes necesitas la parte de diagnóstico, empieza por [Cómo hacer una auditoría de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-do-a-spending-audit/).
+Si tu historial de movimientos sigue siendo un caos, primero haz una limpieza más profunda. Esta guía parte de que tu sistema ya funciona más o menos bien y ahora necesita un cierre mensual estable. Si antes necesitas la parte de diagnóstico, empieza por [Cómo hacer una auditoría de gastos en 2026](https://nentaf.com/es/blog/how-to-do-a-spending-audit/).
 
 ## Qué abrir antes de empezar
 
@@ -65,7 +65,7 @@ Esas notas te evitan hacer cambios permanentes en las categorías por un mes fue
 
 Si tus datos están repartidos entre apps bancarias, PDF y CSV, consolídalos primero. Esa parte se vuelve mucho más fácil si usas un flujo de importación de extractos en vez de reconstruir el mes de memoria:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## La lista de revisión mensual del presupuesto
 
@@ -92,9 +92,9 @@ Si el ingreso llegó tarde, fue menor o entró con un ritmo distinto al previsto
 
 Si el calendario de cobro te sigue deformando el mes, usa la guía que encaja con tu ritmo de pago:
 
-- [Cómo hacer un presupuesto si cobras cada dos semanas en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-biweekly-paychecks/)
-- [Cómo hacer un presupuesto si cobras cada semana en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-weekly-paychecks/)
-- [Cómo hacer un presupuesto si cobras una vez al mes en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-monthly-paychecks/)
+- [Cómo hacer un presupuesto si cobras cada dos semanas en 2026](https://nentaf.com/es/blog/how-to-budget-biweekly-paychecks/)
+- [Cómo hacer un presupuesto si cobras cada semana en 2026](https://nentaf.com/es/blog/how-to-budget-weekly-paychecks/)
+- [Cómo hacer un presupuesto si cobras una vez al mes en 2026](https://nentaf.com/es/blog/how-to-budget-monthly-paychecks/)
 
 ### 3. Concilia los saldos antes de fiarte de los totales por categoría
 
@@ -112,7 +112,7 @@ Si te saltas la conciliación, puedes pasarte media hora estudiando categorías 
 
 Si el problema es precisamente ese descuadre, usa la guía completa aquí:
 
-- [Cómo conciliar tu presupuesto con tu saldo bancario en 2026](https://expense-budget-tracker.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [Cómo conciliar tu presupuesto con tu saldo bancario en 2026](https://nentaf.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 ### 4. Quita el gasto falso
 
@@ -131,8 +131,8 @@ Son arreglos aburridos, pero evitan que el presupuesto del mes siguiente herede 
 
 Guías relacionadas:
 
-- [Cómo hacer un seguimiento de los reembolsos en tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-refunds-in-your-budget/)
-- [Cómo llevar el control de los gastos reembolsables en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-reimbursable-expenses/)
+- [Cómo hacer un seguimiento de los reembolsos en tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-track-refunds-in-your-budget/)
+- [Cómo llevar el control de los gastos reembolsables en 2026](https://nentaf.com/es/blog/how-to-track-reimbursable-expenses/)
 
 ### 5. Compara lo planificado con lo real por categoría
 
@@ -158,7 +158,7 @@ Esta tabla es un buen ejemplo de cómo leería yo el mes:
 
 Si tus categorías son demasiado vagas para explicar el comportamiento, arregla el sistema de categorías antes de perseguir hábitos:
 
-- [Cómo gestionar un presupuesto personal con categorías de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Cómo gestionar un presupuesto personal con categorías de gastos en 2026](https://nentaf.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ### 6. Separa los desvíos puntuales de los patrones repetidos
 
@@ -196,9 +196,9 @@ Son las categorías que hacen que el mes siguiente parezca injusto incluso cuand
 
 Seguimientos útiles:
 
-- [Cómo llevar el control de las suscripciones en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-subscriptions/)
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
-- [Cómo usar un calendario de facturas para presupuestar en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo llevar el control de las suscripciones en 2026](https://nentaf.com/es/blog/how-to-track-subscriptions/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo usar un calendario de facturas para presupuestar en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ### 8. Ajusta los números del mes siguiente antes de cerrar la pestaña
 
@@ -215,7 +215,7 @@ Intenta salir de la revisión con:
 
 Si el mes salió lo bastante mal como para necesitar un reinicio, usa esta guía después:
 
-- [Cómo reajustar tu presupuesto después de gastar de más en 2026](https://expense-budget-tracker.com/es/blog/how-to-reset-your-budget-after-overspending/)
+- [Cómo reajustar tu presupuesto después de gastar de más en 2026](https://nentaf.com/es/blog/how-to-reset-your-budget-after-overspending/)
 
 ### 9. Anota tres decisiones y para ahí
 
@@ -280,9 +280,9 @@ Yo evitaría esto:
 
 Si alguno de esos te suena, bien. Es normal. La corrección suele ser pequeña.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) resulta especialmente útil para este tipo de **revisión mensual del presupuesto** porque el cierre de mes vive en un solo sitio y no en cuatro:
+[Nentaf](https://nentaf.com/es/) resulta especialmente útil para este tipo de **revisión mensual del presupuesto** porque el cierre de mes vive en un solo sitio y no en cuatro:
 
 - categorías y gasto real
 - saldos de cuentas
@@ -292,7 +292,7 @@ Si alguno de esos te suena, bien. Es normal. La corrección suele ser pequeña.
 
 Esa combinación importa porque las revisiones mensuales se enredan cuando el gasto, los saldos y la planificación futura viven en herramientas separadas.
 
-También encaja bien si no quieres entregar tus datos bancarios a una caja negra propietaria. Expense Budget Tracker es de código abierto, se puede autoalojar y funciona bien para quien prefiere importaciones y conciliación explícita en lugar de una conexión bancaria automática que adivina lo que pasó.
+También encaja bien si no quieres entregar tus datos bancarios a una caja negra propietaria. Nentaf es de código abierto, se puede autoalojar y funciona bien para quien prefiere importaciones y conciliación explícita en lugar de una conexión bancaria automática que adivina lo que pasó.
 
 En la práctica, eso significa que puedes revisar el mes, limpiar el ruido y dejar preparado el siguiente sin ir saltando entre una app bancaria, una hoja de cálculo y un archivo de notas solo para explicar por qué el dinero disponible parece descuadrado.
 

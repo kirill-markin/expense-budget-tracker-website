@@ -318,9 +318,9 @@ keywords:
 
 佣金支付权利与预扣税是两个不同问题。[美国劳工部的佣金概览](https://www.dol.gov/general/topic/wages/commissions)将佣金描述为根据销售额支付的款项，并说明《公平劳动标准法》（FLSA）本身不要求支付佣金。薪酬方案、雇主记录、其他联邦规定和州法律仍可能适用。具体问题应使用对应的权威来源，不要把预算公式当成法律结论。
 
-## Expense Budget Tracker 在这套流程里怎么用
+## Nentaf 在这套流程里怎么用
 
-[Expense Budget Tracker](/zh/features/)可以承载家庭端的佣金预算，但它不是佣金管理或工资核算系统：
+[Nentaf](/zh/features/)可以承载家庭端的佣金预算，但它不是佣金管理或工资核算系统：
 
 - 手动录入已到账的收入和支出
 - 设置每月计划收入与支出，再与实际结果比较

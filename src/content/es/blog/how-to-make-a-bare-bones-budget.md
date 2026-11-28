@@ -63,7 +63,7 @@ Yo empezaría por tres datos aburridos:
 
 Si el historial de movimientos está desperdigado entre varias cuentas bancarias y tarjetas, júntalo primero. Las transacciones importadas son mucho mejores que la memoria cuando el mes ya viene con presión:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026: categorización con IA sin limpiar hojas de cálculo](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026: categorización con IA sin limpiar hojas de cálculo](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 El objetivo no es construir un presupuesto bonito. El objetivo es evitar que el presupuesto te mienta.
 
@@ -129,7 +129,7 @@ No es un orden glamuroso. Es estable.
 
 Si además estás intentando separar el dinero que de verdad te da seguridad del dinero que ya tiene destino, este artículo complementario encaja aquí:
 
-- [Cómo hacer seguimiento de tu fondo de emergencia en 2026: separa el colchón real de los gastos previstos y del saldo pendiente de la tarjeta](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo hacer seguimiento de tu fondo de emergencia en 2026: separa el colchón real de los gastos previstos y del saldo pendiente de la tarjeta](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
 
 ## Tus transferencias no son gastos
 
@@ -170,7 +170,7 @@ Aquí ayuda planificar:
 
 Cuando los ingresos se estabilicen, el siguiente paso es este:
 
-- [Cómo ir un mes por delante en 2026: construye un colchón de un mes sin convertir el presupuesto en ficción](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo ir un mes por delante en 2026: construye un colchón de un mes sin convertir el presupuesto en ficción](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
 
 Ese artículo trata de construir margen. Este trata de protegerlo mientras la presión sigue reciente.
 
@@ -220,11 +220,11 @@ Ese orden reduce la fatiga de decisión. No necesitas veinte reglas ingeniosas m
 
 Si el problema principal es el calendario de cobros más que la caída de ingresos en sí, ese es otro artículo:
 
-- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026: un sistema práctico para facturas, vencimientos y cero margen](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026: un sistema práctico para facturas, vencimientos y cero margen](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja en este tipo de mes porque maneja justo las partes que un presupuesto de mínimos vuelve dolorosamente importantes:
+[Nentaf](https://nentaf.com/es/) encaja en este tipo de mes porque maneja justo las partes que un presupuesto de mínimos vuelve dolorosamente importantes:
 
 - categorías esenciales que puedes recortar deprisa sin perder la estructura del plan
 - saldos reales entre cuentas, para que la posición de caja siga visible

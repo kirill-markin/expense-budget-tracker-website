@@ -17,7 +17,7 @@ Un extracto bancario o de tarjeta de un periodo cerrado puede parecer listo para
 
 La forma segura de **importar extractos bancarios en una aplicación de control de gastos** es conservar el archivo original del banco, dejar que un agente de IA prepare un borrador revisable, aprobar solo las filas que entiendas y conciliar después cada cuenta afectada.
 
-Expense Budget Tracker no tiene una función nativa para subir archivos CSV o PDF con un solo clic ni mantiene una conexión permanente con tu banco. Este flujo de trabajo utiliza un agente de IA externo o un script para leer el extracto e interactuar con la aplicación. El agente procesa el archivo; tú revisas y controlas qué se escribe exactamente en el registro contable.
+Nentaf no tiene una función nativa para subir archivos CSV o PDF con un solo clic ni mantiene una conexión permanente con tu banco. Este flujo de trabajo utiliza un agente de IA externo o un script para leer el extracto e interactuar con la aplicación. El agente procesa el archivo; tú revisas y controlas qué se escribe exactamente en el registro contable.
 
 ![Un trabajador postal revisa un lote de paquetes en una puerta de clasificación, con un duplicado apartado](/blog/how-to-import-bank-statements-into-an-expense-tracker-v2.png)
 
@@ -66,7 +66,7 @@ La descripción original y el importe del extracto siguen siendo importantes des
 Para un agente que se ejecute en una terminal o un script HTTP directo, empieza con:
 
 ```text
-GET https://api.expense-budget-tracker.com/v1/
+GET https://api.nentaf.com/v1/
 ```
 
 Sigue la respuesta de descubrimiento, completa el flujo de autenticación mediante el código enviado por correo electrónico y guarda fuera de la memoria del chat la clave `ApiKey` de larga duración que recibas. Las solicitudes autenticadas usan `Authorization: ApiKey <key>`. La [guía de configuración del agente](/es/docs/agent-setup/) explica todo el proceso de conexión.
@@ -84,7 +84,7 @@ No copies en un script de importación una lista de columnas tomada de este art�
 Como alternativa, un cliente con soporte para MCP puede conectarse a:
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 Esta ruta utiliza OAuth en el navegador en lugar de una clave `ApiKey`. Solicita el alcance `expenses:read` para usar `list_workspaces`, `get_schema` y `sql_query`. Añade el alcance opcional `expenses:write` solo cuando el cliente esté listo para llamar a `sql_execute`. La [guía del conector MCP](/es/docs/mcp-connector/) explica la conexión y el modelo de aprobación.
@@ -192,14 +192,14 @@ La condición para detenerse es sencilla: si alguna cuenta tiene una diferencia 
 
 Esta es una **aplicación de control de gastos sin vincular cuentas bancarias**, pero eso no garantiza que el extracto permanezca en tu equipo.
 
-El cliente de IA o el proveedor del modelo que elijas puede procesar el CSV o PDF y el texto financiero que contiene. Revisa las condiciones de tratamiento de datos de ese proveedor y concédele solo el acceso al archivo que necesite para el trabajo. En el flujo documentado aquí, el agente envía solicitudes SQL y operaciones de escritura estructuradas y aprobadas a la aplicación, y recibe a cambio determinadas filas estructuradas. El archivo original del extracto no se sube a Expense Budget Tracker.
+El cliente de IA o el proveedor del modelo que elijas puede procesar el CSV o PDF y el texto financiero que contiene. Revisa las condiciones de tratamiento de datos de ese proveedor y concédele solo el acceso al archivo que necesite para el trabajo. En el flujo documentado aquí, el agente envía solicitudes SQL y operaciones de escritura estructuradas y aprobadas a la aplicación, y recibe a cambio determinadas filas estructuradas. El archivo original del extracto no se sube a Nentaf.
 
-Alojar Expense Budget Tracker por tu cuenta no implica alojar también el agente de IA, la herramienta de OCR ni el proveedor del modelo. Son sistemas independientes, cada uno con su propio perímetro de datos. Si tu prioridad es evitar el acceso bancario permanente, lee [cómo puede funcionar una aplicación de presupuesto sin vincular cuentas bancarias](/es/blog/budget-app-without-bank-linking/) y elige cada parte del flujo de trabajo en consecuencia.
+Alojar Nentaf por tu cuenta no implica alojar también el agente de IA, la herramienta de OCR ni el proveedor del modelo. Son sistemas independientes, cada uno con su propio perímetro de datos. Si tu prioridad es evitar el acceso bancario permanente, lee [cómo puede funcionar una aplicación de presupuesto sin vincular cuentas bancarias](/es/blog/budget-app-without-bank-linking/) y elige cada parte del flujo de trabajo en consecuencia.
 
 ## Un prompt que puedes reutilizar
 
 ```text
-Importa en Expense Budget Tracker el extracto bancario o de tarjeta del periodo cerrado
+Importa en Nentaf el extracto bancario o de tarjeta del periodo cerrado
 indicado en [file path or attachment]. Corresponde al espacio de trabajo [name], a la
 cuenta [name] y al periodo [dates].
 
@@ -210,7 +210,7 @@ tabla de revisión de este artículo y conserva la referencia de origen, la desc
 modificar, el importe original, el importe normalizado del registro contable y las dudas de
 cada fila contabilizada.
 
-Para HTTP directo, empieza en https://api.expense-budget-tracker.com/v1/, sigue su
+Para HTTP directo, empieza en https://api.nentaf.com/v1/, sigue su
 respuesta de descubrimiento, usa la clave ApiKey de larga duración devuelta o ya guardada, confirma
 /me y el espacio de trabajo exacto, inspecciona /v1/schema y consulta mediante /v1/sql/query.
 Para MCP, usa list_workspaces, get_schema y sql_query con expenses:read; solicita

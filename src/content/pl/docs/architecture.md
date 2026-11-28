@@ -46,6 +46,6 @@ Zmienna środowiskowa `AUTH_MODE` pozwala wybrać jeden z dwóch trybów:
 
 Klienci wysyłający żądania programowo zaczynają od publicznego punktu końcowego z opisem API `GET /v1/`. Agent uwierzytelnia się w domenie logowania jednorazowym kodem weryfikacyjnym z e-maila i otrzymuje klucz ApiKey o długim okresie ważności. Następnie wykonuje operacje SQL przez API dla agentów udostępniane przez API Gateway.
 
-Klienci obsługujący MCP łączą się osobno przez `https://mcp.expense-budget-tracker.com/mcp`. Połączenia obsługuje osobne API typu HTTP w API Gateway i funkcja MCP Lambda. Użytkownik przyznaje dostęp przez OAuth w przeglądarce w domenie uwierzytelniania.
+Klienci obsługujący MCP łączą się osobno przez `https://mcp.nentaf.com/mcp`. Połączenia obsługuje osobne API typu HTTP w API Gateway i funkcja MCP Lambda. Użytkownik przyznaje dostęp przez OAuth w przeglądarce w domenie uwierzytelniania.
 
 Każdy użytkownik otrzymuje odizolowany obszar roboczy. Reguły RLS sprawdzają członkostwo przy każdym zapytaniu, także przy żądaniach SQL wysyłanych przez API.

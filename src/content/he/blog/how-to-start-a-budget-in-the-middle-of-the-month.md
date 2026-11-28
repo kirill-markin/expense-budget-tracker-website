@@ -70,7 +70,7 @@ keywords:
 
 אם הצד של החשבונות כבר מבולגן, המדריך המשלים הזה מתאים בדיוק לכאן:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 אתם לא מנסים להוכיח שהחודש היה מסודר. אתם מנסים לבנות מהיתרות שבאמת קיימות היום.
 
@@ -90,7 +90,7 @@ keywords:
 
 אם היסטוריית התנועות מפוזרת בין דפי חשבון או קובצי ייצוא, תכניסו אותה קודם:
 
-- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 אתם לא צריכים שחזור היסטורי מושלם. אתם צריכים להכניס מספיק מהחודש האמיתי כדי שהיתרות, סיכומי ההוצאות וההתחייבויות שעוד לפניכם יפסיקו לסתור זה את זה.
 
@@ -118,7 +118,7 @@ keywords:
 
 הסיבוך המרכזי הוא כרטיסי אשראי. יכול להיות שרכישה כבר נרשמה החודש, בזמן שההשפעה על המזומן תופיע מאוחר יותר כתשלום לכרטיס. תשאירו את הרכישה ואת התשלום המאוחר מחוברים לוגית, במקום להתייחס לתשלום כאילו הוא חיוב מפתיע חדש:
 
-- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-credit-cards/)
+- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-budget-with-credit-cards/)
 
 הגדרת תקציב באמצע החודש נעשית הרבה יותר פשוטה ברגע שאותו כסף מפסיק לעשות שתי עבודות.
 
@@ -171,7 +171,7 @@ keywords:
 
 אם מועדי חיוב הם חלק מהלחץ, תכניסו גם את תצוגת הלוח:
 
-- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 הפיצול הזה עושה שני דברים מועילים. הוא מונע מכם לממן את העבר, והוא מראה אם מצב המזומן הנוכחי מספיק למה שנשאר מהחודש בלי אופטימיות מזויפת.
 
@@ -195,7 +195,7 @@ keywords:
 
 אם היתרות והתקציב ממשיכים להתווכח, תפתרו את זה מוקדם:
 
-- [איך ליישב בין התקציב ליתרת הבנק שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [איך ליישב בין התקציב ליתרת הבנק שלכם ב-2026](https://nentaf.com/he/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 זו לא עבודה זוהרת. זו העבודה שהופכת תקציב של אמצע חודש מ"רעיון נחמד" למשהו שאפשר עדיין לסמוך עליו גם בשבוע הבא.
 
@@ -227,13 +227,13 @@ keywords:
 
 אם המטרה הרחבה יותר היא להפסיק לפתוח כל חודש כשהוא כבר בתנועה, זה המאמר הנכון להמשך:
 
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
 המאמר ההוא עוסק בבניית מרווח נשימה. המאמר הזה עוסק בלהחזיר שליטה לחודש הנוכחי בלי לשכתב את החצי הראשון שלו.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**איך להתחיל תקציב באמצע החודש** כי זרימת העבודה הזאת דורשת שני דברים באותו זמן:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**איך להתחיל תקציב באמצע החודש** כי זרימת העבודה הזאת דורשת שני דברים באותו זמן:
 
 - תצוגה ברורה של מה שכבר קרה
 - דרך מעשית לממן את מה שעדיין צריך לקרות

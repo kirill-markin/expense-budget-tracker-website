@@ -15,7 +15,7 @@ keywords:
 
 Intuit 的 [Mint 当前页面](https://mint.intuit.com/how-mint-works)会把想继续使用熟悉功能的 Mint 用户引导至 Credit Karma。这是一条托管服务路线，却没有回答许多有技术背景的前 Mint 用户更关心的问题：多年积累的预算数据接下来该存在哪里？怎样迁移，才不会悄悄改变账户余额？
 
-如果比起自动连接银行，你更看重数据所有权、可核查的账本和经过审慎控制的导入流程，那么 [Expense Budget Tracker](https://expense-budget-tracker.com/) 是一个可靠的**自托管 Mint 替代方案**。它不是拿来即用的 Mint 克隆版：既不会自动连接银行，也不会与 Mint 同步。你需要逐笔记录交易，或者导入自己保留下来的数据，再核查结果。
+如果比起自动连接银行，你更看重数据所有权、可核查的账本和经过审慎控制的导入流程，那么 [Nentaf](https://nentaf.com/) 是一个可靠的**自托管 Mint 替代方案**。它不是拿来即用的 Mint 克隆版：既不会自动连接银行，也不会与 Mint 同步。你需要逐笔记录交易，或者导入自己保留下来的数据，再核查结果。
 
 这正是选择时需要权衡的核心。如果你希望账户无需自己操作就能自动更新，请选择以银行数据聚合为核心的产品。如果你想让财务系统运行在自己的 Postgres 数据库上，能够逐行检查数据，并按自己的方式实现自动化，那么这条路线更合适。
 
@@ -25,10 +25,10 @@ Intuit 的 [Mint 当前页面](https://mint.intuit.com/how-mint-works)会把想�
 
 | 你最看重什么 | 更合适的方向 | 原因 |
 |---|---|---|
-| 自动连接银行，日常几乎不用操作 | 托管式聚合工具 | Expense Budget Tracker 不会自动同步银行数据 |
-| 本地或自托管数据库 | Expense Budget Tracker | Docker Compose 配置会在你掌控的基础设施上运行 Web 应用和 Postgres |
-| 无需自行运维服务器的应用 | 托管版 Expense Budget Tracker | 无需本地配置，即可使用托管的账本和预算功能 |
-| 可核查的余额和转账 | Expense Budget Tracker | 账户余额由账本记录求和得出，转账也保留为明确的账本变动 |
+| 自动连接银行，日常几乎不用操作 | 托管式聚合工具 | Nentaf 不会自动同步银行数据 |
+| 本地或自托管数据库 | Nentaf | Docker Compose 配置会在你掌控的基础设施上运行 Web 应用和 Postgres |
+| 无需自行运维服务器的应用 | 托管版 Nentaf | 无需本地配置，即可使用托管的账本和预算功能 |
+| 可核查的余额和转账 | Nentaf | 账户余额由账本记录求和得出，转账也保留为明确的账本变动 |
 | 一键复现 Mint 的所有旧功能 | 不能预设任何方案都能做到 | 迁移全部历史记录前，先测试你实际用过的工作流 |
 
 正因如此，**开源 Mint 替代方案**未必适合所有人。自托管带来掌控权，也意味着升级、备份、安全和恢复都要由你负责。[自托管指南](/docs/self-hosting/)从 Docker Compose 入门配置讲起，也介绍了面向生产环境的 AWS 部署方案。
@@ -37,7 +37,7 @@ Intuit 的 [Mint 当前页面](https://mint.intuit.com/how-mint-works)会把想�
 
 安全迁移应该从理解目标数据模型开始，而不是先盯着 CSV 的各个字段。
 
-Expense Budget Tracker 将财务数据存储在 Postgres 中。它的 `accounts` 视图由账本记录推导而来，并非单独维护的一张余额表。每条账本记录都包含账户、带符号金额和账户原币，类型则是 `income`、`spend` 或 `transfer` 三者之一。
+Nentaf 将财务数据存储在 Postgres 中。它的 `accounts` 视图由账本记录推导而来，并非单独维护的一张余额表。每条账本记录都包含账户、带符号金额和账户原币，类型则是 `income`、`spend` 或 `transfer` 三者之一。
 
 这样做有一个实际好处：仪表盘数字不对时，你无法直接覆盖当前余额，因为余额是账本中所有变动的总和。导入错误因此始终看得见，也能修正；但反过来，漏掉的期初余额也不会凭空出现。
 
@@ -51,7 +51,7 @@ Expense Budget Tracker 将财务数据存储在 Postgres 中。它的 `accounts`
 
 在让代理或脚本获得写入权限前，先写下映射规则：
 
-| 来源概念 | Expense Budget Tracker 中的目标 | 需要做出的决定 |
+| 来源概念 | Nentaf 中的目标 | 需要做出的决定 |
 |---|---|---|
 | Mint 账户 | 账本记录使用的稳定 `account_id` | 为每个真实账户选定一个 ID 和账户原币；导入中途不要更改该 ID |
 | 交易 | `ledger_entries` 中的一行 | 统一日期、带符号金额、币种，以及 `income` 或 `spend` 类型 |
@@ -79,7 +79,7 @@ Expense Budget Tracker 将财务数据存储在 Postgres 中。它的 `accounts`
 
 对大多数迁移来说，一个已结束的账单周期更适合作为试点。选择该账单的期初日期，并记录这个时间点的来源余额。
 
-Expense Budget Tracker 没有单独的期初余额字段或账本类型。如果你需要它从第一天起就显示真实余额，可以在第一笔导入交易之前人为补入一条标记清楚的账本记录。资产的正余额可以记为一条正数 `income`；信用卡或负债的负余额可以记为一条负数 `spend`。
+Nentaf 没有单独的期初余额字段或账本类型。如果你需要它从第一天起就显示真实余额，可以在第一笔导入交易之前人为补入一条标记清楚的账本记录。资产的正余额可以记为一条正数 `income`；信用卡或负债的负余额可以记为一条负数 `spend`。
 
 只要报表的日期范围包含这一天，该记录仍会计入收入或支出。把它紧挨着放在切换点之前，使用 `Opening balance` 之类的类别，在备注中写明来源账单和日期，并从切换点之后开始分析正常收入和支出。清楚的标签能让这条过渡记录便于审计，却不会自动将它排除在报表之外。如果切换点之前的报表也必须准确，导入完整历史记录才是更安全的数据模型。
 
@@ -180,13 +180,13 @@ Expense Budget Tracker 没有单独的期初余额字段或账本类型。如果
 
 ### 客户端支持时，使用托管 MCP 连接器
 
-将支持 OAuth 的远程 MCP 客户端连接到 `https://mcp.expense-budget-tracker.com/mcp`。必需的 `expenses:read` 权限范围涵盖工作区发现、schema 检查和查询。只有客户端确实需要修改数据时，才申请可选的 `expenses:write` 权限范围。
+将支持 OAuth 的远程 MCP 客户端连接到 `https://mcp.nentaf.com/mcp`。必需的 `expenses:read` 权限范围涵盖工作区发现、schema 检查和查询。只有客户端确实需要修改数据时，才申请可选的 `expenses:write` 权限范围。
 
 这为迁移提供了一道实用的安全边界：先用读取权限检查 schema 和现有记录，再为已经审核的批次批准写入权限。[MCP 连接器指南](/docs/mcp-connector/)介绍了连接方式和工具流程。
 
 ### 终端代理或直接调用 HTTP 时，使用 Agent API
 
-从 `GET https://api.expense-budget-tracker.com/v1/` 开始。服务发现响应会引导代理完成邮箱验证、工作区选择和 schema 检查，并使用受限的 SQL 端点。经过身份验证的请求使用长期有效的 `ApiKey`。
+从 `GET https://api.nentaf.com/v1/` 开始。服务发现响应会引导代理完成邮箱验证、工作区选择和 schema 检查，并使用受限的 SQL 端点。经过身份验证的请求使用长期有效的 `ApiKey`。
 
 [Agent API 设置指南](/docs/agent-setup/)是最简短的入门路径，[API 参考](/docs/api/)则介绍了读写端点。要求代理在写入前展示拟定的映射和确切批次，写入后再查询新增记录和余额。
 
@@ -196,7 +196,7 @@ MCP OAuth 令牌与 Agent API 密钥是两种独立凭据，既不能互换，�
 
 ## 这款开源 Mint 替代方案适合谁
 
-如果你需要以下能力，Expense Budget Tracker 会比较合适：
+如果你需要以下能力，Nentaf 会比较合适：
 
 - 以 Postgres 作为唯一可信的数据源
 - 可以选择托管版或自行部署
@@ -214,7 +214,7 @@ MCP OAuth 令牌与 Agent API 密钥是两种独立凭据，既不能互换，�
 
 ## 常见问题
 
-### Expense Budget Tracker 可以直接替代 Mint 吗？
+### Nentaf 可以直接替代 Mint 吗？
 
 不能直接替代。它涵盖账户、账本记录、预算、转账、多币种报表、托管应用和自托管，但不会复现 Mint 的后台银行数据聚合，也不提供实时 Mint 连接。
 
@@ -240,4 +240,4 @@ MCP OAuth 令牌与 Agent API 密钥是两种独立凭据，既不能互换，�
 
 只要迁移边界清晰，这些问题都能处理：保留原始资料、映射数据模型、一次导入一个账户、用账户原币核对，并在数字不一致时立即停止。
 
-如果这套流程正符合你对 **2026 年 Mint 替代方案**的期待，可以[打开托管版应用](https://app.expense-budget-tracker.com/)进行托管测试，或按照[自托管指南](/docs/self-hosting/)自行运行系统。在交给它任何数据之前，你也可以先检查[源代码](https://github.com/kirill-markin/expense-budget-tracker)。
+如果这套流程正符合你对 **2026 年 Mint 替代方案**的期待，可以[打开托管版应用](https://app.nentaf.com/)进行托管测试，或按照[自托管指南](/docs/self-hosting/)自行运行系统。在交给它任何数据之前，你也可以先检查[源代码](https://github.com/kirill-markin/expense-budget-tracker)。

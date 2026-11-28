@@ -7,6 +7,10 @@ import {
   getPagePathFromHtmlPathname,
   getPagePathFromMarkdownPathname,
 } from "./lib/markdownAssetPaths";
+import { LEGACY_SITE_URL, SITE_URL } from "./lib/site";
+
+const SITE_HOST = new URL(SITE_URL).hostname;
+const LEGACY_SITE_HOST = new URL(LEGACY_SITE_URL).hostname;
 
 function getMarkdownAlternatePathname(pathname: string): string {
   return getMarkdownRoutePathname(getPagePathFromHtmlPathname(pathname));
@@ -16,9 +20,9 @@ export function proxy(request: NextRequest): NextResponse {
   const { pathname } = request.nextUrl;
   const host = request.headers.get("host") ?? "";
 
-  if (host === "www.expense-budget-tracker.com") {
+  if (host === `www.${SITE_HOST}` || host === `www.${LEGACY_SITE_HOST}`) {
     const redirectUrl = request.nextUrl.clone();
-    redirectUrl.host = "expense-budget-tracker.com";
+    redirectUrl.host = host === `www.${SITE_HOST}` ? SITE_HOST : LEGACY_SITE_HOST;
     return NextResponse.redirect(redirectUrl, 308);
   }
 

@@ -62,7 +62,7 @@ keywords:
 
 אם היסטוריית העסקאות מפוזרת בין כמה חשבונות וכרטיסים, קודם כול מאחדים אותה. עסקאות מיובאות הרבה יותר טובות מהזיכרון כשגם ככה החודש כבר לחוץ:
 
-- [איך לייבא דפי בנק לתוך מעקב הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי בנק לתוך מעקב הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 המטרה אינה לבנות תקציב יפה.
 
@@ -132,7 +132,7 @@ keywords:
 
 אם אתם גם מנסים להפריד בין מזומן בטוח באמת לבין כסף שכבר יועד למשהו אחר, המאמר המשלים הזה מתאים בדיוק לכאן:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
 
 ## העברות אינן הוצאות
 
@@ -173,7 +173,7 @@ keywords:
 
 כשההכנסה מתייצבת, זה הצעד הבא:
 
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
 המאמר ההוא עוסק בבניית מרווח נשימה.
 
@@ -227,11 +227,11 @@ keywords:
 
 אם הבעיה העיקרית היא יותר תזמון המשכורות מאשר עצם הירידה בהכנסה, זה כבר מאמר אחר:
 
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים במיוחד לחודשים כאלה, כי הוא מטפל בדברים שתקציב הישרדותי הופך לחשובים מאוד:
+[Nentaf](https://nentaf.com/he/) מתאים במיוחד לחודשים כאלה, כי הוא מטפל בדברים שתקציב הישרדותי הופך לחשובים מאוד:
 
 - קטגוריות הכרחיות שאפשר לקצץ מהר בלי לאבד את מבנה התוכנית
 - יתרות אמיתיות בין חשבונות, כך שמצב המזומן נשאר גלוי

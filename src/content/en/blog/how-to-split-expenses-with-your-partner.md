@@ -88,7 +88,7 @@ Base the settlement on actual shared spending, not the plan. If the month closes
 
 The original $4,000 is household spending once. The $350 only changes who carried it. Recording the settlement as fresh income for A or another expense for B overstates the totals.
 
-Expense Budget Tracker has exactly three ledger kinds: `income`, `spend`, and `transfer`.
+Nentaf has exactly three ledger kinds: `income`, `spend`, and `transfer`.
 
 When both accounts are in one workspace:
 
@@ -115,7 +115,7 @@ The [monthly budget review checklist](/blog/how-to-do-a-monthly-budget-review/) 
 
 ## What the product does—and what it does not
 
-[Expense Budget Tracker's features](/features/) support the recordkeeping: shared workspaces, multiple accounts, a monthly planned-versus-actual budget grid, ledger-derived balances, first-class transfers, and multi-currency accounts. The product does not connect to or sync bank accounts. It also cannot decide what is fair, enforce a partner's payment, or turn workspace access into ownership of a real bank account.
+[Nentaf's features](/features/) support the recordkeeping: shared workspaces, multiple accounts, a monthly planned-versus-actual budget grid, ledger-derived balances, first-class transfers, and multi-currency accounts. The product does not connect to or sync bank accounts. It also cannot decide what is fair, enforce a partner's payment, or turn workspace access into ownership of a real bank account.
 
 This is budgeting guidance, not legal advice. A “shared” label in a tracker does not determine ownership, liability, or rights to money; account agreements and local law do.
 

@@ -209,7 +209,7 @@ En répartissant ce montant sur dix mois de classe, vous obtenez la contribution
 
 `461,50 $ ÷ 10 = 46,15 $ par mois`
 
-Une contribution fixe est plus facile à retenir. Il faut toutefois disposer d’un solde suffisant au départ pour couvrir un mois coûteux en début d’année. Une [petite réserve pour dépenses prévues (en anglais)](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) peut absorber cet écart. Si votre trésorerie est serrée, gardez les montants calculés mois par mois selon le calendrier.
+Une contribution fixe est plus facile à retenir. Il faut toutefois disposer d’un solde suffisant au départ pour couvrir un mois coûteux en début d’année. Une [petite réserve pour dépenses prévues (en anglais)](https://nentaf.com/blog/how-to-track-sinking-funds/) peut absorber cet écart. Si votre trésorerie est serrée, gardez les montants calculés mois par mois selon le calendrier.
 
 ## Comparer le coût d’un repas apporté et celui de la cantine
 
@@ -234,7 +234,7 @@ Face à un déjeuner de cantine à 3,25 $, le repas apporté coûte ici 1,10 $
 
 Les prix des courses, le nombre de portions par paquet, la taille des portions, les pertes et le tarif de l’école peuvent inverser le résultat. Prenez des tickets récents et divisez le prix de chaque paquet par le nombre de portions que votre foyer en tire effectivement. Vous tenez ainsi compte des pertes habituelles dans le coût d’un déjeuner.
 
-Cette comparaison des coûts laisse de côté la valeur nutritionnelle des repas. Le [guide du budget courses en 2026 (en anglais)](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) propose une méthode pour calculer vos dépenses alimentaires mensuelles à partir de vos achats.
+Cette comparaison des coûts laisse de côté la valeur nutritionnelle des repas. Le [guide du budget courses en 2026 (en anglais)](https://nentaf.com/blog/how-to-budget-groceries/) propose une méthode pour calculer vos dépenses alimentaires mensuelles à partir de vos achats.
 
 ## Vérifier l’accès aux repas gratuits ou à tarif réduit en 2026–2027
 
@@ -262,7 +262,7 @@ Délimitez clairement votre budget cantine en y incluant ces dépenses.
 
 Les ingrédients des repas apportés entrent généralement dans les courses, car vous les achetez en même temps que les aliments consommés à la maison. Ajoutez une étiquette temporaire si vous voulez comparer précisément le coût du repas apporté et celui de la cantine. Classez les boîtes à repas, les gourdes et les contenants réutilisables dans les fournitures de rentrée.
 
-Le [guide du budget de rentrée 2026 (en anglais)](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/) distingue les achats d’août des dépenses qui continuent pendant l’année.
+Le [guide du budget de rentrée 2026 (en anglais)](https://nentaf.com/blog/how-to-budget-for-back-to-school/) distingue les achats d’août des dépenses qui continuent pendant l’année.
 
 ## Suivre le compte de cantine sans compter deux fois la dépense
 
@@ -294,7 +294,7 @@ Cette méthode montre le solde d’ouverture, les versements, les repas consomm�
 | L’enfant achète un déjeuner à 3,25 $ | Déjà compté lors du versement | Dépense de repas scolaires de 3,25 $ |
 | Solde de cantine en fin de mois | À consulter sur le portail | À calculer à partir des écritures enregistrées |
 
-Si vous comptez à la fois la recharge de 50 $ et les repas payés avec cette somme comme dépenses, vous comptez deux fois le même argent. Le [guide du budget avec plusieurs comptes bancaires en 2026 (en anglais)](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) explique le même principe pour les transferts dans un budget de foyer.
+Si vous comptez à la fois la recharge de 50 $ et les repas payés avec cette somme comme dépenses, vous comptez deux fois le même argent. Le [guide du budget avec plusieurs comptes bancaires en 2026 (en anglais)](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) explique le même principe pour les transferts dans un budget de foyer.
 
 ## Vérifier le budget une fois par mois
 
@@ -308,11 +308,11 @@ Si vous comptez à la fois la recharge de 50 $ et les repas payés avec cette s
 
 Identifiez la raison d’un écart avant de changer le budget suivant. Une absence, une semaine supplémentaire de repas apportés et des achats réguliers de collations sont trois cas différents. Un mois de 22 jours de classe ne suffit pas à définir le budget des mois suivants.
 
-Le [guide du budget mensuel en 2026 (en anglais)](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) applique la même comparaison des montants prévus et réels au reste du budget du foyer.
+Le [guide du budget mensuel en 2026 (en anglais)](https://nentaf.com/blog/how-to-make-a-monthly-budget/) applique la même comparaison des montants prévus et réels au reste du budget du foyer.
 
-## Suivre ces dépenses dans Expense Budget Tracker
+## Suivre ces dépenses dans Nentaf
 
-[Expense Budget Tracker](/fr/features/) permet de créer une catégorie mensuelle de repas scolaires avec des montants prévus et réels. L’application calcule le solde de chaque compte à partir des écritures comptables. Les transferts entre les comptes que vous suivez restent distincts des dépenses.
+[Nentaf](/fr/features/) permet de créer une catégorie mensuelle de repas scolaires avec des montants prévus et réels. L’application calcule le solde de chaque compte à partir des écritures comptables. Les transferts entre les comptes que vous suivez restent distincts des dépenses.
 
 Avec le suivi simple, enregistrez uniquement les recharges et les frais du portail comme dépenses. Avec le suivi détaillé, suivez le solde de cantine dans un compte distinct, enregistrez la recharge comme transfert, imputez les frais du portail au compte courant et enregistrez les repas consommés comme dépenses. Pour connaître le détail des achats, reportez-vous au portail de l’école et saisissez ces écritures dans l’application. Elle ne reçoit pas les montants facturés par le portail.
 

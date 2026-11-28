@@ -7,17 +7,17 @@ description: شارك رابط الاكتشاف هذا مع Claude Code أو Cod
 
 شارك هذا الرابط كما هو:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 يمثّل هذا الرابط مستند الاكتشاف العام الرسمي لوكلاء الذكاء الاصطناعي. ومن خلاله يعرف الوكيل كيف يبدأ تدفّق المصادقة، وما نقاط النهاية التي يجب استدعاؤها لاحقًا، وما آلية المصادقة التي يجب استخدامها بعد تسجيل الدخول، وأين يجد مخطط وقت التشغيل والتنفيذ مفتوح المصدر.
 
-يشرح هذا الدليل الاتصال المباشر عبر Agent API لوكلاء الطرفية وعملاء HTTP. إذا كان عميلك يدعم MCP، فاستخدم بدلًا منه [موصّل MCP](/ar/docs/mcp-connector/) المستضاف؛ إذ يتصل بـ `https://mcp.expense-budget-tracker.com/mcp` ويصرّح بالوصول تفاعليًا عبر OAuth في المتصفح، من دون مسار إنشاء `ApiKey` الموضح هنا.
+يشرح هذا الدليل الاتصال المباشر عبر Agent API لوكلاء الطرفية وعملاء HTTP. إذا كان عميلك يدعم MCP، فاستخدم بدلًا منه [موصّل MCP](/ar/docs/mcp-connector/) المستضاف؛ إذ يتصل بـ `https://mcp.nentaf.com/mcp` ويصرّح بالوصول تفاعليًا عبر OAuth في المتصفح، من دون مسار إنشاء `ApiKey` الموضح هنا.
 
 ## ما الذي يفعله المستخدم
 
 1. افتح Claude Code أو Codex أو OpenClaw أو أي وكيل آخر يستطيع تنفيذ طلبات HTTP.
-2. اطلب من الوكيل الاتصال بـ Expense Budget Tracker باستخدام `https://api.expense-budget-tracker.com/v1/`.
-3. عندما يطلب الوكيل عنوان بريد إلكتروني، أدخل البريد الذي تستخدمه مع Expense Budget Tracker.
+2. اطلب من الوكيل الاتصال بـ Nentaf باستخدام `https://api.nentaf.com/v1/`.
+3. عندما يطلب الوكيل عنوان بريد إلكتروني، أدخل البريد الذي تستخدمه مع Nentaf.
 4. افحص صندوق الوارد لديك بحثًا عن الرمز المكوّن من 8 أرقام.
 5. أرسل هذا الرمز إلى الوكيل.
 6. اسمح للوكيل بحفظ `ApiKey` المعادة خارج ذاكرة الدردشة، ثم تابِع مهمة الاستيراد أو الاستعلام أو إعداد الميزانية.
@@ -28,20 +28,20 @@ description: شارك رابط الاكتشاف هذا مع Claude Code أو Cod
 
 التسلسل الكامل هو:
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. يقرأ استجابة الاكتشاف ويتبع الإجراءات التي يعيدها الخادم بدلًا من افتراض الخطوات التالية مسبقًا
 3. يرسل `POST` يتضمن بريد المستخدم إلى `bootstrapUrl` المعاد
 4. يتلقى `otpSessionToken` وإجراء `verify_code`
 5. يطلب من المستخدم رمز البريد الإلكتروني المكوّن من 8 أرقام
-6. يرسل `POST` يتضمن `code` و`otpSessionToken` و`label` للاتصال إلى `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. يرسل `POST` يتضمن `code` و`otpSessionToken` و`label` للاتصال إلى `https://auth.nentaf.com/api/agent/verify-code`
 7. يتلقى `ApiKey` جديدة
 8. يحفظ هذا المفتاح خارج ذاكرة الدردشة، ويفضّل أن يكون تحت الاسم `EXPENSE_BUDGET_TRACKER_API_KEY`
-9. ينفّذ `GET https://api.expense-budget-tracker.com/v1/me` مع `Authorization: ApiKey <key>`
-10. ينفّذ `GET https://api.expense-budget-tracker.com/v1/workspaces`
+9. ينفّذ `GET https://api.nentaf.com/v1/me` مع `Authorization: ApiKey <key>`
+10. ينفّذ `GET https://api.nentaf.com/v1/workspaces`
 11. إذا لزم الأمر، ينشئ مساحة عمل عبر `POST /v1/workspaces`
 12. يحفظ مساحة عمل افتراضية عبر `POST /v1/workspaces/{workspaceId}/select`
-13. يفحص العلاقات المسموح بها عبر `GET https://api.expense-budget-tracker.com/v1/schema`
-14. يقرأ البيانات عبر `POST https://api.expense-budget-tracker.com/v1/sql/query` ويرسل عمليات الكتابة الموافق عليها عبر `POST https://api.expense-budget-tracker.com/v1/sql/execute`
+13. يفحص العلاقات المسموح بها عبر `GET https://api.nentaf.com/v1/schema`
+14. يقرأ البيانات عبر `POST https://api.nentaf.com/v1/sql/query` ويرسل عمليات الكتابة الموافق عليها عبر `POST https://api.nentaf.com/v1/sql/execute`
 
 اختيار مساحة العمل يتم صراحةً، لكنه ليس إجراءً مؤقتًا بلا أثر. بعد `POST /v1/workspaces/{workspaceId}/select` تُحفَظ مساحة العمل المحددة لهذا المفتاح، لذلك يمكن لطلبات `/v1/sql/query` و`/v1/sql/execute` اللاحقة ألا ترسل `X-Workspace-Id`. ومع ذلك، يمكنك الاستمرار في إرسال `X-Workspace-Id` لتجاوز مساحة العمل المحفوظة في طلب محدد. نقطة التوافق `POST /v1/sql` مخصّصة فقط للبرامج النصية الذرية متعددة التعليمات، وليست للقراءة أو الكتابة المعتادة.
 
@@ -64,7 +64,7 @@ description: شارك رابط الاكتشاف هذا مع Claude Code أو Cod
 ابدأ بهذا:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 ثم اتبع الإجراءات التي يعيدها الخادم. لا تفترض أي خطوات لاحقة مسبقًا ما دامت وثيقة الاكتشاف توفّرها بالفعل.
@@ -81,21 +81,21 @@ curl https://api.expense-budget-tracker.com/v1/
 ### Claude Code
 
 ```text
-اتصل بـ Expense Budget Tracker باستخدام https://api.expense-budget-tracker.com/v1/.
+اتصل بـ Nentaf باستخدام https://api.nentaf.com/v1/.
 استخدم بريدي الإلكتروني عند الحاجة، واطلب مني الرمز المكوّن من 8 أرقام، واحفظ ApiKey المعادة خارج ذاكرة الدردشة، ثم استورد أحدث كشف حساب بنكي لدي من ~/Downloads.
 ```
 
 ### Codex
 
 ```text
-استخدم https://api.expense-budget-tracker.com/v1/ للاتصال بحسابي في Expense Budget Tracker.
+استخدم https://api.nentaf.com/v1/ للاتصال بحسابي في Nentaf.
 اطلب بريدي الإلكتروني، وانتظر رمز البريد الإلكتروني، واحفظ المفتاح، وافحص /schema، ثم اعرض أحدث معاملاتي.
 ```
 
 ### OpenClaw
 
 ```text
-اتصل بنفسك بـ Expense Budget Tracker عبر https://api.expense-budget-tracker.com/v1/.
+اتصل بنفسك بـ Nentaf عبر https://api.nentaf.com/v1/.
 بعد تسجيل الدخول، اعرض مساحات العمل المتاحة لي، واحفظ إحداها كمساحة افتراضية لهذا المفتاح، ثم استورد ملف CSV الجديد الذي رفعته.
 ```
 

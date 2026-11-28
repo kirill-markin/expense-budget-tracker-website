@@ -43,7 +43,7 @@ keywords:
 
 这才是一份务实的**大学总就读成本预算**的核心。
 
-贷款最好单独显示。贷款确实可以补上缺口，但它不会让这一学年变便宜。它只是把一部分成本挪到了未来的预算里，所以把它和其他计划分开看会更清楚，之后也更容易和[2026 年如何为学生贷款还款做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-student-loan-payments/)区分开来。
+贷款最好单独显示。贷款确实可以补上缺口，但它不会让这一学年变便宜。它只是把一部分成本挪到了未来的预算里，所以把它和其他计划分开看会更清楚，之后也更容易和[2026 年如何为学生贷款还款做预算](https://nentaf.com/zh/blog/how-to-budget-for-student-loan-payments/)区分开来。
 
 下面是一个直接一点的例子：
 
@@ -75,7 +75,7 @@ keywords:
 - 购买教材的时间窗
 - 往返出行日期
 
-这和[2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)的逻辑完全一样。大学从来都不是一张巨额账单，而是一串挤在一起的日期。
+这和[2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)的逻辑完全一样。大学从来都不是一张巨额账单，而是一串挤在一起的日期。
 
 例如：
 
@@ -110,7 +110,7 @@ keywords:
 
 如果计划从 6 月就开始，那不管你心理上有没有准备好，6 月都已经是大学预算的一部分。
 
-这也是账户结构开始变得重要的地方。如果学费用的钱放在一个账户里，生活费放在另一个账户里，而父母还在两边来回转钱，那就把这条资金路径明确写出来。[2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)里的习惯在这里同样适用：先决定学费现金放在哪个账户等候、由哪个账户付款给学校，以及哪些转账必须在门户截止日前完成。
+这也是账户结构开始变得重要的地方。如果学费用的钱放在一个账户里，生活费放在另一个账户里，而父母还在两边来回转钱，那就把这条资金路径明确写出来。[2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)里的习惯在这里同样适用：先决定学费现金放在哪个账户等候、由哪个账户付款给学校，以及哪些转账必须在门户截止日前完成。
 
 ## 把学费和那些永远不会出现在门户里的成本分开
 
@@ -133,7 +133,7 @@ keywords:
 1. 到底有多少钱是要付给学校的
 2. 除了学校账单，这个学期本身还要花多少钱
 
-其中有些类别，和[2026 年如何为开学季做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-back-to-school/)有重叠，但大学是这个问题的放大版。它会跨更多月份、更多账户，有时还跨两个家庭。
+其中有些类别，和[2026 年如何为开学季做预算](https://nentaf.com/zh/blog/how-to-budget-for-back-to-school/)有重叠，但大学是这个问题的放大版。它会跨更多月份、更多账户，有时还跨两个家庭。
 
 ## 让 529 资金和真实的合格支出对上时点
 
@@ -225,11 +225,11 @@ keywords:
 
 如果秋季缓冲目标是 1,100 美元，而你还有 5 个月可以准备，那就是每个月存 220 美元。3 月份看起来也许有点烦，但总比 8 月为了同样的 1,100 美元临时手忙脚乱好多了。
 
-这正是[2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)该发挥作用的地方。它会把原本集中在某个学期爆发的可预见支出，变成可管理的月度任务。
+这正是[2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)该发挥作用的地方。它会把原本集中在某个学期爆发的可预见支出，变成可管理的月度任务。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 适合这套工作流，因为大学相关支出本来就更像一个真实的现金流项目，而不是一个你看一眼年度总数就忘掉的数字。
+[Nentaf](https://nentaf.com/zh/features/) 适合这套工作流，因为大学相关支出本来就更像一个真实的现金流项目，而不是一个你看一眼年度总数就忘掉的数字。
 
 比较实用的设置通常很直接：
 

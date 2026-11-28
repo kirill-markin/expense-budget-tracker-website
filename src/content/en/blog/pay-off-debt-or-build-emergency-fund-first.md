@@ -67,8 +67,8 @@ If the answer to one or two is no, the real issue is not debt strategy. The mont
 
 If that is the current problem, these are the better articles to read first:
 
-- [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/)
-- [How to Make a Bare-Bones Budget in 2026](https://expense-budget-tracker.com/blog/how-to-make-a-bare-bones-budget/)
+- [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/)
+- [How to Make a Bare-Bones Budget in 2026](https://nentaf.com/blog/how-to-make-a-bare-bones-budget/)
 
 ## A starter emergency fund usually comes before aggressive payoff
 
@@ -88,7 +88,7 @@ If any of those instantly goes back on a card, your payoff plan is too exposed.
 
 This is where people get weirdly heroic about debt. They send everything to the balance, feel responsible for two weeks, then one annoying expense hits and the card grows again. That is not momentum. That is a loop.
 
-If you want the tracking side of that cash buffer, read [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/).
+If you want the tracking side of that cash buffer, read [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/).
 
 ## The real tradeoff is fragility first, interest second
 
@@ -127,8 +127,8 @@ That last part matters more than people think. If annual insurance, car maintena
 
 Two useful companion reads here:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## When I would lean harder into debt payoff
 
@@ -151,7 +151,7 @@ That is also where the payoff method matters more:
 - avalanche if you want faster math
 - snowball if behavior and momentum matter more for you
 
-If the debt-tracking side is the bottleneck, read [How to Track Credit Card Debt Payoff in 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/).
+If the debt-tracking side is the bottleneck, read [How to Track Credit Card Debt Payoff in 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/).
 
 ## A 100/0 answer is usually too dramatic
 
@@ -200,8 +200,8 @@ There is also the ugly middle ground: regular spending goes on the card, the pay
 
 If that is the real issue, fix the operating stress first:
 
-- [How to Budget With Credit Cards in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
-- [How to Budget Monthly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-monthly-paychecks/)
+- [How to Budget With Credit Cards in 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
+- [How to Budget Monthly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-monthly-paychecks/)
 
 ## A practical example
 
@@ -228,9 +228,9 @@ Once that first cushion is real, I would flip the mix:
 
 That can feel slower on paper. In real life it is often faster, because the plan stops collapsing every time the month gets rude.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://app.expense-budget-tracker.com) is useful here because **pay off debt or build emergency fund first** is mostly a visibility problem before it becomes a behavior problem.
+[Nentaf](https://app.nentaf.com) is useful here because **pay off debt or build emergency fund first** is mostly a visibility problem before it becomes a behavior problem.
 
 You need to see the same month from a few angles at once:
 
@@ -240,9 +240,9 @@ You need to see the same month from a few angles at once:
 - debt payments and ordinary spending in the same operating view
 - dashboards that show how balances and spending are moving over time
 
-That is also why the [features page](https://expense-budget-tracker.com/features/) matters. The product is strongest when you are trying to decide whether the next extra dollar should protect the month or attack the debt, and you do not want that answer spread across three apps and two bank tabs.
+That is also why the [features page](https://nentaf.com/features/) matters. The product is strongest when you are trying to decide whether the next extra dollar should protect the month or attack the debt, and you do not want that answer spread across three apps and two bank tabs.
 
-If you want to use it, start with the [web app](https://app.expense-budget-tracker.com/). If you want to inspect the code first, the source is on [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+If you want to use it, start with the [web app](https://app.nentaf.com/). If you want to inspect the code first, the source is on [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
 
 ## The rule I would keep
 

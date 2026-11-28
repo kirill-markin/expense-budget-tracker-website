@@ -216,7 +216,7 @@ I would usually split it at least like this:
 
 Receipts matter more here than usual because reimbursements, HSA use, and family cost-sharing all get murky fast.
 
-[Expense Budget Tracker](/) fits well here because it lets you keep the leave budget tied to real expenses instead of a spreadsheet promise. You can set up separate categories for medical, childcare, caregiver, and household support spending; plan bills by date; track what actually cleared; keep receipts attached to the right expense; watch your emergency fund balance move in plain view; and log private or manual expenses even when you do not want every charge flowing in automatically.
+[Nentaf](/) fits well here because it lets you keep the leave budget tied to real expenses instead of a spreadsheet promise. You can set up separate categories for medical, childcare, caregiver, and household support spending; plan bills by date; track what actually cleared; keep receipts attached to the right expense; watch your emergency fund balance move in plain view; and log private or manual expenses even when you do not want every charge flowing in automatically.
 
 If your categories need cleanup before you start, [How to Manage Personal Budget with Expense Categories in 2026](/blog/how-to-manage-personal-budget-with-expense-categories/) helps with that setup. If medical spending will run through an HSA, [How to Track HSA Expenses and Receipts in 2026](/blog/how-to-track-hsa-expenses-and-receipts/) is the next step.
 

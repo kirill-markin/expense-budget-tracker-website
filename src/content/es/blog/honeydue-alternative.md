@@ -65,7 +65,7 @@ Ahí es donde una **aplicación de presupuesto para parejas** deja de centrarse 
 
 Si lo que más le importa es el presupuesto compartido, comience aquí también:
 
-- [Mejor aplicación de presupuesto para parejas en 2026](https://expense-budget-tracker.com/es/blog/best-budget-app-for-couples/)
+- [Mejor aplicación de presupuesto para parejas en 2026](https://nentaf.com/es/blog/best-budget-app-for-couples/)
 
 ## La mejor alternativa no es "las parejas financian con una charla más agradable"
 
@@ -85,7 +85,7 @@ Es el que guarda un modelo más honesto de:
 - cuáles son los saldos ahora
 - qué cambió este mes en comparación con la situación general del hogar
 
-Es por eso que [Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja mejor una vez que el dinero compartido se vuelve más real. El producto se basa en cuentas, saldos, transferencias, categorías e informes dentro del mismo sistema.
+Es por eso que [Nentaf](https://nentaf.com/es/) encaja mejor una vez que el dinero compartido se vuelve más real. El producto se basa en cuentas, saldos, transferencias, categorías e informes dentro del mismo sistema.
 
 Eso suena menos romántico que "finanzas de pareja".
 
@@ -104,7 +104,7 @@ Eso significa:
 - una fuente de verdad para saldos y transacciones
 - Menos deriva en hojas de cálculo privadas fuera de la aplicación.
 
-Expense Budget Tracker maneja esto a través de invitaciones y espacios de trabajo compartidos.
+Nentaf maneja esto a través de invitaciones y espacios de trabajo compartidos.
 
 Esa es una mejor base a largo plazo para una **aplicación de presupuesto compartido** que tratar de mantener un hogar sincronizado a través de una capa de producto más liviana mientras la lógica financiera real sigue siendo confusa.
 
@@ -136,7 +136,7 @@ Es por eso que la **importación de extractos bancarios** es tan importante aqu�
 
 Si ese es tu principal dolor, este artículo va más allá:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## La multidivisa rompe muchos "presupuestos de pareja simples"
 
@@ -154,7 +154,7 @@ El modelo más tranquilo es más sencillo:
 - mantener los saldos vinculados a la cuenta real
 - convertir más tarde al informar
 
-Expense Budget Tracker sigue ese modelo. Primero mantiene la verdad de la transacción y luego informa en la moneda elegida.
+Nentaf sigue ese modelo. Primero mantiene la verdad de la transacción y luego informa en la moneda elegida.
 
 Esto no es sólo una preferencia técnica.
 
@@ -162,7 +162,7 @@ Por eso las cifras siguen siendo creíbles.
 
 Si la vida multidivisa es la razón por la que su herramienta actual parece escasa, lea esto a continuación:
 
-- [Presupuesto multidivisa para expatriados en 2026](https://expense-budget-tracker.com/es/blog/multi-currency-budgeting-for-expats/)
+- [Presupuesto multidivisa para expatriados en 2026](https://nentaf.com/es/blog/multi-currency-budgeting-for-expats/)
 
 ## El código abierto es importante porque las finanzas compartidas se convierten en infraestructura doméstica
 
@@ -184,7 +184,7 @@ Esa es una respuesta más saludable a la búsqueda de **aplicaciones de presupue
 
 Si la propiedad es lo más importante, profundice aquí:
 
-- [Rastreador de presupuesto Open Source autoalojado para desarrolladores](https://expense-budget-tracker.com/es/blog/self-hosted-open-source-budget-tracker-for-developers/)
+- [Rastreador de presupuesto Open Source autoalojado para desarrolladores](https://nentaf.com/es/blog/self-hosted-open-source-budget-tracker-for-developers/)
 
 ## Entonces, ¿cuál es la mejor alternativa a Honeydue en 2026?
 
@@ -194,10 +194,10 @@ Si sus finanzas ahora involucran espacios de trabajo compartidos, saldos reales,
 
 Es un modelo diferente.
 
-Es por eso que [Expense Budget Tracker](https://expense-budget-tracker.com/es/) es una **alternativa Honeydue** más fuerte en 2026. No porque intente imitar a Honeydue a la perfección. Porque se construye alrededor de las partes de las finanzas compartidas que importan más una vez que la relación ya no es decidir si presupuestar, sino decidir si confiar en el sistema debajo del presupuesto.
+Es por eso que [Nentaf](https://nentaf.com/es/) es una **alternativa Honeydue** más fuerte en 2026. No porque intente imitar a Honeydue a la perfección. Porque se construye alrededor de las partes de las finanzas compartidas que importan más una vez que la relación ya no es decidir si presupuestar, sino decidir si confiar en el sistema debajo del presupuesto.
 
 Si quieres explorar esa dirección:
 
-- [Abre la aplicación](https://app.expense-budget-tracker.com/)
-- [Lea la guía de introducción](https://expense-budget-tracker.com/es/docs/getting-started/)
+- [Abre la aplicación](https://app.nentaf.com/)
+- [Lea la guía de introducción](https://nentaf.com/es/docs/getting-started/)
 - [Ver la fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

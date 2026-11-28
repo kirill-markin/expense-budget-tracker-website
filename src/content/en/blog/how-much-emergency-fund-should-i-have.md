@@ -236,7 +236,7 @@ This is also why the emergency fund should connect to the rest of the budget ins
 
 ## Keep the number tied to a real budget
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is useful here for one practical reason: it keeps the emergency-fund target attached to the actual budget.
+[Nentaf](https://nentaf.com/) is useful here for one practical reason: it keeps the emergency-fund target attached to the actual budget.
 
 That means you can:
 
@@ -262,4 +262,4 @@ For many households, the practical answer is:
 
 That is a more useful answer to **how much emergency fund should I have** than a random savings milestone with no context behind it.
 
-If you want to manage that target inside a real budget instead of a vague savings promise, [Expense Budget Tracker](https://expense-budget-tracker.com/) gives you the practical setup: track essential expenses, separate true emergency cash from planned savings, and see how many months of protection you actually have.
+If you want to manage that target inside a real budget instead of a vague savings promise, [Nentaf](https://nentaf.com/) gives you the practical setup: track essential expenses, separate true emergency cash from planned savings, and see how many months of protection you actually have.

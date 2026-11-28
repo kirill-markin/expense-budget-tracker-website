@@ -149,6 +149,6 @@ A category plan only helps when the records underneath it mean what they say.
 - A credit card payment is not a second copy of purchases already recorded from the card.
 - Reconcile account balances so the remaining category amount is backed by real money.
 
-[Expense Budget Tracker's features](/features/) support this workflow with a monthly planned-versus-actual budget grid, ledger-derived balances for each account, and transfers kept separate from income and spending. It does not passively sync bank accounts, choose categories for you, give financial advice, or enforce the allowance. You still need to enter transactions manually or direct an authenticated agent to import them, review the records, and decide what each category means.
+[Nentaf's features](/features/) support this workflow with a monthly planned-versus-actual budget grid, ledger-derived balances for each account, and transfers kept separate from income and spending. It does not passively sync bank accounts, choose categories for you, give financial advice, or enforce the allowance. You still need to enter transactions manually or direct an authenticated agent to import them, review the records, and decide what each category means.
 
 If you want to build the plan there, the [getting started guide](/docs/getting-started/) covers the hosted and self-hosted options.

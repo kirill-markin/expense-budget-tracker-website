@@ -4,6 +4,7 @@ import { getAvailableDocIndexLocales, getAvailableDocLocales } from "@/lib/docs"
 import type { AppLocale } from "@/lib/i18n/config";
 import { getSiteMessages } from "@/lib/i18n/messages";
 import { getLocalizedPath } from "@/lib/i18n/routing";
+import { SITE_NAME } from "@/lib/site";
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import styles from "./Footer.module.css";
 
@@ -77,7 +78,7 @@ export const Footer = ({
         </div>
         <div className={styles.bottom}>
           <div className={styles.bottomMeta}>
-            <span className={styles.copyright}>{year} Expense Budget Tracker</span>
+            <span className={styles.copyright}>{year} {SITE_NAME}</span>
             <div className={styles.attribution}>
               <span className={styles.attributionLine}>
                 {messages.footer.builtBy} ·{" "}

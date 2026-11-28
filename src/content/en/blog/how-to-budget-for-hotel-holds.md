@@ -95,6 +95,6 @@ A disappearing pending row doesn't prove the bill was canceled. Chase's [transac
 
 Match the final receipt to the posted charge, then [reconcile the account](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) against its posted balance. Investigate unexplained differences. Two posted charges may be duplicates; a pending hold beside one posted charge doesn't establish duplicate spending.
 
-In Expense Budget Tracker, enter the verified final charge once as negative spending in your travel category, using the actual account, currency, and posting date. Keep holds in the external watchlist. The app's ledger balance isn't a live bank-available balance or an automated hotel-hold monitor.
+In Nentaf, enter the verified final charge once as negative spending in your travel category, using the actual account, currency, and posting date. Keep holds in the external watchlist. The app's ledger balance isn't a live bank-available balance or an automated hotel-hold monitor.
 
 If the hold outlasts the timing given for your booking, contact the hotel with the receipt and ask about the authorization release. Ask the issuer what still affects availability. Close the watchlist item when the final charge is accounted for and the hold is resolved. No balancing expense, refund, or income entry is needed just to make a pending row disappear.

@@ -1,6 +1,6 @@
 ---
 title: "2026 年 5 款 Quicken 替代方案：按使用场景选择"
-description: "从银行同步、投资、桌面使用、隐私和迁移路径等方面，对比 Moneydance、Monarch Money、GnuCash、Actual Budget 和 Expense Budget Tracker。"
+description: "从银行同步、投资、桌面使用、隐私和迁移路径等方面，对比 Moneydance、Monarch Money、GnuCash、Actual Budget 和 Nentaf。"
 date: "2026-03-17"
 updated: "2026-09-12"
 image: "/blog/quicken-alternatives-migration-readers.png"
@@ -21,7 +21,7 @@ keywords:
 - **Monarch Money** 适合想通过已关联账户，在现代化托管仪表盘中管理家庭财务的人。
 - **GnuCash** 适合想用免费开源桌面会计软件，并且愿意采用复式记账的人。
 - **Actual Budget** 适合偏好本地优先信封预算法的人；它支持多种交易文件，也可选择通过服务提供商同步银行数据。
-- **Expense Budget Tracker** 适合看重可核查的原币种总账、共享工作区和智能体访问，并且愿意按需导入交易、不依赖银行自动同步的人。
+- **Nentaf** 适合看重可核查的原币种总账、共享工作区和智能体访问，并且愿意按需导入交易、不依赖银行自动同步的人。
 
 没有任何一款软件适合所有 Quicken 用户。先根据使用场景缩小范围，再在迁移数据前仔细核对导出格式对照表。
 
@@ -35,7 +35,7 @@ keywords:
 | [Monarch Money](https://help.monarch.com/hc/en-us/articles/360048393352-Connection-issues) | 想连接金融机构，并减少桌面软件维护工作的家庭用户 | 通过数据聚合服务连接账户；交易记录和历史余额需要分别用 CSV 导入 | 可追踪已连接账户的持仓；连接不完整时可手动记录持仓或余额 | 托管式网页与移动端服务 | 把需要保留的历史数据转换为交易 CSV 和余额 CSV；持仓需另行设置 |
 | [GnuCash](https://www.gnucash.org/features.phtml) | 需要免费开源桌面会计，以及对账、报表、投资和多币种功能的人 | 可导入 QIF、OFX/QFX 和 CSV；网上银行需单独配置，与文件导入不是同一套流程 | 股票和共同基金账户、投资组合报表及价格获取 | 在 Windows、macOS 和 Linux 上运行的本地桌面应用 | 使用 Quicken 的 QIF 导出和 GnuCash 的 QIF 导入助手，再单独核对投资数据 |
 | [Actual Budget](https://actualbudget.org/) | 想用本地优先、开源信封预算法的人 | 可导入 QIF、OFX、QFX、CSV 和 CAMT；在 `actual-server` 上可选择服务提供商同步，但需要手动触发 | 不提供类似 Quicken 的完整投资功能 | 本地应用，也可选择通过 Actual 服务器同步 | 导入 QIF 交易历史，或逐个账户导入最新的 OFX/QFX 文件 |
-| [Expense Budget Tracker](/features/) | 需要原币种记账、共享工作区，以及托管或自托管方案的可编程总账用户 | 手动录入，或由智能体协助导入对账单；不支持银行自动同步 | 不提供投资或退休规划功能 | 托管式网页应用，或开源自托管部署 | 将 Quicken 报表或最新的银行/信用卡导出文件作为审核后的输入；不提供 Quicken 文件直接导入器 |
+| [Nentaf](/features/) | 需要原币种记账、共享工作区，以及托管或自托管方案的可编程总账用户 | 手动录入，或由智能体协助导入对账单；不支持银行自动同步 | 不提供投资或退休规划功能 | 托管式网页应用，或开源自托管部署 | 将 Quicken 报表或最新的银行/信用卡导出文件作为审核后的输入；不提供 Quicken 文件直接导入器 |
 
 这张表按使用场景比较，而不是给产品打分。桌面会计软件和托管式家庭财务仪表盘解决的是两类问题，哪怕它们都能显示活期账户余额。
 
@@ -92,13 +92,13 @@ Actual 支持本文中最丰富的交易文件格式：[QIF、OFX、QFX、CSV �
 
 如果本地优先的信封预算法和灵活的对账单导入，比 Quicken 的投资、税务和账单管理套件更重要，可以选择 Actual。
 
-### Expense Budget Tracker：总账透明、可核查
+### Nentaf：总账透明、可核查
 
-Expense Budget Tracker 会以交易发生时的原币种保存每条总账记录，只在读取数据生成报表时换算金额。自己账户之间的转账也会作为独立的转账记录保存。它还提供共享工作区、托管的 [MCP 连接器](/docs/mcp-connector/)、直接的 Agent API，以及开源自托管方案。
+Nentaf 会以交易发生时的原币种保存每条总账记录，只在读取数据生成报表时换算金额。自己账户之间的转账也会作为独立的转账记录保存。它还提供共享工作区、托管的 [MCP 连接器](/docs/mcp-connector/)、直接的 Agent API，以及开源自托管方案。
 
 它的产品边界很明确：不提供银行自动同步和投资功能，也不能直接导入 QDF、QXF 或 QIF。你可以手动录入交易，也可以把银行对账单或信用卡导出文件交给智能体，先检查智能体准备写入的记录，再批准入账。[对账单导入指南](/blog/how-to-import-bank-statements-into-an-expense-tracker/)介绍了这套审核与对账流程；[不连接银行账户的预算应用](/blog/budget-app-without-bank-linking/)则解释了这种做法在隐私和维护方面的取舍。
 
-如果你真正需要的是总账可追溯、多种原币种、共享工作区、智能体工作流或自托管，可以选择 Expense Budget Tracker。在承担相关运维工作前，建议先阅读[面向开发者的自托管指南](/blog/self-hosted-open-source-budget-tracker-for-developers/)。
+如果你真正需要的是总账可追溯、多种原币种、共享工作区、智能体工作流或自托管，可以选择 Nentaf。在承担相关运维工作前，建议先阅读[面向开发者的自托管指南](/blog/self-hosted-open-source-budget-tracker-for-developers/)。
 
 ## Quicken 的哪些导出格式能迁移到哪些产品？
 
@@ -108,7 +108,7 @@ Expense Budget Tracker 会以交易发生时的原币种保存每条总账记录
 
 以上规则适用于 Quicken Classic for Windows。Quicken Classic for Mac 的菜单和可用格式不同，因此选定迁移方式前，先确认你安装的版本究竟能导出哪些内容。
 
-| 来自 Quicken 或金融机构的数据源 | Moneydance | Monarch Money | GnuCash | Actual Budget | Expense Budget Tracker |
+| 来自 Quicken 或金融机构的数据源 | Moneydance | Monarch Money | GnuCash | Actual Budget | Nentaf |
 |---|---|---|---|---|---|
 | 正在使用的 `.QDF` 文件 | [Moneydance 无法读取 Quicken 原生文件](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif)；必须先从 Quicken 导出 | 没有文档说明可直接导入 | 没有文档说明可直接导入 | 没有文档说明可直接导入 | 不支持直接导入 |
 | `.QXF` 传输文件 | [Moneydance 表示无法读取 QXF](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif)；应改用当前 Quicken 版本能够提供的 QIF 导出 | 没有文档说明可直接导入；需要通过 CSV 重建所需历史数据 | 没有文档说明可直接导入；应改用 QIF 或交易文件 | 没有文档说明可直接导入；应改用 QIF 或交易文件 | 不支持直接导入 |
@@ -128,7 +128,7 @@ Quicken 自己的[导出指南](https://info.quicken.com/win/export-data-from-qu
 2. **盘点总账之外的工作。** 列出已连接账户、投资、定期交易、账单流程、附件、税务报表、自定义报表、币种，以及企业或出租物业数据。给每一项安排明确去处，或者决定继续留在 Quicken 中。
 3. **选择一个已有结清账期的非投资账户。** 一张包含退款和转账的活期账户或信用卡对账单，比过于干净的样本更能发现问题。
 4. **只选一种数据源。** 针对一个对账单周期，只使用 Quicken 导出或金融机构的最新导出文件。记下期初余额、期末余额和交易笔数。
-5. **使用随时可以删除的测试环境。** 新建 Moneydance 或 GnuCash 数据文件、测试账户、单独的 Actual 预算、临时的 Monarch 手动账户，或新的 Expense Budget Tracker 工作区。不要直接在你已经依赖的目标环境里测试。
+5. **使用随时可以删除的测试环境。** 新建 Moneydance 或 GnuCash 数据文件、测试账户、单独的 Actual 预算、临时的 Monarch 手动账户，或新的 Nentaf 工作区。不要直接在你已经依赖的目标环境里测试。
 6. **先导入一小批数据。** 10～20 笔类型各异的交易，就足以暴露收支正负颠倒、日期错误、收款方缺失、分类问题和重复项处理方式。
 7. **核对每笔交易的含义，不要只看总额。** 检查收支正负、日期、币种、拆分交易、退款和转账。两条错误记录可能恰好相互抵消，让期末余额看起来仍然正确。
 8. **核对完整周期。** 让目标产品的期末余额与所选数据源一致，并解释每一处差异。然后再比较你实际会用到的报表或预算视图。
@@ -140,6 +140,6 @@ Quicken 自己的[导出指南](https://info.quicken.com/win/export-data-from-qu
 
 如果你想要最接近 Quicken 的桌面体验，以及官方文档支持的 QIF 迁移路径，可以选择 Moneydance。需要托管式账户聚合和家庭财务仪表盘，选 Monarch。需要开源桌面会计和可靠的 QIF 迁移路径，选 GnuCash。需要本地优先的信封预算法和灵活的交易导入，选 Actual。
 
-如果你明确需要透明总账、原币种记录、共享工作区和可编程访问，可以选择 Expense Budget Tracker。普通用户可从[托管应用](https://app.expense-budget-tracker.com/)开始。终端或 AI 智能体应先访问 [`https://app.expense-budget-tracker.com/api/agent`](https://app.expense-budget-tracker.com/api/agent)；返回的发现信息中会包含当前 Agent API 的基础地址、身份验证路径、MCP 端点和支持的操作。
+如果你明确需要透明总账、原币种记录、共享工作区和可编程访问，可以选择 Nentaf。普通用户可从[托管应用](https://app.nentaf.com/)开始。终端或 AI 智能体应先访问 [`https://app.nentaf.com/api/agent`](https://app.nentaf.com/api/agent)；返回的发现信息中会包含当前 Agent API 的基础地址、身份验证路径、MCP 端点和支持的操作。
 
 真正合适的替代方案，应该尽可能完整地保留你的实际工作流程，同时尽量少留下不易察觉的功能缺口。在新产品成功核对一个已结算周期、并且总账之外的每项工作都有妥善去处前，请保留原始 Quicken 文件。

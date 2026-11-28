@@ -48,7 +48,7 @@ keywords:
 
 但手续费通常不是在月度总额失控的那一刻出现的。它更常发生在一个 7 天左右的窗口里，在那里，时间顺序比月平均数更重要。
 
-如果你这个月整体上本来就很紧，也可以顺便看这篇：[2026 年月光族怎么做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)。那篇讨论的是整体余量过薄的问题。这篇更聚焦在如何在手续费真正发生前，把那次具体的透支拦下来。
+如果你这个月整体上本来就很紧，也可以顺便看这篇：[2026 年月光族怎么做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)。那篇讨论的是整体余量过薄的问题。这篇更聚焦在如何在手续费真正发生前，把那次具体的透支拦下来。
 
 ## 用真实余额，而不是银行 App 里最好看的那个数字
 
@@ -67,7 +67,7 @@ keywords:
 
 不同银行对待处理交易、冻结、借记卡预授权，以及存款到账时间的处理方式都不一样。真正有用的做法，不是猜哪个标签才是“神奇的正确答案”，而是看这个账户在已知的待处理项目和近期账单都陆续入账之后，能不能安全撑住。
 
-这时，这篇文章会很有帮助：[2026 年如何让预算和银行余额对上](https://expense-budget-tracker.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)。所谓对账，本质上就是停止把一段差额想成“应该没事吧”，而是承认它很可能正是一笔手续费的起点。
+这时，这篇文章会很有帮助：[2026 年如何让预算和银行余额对上](https://nentaf.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)。所谓对账，本质上就是停止把一段差额想成“应该没事吧”，而是承认它很可能正是一笔手续费的起点。
 
 如果你想用一个更简单的规则，那我会用这个：
 
@@ -91,7 +91,7 @@ keywords:
 
 如果未来 7 天本来就撑不过去，那么这个月剩下的部分暂时还没有讨论价值。
 
-这也是为什么，账单日历的重要性比很多人以为的更高。预算可以告诉你水电分类里已经留了钱，但你的活期账户仍然可能在 11 号那天直接撞上问题。[2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/) 会更深入地展开这一层时间顺序问题。
+这也是为什么，账单日历的重要性比很多人以为的更高。预算可以告诉你水电分类里已经留了钱，但你的活期账户仍然可能在 11 号那天直接撞上问题。[2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/) 会更深入地展开这一层时间顺序问题。
 
 最朴素的问题其实只有一个：在新钱真正到账之前，究竟有哪些钱会先从这个账户里流出去？
 
@@ -159,7 +159,7 @@ keywords:
 
 这个顺序很重要，因为透支很少是单独发生的一件事。它通常出现在几笔都很正常的开销，同时去争抢同一小段现金，而你又没有足够早地做优先级安排的时候。
 
-如果这个月已经紧到连刚需之间都开始互相挤压，那就应该尽快切换到刚需优先模式。这种时候，最适合配合阅读的是这篇：[2026 年如何制定极简生存预算](https://expense-budget-tracker.com/zh/blog/how-to-make-a-bare-bones-budget/)。
+如果这个月已经紧到连刚需之间都开始互相挤压，那就应该尽快切换到刚需优先模式。这种时候，最适合配合阅读的是这篇：[2026 年如何制定极简生存预算](https://nentaf.com/zh/blog/how-to-make-a-bare-bones-budget/)。
 
 ## 缓冲不需要看起来很厉害，它只需要有一个明确任务
 
@@ -182,7 +182,7 @@ keywords:
 
 如果你现在余量本来就不大，先在脑子里把这笔钱标记成“防透支保护层”。先让它把这一件事做好，再考虑把五件事都压给它。
 
-这和这篇文章里的思路很接近，只是规模更小一些：[2026 年如何把预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)。你不需要先拥有整整一个月的缓冲，才能从一层小缓冲里获益。有时候，先保住一周，就已经是很大的改善。
+这和这篇文章里的思路很接近，只是规模更小一些：[2026 年如何把预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)。你不需要先拥有整整一个月的缓冲，才能从一层小缓冲里获益。有时候，先保住一周，就已经是很大的改善。
 
 ## 如果总额没问题，只是顺序不对，就调整账单时间和账户路径
 
@@ -207,7 +207,7 @@ keywords:
 
 CFPB 关于银行账户的消费者指引在这里很有参考价值，因为透支保护规则并不完全一致，是否选择加入某些服务，也会影响借记卡和 ATM 交易被怎样处理。这个设置本身并不能修好一套原本就脆弱的现金流系统，但它确实值得单独确认。
 
-如果问题本身就和多个账户有关，更具体的对应文章是这篇：[2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)。
+如果问题本身就和多个账户有关，更具体的对应文章是这篇：[2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)。
 
 ## 在资金缺口真正出现前，先给自己定一条缺口规则
 
@@ -249,7 +249,7 @@ CFPB 关于银行账户的消费者指引在这里很有参考价值，因为透
 
 你需要的是一套能重复执行的检查，让时间顺序上的风险在它还不值得紧张的时候，就先被看见。
 
-Expense Budget Tracker 在这里能起到很实用的作用。它把月度预算表格、账户余额、转账、分类和仪表盘放在一个地方，更容易让你把计划和实际放在一起比较，而不用在一堆银行标签页和零散笔记之间来回切换。如果你是第一次搭这套流程，可以先看[功能页面](https://expense-budget-tracker.com/zh/features/)和[入门指南](https://expense-budget-tracker.com/zh/docs/getting-started/)。
+Nentaf 在这里能起到很实用的作用。它把月度预算表格、账户余额、转账、分类和仪表盘放在一个地方，更容易让你把计划和实际放在一起比较，而不用在一堆银行标签页和零散笔记之间来回切换。如果你是第一次搭这套流程，可以先看[功能页面](https://nentaf.com/zh/features/)和[入门指南](https://nentaf.com/zh/docs/getting-started/)。
 
 软件不能替你做判断。
 
@@ -267,7 +267,7 @@ Expense Budget Tracker 在这里能起到很实用的作用。它把月度预算
 
 如果你想把这套方法周边的相关部分一起补齐，下一步最值得读的是这些：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [2026 年如何让预算和银行余额对上](https://expense-budget-tracker.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
-- [2026 年如何制定极简生存预算](https://expense-budget-tracker.com/zh/blog/how-to-make-a-bare-bones-budget/)
-- [2026 年月光族怎么做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何让预算和银行余额对上](https://nentaf.com/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [2026 年如何制定极简生存预算](https://nentaf.com/zh/blog/how-to-make-a-bare-bones-budget/)
+- [2026 年月光族怎么做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)

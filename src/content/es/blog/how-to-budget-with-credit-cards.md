@@ -33,7 +33,7 @@ Empieza por incluir tanto la cuenta corriente como la tarjeta de crédito en el 
 
 Si la tarjeta queda fuera del sistema, una salida de la cuenta corriente no basta para conservar el detalle de supermercado, transporte y hogar. Puedes introducir a mano las compras hechas con la tarjeta, pero necesitas un criterio coherente sobre qué cuentas controla el presupuesto antes de clasificar el pago posterior. La regla general se explica en [¿Las transferencias bancarias cuentan como gastos?](/blog/do-bank-transfers-count-as-expenses/).
 
-Expense Budget Tracker aplica esta convención exacta en el libro mayor:
+Nentaf aplica esta convención exacta en el libro mayor:
 
 - Cada fila guarda un importe con signo en una cuenta. Un evento dividido usa varias filas que, sumadas, coinciden exactamente con el movimiento contabilizado en esa cuenta.
 - `amount` es negativo cuando el valor sale de una cuenta y positivo cuando entra.
@@ -42,7 +42,7 @@ Expense Budget Tracker aplica esta convención exacta en el libro mayor:
 - Un pago entre una cuenta corriente y una tarjeta incluidas en el seguimiento usa dos filas `transfer` con el mismo `event_id`; las dos categorías son `NULL`.
 - La cuadrícula del presupuesto calcula el gasto real por categoría a partir de las filas `spend`, no de las filas `transfer`.
 
-Esta convención de signos es específica de Expense Budget Tracker. Antes de copiar los números a otra aplicación u hoja de cálculo, comprueba cómo representa los pasivos y los reembolsos.
+Esta convención de signos es específica de Nentaf. Antes de copiar los números a otra aplicación u hoja de cálculo, comprueba cómo representa los pasivos y los reembolsos.
 
 ## Un ejemplo desde el cierre del extracto hasta el pago automático
 
@@ -99,7 +99,7 @@ El saldo restante de `-$32` en la tarjeta corresponde a la cena del nuevo ciclo.
 
 ### El presupuesto solo cuenta el gasto una vez
 
-Expense Budget Tracker invierte el signo de los importes de las filas `spend` al calcular el gasto real. Estos son los resultados por categoría de septiembre:
+Nentaf invierte el signo de los importes de las filas `spend` al calcular el gasto real. Estos son los resultados por categoría de septiembre:
 
 | Categoría | Cálculo | Gasto real de septiembre |
 | --- | --- | ---: |
@@ -155,7 +155,7 @@ Sigue esta rutina:
 
 No añadas una fila de ajuste solo para hacer cuadrar el saldo. Busca la compra, el duplicado, el reembolso, la comisión o la transferencia que falta. [Cómo conciliar tu presupuesto con tu saldo bancario](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) explica el proceso cuenta por cuenta.
 
-Si el documento de origen es un CSV, un PDF o una captura de pantalla, Expense Budget Tracker no dispone de un importador nativo de archivos. La [guía para importar extractos](/blog/how-to-import-bank-statements-into-an-expense-tracker/) describe un flujo dirigido por el usuario y asistido por un agente, con una tabla de revisión, comprobaciones de duplicados, una vista previa exacta de los datos que se van a guardar, aprobación, nueva consulta de las filas y conciliación.
+Si el documento de origen es un CSV, un PDF o una captura de pantalla, Nentaf no dispone de un importador nativo de archivos. La [guía para importar extractos](/blog/how-to-import-bank-statements-into-an-expense-tracker/) describe un flujo dirigido por el usuario y asistido por un agente, con una tabla de revisión, comprobaciones de duplicados, una vista previa exacta de los datos que se van a guardar, aprobación, nueva consulta de las filas y conciliación.
 
 ## Registra aparte los movimientos que sí son costes reales
 
@@ -195,11 +195,11 @@ Esta guía está pensada para el uso normal de una tarjeta cuando el efectivo di
 
 Si necesitas que llegue el próximo salario para cubrir compras que ya hiciste, quizá estés usando el [desfase de caja de la tarjeta de crédito](/blog/how-to-get-off-the-credit-card-float/). Si arrastras saldo, continúa registrando con precisión las compras nuevas, los reembolsos, los intereses y las comisiones, pero añade un plan específico para reducir la deuda. El principal que pagas entre una cuenta corriente y una tarjeta incluidas en el seguimiento sigue siendo una transferencia; la necesidad de reservar efectivo y el gasto por intereses son muy reales.
 
-## Usa Expense Budget Tracker con revisión previa
+## Usa Nentaf con revisión previa
 
-Las [funciones de Expense Budget Tracker](/features/) permiten aplicar este método mediante el registro manual desde la web, un chat con IA en la web, una cuadrícula de presupuesto mensual, paneles y saldos, espacios de trabajo compartidos, informes en varias monedas, un conector MCP alojado, una API para agentes y la opción de autoalojamiento.
+Las [funciones de Nentaf](/features/) permiten aplicar este método mediante el registro manual desde la web, un chat con IA en la web, una cuadrícula de presupuesto mensual, paneles y saldos, espacios de trabajo compartidos, informes en varias monedas, un conector MCP alojado, una API para agentes y la opción de autoalojamiento.
 
-Expense Budget Tracker no sincroniza cuentas bancarias en segundo plano, no permite importar archivos de extractos de forma nativa ni clasifica transacciones automáticamente. El registro asistido por agentes solo se realiza bajo indicación del usuario. Antes de aprobar cada operación, revisa el espacio de trabajo de destino, la cuenta, los importes con signo, las categorías, los posibles duplicados, los pares de transferencias y los cambios concretos propuestos. Después, vuelve a consultar las filas y concilia las dos cuentas.
+Nentaf no sincroniza cuentas bancarias en segundo plano, no permite importar archivos de extractos de forma nativa ni clasifica transacciones automáticamente. El registro asistido por agentes solo se realiza bajo indicación del usuario. Antes de aprobar cada operación, revisa el espacio de trabajo de destino, la cuenta, los importes con signo, las categorías, los posibles duplicados, los pares de transferencias y los cambios concretos propuestos. Después, vuelve a consultar las filas y concilia las dos cuentas.
 
 Para conectar un agente directamente, empieza por la [configuración del agente](/docs/agent-setup/). Si usas un cliente MCP, consulta la [guía del conector MCP](/docs/mcp-connector/).
 

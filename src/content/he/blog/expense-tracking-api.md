@@ -20,7 +20,7 @@ keywords:
 
 לקוח בטוח זקוק ליותר מנקודת קצה שמאפשרת כתיבה. הוא זקוק לסדר פעולות ברור: לגלות את החוזה העדכני, לבצע אימות, לבחור את מרחב העבודה הנכון, לבדוק את הסכמה, לקרוא את הנתונים הקיימים, לבקש מאדם לאשר שינוי מדויק, לנסות כתיבה מייצגת ומצומצמת, להמשיך באצוות מבוקרות ולבצע התאמה חשבונאית לתוצאה.
 
-כך בונים את התהליך הזה בעזרת ממשק ה-SQL המוגבל של ⁦Expense Budget Tracker⁩.
+כך בונים את התהליך הזה בעזרת ממשק ה-SQL המוגבל של ⁦Nentaf⁩.
 
 ![עובד מסילה בודק מסלול בקרון אחד דרך מסוט לפני ששיירת קרונות קצרה ממשיכה אחריו.](/blog/expense-tracking-api.png)
 
@@ -44,17 +44,17 @@ keywords:
 - שורות תקציב מתעדות את מה שהתכוונתם לעשות או את מה שאתם מתכננים כעת.
 - דוחות משווים בין השניים; ייבוא אינו אמור למזג אותם.
 
-[טבלת התקציב וכלי מעקב היתרות](/he/features/) של ⁦Expense Budget Tracker⁩ בנויים על ההפרדה הזאת. גם לקוח ה-API חייב לשמור עליה.
+[טבלת התקציב וכלי מעקב היתרות](/he/features/) של ⁦Nentaf⁩ בנויים על ההפרדה הזאת. גם לקוח ה-API חייב לשמור עליה.
 
 ## התחילו מהחוזה העדכני
 
-נקודת הכניסה הציבורית היא [מסמך הגילוי של Expense Budget Tracker](https://api.expense-budget-tracker.com/v1/). הוא מתאר את תהליך האימות הנוכחי, מפנה לקוחות לסכמת זמן הריצה, מקשר אל המימוש בקוד פתוח ומנחה סקריפט או סוכן לאן לפנות בהמשך.
+נקודת הכניסה הציבורית היא [מסמך הגילוי של Nentaf](https://api.nentaf.com/v1/). הוא מתאר את תהליך האימות הנוכחי, מפנה לקוחות לסכמת זמן הריצה, מקשר אל המימוש בקוד פתוח ומנחה סקריפט או סוכן לאן לפנות בהמשך.
 
 התייחסו לתגובות שמתקבלות כעת מהשירות כאל החוזה המחייב. רשימת יחסים ששמרתם בעבר או דוגמת קוד ישנה עלולות להתיישן ועדיין להיראות אמינות לחלוטין.
 
 רצף ההגדרה הנוכחי הוא:
 
-1. טענו את `GET https://api.expense-budget-tracker.com/v1/`.
+1. טענו את `GET https://api.nentaf.com/v1/`.
 2. שלחו את כתובת האימייל של המשתמש אל `bootstrapUrl` שהוחזר.
 3. בקשו מהמשתמש את הקוד בן 8 הספרות שנשלח באימייל, ואז בצעו את פעולת האימות שהוחזרה.
 4. שמרו את ה-`ApiKey` ארוך-הטווח מחוץ לזיכרון הצ'אט.
@@ -71,7 +71,7 @@ keywords:
 
 ```bash
 curl --fail --silent --show-error \
-  https://api.expense-budget-tracker.com/v1/
+  https://api.nentaf.com/v1/
 ```
 
 לאחר האימות, שמרו את המפתח שהוחזר במאגר סודות מאושר או במשתנה סביבה מקומי. בתיעוד ובסקריפטים השתמשו במציין מקום ברור; אין שום יתרון למפתח שנראה אמיתי.
@@ -85,7 +85,7 @@ export EXPENSE_BUDGET_TRACKER_API_KEY="<paste-returned-key-here>"
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/me
+  https://api.nentaf.com/v1/me
 ```
 
 ### הגדירו במפורש את מרחב העבודה
@@ -95,7 +95,7 @@ curl --fail --silent --show-error \
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/workspaces
+  https://api.nentaf.com/v1/workspaces
 ```
 
 ```bash
@@ -104,7 +104,7 @@ export EXPENSE_BUDGET_TRACKER_WORKSPACE_ID="<workspace-id-from-list>"
 curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  "https://api.expense-budget-tracker.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
+  "https://api.nentaf.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
 ```
 
 אחרי הבחירה הזאת, אפשר להשמיט את `X-Workspace-Id` מבקשות מאוחרות יותר אל `/v1/sql`. הכותרת עדיין מאפשרת לעקוף את הבחירה בבקשה אחת. השתמשו בה כמעבר מכוון, ולא כנוחות שמוסתרת בתוך פונקציית עזר: הדרך הקלה ביותר להכניס נתונים תקינים למקום הלא נכון היא להסתיר את ההקשר של מרחב העבודה.
@@ -116,7 +116,7 @@ curl --fail --silent --show-error \
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/schema
+  https://api.nentaf.com/v1/schema
 ```
 
 קראו את התגובה המלאה לפני יצירת SQL. בדקו:
@@ -151,7 +151,7 @@ curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
   -H "Content-Type: application/json" \
-  https://api.expense-budget-tracker.com/v1/sql \
+  https://api.nentaf.com/v1/sql \
   -d '{"sql":"SELECT * FROM accounts LIMIT 10"}'
 ```
 
@@ -237,7 +237,7 @@ curl --fail --silent --show-error \
 
 סקריפט דטרמיניסטי מתאים לפורמט CSV קבוע. סוכן AI מועיל כאשר קובצי PDF, צילומי מסך, תיאורים לא עקביים של בתי עסק או החלטות סיווג דורשים פרשנות. שניהם צריכים לפעול לפי אותו רצף של גילוי, אישור והתאמה חשבונאית.
 
-ל-⁦Expense Budget Tracker⁩ אין חיבור אוטומטי לבנק. אתם מספקים דף חשבון, קובץ ייצוא, צילום מסך או נתוני מקור אחרים; הסקריפט או הסוכן עובדים על הקלט הזה. [המדריך לייבוא דפי חשבון](/he/blog/how-to-import-bank-statements-into-an-expense-tracker/) והמדריך ל[תקצוב בלי חיבור לבנק](/he/blog/budget-app-without-bank-linking/) מסבירים את התהליך בפירוט רב יותר.
+ל-⁦Nentaf⁩ אין חיבור אוטומטי לבנק. אתם מספקים דף חשבון, קובץ ייצוא, צילום מסך או נתוני מקור אחרים; הסקריפט או הסוכן עובדים על הקלט הזה. [המדריך לייבוא דפי חשבון](/he/blog/how-to-import-bank-statements-into-an-expense-tracker/) והמדריך ל[תקצוב בלי חיבור לבנק](/he/blog/budget-app-without-bank-linking/) מסבירים את התהליך בפירוט רב יותר.
 
 מסמך הגילוי מועיל במיוחד לסוכן: Claude Code,‏ Codex או כלי אחר שיכול לעבוד עם HTTP יכולים להתחיל מכתובת אחת ולפעול לפי הפעולות שהשירות מחזיר. המשתמש עדיין מספק את הקוד שנשלח באימייל, מאשר פעולות כתיבה ושומר את ה-`ApiKey` מחוץ לזיכרון הצ'אט.
 

@@ -5,9 +5,9 @@ description: 以编程方式访问财务数据时使用的智能体接入说明�
 
 ## 概览
 
-Expense Budget Tracker 对外公开提供一个面向程序和智能体的 API：
+Nentaf 对外公开提供一个面向程序和智能体的 API：
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 同一组端点支持两种使用方式：
 
@@ -16,13 +16,13 @@ Expense Budget Tracker 对外公开提供一个面向程序和智能体的 API�
 
 所有请求都使用与 Web 应用相同的 Postgres 行级安全（Row Level Security，RLS）机制。
 
-如果你的客户端支持 MCP，请使用托管在 `https://mcp.expense-budget-tracker.com/mcp` 的 [MCP 连接器](/zh/docs/mcp-connector/)，并通过浏览器 OAuth 授权。本页介绍的是另一条 Agent API 接入路径及其直接 HTTP 合约，它们使用长期有效的 `ApiKey`。
+如果你的客户端支持 MCP，请使用托管在 `https://mcp.nentaf.com/mcp` 的 [MCP 连接器](/zh/docs/mcp-connector/)，并通过浏览器 OAuth 授权。本页介绍的是另一条 Agent API 接入路径及其直接 HTTP 合约，它们使用长期有效的 `ApiKey`。
 
 ## 运行时发现、源码与 schema
 
 从这里开始：
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 发现响应会告诉智能体如何启动认证流程，以及接下来该调用哪些端点。它还提供 README 和实现源码链接。API 公开以下端点：
 
@@ -37,20 +37,20 @@ Expense Budget Tracker 对外公开提供一个面向程序和智能体的 API�
 
 ### 认证流程
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. 读取响应中的 `send_code` 操作和 `bootstrapUrl`
-3. 将用户邮箱 `POST` 到 `https://auth.expense-budget-tracker.com/api/agent/send-code`
+3. 将用户邮箱 `POST` 到 `https://auth.nentaf.com/api/agent/send-code`
 4. 收到 `otpSessionToken`
 5. 向用户索取邮件中的 8 位验证码
-6. 将 `code`、`otpSessionToken` 和 `label` `POST` 到 `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. 将 `code`、`otpSessionToken` 和 `label` `POST` 到 `https://auth.nentaf.com/api/agent/verify-code`
 7. 收到长期有效的 `ApiKey`
 8. 将该密钥保存在聊天记忆之外
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. 如有需要，`POST https://api.expense-budget-tracker.com/v1/workspaces` 创建工作区
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. 使用 `POST https://api.expense-budget-tracker.com/v1/sql/query` 读取数据，并使用 `POST https://api.expense-budget-tracker.com/v1/sql/execute` 提交已批准的写入
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. 如有需要，`POST https://api.nentaf.com/v1/workspaces` 创建工作区
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. 使用 `POST https://api.nentaf.com/v1/sql/query` 读取数据，并使用 `POST https://api.nentaf.com/v1/sql/execute` 提交已批准的写入
 
 ### 认证头
 
@@ -74,7 +74,7 @@ Expense Budget Tracker 对外公开提供一个面向程序和智能体的 API�
 把密钥放在 `ApiKey` 认证头里：
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

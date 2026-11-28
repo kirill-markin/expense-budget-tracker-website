@@ -1,6 +1,6 @@
 ---
 title: תמיכה
-description: הנחיות תמיכה ודיווח אבטחה עבור Expense Budget Tracker, כולל שירות ה-MCP המתארח.
+description: הנחיות תמיכה ודיווח אבטחה עבור Nentaf, כולל שירות ה-MCP המתארח.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ sections:
 
 ## דיווחי אבטחה
 
-אל תחשפו חולשה חשודה ב-issue ציבורי ב-GitHub. שלחו דוא״ל אל [markinkirill@gmail.com](mailto:markinkirill@gmail.com) עם הנושא **Expense Budget Tracker security report** ועם שחזור מינימלי לאחר הסרת מידע רגיש. אל תכללו אישורים פעילים או נתונים פיננסיים. אם ייתכן שהגישה נחשפה, בטלו תחילה את החיבור מתוך **הגדרות > גישת סוכנים** והחליפו כל אישור נוסף שהושפע.
+אל תחשפו חולשה חשודה ב-issue ציבורי ב-GitHub. שלחו דוא״ל אל [markinkirill@gmail.com](mailto:markinkirill@gmail.com) עם הנושא **Nentaf security report** ועם שחזור מינימלי לאחר הסרת מידע רגיש. אל תכללו אישורים פעילים או נתונים פיננסיים. אם ייתכן שהגישה נחשפה, בטלו תחילה את החיבור מתוך **הגדרות > גישת סוכנים** והחליפו כל אישור נוסף שהושפע.
 
 ## תקלות, אירוח עצמי ושאלות קהילה
 

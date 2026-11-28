@@ -114,7 +114,7 @@ keywords:
 
 如果你还在分不清“计划内储蓄”和“真正的安全现金”，这篇配套文章会有帮助：
 
-- [2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪紧急备用金](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## 从接下来 12 个月开始，不要从那个幻想版的日历年开始
 
@@ -154,7 +154,7 @@ keywords:
 
 如果原始数据还散在各处，更适合先处理数据整理这一步：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 年度预算里要写真实支出，不要写模糊的“年度那些事”
 
@@ -179,7 +179,7 @@ keywords:
 
 如果你现在更需要的是“分类层面”的那套做法，可以先从这里开始：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## 把年度总额转换成每个月的具体任务
 
@@ -225,7 +225,7 @@ keywords:
 
 如果你的支出本来就月月波动，这篇配套文章和年度视角很适合一起看：
 
-- [2026 年如何为可变支出做预算](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/)
+- [2026 年如何为可变支出做预算](https://nentaf.com/blog/how-to-budget-variable-expenses/)
 
 ## 再好的年度预算，也必须尊重真实余额
 
@@ -253,7 +253,7 @@ keywords:
 
 如果你卡住的主要是到期日的节奏，这篇文章会讲得更深：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## 会让年度预算显得没用的三个错误
 
@@ -307,12 +307,12 @@ keywords:
 
 如果你更薄弱的是月度这层，这两篇文章更适合先把基础收紧：
 
-- [2026 年如何追踪订阅支出并避免被周期性扣费吞掉预算](https://expense-budget-tracker.com/blog/how-to-track-subscriptions/)
-- [2026 年如何把预算提前一个月](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [2026 年如何追踪订阅支出并避免被周期性扣费吞掉预算](https://nentaf.com/blog/how-to-track-subscriptions/)
+- [2026 年如何把预算提前一个月](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) 很适合处理 **如何制定年度预算** 这个问题，因为年度规划只有在“全年视角”和“每月执行”共享同一套真实数据时，才真的能成立。
+[Nentaf](https://nentaf.com/) 很适合处理 **如何制定年度预算** 这个问题，因为年度规划只有在“全年视角”和“每月执行”共享同一套真实数据时，才真的能成立。
 
 这里真正有用的部分，产品本来就已经具备：
 

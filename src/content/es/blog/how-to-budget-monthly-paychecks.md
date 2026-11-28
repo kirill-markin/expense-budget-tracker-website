@@ -73,7 +73,7 @@ Eso ayuda más que mirar un mes muy ordenado y asumir que el calendario se arreg
 
 Cobrar una vez al mes funciona mejor cuando has mapeado las fechas de vencimiento antes de que el gasto empiece a desviarse. Si esa parte ahora mismo está desordenada, este artículo complementario también merece la pena:
 
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Un presupuesto mensual sigue necesitando límites semanales
 
@@ -126,7 +126,7 @@ Si las tarjetas forman parte del gasto normal, la regla es simple:
 
 Si son las tarjetas las que te siguen desordenando el mes, lee esto a continuación:
 
-- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-credit-cards/)
+- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-budget-with-credit-cards/)
 
 ## Los fondos para gastos futuros evitan que un solo sueldo pague tres meses distintos
 
@@ -146,7 +146,7 @@ Aquí es donde ayudan los fondos para gastos futuros:
 
 Si parte del estrés viene de los gastos anuales, este artículo encaja de forma natural aquí:
 
-- [Cómo hacer seguimiento de los fondos para gastos futuros en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo hacer seguimiento de los fondos para gastos futuros en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## Cobrar una vez al mes no es lo mismo que ir un mes por delante
 
@@ -169,7 +169,7 @@ Eso no es un colchón de un mes. Es un solo sueldo haciendo una imitación muy c
 
 Si tu objetivo real es dejar de vivir tan pendiente de la fecha de cobro, esta pieza complementaria profundiza más:
 
-- [Cómo ir un mes por delante en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo ir un mes por delante en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
 
 ## Varias cuentas están bien si las transferencias siguen siendo honestas
 
@@ -188,7 +188,7 @@ Con un cobro mensual, eso importa todavía más porque solo hay un ingreso que p
 
 Si buena parte del estrés te viene de cómo tienes montadas las cuentas, esta lectura complementaria encaja mejor:
 
-- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## El mes debería volverse más fácil a medida que avanza, no más apretado
 
@@ -205,11 +205,11 @@ Si te sigue pasando lo contrario, normalmente es por una de estas razones:
 
 Este tema se solapa un poco con presupuestar de sueldo en sueldo, pero no es el mismo problema. La diferencia es que el estrés de cobrar mensualmente puede esconderse más tiempo antes de volverse evidente. Si el mes sigue sintiéndose frágil incluso con un sueldo completo entrando de una vez, este artículo también puede ayudarte:
 
-- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien en **cómo hacer un presupuesto con una nómina mensual** porque lo difícil no es solo asignarle una función al sueldo. Lo difícil es mantener el mes entero bajo control cuando ese primer ingreso deja de sentirse reciente.
+[Nentaf](https://nentaf.com/es/) encaja bien en **cómo hacer un presupuesto con una nómina mensual** porque lo difícil no es solo asignarle una función al sueldo. Lo difícil es mantener el mes entero bajo control cuando ese primer ingreso deja de sentirse reciente.
 
 Ahí es donde el producto puede ayudar:
 
@@ -234,4 +234,4 @@ Esa es la versión de **presupuesto si cobras una vez al mes** en la que de verd
 
 Tiene menos que ver con la emoción del día de cobro y más con conseguir que el mes se vaya calmando a medida que avanza, en vez de volverse más frágil.
 
-Si ese es el problema que estás intentando resolver, empieza con [Expense Budget Tracker](https://expense-budget-tracker.com/es/), revisa la [página de características](https://expense-budget-tracker.com/es/features/) o abre la [aplicación web](https://app.expense-budget-tracker.com/).
+Si ese es el problema que estás intentando resolver, empieza con [Nentaf](https://nentaf.com/es/), revisa la [página de características](https://nentaf.com/es/features/) o abre la [aplicación web](https://app.nentaf.com/).

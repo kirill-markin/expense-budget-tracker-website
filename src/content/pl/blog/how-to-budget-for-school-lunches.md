@@ -209,7 +209,7 @@ Rozłóż tę kwotę na dziesięć miesięcy nauki:
 
 `$461.50 ÷ 10 = $46.15 miesięcznie`
 
-Stałą kwotę łatwiej zapamiętać, ale na początku trzeba mieć dość środków na ewentualny droższy miesiąc. Różnicę możesz pokryć z małego [funduszu na planowane wydatki](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) (po angielsku). Jeśli masz mało środków na bieżące wydatki, trzymaj się kwot z kalendarza.
+Stałą kwotę łatwiej zapamiętać, ale na początku trzeba mieć dość środków na ewentualny droższy miesiąc. Różnicę możesz pokryć z małego [funduszu na planowane wydatki](https://nentaf.com/blog/how-to-track-sinking-funds/) (po angielsku). Jeśli masz mało środków na bieżące wydatki, trzymaj się kwot z kalendarza.
 
 ## Ile kosztuje posiłek z domu, a ile obiad w szkole?
 
@@ -234,7 +234,7 @@ Przy cenie obiadu w stołówce $3.25 przykładowy posiłek z domu kosztuje o $1.
 
 Wynik może być inny w Twojej szkole. Zależy od cen produktów, liczby porcji w opakowaniu, wielkości porcji, marnowania jedzenia i lokalnej ceny obiadu. Weź ostatnie paragony i podziel cenę każdego opakowania przez liczbę porcji, które Twoja rodzina faktycznie wykorzystuje. Dzięki temu typowe straty będą już ujęte w koszcie jednego posiłku.
 
-To porównanie kosztów. Wartość odżywcza posiłków to osobna kwestia. Jeśli chcesz policzyć koszty zakupów żywności w skali miesiąca, zobacz [poradnik planowania budżetu na zakupy spożywcze w 2026 roku](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) (po angielsku).
+To porównanie kosztów. Wartość odżywcza posiłków to osobna kwestia. Jeśli chcesz policzyć koszty zakupów żywności w skali miesiąca, zobacz [poradnik planowania budżetu na zakupy spożywcze w 2026 roku](https://nentaf.com/blog/how-to-budget-groceries/) (po angielsku).
 
 ## Sprawdź, komu przysługują bezpłatne i tańsze obiady w roku 2026–27
 
@@ -262,7 +262,7 @@ Ustal, co ma obejmować budżet na posiłki szkolne. Uwzględnij:
 
 Składniki na posiłki zabierane z domu zwykle lepiej ująć w zakupach spożywczych, bo kupujesz je razem z resztą jedzenia dla domowników. Jeśli chcesz dokładnie porównać koszt domowych posiłków i stołówki, tymczasowo oznacz te zakupy tagiem. Śniadaniówki, butelki i wielorazowe pojemniki wpisz do wyprawki szkolnej, poza regularnymi wydatkami na posiłki.
 
-[Poradnik planowania wydatków na powrót do szkoły w 2026 roku](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/) (po angielsku) pozwala oddzielić sierpniowe zakupy od kosztów, które pojawiają się przez cały rok.
+[Poradnik planowania wydatków na powrót do szkoły w 2026 roku](https://nentaf.com/blog/how-to-budget-for-back-to-school/) (po angielsku) pozwala oddzielić sierpniowe zakupy od kosztów, które pojawiają się przez cały rok.
 
 ## Jak ewidencjonować konto na posiłki bez podwójnego liczenia?
 
@@ -294,7 +294,7 @@ Ten sposób pokazuje saldo początkowe, wpłaty, koszt zjedzonych posiłków i s
 | Dziecko kupuje obiad za $3.25 | Bez ponownego zapisu | Wydatek $3.25 na posiłki szkolne |
 | Saldo konta na posiłki na koniec miesiąca | Sprawdź w portalu | Oblicz z zapisów w rejestrze transakcji |
 
-Jeśli zapiszesz doładowanie $50 jako wydatek, a następnie zapiszesz jako wydatki opłacone z niego posiłki, policzysz te same pieniądze dwa razy. [Poradnik planowania budżetu z kilkoma kontami bankowymi w 2026 roku](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) (po angielsku) wyjaśnia tę samą zasadę przelewów w szerszym budżecie domowym.
+Jeśli zapiszesz doładowanie $50 jako wydatek, a następnie zapiszesz jako wydatki opłacone z niego posiłki, policzysz te same pieniądze dwa razy. [Poradnik planowania budżetu z kilkoma kontami bankowymi w 2026 roku](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) (po angielsku) wyjaśnia tę samą zasadę przelewów w szerszym budżecie domowym.
 
 ## Sprawdzaj plan raz w miesiącu
 
@@ -308,11 +308,11 @@ Na koniec miesiąca porównaj:
 
 Zanim zmienisz budżet na kolejny miesiąc, ustal przyczynę różnicy. Nieobecność, dodatkowy tydzień z jedzeniem z domu i regularne kupowanie przekąsek to różne sytuacje. Jeden miesiąc z 22 dniami nauki nie oznacza, że w każdym kolejnym potrzebujesz tej samej kwoty.
 
-[Poradnik tworzenia miesięcznego budżetu w 2026 roku](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) (po angielsku) pokazuje, jak w ten sam sposób porównywać plan z wykonaniem w pozostałych kategoriach domowych.
+[Poradnik tworzenia miesięcznego budżetu w 2026 roku](https://nentaf.com/blog/how-to-make-a-monthly-budget/) (po angielsku) pokazuje, jak w ten sam sposób porównywać plan z wykonaniem w pozostałych kategoriach domowych.
 
-## Jak użyć Expense Budget Tracker?
+## Jak użyć Nentaf?
 
-W [Expense Budget Tracker](/pl/features/) możesz dodać kategorię „Posiłki szkolne” i co miesiąc porównywać planowane i faktyczne kwoty. Aplikacja oblicza salda kont na podstawie zapisów w rejestrze transakcji. Przelewy między własnymi kontami zachowują swój typ i nie zwiększają wydatków.
+W [Nentaf](/pl/features/) możesz dodać kategorię „Posiłki szkolne” i co miesiąc porównywać planowane i faktyczne kwoty. Aplikacja oblicza salda kont na podstawie zapisów w rejestrze transakcji. Przelewy między własnymi kontami zachowują swój typ i nie zwiększają wydatków.
 
 Przy prostym sposobie zapisuj doładowanie i opłatę portalu jako wydatki. Przy dokładnym sposobie prowadź konto na posiłki jako osobne konto, zapisuj doładowanie jako przelew, opłatę portalu jako wydatek z rachunku bieżącego, a zjedzone posiłki jako wydatki z konta na posiłki. Aplikacja poznaje kwoty pobrane przez portal dopiero po dodaniu tych wpisów. Portal pozostaje źródłem danych o poszczególnych posiłkach.
 

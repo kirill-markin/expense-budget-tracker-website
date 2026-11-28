@@ -1,6 +1,6 @@
 ---
 title: "5 Alternatif Quicken pada 2026 untuk Berbagai Kebutuhan"
-description: "Bandingkan Moneydance, Monarch Money, GnuCash, Actual Budget, dan Expense Budget Tracker dari sisi sinkronisasi bank, investasi, penggunaan di desktop, privasi, dan cara migrasi."
+description: "Bandingkan Moneydance, Monarch Money, GnuCash, Actual Budget, dan Nentaf dari sisi sinkronisasi bank, investasi, penggunaan di desktop, privasi, dan cara migrasi."
 date: "2026-03-17"
 updated: "2026-09-12"
 image: "/blog/quicken-alternatives-migration-readers.png"
@@ -21,7 +21,7 @@ Kelima **alternatif Quicken** ini cocok untuk kebutuhan yang berbeda.
 - **Monarch Money** cocok untuk rumah tangga yang ingin dasbor modern dan terkelola dengan rekening yang terhubung.
 - **GnuCash** cocok bagi pengguna yang ingin aplikasi akuntansi desktop gratis dan sumber terbuka serta siap memakai pembukuan berpasangan.
 - **Actual Budget** cocok untuk penganggaran metode amplop dengan data yang disimpan secara lokal. Pilihan format impor transaksinya luas dan sinkronisasi bank melalui penyedia bersifat opsional.
-- **Expense Budget Tracker** cocok jika Anda membutuhkan buku besar yang bisa diperiksa, catatan dalam mata uang asli, ruang kerja bersama, dan akses agen. Anda mengimpor data sesuai kebutuhan karena aplikasi ini tidak menyinkronkan data bank secara otomatis.
+- **Nentaf** cocok jika Anda membutuhkan buku besar yang bisa diperiksa, catatan dalam mata uang asli, ruang kerja bersama, dan akses agen. Anda mengimpor data sesuai kebutuhan karena aplikasi ini tidak menyinkronkan data bank secara otomatis.
 
 Setiap alternatif menggantikan bagian yang berbeda dari Quicken. Mulai dari tabel kebutuhan, lalu periksa tabel format ekspor sebelum memindahkan data.
 
@@ -35,7 +35,7 @@ Setiap alternatif menggantikan bagian yang berbeda dari Quicken. Mulai dari tabe
 | [Monarch Money (bahasa Inggris)](https://help.monarch.com/hc/en-us/articles/360048393352-Connection-issues) | Dasbor rumah tangga terkelola yang terhubung ke lembaga keuangan dan membutuhkan lebih sedikit pengelolaan perangkat lunak di desktop | Rekening terhubung melalui penyedia agregasi, dengan impor CSV terpisah untuk transaksi dan riwayat saldo | Investasi dari rekening terhubung. Jika koneksi belum lengkap, catat kepemilikan atau saldo secara manual. | Layanan web dan seluler terkelola | Ubah riwayat yang diperlukan menjadi file CSV transaksi dan saldo, lalu siapkan kepemilikan investasi secara terpisah |
 | [GnuCash (bahasa Inggris)](https://www.gnucash.org/features.phtml) | Akuntansi desktop gratis dan sumber terbuka dengan rekonsiliasi, laporan, investasi, dan berbagai mata uang | Impor file QIF, OFX/QFX, dan CSV. Penyiapan perbankan online terpisah dari impor file. | Rekening saham dan reksa dana, laporan portofolio, serta pengambilan data harga | Aplikasi desktop lokal di Windows, macOS, dan Linux | Ekspor QIF dari Quicken dan gunakan asisten impor QIF GnuCash, lalu verifikasi data investasi secara terpisah |
 | [Actual Budget (bahasa Inggris)](https://actualbudget.org/) | Penganggaran metode amplop sumber terbuka dengan penyimpanan lokal sebagai pilihan utama | Impor QIF, OFX, QFX, CSV, dan CAMT. Sinkronisasi melalui penyedia di `actual-server` bersifat opsional dan dijalankan secara manual. | Tanpa rangkaian fitur investasi selengkap Quicken | Aplikasi lokal yang dapat disinkronkan melalui server Actual | Impor riwayat transaksi QIF, atau gunakan file OFX/QFX terbaru untuk setiap rekening |
-| [Expense Budget Tracker](/id/features/) | Buku besar yang dapat diakses lewat program, dengan entri dalam mata uang asli, ruang kerja bersama, serta pilihan hosting terkelola atau mandiri | Entri manual atau impor rekening koran dengan bantuan agen, tanpa sinkronisasi bank otomatis | Tanpa rangkaian fitur investasi atau perencanaan pensiun | Aplikasi web terkelola atau instalasi sumber terbuka dengan hosting mandiri | Gunakan laporan Quicken atau ekspor terbaru dari bank atau kartu setelah meninjau datanya. Aplikasi ini tidak mengimpor file Quicken secara langsung. |
+| [Nentaf](/id/features/) | Buku besar yang dapat diakses lewat program, dengan entri dalam mata uang asli, ruang kerja bersama, serta pilihan hosting terkelola atau mandiri | Entri manual atau impor rekening koran dengan bantuan agen, tanpa sinkronisasi bank otomatis | Tanpa rangkaian fitur investasi atau perencanaan pensiun | Aplikasi web terkelola atau instalasi sumber terbuka dengan hosting mandiri | Gunakan laporan Quicken atau ekspor terbaru dari bank atau kartu setelah meninjau datanya. Aplikasi ini tidak mengimpor file Quicken secara langsung. |
 
 Mulai dari fungsi yang ingin Anda pertahankan. Aplikasi akuntansi desktop dan dasbor rumah tangga terkelola menyelesaikan masalah yang berbeda meski sama-sama bisa menampilkan saldo rekening giro.
 
@@ -92,13 +92,13 @@ Actual mendokumentasikan pilihan format file transaksi paling luas dalam daftar 
 
 Pilih Actual jika metode amplop dengan data lokal dan impor rekening koran yang fleksibel lebih penting daripada fitur investasi, pajak, dan pengelolaan tagihan Quicken.
 
-### Expense Budget Tracker untuk buku besar yang bisa diperiksa
+### Nentaf untuk buku besar yang bisa diperiksa
 
-Expense Budget Tracker menyimpan setiap entri buku besar dalam mata uang aslinya. Untuk pelaporan, nominal dikonversi saat data dibaca. Aplikasi mencatat perpindahan dana antarrekening Anda sebagai transfer tersendiri. Aplikasi ini juga menyediakan ruang kerja bersama, [konektor MCP](/id/docs/mcp-connector/) terkelola, akses HTTP langsung melalui API Agen, dan opsi sumber terbuka dengan hosting mandiri.
+Nentaf menyimpan setiap entri buku besar dalam mata uang aslinya. Untuk pelaporan, nominal dikonversi saat data dibaca. Aplikasi mencatat perpindahan dana antarrekening Anda sebagai transfer tersendiri. Aplikasi ini juga menyediakan ruang kerja bersama, [konektor MCP](/id/docs/mcp-connector/) terkelola, akses HTTP langsung melalui API Agen, dan opsi sumber terbuka dengan hosting mandiri.
 
 Aplikasi ini tidak menyediakan sinkronisasi bank otomatis, rangkaian fitur investasi, atau impor langsung dari file QDF, QXF, atau QIF. Anda bisa memasukkan transaksi secara manual atau memberikan rekening koran atau ekspor transaksi kartu kepada agen, memeriksa baris yang diusulkan, lalu menyetujui pencatatannya. [Panduan impor rekening koran (bahasa Inggris)](/blog/how-to-import-bank-statements-into-an-expense-tracker/) menjelaskan proses tinjauan dan rekonsiliasi. [Aplikasi anggaran tanpa menghubungkan rekening bank (bahasa Inggris)](/blog/budget-app-without-bank-linking/) membahas dampaknya terhadap privasi dan pekerjaan pengelolaan data.
 
-Pilih Expense Budget Tracker jika Anda membutuhkan buku besar yang bisa ditelusuri, pencatatan dalam berbagai mata uang asli, ruang kerja bersama, alur dengan agen, atau hosting mandiri. Baca [panduan hosting mandiri untuk pengembang (bahasa Inggris)](/blog/self-hosted-open-source-budget-tracker-for-developers/) sebelum mengelola instalasi sendiri.
+Pilih Nentaf jika Anda membutuhkan buku besar yang bisa ditelusuri, pencatatan dalam berbagai mata uang asli, ruang kerja bersama, alur dengan agen, atau hosting mandiri. Baca [panduan hosting mandiri untuk pengembang (bahasa Inggris)](/blog/self-hosted-open-source-budget-tracker-for-developers/) sebelum mengelola instalasi sendiri.
 
 ## Format ekspor Quicken mana yang bisa dipakai?
 
@@ -108,7 +108,7 @@ Dokumentasi impor resmi yang ditinjau untuk kelima alternatif ini tidak menjelas
 
 Aturan ekspor ini berlaku untuk Quicken Classic di Windows. Quicken Classic di Mac punya menu dan pilihan format yang berbeda. Pastikan format yang bisa diekspor oleh versi Anda sebelum menentukan cara migrasi.
 
-| Sumber dari Quicken atau lembaga keuangan | Moneydance | Monarch Money | GnuCash | Actual Budget | Expense Budget Tracker |
+| Sumber dari Quicken atau lembaga keuangan | Moneydance | Monarch Money | GnuCash | Actual Budget | Nentaf |
 |---|---|---|---|---|---|
 | File aktif `.QDF` | [Moneydance tidak dapat membaca file asli Quicken (bahasa Inggris)](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif). Ekspor dari Quicken terlebih dahulu. | Impor langsung tidak didokumentasikan | Impor langsung tidak didokumentasikan | Impor langsung tidak didokumentasikan | Tidak bisa diimpor langsung |
 | File transfer `.QXF` | [Moneydance menyatakan bahwa QXF tidak dapat dibaca (bahasa Inggris)](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif). Gunakan ekspor QIF jika tersedia. | Impor langsung tidak didokumentasikan. Susun ulang riwayat yang diperlukan dalam CSV. | Impor langsung tidak didokumentasikan. Gunakan QIF atau file transaksi. | Impor langsung tidak didokumentasikan. Gunakan QIF atau file transaksi. | Tidak bisa diimpor langsung |
@@ -128,7 +128,7 @@ Siapkan uji coba agar Anda bisa kembali ke sistem lama jika perlu, termasuk saat
 2. **Buat daftar fungsi di sekitar buku besar.** Catat rekening terhubung, investasi, transaksi terjadwal, pengelolaan tagihan, lampiran, laporan pajak, laporan khusus, mata uang, serta data bisnis atau sewa. Tentukan tujuan masing-masing atau putuskan untuk menyimpannya di Quicken.
 3. **Pilih satu rekening di luar investasi untuk satu periode yang sudah berakhir.** Rekening giro atau kartu kredit yang memiliki pengembalian dana dan transfer lebih berguna untuk pengujian dibanding contoh yang terlalu sederhana.
 4. **Pilih satu sumber.** Gunakan ekspor Quicken atau ekspor terbaru dari lembaga keuangan untuk satu periode rekening koran. Catat saldo awal, saldo akhir, dan jumlah transaksi.
-5. **Gunakan tujuan khusus uji coba.** Buat file baru di Moneydance atau GnuCash, rekening uji, anggaran Actual yang terpisah, rekening manual sementara di Monarch, atau ruang kerja baru di Expense Budget Tracker. Hindari menguji di tempat Anda menyimpan data yang sudah diandalkan.
+5. **Gunakan tujuan khusus uji coba.** Buat file baru di Moneydance atau GnuCash, rekening uji, anggaran Actual yang terpisah, rekening manual sementara di Monarch, atau ruang kerja baru di Nentaf. Hindari menguji di tempat Anda menyimpan data yang sudah diandalkan.
 6. **Impor sedikit transaksi terlebih dahulu.** Sepuluh hingga dua puluh transaksi yang beragam cukup untuk menemukan tanda nominal terbalik, tanggal yang keliru, nama penerima pembayaran yang hilang, masalah kategori, dan cara duplikat ditangani.
 7. **Periksa isi tiap transaksi.** Konfirmasikan tanda nominal, tanggal, mata uang, transaksi yang dibagi ke beberapa pos, pengembalian dana, serta transfer. Dua baris yang salah bisa saling mengimbangi dan membuat saldo akhir terlihat benar.
 8. **Rekonsiliasi seluruh periode.** Cocokkan saldo akhir di aplikasi tujuan dengan sumber yang dipilih dan jelaskan setiap selisih. Lalu bandingkan laporan atau tampilan anggaran yang akan Anda pakai.
@@ -140,6 +140,6 @@ Jika keuangan Anda menggunakan beberapa mata uang, sertakan satu transfer lintas
 
 Pilih Moneydance jika Anda menginginkan pengganti desktop yang paling mirip dengan Quicken dan jalur migrasi QIF yang terdokumentasi. Pilih Monarch untuk agregasi data terkelola dan dasbor rumah tangga. Pilih GnuCash untuk akuntansi desktop sumber terbuka dengan dukungan impor QIF yang baik. Pilih Actual untuk anggaran metode amplop dengan data lokal dan impor transaksi yang fleksibel.
 
-Pilih Expense Budget Tracker jika Anda memerlukan buku besar yang mudah ditelusuri, catatan dalam mata uang asli, ruang kerja bersama, dan akses terprogram. Pengguna bisa mulai dari [aplikasi terkelola](https://app.expense-budget-tracker.com/). Agen terminal atau agen AI sebaiknya mulai dari [`https://app.expense-budget-tracker.com/api/agent`](https://app.expense-budget-tracker.com/api/agent). Respons penemuan API memuat URL dasar API Agen, rute autentikasi, endpoint MCP, dan tindakan yang didukung saat ini.
+Pilih Nentaf jika Anda memerlukan buku besar yang mudah ditelusuri, catatan dalam mata uang asli, ruang kerja bersama, dan akses terprogram. Pengguna bisa mulai dari [aplikasi terkelola](https://app.nentaf.com/). Agen terminal atau agen AI sebaiknya mulai dari [`https://app.nentaf.com/api/agent`](https://app.nentaf.com/api/agent). Respons penemuan API memuat URL dasar API Agen, rute autentikasi, endpoint MCP, dan tindakan yang didukung saat ini.
 
 Pilih alternatif yang mempertahankan alur kerja yang memang Anda pakai. Simpan file Quicken asli sampai hasil di aplikasi pengganti cocok untuk satu periode yang sudah berakhir dan Anda tahu di mana akan menjalankan setiap fungsi selain pencatatan buku besar.

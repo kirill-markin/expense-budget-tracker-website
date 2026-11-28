@@ -96,7 +96,7 @@ keywords:
 
 如果你想把搬家这部分拆得更细，可以继续看这篇：
 
-- [2026 年如何为搬家费用做预算：押金、水电开通费与租约重叠月](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-moving-expenses/)
+- [2026 年如何为搬家费用做预算：押金、水电开通费与租约重叠月](https://nentaf.com/zh/blog/how-to-budget-for-moving-expenses/)
 
 重点很简单：不要把“每月多付的房租”拿去和一个想象中免费搬家的方案做比较。
 
@@ -122,8 +122,8 @@ keywords:
 
 如果你想更清楚地判断，住房是不是已经开始吃掉预算剩下的空间，这两篇配套文章会有帮助：
 
-- [2026 年如何使用 50/30/20 预算规则：当现实生活不按教科书来时，也让这些比例真正能用起来](https://expense-budget-tracker.com/zh/blog/how-to-use-the-50-30-20-budget-rule/)
-- [2026 年如何把预算提前一个月：建立一个月缓冲，而不是把预算写成幻想小说](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何使用 50/30/20 预算规则：当现实生活不按教科书来时，也让这些比例真正能用起来](https://nentaf.com/zh/blog/how-to-use-the-50-30-20-budget-rule/)
+- [2026 年如何把预算提前一个月：建立一个月缓冲，而不是把预算写成幻想小说](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
 
 ## 按这个顺序把整个月重做一遍
 
@@ -192,7 +192,7 @@ keywords:
 
 所以我会把这次房租重写，和这篇文章一起搭配着做：
 
-- [2026 年如何用账单日历做预算：在这个月翻脸之前，看清到期日、发薪日和真实余额](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算：在这个月翻脸之前，看清到期日、发薪日和真实余额](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## 最常见的错误，是先去动那些原本在稳定撑住预算的分类
 
@@ -214,7 +214,7 @@ keywords:
 
 如果你确实需要一个短期更瘦的月份版本，那就干脆用一套明确的极简方案：
 
-- [2026 年如何做极简生存预算：收入下滑时先保住刚需](https://expense-budget-tracker.com/zh/blog/how-to-make-a-bare-bones-budget/)
+- [2026 年如何做极简生存预算：收入下滑时先保住刚需](https://nentaf.com/zh/blog/how-to-make-a-bare-bones-budget/)
 
 ## 当房租变化和账户余额、转账放在同一套系统里时，这件事会轻松很多
 
@@ -230,7 +230,7 @@ keywords:
 
 这对一份**续租预算**来说，是个很差的设置。
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合这种工作流，因为房租变化不需要一直停留在理论层面：
+[Nentaf](https://nentaf.com/zh/) 很适合这种工作流，因为房租变化不需要一直停留在理论层面：
 
 - 直接在预算网格里更新住房分类
 - 在续租后的第一个月份，对照计划和实际
@@ -241,7 +241,7 @@ keywords:
 
 如果这件事还牵涉到多人共同承担住房开销，这篇也适合接着看：
 
-- [2026 年如何和室友分摊房租与水电杂费：让共享账单公平，不把个人预算弄乱](https://expense-budget-tracker.com/zh/blog/how-to-split-rent-and-utilities-with-roommates/)
+- [2026 年如何和室友分摊房租与水电杂费：让共享账单公平，不把个人预算弄乱](https://nentaf.com/zh/blog/how-to-split-rent-and-utilities-with-roommates/)
 
 ## 在续租正式生效前的那个月，我会用这套简单流程
 
@@ -274,9 +274,9 @@ keywords:
 
 如果你想重做一份**住房成本上涨预算**，又不想先花时间清理表格，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能介绍](https://expense-budget-tracker.com/zh/features/)
-- [打开应用](https://app.expense-budget-tracker.com/)
-- [阅读代理设置文档](https://expense-budget-tracker.com/zh/docs/agent-setup/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能介绍](https://nentaf.com/zh/features/)
+- [打开应用](https://app.nentaf.com/)
+- [阅读代理设置文档](https://nentaf.com/zh/docs/agent-setup/)
 
 处理房租上涨，最好的时机，是在新租约开始用活期账户余额给你上一课之前。

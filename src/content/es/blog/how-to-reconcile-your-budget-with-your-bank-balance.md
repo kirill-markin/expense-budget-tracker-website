@@ -84,7 +84,7 @@ Cuando una transferencia se etiqueta como supermercado, facturas o una categorí
 
 Si usas más de una cuenta, esto se complica muy rápido. Este artículo profundiza más:
 
-- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### 2. El gasto con tarjeta afectó al presupuesto antes de que el efectivo saliera de la cuenta corriente
 
@@ -98,7 +98,7 @@ Por eso primero conciliaría cada cuenta por separado y solo después miraría e
 
 Si el desfase temporal de la tarjeta es la principal fuente de confusión, empieza también por aquí:
 
-- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-credit-cards/)
+- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-budget-with-credit-cards/)
 
 ### 3. Las transacciones pendientes hacen que el saldo parezca incorrecto
 
@@ -146,7 +146,7 @@ No tienen nada de complejo. Simplemente se pierden con facilidad cuando el presu
 
 Si el seguimiento del efectivo forma parte del problema, este artículo te viene bien:
 
-- [Cómo hacer un seguimiento de los gastos en efectivo en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-cash-expenses/)
+- [Cómo hacer un seguimiento de los gastos en efectivo en 2026](https://nentaf.com/es/blog/how-to-track-cash-expenses/)
 
 ## Un flujo de conciliación práctico que no se convierta en un segundo trabajo
 
@@ -228,7 +228,7 @@ Está relacionado, pero no es exactamente lo mismo.
 
 Si el problema real es que la mitad del mes nunca llegó al presupuesto, probablemente primero necesites un mejor flujo de entrada de datos. Ahí es donde la importación de extractos ayuda:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Este artículo trata del paso siguiente.
 
@@ -248,11 +248,11 @@ Yo prefiero mantenerla ligera y frecuente:
 
 Si el calendario de las facturas sigue generando confusión, un calendario de pagos futuros ayuda mucho:
 
-- [Cómo usar un calendario de facturas para presupuestar en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de facturas para presupuestar en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) resulta útil para este tipo de **presupuesto basado en saldo bancario** porque reúne en un solo sistema las partes que suelen desalinearse:
+[Nentaf](https://nentaf.com/es/) resulta útil para este tipo de **presupuesto basado en saldo bancario** porque reúne en un solo sistema las partes que suelen desalinearse:
 
 - saldos de las cuentas
 - presupuesto por categorías

@@ -58,7 +58,7 @@ Crea una categoría del presupuesto, por ejemplo, **Préstamos personales**. Reg
 
 Es un método sencillo para llevar el presupuesto a partir de los movimientos de dinero. La categoría muestra el dinero prestado y recuperado; no mide el consumo como las categorías de alimentación o transporte. Mantenla separada de ellas cuando revises tus gastos habituales. La contabilización formal de un préstamo como activo queda fuera de este método.
 
-En Expense Budget Tracker, los apuntes `spend` llevan importes negativos para las salidas y positivos para las devoluciones que compensan esas salidas. Un préstamo de 300 USD se registra como `-300` en Préstamos personales. Una devolución de 80 USD se registra como `+80` en esa categoría. Usa la cuenta de la que realmente sale el dinero o a la que llega.
+En Nentaf, los apuntes `spend` llevan importes negativos para las salidas y positivos para las devoluciones que compensan esas salidas. Un préstamo de 300 USD se registra como `-300` en Préstamos personales. Una devolución de 80 USD se registra como `+80` en esa categoría. Usa la cuenta de la que realmente sale el dinero o a la que llega.
 
 No registres además la devolución como un ingreso. Recuperar tu capital no genera ganancias, y registrar dos veces el mismo pago recibido inflaría el saldo de tu cuenta. El importe que aún te deben se anota en el registro externo de préstamos; este método no crea en el presupuesto una cuenta con saldo disponible a nombre de la persona que recibe el préstamo.
 
@@ -117,7 +117,7 @@ Separa los importes atrasados de los perdonados. Un pago tardío, o tu impresió
 
 ## Lleva este método manual a la práctica
 
-En [Expense Budget Tracker](https://app.expense-budget-tracker.com), usa el registro de movimientos de la cuenta y una categoría de gastos llamada Préstamos personales con los signos indicados arriba. Conserva las referencias de los préstamos, los planes de devolución y los importes pendientes en tu registro separado. El método utiliza las [funciones generales de seguimiento de presupuestos y saldos](/features/) de la aplicación; es manual y no requiere un módulo específico de préstamos ni recordatorios automáticos de pago.
+En [Nentaf](https://app.nentaf.com), usa el registro de movimientos de la cuenta y una categoría de gastos llamada Préstamos personales con los signos indicados arriba. Conserva las referencias de los préstamos, los planes de devolución y los importes pendientes en tu registro separado. El método utiliza las [funciones generales de seguimiento de presupuestos y saldos](/features/) de la aplicación; es manual y no requiere un módulo específico de préstamos ni recordatorios automáticos de pago.
 
 Para cada pago recibido, confirma el importe, la cuenta de destino y la referencia del préstamo antes de actualizar ambos registros una sola vez. Si el dinero llega primero a una aplicación de pagos cuyo saldo también registras en tu presupuesto, anota la devolución en esa cuenta. Moverlo después a la cuenta corriente es una [transferencia interna](/blog/do-bank-transfers-count-as-expenses/), así que no reduce el préstamo por segunda vez.
 

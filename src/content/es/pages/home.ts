@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_ES: PageContent = {
   locale: "es",
-  title: "Expense Budget Tracker - Finanzas personales de código abierto",
+  title: "Nentaf - Finanzas personales de código abierto",
   description:
     "Gestor de gastos y presupuestos de código abierto con soporte multidivisa, paneles financieros, un servidor MCP alojado y una API para agentes.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_ES: PageContent = {
         "Gestor de finanzas personales de código abierto con soporte multidivisa, planificación presupuestaria, paneles financieros e integración nativa con agentes. Comparte con Claude Code, Codex u OpenClaw una única URL pública de descubrimiento, confirma el código que recibes por correo y deja que el agente se encargue del resto.",
       primaryLink: {
         label: "Empezar",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "Ver en GitHub",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_ES: PageContent = {
       },
       hintText: "Conecta tu cliente MCP remoto compatible con OAuth:",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_ES: PageContent = {
         {
           title: "MCP y API para agentes",
           description:
-            "Conecta un cliente MCP remoto compatible con OAuth para consultar tus datos financieros con el permiso obligatorio expenses:read. El cliente también puede solicitar el permiso opcional expenses:write, que aparece en la pantalla de consentimiento OAuth y es necesario para modificar datos. Para agentes de CLI o HTTP directo, empieza con GET https://api.expense-budget-tracker.com/v1/ y usa la API para agentes con una ApiKey.",
+            "Conecta un cliente MCP remoto compatible con OAuth para consultar tus datos financieros con el permiso obligatorio expenses:read. El cliente también puede solicitar el permiso opcional expenses:write, que aparece en la pantalla de consentimiento OAuth y es necesario para modificar datos. Para agentes de CLI o HTTP directo, empieza con GET https://api.nentaf.com/v1/ y usa la API para agentes con una ApiKey.",
         },
         {
           title: "Aislamiento por espacio de trabajo",

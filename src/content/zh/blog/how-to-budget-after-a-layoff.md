@@ -198,9 +198,9 @@ image: "/blog/how-to-budget-after-a-layoff.png"
 
 如果你的数据现在散在各个地方，这两篇就是最合适的起点：[2026 年如何把银行账单导入记账工具](/zh/blog/how-to-import-bank-statements-into-an-expense-tracker) 和 [2026 年如何让预算与银行余额对上](/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance)。
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](/zh/) 很适合放在这类裁员后预算里，因为真正难的从来不是在纸上写一句“少花一点”，而是把现金、分类和时间节奏都绑回真实交易上。
+[Nentaf](/zh/) 很适合放在这类裁员后预算里，因为真正难的从来不是在纸上写一句“少花一点”，而是把现金、分类和时间节奏都绑回真实交易上。
 
 这个产品本身就很贴合这套工作流：
 

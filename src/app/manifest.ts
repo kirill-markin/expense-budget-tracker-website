@@ -1,9 +1,10 @@
 import type { MetadataRoute } from "next";
+import { SITE_NAME } from "@/lib/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Expense Budget Tracker",
-    short_name: "Budget Tracker",
+    name: SITE_NAME,
+    short_name: SITE_NAME,
     description:
       "Open-source expense and budget tracker with multi-currency support.",
     start_url: "/",

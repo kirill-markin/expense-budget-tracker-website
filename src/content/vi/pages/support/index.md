@@ -1,6 +1,6 @@
 ---
 title: Hỗ trợ
-description: Hướng dẫn nhận hỗ trợ và báo cáo vấn đề bảo mật cho Expense Budget Tracker, bao gồm dịch vụ MCP do chúng tôi vận hành.
+description: Hướng dẫn nhận hỗ trợ và báo cáo vấn đề bảo mật cho Nentaf, bao gồm dịch vụ MCP do chúng tôi vận hành.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ Tuyệt đối không gửi mật khẩu, cookie phiên, mã OAuth, mã thông b
 
 ## Báo cáo vấn đề bảo mật
 
-Nếu nghi có lỗ hổng, đừng đăng lên mục Issues công khai của GitHub. Hãy gửi email đến [markinkirill@gmail.com](mailto:markinkirill@gmail.com) với tiêu đề **Expense Budget Tracker security report** và các bước tối thiểu để tái hiện lỗi, sau khi loại bỏ thông tin nhạy cảm. Đừng gửi thông tin xác thực còn hiệu lực hay dữ liệu tài chính. Nếu quyền truy cập có thể đã bị lộ, hãy thu hồi kết nối trong **Cài đặt > Quyền truy cập của tác nhân và chương trình** trước, rồi thay mới các thông tin xác thực khác bị ảnh hưởng.
+Nếu nghi có lỗ hổng, đừng đăng lên mục Issues công khai của GitHub. Hãy gửi email đến [markinkirill@gmail.com](mailto:markinkirill@gmail.com) với tiêu đề **Nentaf security report** và các bước tối thiểu để tái hiện lỗi, sau khi loại bỏ thông tin nhạy cảm. Đừng gửi thông tin xác thực còn hiệu lực hay dữ liệu tài chính. Nếu quyền truy cập có thể đã bị lộ, hãy thu hồi kết nối trong **Cài đặt > Quyền truy cập của tác nhân và chương trình** trước, rồi thay mới các thông tin xác thực khác bị ảnh hưởng.
 
 ## Lỗi, tự lưu trữ và câu hỏi cho cộng đồng
 

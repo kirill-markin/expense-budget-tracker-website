@@ -231,9 +231,9 @@ Mantén la moneda original en cada transacción y ya después haz los informes e
 
 Esto importa en bodas de destino, pedidos de vestuario al extranjero y cualquier evento en el que los viajes compartidos o la facturación de proveedores crucen fronteras.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/features/) encaja en este flujo de trabajo porque presupuestar una boda es, sobre todo, un problema de visibilidad:
+[Nentaf](https://nentaf.com/es/features/) encaja en este flujo de trabajo porque presupuestar una boda es, sobre todo, un problema de visibilidad:
 
 - espacios de trabajo compartidos e invitaciones cuando más de una persona necesita ver el mismo plan
 - una cuadrícula de presupuesto previsto frente a real para cada categoría de boda

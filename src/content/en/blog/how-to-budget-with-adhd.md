@@ -53,7 +53,7 @@ Use recorded transactions instead:
 3. Keep transfers between your own accounts separate from spending.
 4. Check that the resulting balances match the real accounts.
 
-You can enter transactions manually. If a backlog makes that first step too large, an AI agent can read a bank or card statement and draft transactions through Expense Budget Tracker's API. Review the draft before saving it: confirm the account, date, amount, category, and transfers. [This bank statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) walks through the process.
+You can enter transactions manually. If a backlog makes that first step too large, an AI agent can read a bank or card statement and draft transactions through Nentaf's API. Review the draft before saving it: confirm the account, date, amount, category, and transfers. [This bank statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) walks through the process.
 
 Do not begin by reconstructing six months unless those six months matter to a decision you need to make now. For a new weekly system, bring the current month up to date, reconcile the balances, and start from there.
 
@@ -184,9 +184,9 @@ That last category should stay small and temporary. If it becomes a permanent ho
 
 If stress, boredom, or difficult news tends to affect your spending, a waiting rule can create some distance. [The guide to stopping doom spending](/blog/how-to-stop-doom-spending/) covers that pattern without treating every enjoyable purchase as a mistake.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can support this low-friction workflow without changing its basic shape.
+[Nentaf](/features/) can support this low-friction workflow without changing its basic shape.
 
 You can record transactions in the web app or use an AI agent to import statement data through the API. Categories feed a monthly budget with planned-versus-actual values. Account balances are derived from the ledger, and transfers between your own accounts stay separate from spending. An agent can also query recorded transactions by period, category, merchant, or account.
 

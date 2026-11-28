@@ -17,7 +17,7 @@ A net-worth total can be mathematically correct and still be useless. One missin
 
 That risk gets bigger when a household has cash, debt, and investments spread across currencies. The answer does not have to be automatic bank access. You can build a dependable **net worth tracker without bank linking**, provided the workflow makes every balance traceable and every stale account visible.
 
-Expense Budget Tracker covers the ledger and account-balance part of that job, but it is narrower than a full wealth platform.
+Nentaf covers the ledger and account-balance part of that job, but it is narrower than a full wealth platform.
 
 ![Multi-currency net worth tracker without bank linking, with cash, debt, and investment accounts grouped for review](/blog/net-worth-tracker-without-bank-linking.png)
 
@@ -25,7 +25,7 @@ Expense Budget Tracker covers the ledger and account-balance part of that job, b
 
 The basic definition is straightforward: **net worth equals assets minus liabilities**. The US Consumer Financial Protection Bureau uses the same calculation in its [Your Money, Your Goals toolkit](https://files.consumerfinance.gov/f/201504_cfpb_ymyg_toolkit-workers.pdf).
 
-A dedicated net-worth product often starts with an asset register. You add a bank account, a home, a car, a loan, and perhaps individual investments, then update their current values. Expense Budget Tracker starts somewhere else: the ledger. It has no separate field where you can type in a home or car valuation.
+A dedicated net-worth product often starts with an asset register. You add a bank account, a home, a car, a loan, and perhaps individual investments, then update their current values. Nentaf starts somewhere else: the ledger. It has no separate field where you can type in a home or car valuation.
 
 Its Balances view sums ledger entries for each account. An account appears after ledger activity exists; there is no separate manual asset register behind the screen. Native currency stays attached to the account and its transactions, while the current balance can also be converted into one reporting currency using daily FX data.
 
@@ -39,7 +39,7 @@ That makes the combined balance useful as a net-worth view when:
 
 It does not turn the product into a universal wealth tracker. The limits are clear:
 
-| Expense Budget Tracker does well | It does not currently provide |
+| Nentaf does well | It does not currently provide |
 | --- | --- |
 | Ledger-derived balances for cash, cards, loans, and other transactional accounts | Automatic bank sync or bank-credential linking |
 | One reporting-currency view across native-currency accounts | Security-level holdings or brokerage feeds |
@@ -60,11 +60,11 @@ Decide which accounts belong in the household total. A practical list might incl
 
 Choose one reporting currency for the combined view. An expat living in Spain might choose EUR even with income or savings in USD. A household planning most future spending in GBP might choose GBP. This choice changes how the summary is displayed; it does not rewrite the native-currency ledger entries.
 
-Next, create the accounts through ledger activity. Expense Budget Tracker derives its account list from ledger entries, so the first imported transaction or backdated opening entry establishes the account. Keep every entry for that account in its actual native currency. If you need help choosing an import method, see the [bank-statement import workflow](/blog/how-to-import-bank-statements-into-an-expense-tracker/) and the broader guide to using a [budget app without bank linking](/blog/budget-app-without-bank-linking/).
+Next, create the accounts through ledger activity. Nentaf derives its account list from ledger entries, so the first imported transaction or backdated opening entry establishes the account. Keep every entry for that account in its actual native currency. If you need help choosing an import method, see the [bank-statement import workflow](/blog/how-to-import-bank-statements-into-an-expense-tracker/) and the broader guide to using a [budget app without bank linking](/blog/budget-app-without-bank-linking/).
 
 For each account, choose a cutoff immediately before the first transaction you plan to import. Take the posted balance at that cutoff from the statement, then add one backdated opening entry for exactly that amount. Import only later transactions. For debt, enter the amount owed as a negative balance even if the statement prints it as a positive number.
 
-Expense Budget Tracker has no dedicated opening-balance entry type, so this setup entry must use the normal income or spending ledger mechanics. Give it a clear category such as `Opening balance`. The label makes the entry auditable, but it does not automatically exclude it from reports. Put the entry immediately before the cutoff date, then begin normal income and spending analysis after it. Do not enter today's balance and then import the transactions that produced it. If a balance still fails to match, check the cutoff, pending transactions, fees, interest, and missing transfers instead of adding an unexplained plug. The [reconciliation guide](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) gives a fuller sequence.
+Nentaf has no dedicated opening-balance entry type, so this setup entry must use the normal income or spending ledger mechanics. Give it a clear category such as `Opening balance`. The label makes the entry auditable, but it does not automatically exclude it from reports. Put the entry immediately before the cutoff date, then begin normal income and spending analysis after it. Do not enter today's balance and then import the transactions that produced it. If a balance still fails to match, check the cutoff, pending transactions, fees, interest, and missing transfers instead of adding an unexplained plug. The [reconciliation guide](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) gives a fuller sequence.
 
 The sign convention does part of the net-worth work for you:
 
@@ -78,7 +78,7 @@ That last movement is an internal transfer. It should not create new spending wh
 
 Transfers are the easiest way to inflate income or spending by accident. Moving money from checking to savings changes where the asset sits, not the household's net worth.
 
-Expense Budget Tracker represents a transfer with two linked ledger movements: a negative amount in the source account and a positive amount in the destination account. Both sides need to exist. For a same-currency transfer, the principal amounts should be equal and opposite.
+Nentaf represents a transfer with two linked ledger movements: a negative amount in the source account and a positive amount in the destination account. Both sides need to exist. For a same-currency transfer, the principal amounts should be equal and opposite.
 
 For a cross-currency transfer, record the amount exchanged on the source side and the amount received on the destination side, each in its native currency. If a bank takes a fee from the source debit, split that fee into its own spending entry instead of hiding it inside the transfer. For example, a $1,005 debit that exchanges $1,000 should be a $1,000 transfer plus a $5 fee. The principal remains an internal movement; the fee is a real expense. The reporting-currency total can also shift because the app's daily FX rate will not necessarily match the rate used by the bank.
 
@@ -115,7 +115,7 @@ A workable month-end process looks like this:
 4. If the statement is higher, record the difference as a positive income-style entry. If it is lower, record the difference as a negative spending-style entry. Use one dedicated category such as `Investment valuation adjustment` and the statement date.
 5. Mark the account as `investment` and assign the liquidity level that matches your own definition.
 
-There is an important limitation in step 4: Expense Budget Tracker has no investment-valuation entry type. Those adjustments use ordinary income or spending mechanics, so they affect ledger-based income and spending reports whenever the report includes their date; there is no automatic category exclusion. They are bookkeeping entries, not proof that you received income or spent cash. If that compromise makes your budget reports confusing, maintain investment performance in a dedicated portfolio tracker and use Expense Budget Tracker only for cash moving into or out of the brokerage.
+There is an important limitation in step 4: Nentaf has no investment-valuation entry type. Those adjustments use ordinary income or spending mechanics, so they affect ledger-based income and spending reports whenever the report includes their date; there is no automatic category exclusion. They are bookkeeping entries, not proof that you received income or spent cash. If that compromise makes your budget reports confusing, maintain investment performance in a dedicated portfolio tracker and use Nentaf only for cash moving into or out of the brokerage.
 
 The product does not know whether the brokerage total came from a fund, a bond, or uninvested cash. It cannot refresh prices, calculate allocation, or explain performance. It preserves the provider total you recorded and includes it in the household balance view.
 
@@ -153,7 +153,7 @@ A net worth tracker does not become reliable because it updates itself. It becom
 
 Use the same review date each month when practical, then work through this sequence:
 
-1. **Collect source balances.** Download or open the statements for every in-scope bank, card, loan, and investment account. No credentials need to be linked to Expense Budget Tracker.
+1. **Collect source balances.** Download or open the statements for every in-scope bank, card, loan, and investment account. No credentials need to be linked to Nentaf.
 2. **Import or enter new activity.** Add completed transactions in the account's native currency. Avoid silently mixing pending and posted amounts.
 3. **Pair internal transfers.** Check savings moves, card payments, brokerage contributions, and cross-currency conversions. Both sides should exist, and any fee should be separate.
 4. **Reconcile cash and debt accounts.** Compare each ledger-derived balance with its statement. Investigate differences before adding a balancing entry.
@@ -165,7 +165,7 @@ Use the same review date each month when practical, then work through this seque
 
 ## What “without bank linking” does and does not mean
 
-No automatic bank sync means Expense Budget Tracker does not ask for online-banking credentials or continuously pull transactions from a bank. You provide the data through manual entry, reviewed statement imports, or an agent workflow.
+No automatic bank sync means Nentaf does not ask for online-banking credentials or continuously pull transactions from a bank. You provide the data through manual entry, reviewed statement imports, or an agent workflow.
 
 It does not mean the data exists nowhere else. With the hosted web app, financial data is stored by the hosted service. If you want to operate the software on infrastructure you control, the project is open source and has a [self-hosting guide](/docs/self-hosting/). Choose the deployment model that matches your privacy and maintenance requirements.
 
@@ -176,13 +176,13 @@ There are four current ways to work with the product:
 - the Agent API for terminal agents and direct HTTP clients
 - a self-hosted deployment
 
-Technical users should begin Agent API discovery with `GET https://api.expense-budget-tracker.com/v1/`. Reads use `POST /v1/sql/query`; explicitly approved writes use `POST /v1/sql/execute`. An agent can help import and reconcile statements while the user reviews proposed changes. The [getting-started guide](/docs/getting-started/) covers the available entry points.
+Technical users should begin Agent API discovery with `GET https://api.nentaf.com/v1/`. Reads use `POST /v1/sql/query`; explicitly approved writes use `POST /v1/sql/execute`. An agent can help import and reconcile statements while the user reviews proposed changes. The [getting-started guide](/docs/getting-started/) covers the available entry points.
 
 ## When this is a better spreadsheet alternative
 
 A spreadsheet is still reasonable for a small annual snapshot. It becomes fragile when formulas, copied balances, transfer labels, and FX rates depend on memory.
 
-Expense Budget Tracker is a stronger **personal finance spreadsheet alternative** when you want to:
+Nentaf is a stronger **personal finance spreadsheet alternative** when you want to:
 
 - track net worth across accounts from a transaction ledger
 - keep original currencies intact

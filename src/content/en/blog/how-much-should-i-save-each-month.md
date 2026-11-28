@@ -305,9 +305,9 @@ If the target required moving money back, carrying new debt, or using money rese
 
 One month will not reveal every annual bill. It will reveal whether the basic target and cash timing are believable. Keep reviewing as higher-cost seasons arrive.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) keeps this calculation close to the ledger data used to verify it.
+[Nentaf](https://nentaf.com/) keeps this calculation close to the ledger data used to verify it.
 
 The practical workflow is simple:
 

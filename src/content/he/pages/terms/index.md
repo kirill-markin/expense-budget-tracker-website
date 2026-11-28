@@ -1,6 +1,6 @@
 ---
 title: תנאי שימוש
-description: תנאי השימוש של Expense Budget Tracker.
+description: תנאי השימוש של Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## השירות
 
-Expense Budget Tracker הוא כלי קוד פתוח לניהול כספים אישיים. האתר, האפליקציה, ה-API ושירות ה-MCP המתארחים מסופקים בתקופת הבטא כפי שהם וללא עלות.
+Nentaf הוא כלי קוד פתוח לניהול כספים אישיים. האתר, האפליקציה, ה-API ושירות ה-MCP המתארחים מסופקים בתקופת הבטא כפי שהם וללא עלות.
 
 ## ספק השירות
 
-השירות המתארח של Expense Budget Tracker מסופק על ידי SAMO DANNI EOOD (מספר מע"מ: BG207395566). Expense Budget Tracker נוצר על ידי Kirill Markin, ו-[kirill-markin.com](https://kirill-markin.com/) הוא האתר האישי הקשור לאותו יוצר ולאקוסיסטם המוצרים שלו.
+השירות המתארח של Nentaf מסופק על ידי SAMO DANNI EOOD (מספר מע"מ: BG207395566). Nentaf נוצר על ידי Kirill Markin, ו-[kirill-markin.com](https://kirill-markin.com/) הוא האתר האישי הקשור לאותו יוצר ולאקוסיסטם המוצרים שלו.
 
 ## הנתונים שלכם
 

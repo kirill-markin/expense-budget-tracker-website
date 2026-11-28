@@ -208,7 +208,7 @@ Those are not exactly day-to-day envelopes, but they behave the same way concept
 
 If you want that part in more detail, this companion piece fits well:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Digital cash stuffing does not need bank linking to work
 
@@ -227,7 +227,7 @@ That is very different from saying yes to full-time sync and hoping the app gues
 
 If the privacy-first angle is the main reason you are looking at this, start here too:
 
-- [Budget App Without Bank Linking in 2026](https://expense-budget-tracker.com/blog/budget-app-without-bank-linking/)
+- [Budget App Without Bank Linking in 2026](https://nentaf.com/blog/budget-app-without-bank-linking/)
 
 ## Physical vs digital cash stuffing
 
@@ -239,9 +239,9 @@ If the privacy-first angle is the main reason you are looking at this, start her
 
 That is why I think **cash stuffing app** searches keep growing. People want the psychological strength of envelopes without dragging cash everywhere like it is 2004.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **cashless envelope budgeting** because the product already supports the pieces this system needs:
+[Nentaf](https://nentaf.com/) is a strong fit for **cashless envelope budgeting** because the product already supports the pieces this system needs:
 
 - category-based monthly budgeting
 - actual account balances across accounts
@@ -254,7 +254,7 @@ That combination matters because digital cash stuffing is not only about categor
 
 If you mainly want help importing transactions back into the budget, this article goes deeper:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## The better way to think about it
 
@@ -278,7 +278,7 @@ Then you get the part that actually matters: clearer limits, calmer decisions, a
 
 If that is what you want, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [Read the self-hosting guide](https://expense-budget-tracker.com/docs/self-hosting/)
-- [Read the API docs](https://expense-budget-tracker.com/docs/api/)
+- [Open Nentaf](https://nentaf.com/)
+- [Read the self-hosting guide](https://nentaf.com/docs/self-hosting/)
+- [Read the API docs](https://nentaf.com/docs/api/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

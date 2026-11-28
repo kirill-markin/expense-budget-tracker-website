@@ -68,7 +68,7 @@ Y dejaría fuera estas cosas, salvo que quieras presupuestarlas juntas a propós
 
 Si la línea de supermercado tiene que cargar con media casa, se vuelve mucho más difícil confiar en ella. Esta guía complementaria ayuda si todavía no tienes clara la estructura de categorías:
 
-- [Cómo gestionar un presupuesto personal con categorías de gasto](https://expense-budget-tracker.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Cómo gestionar un presupuesto personal con categorías de gasto](https://nentaf.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 Una vez que la categoría está limpia, haz la cuenta más simple posible.
 
@@ -276,9 +276,9 @@ La conclusión útil no es "no sabemos ajustarnos a un presupuesto de supermerca
 
 Es "el plan mensual tiene que respetar el ritmo semanal".
 
-## Lo que Expense Budget Tracker hace bien para el presupuesto de supermercado
+## Lo que Nentaf hace bien para el presupuesto de supermercado
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien en este flujo porque ya reúne las piezas que hacen falta para presupuestar bien la compra:
+[Nentaf](https://nentaf.com/es/) encaja bien en este flujo porque ya reúne las piezas que hacen falta para presupuestar bien la compra:
 
 - una cuadrícula de presupuesto mensual con categorías de gasto
 - visibilidad de lo planificado frente a lo real por categoría

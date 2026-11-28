@@ -84,7 +84,7 @@ keywords:
 
 إذا كنت تستخدم أكثر من حساب، فتتعقد الأمور بسرعة. وهذه المقالة تتوسع في ذلك:
 
-- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://nentaf.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### 2. إنفاق البطاقة أثّر على الميزانية قبل أن يخرج النقد من الجاري
 
@@ -98,7 +98,7 @@ keywords:
 
 إذا كان توقيت البطاقة هو المصدر الرئيسي للارتباك، فابدأ من هنا أيضًا:
 
-- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-credit-cards/)
+- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://nentaf.com/ar/blog/how-to-budget-with-credit-cards/)
 
 ### 3. المعاملات المعلّقة تجعل الرصيد يبدو خاطئًا
 
@@ -146,7 +146,7 @@ keywords:
 
 إذا كان تتبع النقد جزءًا من الفوضى، فهذه المقالة ذات صلة:
 
-- [كيف تتابع المصروفات النقدية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-cash-expenses/)
+- [كيف تتابع المصروفات النقدية في 2026](https://nentaf.com/ar/blog/how-to-track-cash-expenses/)
 
 ## سير عمل عملي للمطابقة من دون أن يتحول إلى وظيفة ثانية
 
@@ -228,7 +228,7 @@ keywords:
 
 إذا كانت المشكلة الحقيقية أن نصف الشهر لم يدخل أصلًا إلى الميزانية، فغالبًا تحتاج أولًا إلى سير عمل أفضل لإدخال البيانات. وهنا يفيد استيراد الكشوف:
 
-- [كيف تستورد كشوف الحسابات البنكية إلى متتبع المصروفات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد كشوف الحسابات البنكية إلى متتبع المصروفات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 هذه المقالة تتناول الخطوة التالية.
 
@@ -248,11 +248,11 @@ keywords:
 
 إذا كان توقيت الفواتير يخلق ارتباكًا باستمرار، فإن تقويمًا استباقيًا يساعد كثيرًا:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
-## أين يناسب Expense Budget Tracker هذا الاحتياج
+## أين يناسب Nentaf هذا الاحتياج
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مفيد لهذا النوع من **إعداد الميزانية حسب الرصيد البنكي** لأنه يجمع الأجزاء التي تنجرف عادة بعيدًا عن بعضها داخل نظام واحد:
+[Nentaf](https://nentaf.com/ar/) مفيد لهذا النوع من **إعداد الميزانية حسب الرصيد البنكي** لأنه يجمع الأجزاء التي تنجرف عادة بعيدًا عن بعضها داخل نظام واحد:
 
 - أرصدة الحسابات
 - إعداد الميزانية حسب الفئات

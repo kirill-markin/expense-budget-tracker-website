@@ -12,7 +12,7 @@ Hay una forma más útil de usar la IA para llevar tus gastos. En vez de pedirle
 
 ## Cómo es de verdad el seguimiento de gastos con IA
 
-Kirill Markin, creador de [Expense Budget Tracker](https://expense-budget-tracker.com/es/), lleva más de cinco años categorizando cada movimiento personal. Empezó haciéndolo a mano y después fue creando herramientas para acelerar el proceso. El sistema actual usa un agente de IA que se conecta directamente a la base de datos mediante una API SQL.
+Kirill Markin, creador de [Nentaf](https://nentaf.com/es/), lleva más de cinco años categorizando cada movimiento personal. Empezó haciéndolo a mano y después fue creando herramientas para acelerar el proceso. El sistema actual usa un agente de IA que se conecta directamente a la base de datos mediante una API SQL.
 
 Su rutina semanal es esta: descarga extractos bancarios en CSV o PDF, los sube a un agente de IA y deja que procese cada movimiento y lo registre. El agente ya conoce sus categorías de gasto gracias a los registros anteriores, así que clasifica bien la mayoría de las transacciones por sí solo. Kirill revisa lo que hizo la IA, corrige los pocos errores y sigue adelante. Todo el proceso le lleva unos 10 minutos, frente a la hora que tardaba cuando lo introducía todo manualmente.
 
@@ -20,15 +20,15 @@ El mismo enfoque funciona con muchas herramientas de IA, como [Claude Code](http
 
 ## Cómo conectar tu agente de IA con tus finanzas
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) es un sistema de finanzas personales de código abierto basado en Postgres. Admite dos formas complementarias de conexión:
+[Nentaf](https://nentaf.com/es/) es un sistema de finanzas personales de código abierto basado en Postgres. Admite dos formas complementarias de conexión:
 
-1. **Conector MCP alojado.** En un cliente compatible con MCP, añade `https://mcp.expense-budget-tracker.com/mcp` y autoriza el acceso mediante OAuth en el navegador. Después, el cliente usa tokens de acceso OAuth con ámbitos para las herramientas de lectura y de escritura aprobada. El servidor está alojado, así que no necesitas instalar ni mantener un proceso MCP local. Consulta la [guía del conector MCP](/es/docs/mcp-connector/).
-2. **Agent API directa.** Para agentes de terminal, scripts y clientes HTTP directos, empieza por `GET https://api.expense-budget-tracker.com/v1/`. La respuesta de descubrimiento guía al agente por la incorporación con OTP por correo electrónico y devuelve una `ApiKey` de larga duración, que se envía como `Authorization: ApiKey <key>`. Las lecturas usan `POST /v1/sql/query`; las escrituras aprobadas, `POST /v1/sql/execute`. La ruta de compatibilidad `POST /v1/sql` queda solo para scripts atómicos con varias instrucciones. Consulta la [referencia de la API](/es/docs/api/).
+1. **Conector MCP alojado.** En un cliente compatible con MCP, añade `https://mcp.nentaf.com/mcp` y autoriza el acceso mediante OAuth en el navegador. Después, el cliente usa tokens de acceso OAuth con ámbitos para las herramientas de lectura y de escritura aprobada. El servidor está alojado, así que no necesitas instalar ni mantener un proceso MCP local. Consulta la [guía del conector MCP](/es/docs/mcp-connector/).
+2. **Agent API directa.** Para agentes de terminal, scripts y clientes HTTP directos, empieza por `GET https://api.nentaf.com/v1/`. La respuesta de descubrimiento guía al agente por la incorporación con OTP por correo electrónico y devuelve una `ApiKey` de larga duración, que se envía como `Authorization: ApiKey <key>`. Las lecturas usan `POST /v1/sql/query`; las escrituras aprobadas, `POST /v1/sql/execute`. La ruta de compatibilidad `POST /v1/sql` queda solo para scripts atómicos con varias instrucciones. Consulta la [referencia de la API](/es/docs/api/).
 
 Con cualquiera de las dos rutas, el agente puede consultar tus datos y enviar cambios aprobados mediante la superficie de escritura dedicada. Una lectura por HTTP directo se ve así:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \
@@ -55,7 +55,7 @@ El esquema está diseñado para ser plano y sencillo. Siete tablas, nombres de c
 
 ## Asistente de IA integrado para tareas rápidas
 
-Expense Budget Tracker también incluye un asistente de IA dentro de la interfaz web. Conectas tu clave de API de OpenAI o Anthropic en Configuración y el chat obtiene una herramienta llamada `query_database`: el mismo acceso SQL, pero desde dentro de la aplicación.
+Nentaf también incluye un asistente de IA dentro de la interfaz web. Conectas tu clave de API de OpenAI o Anthropic en Configuración y el chat obtiene una herramienta llamada `query_database`: el mismo acceso SQL, pero desde dentro de la aplicación.
 
 Esto resulta muy cómodo para tareas rápidas: subes una captura de un recibo, le pides a la IA que lo añada como gasto, confirmas y listo. El asistente integrado sigue un protocolo estricto: revisa tus categorías actuales, busca transacciones duplicadas, comprueba saldos y solo escribe en la base de datos después de tu aprobación.
 
@@ -63,7 +63,7 @@ Para tareas más grandes, como procesar por lotes varios extractos bancarios, mo
 
 ## Por qué MCP alojado y SQL directo son complementarios
 
-El servidor MCP alojado es la ruta pensada para conectores en clientes que hablan ese protocolo. Añades un único endpoint HTTPS, autorizas mediante OAuth en el navegador y usas herramientas separadas de lectura y escritura. Expense Budget Tracker ejecuta el servicio remoto, por lo que MCP no requiere ningún proceso en tu ordenador.
+El servidor MCP alojado es la ruta pensada para conectores en clientes que hablan ese protocolo. Añades un único endpoint HTTPS, autorizas mediante OAuth en el navegador y usas herramientas separadas de lectura y escritura. Nentaf ejecuta el servicio remoto, por lo que MCP no requiere ningún proceso en tu ordenador.
 
 La Agent API directa es la ruta HTTP general para agentes de terminal, scripts, tareas cron, paneles y aplicaciones personalizadas. Su flujo de descubrimiento y OTP entrega una `ApiKey` de larga duración, y los endpoints SQL separados hacen explícito el límite entre lectura y escritura.
 
@@ -71,7 +71,7 @@ Son dos transportes sobre la misma superficie de datos restringida y aislada por
 
 ## ¿Es seguro dar acceso directo a la base de datos a la IA?
 
-Sí, siempre que existan límites adecuados. La API SQL de Expense Budget Tracker aplica varias capas de protección:
+Sí, siempre que existan límites adecuados. La API SQL de Nentaf aplica varias capas de protección:
 
 Cada consulta se ejecuta con seguridad a nivel de fila de Postgres. La clave de API está vinculada a tu usuario y a tu espacio de trabajo, así que la IA solo puede ver y modificar tus datos de gastos, no los de nadie más.
 
@@ -97,9 +97,9 @@ Algunas ideas que hacen más fluido este flujo de trabajo, basadas en el uso dia
 
 ## Primeros pasos
 
-1. Regístrate en [expense-budget-tracker.com](https://expense-budget-tracker.com/es/) (gratis y de código abierto) o [aloja la aplicación por tu cuenta](https://github.com/kirill-markin/expense-budget-tracker)
-2. Para MCP, añade `https://mcp.expense-budget-tracker.com/mcp` en un cliente compatible y autoriza mediante OAuth en el navegador
-3. Para HTTP directo, dale al agente `GET https://api.expense-budget-tracker.com/v1/` y completa el flujo de OTP por correo cuando te lo pida
+1. Regístrate en [nentaf.com](https://nentaf.com/es/) (gratis y de código abierto) o [aloja la aplicación por tu cuenta](https://github.com/kirill-markin/expense-budget-tracker)
+2. Para MCP, añade `https://mcp.nentaf.com/mcp` en un cliente compatible y autoriza mediante OAuth en el navegador
+3. Para HTTP directo, dale al agente `GET https://api.nentaf.com/v1/` y completa el flujo de OTP por correo cuando te lo pida
 4. Sube un extracto bancario al agente conectado y pídele que procese y registre tus gastos
 
 La IA descubrirá el esquema de tu base de datos, entenderá tus categorías de gasto y empezará a registrar movimientos. Revisa lo que haya guardado, corrige cualquier desajuste y tendrás un presupuesto gestionado con IA en marcha.

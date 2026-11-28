@@ -251,9 +251,9 @@ Un reinicio sencillo de enero se ve así:
 
 Si enero arranca con un saldo que no puedes limpiar, el problema suele haber empezado antes. El plan de las fiestas terminó en caja en vez de seguir al dinero hasta la factura.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja en este flujo de trabajo porque el gasto de las fiestas tiene más sentido cuando vive dentro del mismo presupuesto que el resto del mes.
+[Nentaf](/es/features/) encaja en este flujo de trabajo porque el gasto de las fiestas tiene más sentido cuando vive dentro del mismo presupuesto que el resto del mes.
 
 Te resulta útil aquí si quieres:
 

@@ -193,7 +193,7 @@ keywords:
 
 اگر می‌خواهید این بخش را دقیق‌تر ببینید، از اینجا شروع کنید:
 
-- [چطور در سال ۲۰۲۶ پس‌اندازهای هدف‌دار را پیگیری کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در سال ۲۰۲۶ پس‌اندازهای هدف‌دار را پیگیری کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
 
 ## تقویم بودجه باید کمک کند انتقال‌ها را زودتر انجام بدهید، نه اینکه دقیقهٔ آخر نجات‌تان بدهد
 
@@ -251,9 +251,9 @@ keywords:
 
 خیلی وقت‌ها **بودجه‌بندی با تقویم قبض‌ها** بیش از حد پیچیده می‌شود، چون آدم‌ها می‌خواهند یک سیستم‌عامل کامل مالی شخصی طراحی کنند، در حالی که چیزی که واقعاً لازم دارند دید بهتر نسبت به زمان‌بندی است.
 
-## Expense Budget Tracker کجای این جریان قرار می‌گیرد
+## Nentaf کجای این جریان قرار می‌گیرد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای یک گردش‌کار مبتنی بر **تقویم بودجه** انتخاب مناسبی است، حتی بدون اینکه محصول را به اپ یادآور تبدیل کند، چون اجزای مهمش از قبل وجود دارند:
+[Nentaf](https://nentaf.com/fa/) برای یک گردش‌کار مبتنی بر **تقویم بودجه** انتخاب مناسبی است، حتی بدون اینکه محصول را به اپ یادآور تبدیل کند، چون اجزای مهمش از قبل وجود دارند:
 
 - برنامه‌ریزی بودجهٔ ماهانه همراه با ماه‌های آینده
 - مانده‌حساب‌های پیش‌بینی‌شده در نمای بودجه، نه فقط جمع‌های رو به عقب
@@ -269,9 +269,9 @@ keywords:
 
 اگر ماه‌تان از چیزی که می‌خواهید تنگ‌تر است، این مقاله‌های مکمل هم به‌دردتان می‌خورند:
 
-- [چطور در سال ۲۰۲۶ از حقوق تا حقوق بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-paycheck-to-paycheck/)
-- [چطور در سال ۲۰۲۶ حقوق‌های دو‌هفته‌یک‌بار را بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-biweekly-paychecks/)
-- [چطور در سال ۲۰۲۶ اشتراک‌ها را پیگیری کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-subscriptions/)
+- [چطور در سال ۲۰۲۶ از حقوق تا حقوق بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-paycheck-to-paycheck/)
+- [چطور در سال ۲۰۲۶ حقوق‌های دو‌هفته‌یک‌بار را بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-biweekly-paychecks/)
+- [چطور در سال ۲۰۲۶ اشتراک‌ها را پیگیری کنیم](https://nentaf.com/fa/blog/how-to-track-subscriptions/)
 
 ## قاعدهٔ مفید
 
@@ -287,7 +287,7 @@ keywords:
 
 اگر دقیقاً می‌خواهید همین مشکل را حل کنید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [ویژگی‌ها را ببینید](https://expense-budget-tracker.com/fa/features/)
-- [اپ را باز کنید](https://app.expense-budget-tracker.com/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [ویژگی‌ها را ببینید](https://nentaf.com/fa/features/)
+- [اپ را باز کنید](https://app.nentaf.com/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)

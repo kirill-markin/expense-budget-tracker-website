@@ -5,9 +5,9 @@ description: Finansal verilerinize programatik erişim için ajan kurulum adıml
 
 ## Genel bakış
 
-Expense Budget Tracker'ın programatik istemciler için herkese açık API adresi aşağıdadır.
+Nentaf'ın programatik istemciler için herkese açık API adresi aşağıdadır.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Aynı API'yi iki şekilde kullanabilirsiniz.
 
@@ -16,13 +16,13 @@ Aynı API'yi iki şekilde kullanabilirsiniz.
 
 Tüm isteklerde web uygulamasıyla aynı Postgres satır düzeyinde güvenlik kuralları uygulanır.
 
-MCP destekli bir istemciniz varsa `https://mcp.expense-budget-tracker.com/mcp` adresindeki barındırılan [MCP bağlayıcısını](/tr/docs/mcp-connector/) kullanın ve tarayıcıda OAuth üzerinden yetkilendirin. Bu sayfa, uzun süre geçerli `ApiKey` kullanan ayrı Ajan API'sinin kurulumunu ve doğrudan HTTP isteklerinin kurallarını açıklar.
+MCP destekli bir istemciniz varsa `https://mcp.nentaf.com/mcp` adresindeki barındırılan [MCP bağlayıcısını](/tr/docs/mcp-connector/) kullanın ve tarayıcıda OAuth üzerinden yetkilendirin. Bu sayfa, uzun süre geçerli `ApiKey` kullanan ayrı Ajan API'sinin kurulumunu ve doğrudan HTTP isteklerinin kurallarını açıklar.
 
 ## Keşif, kaynak kodu ve güncel şema
 
 Şu adresle başlayın.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Keşif yanıtı, ajanlara kimlik doğrulamayı nasıl başlatacaklarını ve ardından hangi uç noktaları çağıracaklarını gösterir. README ve uygulama kaynak koduna da bağlantı verir. API şu uç noktaları sunar.
 
@@ -37,20 +37,20 @@ Claude Code, Codex, OpenClaw veya başka bir ajanın kendisinin bağlanmasını 
 
 ### Kimlik doğrulama akışı
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Döndürülen `send_code` eylemini ve `bootstrapUrl` değerini okuyun.
-3. Kullanıcının e-posta adresini `https://auth.expense-budget-tracker.com/api/agent/send-code` adresine `POST` ile gönderin.
+3. Kullanıcının e-posta adresini `https://auth.nentaf.com/api/agent/send-code` adresine `POST` ile gönderin.
 4. `otpSessionToken` değerini alın.
 5. Kullanıcıdan e-postadaki 8 haneli doğrulama kodunu isteyin.
-6. `code`, `otpSessionToken` ve `label` değerlerini `https://auth.expense-budget-tracker.com/api/agent/verify-code` adresine `POST` ile gönderin.
+6. `code`, `otpSessionToken` ve `label` değerlerini `https://auth.nentaf.com/api/agent/verify-code` adresine `POST` ile gönderin.
 7. Uzun ömürlü bir `ApiKey` alın.
 8. Anahtarı sohbet belleği dışında saklayın.
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. İsteğe bağlı olarak `POST https://api.expense-budget-tracker.com/v1/workspaces` ile bir çalışma alanı oluşturun.
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. Okuma için `POST https://api.expense-budget-tracker.com/v1/sql/query`, onaylı yazma işlemleri için `POST https://api.expense-budget-tracker.com/v1/sql/execute` çağrısını kullanın.
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. İsteğe bağlı olarak `POST https://api.nentaf.com/v1/workspaces` ile bir çalışma alanı oluşturun.
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. Okuma için `POST https://api.nentaf.com/v1/sql/query`, onaylı yazma işlemleri için `POST https://api.nentaf.com/v1/sql/execute` çağrısını kullanın.
 
 ### Kimlik doğrulama başlığı
 
@@ -74,7 +74,7 @@ Betikler, cron görevleri, gösterge panelleri ve özel uygulamalar, uzun süre 
 Anahtarı kimlik doğrulama başlığında ApiKey yöntemiyle gönderin.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

@@ -209,7 +209,7 @@ Bu tutarı öğretim yılındaki on aya bölebilirsiniz.
 
 `$461.50 ÷ 10 = ayda $46.15`
 
-Her ay aynı tutarı ayırmayı hatırlamak daha kolay. İlk aylardan birinde gider yüksekse o ayı karşılamak için baştan yeterli para ayırın. Aradaki farkı küçük bir [bu gider için ayırdığınız bir birikim fonunda](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) (İngilizce) tutabilirsiniz. Nakit akışınız sıkışıksa takvime göre değişen aylık tutarları kullanın.
+Her ay aynı tutarı ayırmayı hatırlamak daha kolay. İlk aylardan birinde gider yüksekse o ayı karşılamak için baştan yeterli para ayırın. Aradaki farkı küçük bir [bu gider için ayırdığınız bir birikim fonunda](https://nentaf.com/blog/how-to-track-sinking-funds/) (İngilizce) tutabilirsiniz. Nakit akışınız sıkışıksa takvime göre değişen aylık tutarları kullanın.
 
 ## Evden yemek götürmek mi, okulda yemek almak mı daha ucuz?
 
@@ -234,7 +234,7 @@ Bu örnekte evden yemek götürmek, $3.25 tutarındaki okul yemeğine göre $1.1
 
 Market fiyatları, bir paketten çıkan porsiyon sayısı, porsiyon boyutu, israf ve okulun fiyatı sonucu tersine çevirebilir. Güncel fişleri kullanın ve her paketin fiyatını evinizde gerçekten elde ettiğiniz kullanılabilir porsiyon sayısına bölün. Böylece olağan israfın maliyeti de öğün başına hesaba katılır.
 
-Bu hesap yalnızca maliyeti karşılaştırıyor. Market alışverişini aylık harcamalara dönüştürmek için [2026'da market bütçesi hazırlama rehberindeki](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) (İngilizce) yöntemi kullanabilirsiniz.
+Bu hesap yalnızca maliyeti karşılaştırıyor. Market alışverişini aylık harcamalara dönüştürmek için [2026'da market bütçesi hazırlama rehberindeki](https://nentaf.com/blog/how-to-budget-groceries/) (İngilizce) yöntemi kullanabilirsiniz.
 
 ## 2026–27 için ücretsiz ve indirimli yemek koşullarını kontrol edin
 
@@ -262,7 +262,7 @@ Okul yemeği bütçenizde şu kalemlere yer verin.
 
 Evden götürülen yemeğin malzemelerini genellikle market kategorisine yazmak daha uygun, çünkü evde yenilen yiyeceklerle birlikte alınıyor. Evden yemek götürmenin maliyetini okulun fiyatıyla ayrıntılı karşılaştırmak isterseniz bu kalemlere geçici bir etiket ekleyin. Beslenme çantalarını, mataraları ve tekrar kullanılabilen kapları okula dönüş alışverişine yazın.
 
-[2026'da okula dönüş giderleri için bütçe rehberi](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/) (İngilizce), ağustostaki alışveriş yoğunluğunu yıl boyunca süren giderlerden ayırıyor.
+[2026'da okula dönüş giderleri için bütçe rehberi](https://nentaf.com/blog/how-to-budget-for-back-to-school/) (İngilizce), ağustostaki alışveriş yoğunluğunu yıl boyunca süren giderlerden ayırıyor.
 
 ## Yemek hesabındaki harcamaları iki kez saymadan kaydedin
 
@@ -294,7 +294,7 @@ Bu yöntem açılış bakiyesini, yüklemeleri, yemeklere harcanan tutarı ve ka
 | Çocuk $3.25 tutarında öğle yemeği alır | Yeniden kayıt açmayın | $3.25 okul yemeği gideri |
 | Ay sonu yemek bakiyesi | Portaldan bakın | Saklanan kayıtlardan hesaplayın |
 
-$50 tutarındaki yüklemeyi gider yazıp o parayla alınan yemekleri de gider yazarsanız aynı harcamayı iki kez saymış olursunuz. [2026'da birden fazla banka hesabıyla bütçe yapma rehberi](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) (İngilizce), aynı transfer ilkesini ailenin daha geniş bütçesine uyguluyor.
+$50 tutarındaki yüklemeyi gider yazıp o parayla alınan yemekleri de gider yazarsanız aynı harcamayı iki kez saymış olursunuz. [2026'da birden fazla banka hesabıyla bütçe yapma rehberi](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) (İngilizce), aynı transfer ilkesini ailenin daha geniş bütçesine uyguluyor.
 
 ## Planı ayda bir gözden geçirin
 
@@ -308,11 +308,11 @@ Ay sonunda şu bilgileri karşılaştırın.
 
 Gelecek ayın bütçesini değiştirmeden önce farkın nereden geldiğine bakın. Çocuğun okula gidemediği bir gün, plan dışında evden yemek götürülen bir hafta ve düzenli atıştırmalık alışverişi farklı durumlar. 22 günlük tek bir ayı sonraki her ay için ölçü almayın.
 
-[2026'da aylık bütçe hazırlama rehberi](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) (İngilizce), planlanan ve gerçekleşen tutarları karşılaştırma yöntemini hanenin geri kalan bütçesine de uyguluyor.
+[2026'da aylık bütçe hazırlama rehberi](https://nentaf.com/blog/how-to-make-a-monthly-budget/) (İngilizce), planlanan ve gerçekleşen tutarları karşılaştırma yöntemini hanenin geri kalan bütçesine de uyguluyor.
 
-## Expense Budget Tracker ile kayıt
+## Nentaf ile kayıt
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/tr/features/) ile aylık okul yemeği kategorisi açıp planlanan ve gerçekleşen tutarları izleyebilirsiniz. Uygulama bakiyeleri hesap kayıtlarından hesaplar ve takip ettiğiniz kendi hesaplarınız arasındaki para hareketlerini transfer olarak işler.
+[Nentaf](https://nentaf.com/tr/features/) ile aylık okul yemeği kategorisi açıp planlanan ve gerçekleşen tutarları izleyebilirsiniz. Uygulama bakiyeleri hesap kayıtlarından hesaplar ve takip ettiğiniz kendi hesaplarınız arasındaki para hareketlerini transfer olarak işler.
 
 Basit yöntemde her yemek hesabı yüklemesini ve portal ücretini gider olarak kaydedin. Ayrıntılı yöntemde yemek bakiyesini ayrı bir hesapta takip edin, yüklemeyi transfer olarak yazın, portal ücretini vadesiz hesaptan ve tüketilen yemekleri yemek hesabından gider olarak kaydedin. Uygulamada okulun tahsil ettiği tutarları görmek için bunları kaydetmeniz gerekir. Tek tek yemek işlemleri için portalı esas alın.
 

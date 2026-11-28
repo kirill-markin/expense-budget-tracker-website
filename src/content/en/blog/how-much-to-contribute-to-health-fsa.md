@@ -114,7 +114,7 @@ Suppose the $500 dental treatment happens early in the coverage year under the $
 
 For a household budget built from net pay, the payroll deduction is already reflected in the smaller deposit. Do not subtract it again as a checking expense. Keep the annual election, carryover, employer funds, eligible bills, claims, and deadlines in a separate benefit sheet. The FSA balance is not unrestricted checking money.
 
-[Expense Budget Tracker](/docs/getting-started/) can hold the household cash side: record actual net salary deposits, medical payments you make from personal accounts, and received reimbursements. Put an expense you expect the FSA to repay in a reimbursement category, then record the repayment against that same category when it arrives. The [reimbursable-expenses guide](/blog/how-to-track-reimbursable-expenses/) explains that workflow.
+[Nentaf](/docs/getting-started/) can hold the household cash side: record actual net salary deposits, medical payments you make from personal accounts, and received reimbursements. Put an expense you expect the FSA to repay in a reimbursement category, then record the repayment against that same category when it arrives. The [reimbursable-expenses guide](/blog/how-to-track-reimbursable-expenses/) explains that workflow.
 
 If the FSA pays a provider directly or you use an FSA benefit card, record the expense in the benefit sheet. It did not leave checking, so do not enter a checking withdrawal for it. Keep eligibility decisions and claim administration with your benefits provider, and do not create a fictional cash balance for the annual election.
 

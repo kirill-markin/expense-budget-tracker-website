@@ -138,7 +138,7 @@ You are trying to answer two boring but useful questions:
 
 If your transactions are spread across multiple accounts or cards, importing statements first can save time:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 The goal is not a perfect spreadsheet. The goal is a believable number.
 
@@ -205,7 +205,7 @@ A dedicated **pet emergency fund** does not need to be fully built on day one. I
 
 If emergency-fund structure is part of the problem already, this companion article is relevant:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 The point is not to create ten different savings accounts. The point is to stop pretending all unexpected costs belong to the same pile.
 
@@ -226,7 +226,7 @@ At minimum, agree on:
 
 If the broader issue is shared money visibility, this helps:
 
-- [Best Budget App for Couples in 2026](https://expense-budget-tracker.com/blog/best-budget-app-for-couples/)
+- [Best Budget App for Couples in 2026](https://nentaf.com/blog/best-budget-app-for-couples/)
 
 ## Stop hiding pet costs in "miscellaneous"
 
@@ -244,7 +244,7 @@ You do not need twenty categories. You need enough structure to answer basic que
 
 This is the same idea behind keeping the rest of the budget readable:
 
-- [How to Manage Personal Budget With Expense Categories in 2026](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [How to Manage Personal Budget With Expense Categories in 2026](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## A simple monthly pet budget workflow
 
@@ -274,9 +274,9 @@ Older pets often need more frequent care, medication, diagnostics, or specialty 
 
 Once you plan for that shift, the budget gets calmer.
 
-## Why Expense Budget Tracker fits this workflow
+## Why Nentaf fits this workflow
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits **how to budget for pet expenses** because it supports the boring parts that matter here:
+[Nentaf](https://nentaf.com/) fits **how to budget for pet expenses** because it supports the boring parts that matter here:
 
 - importing real transactions from bank statements
 - categorizing pet spending consistently instead of rebuilding the list every month

@@ -65,7 +65,7 @@ That is where a **budget app for couples** stops being about friendliness alone 
 
 If shared budgeting is the main thing you care about, start here too:
 
-- [Best Budget App for Couples in 2026](https://expense-budget-tracker.com/blog/best-budget-app-for-couples/)
+- [Best Budget App for Couples in 2026](https://nentaf.com/blog/best-budget-app-for-couples/)
 
 ## The better alternative is not "couples finance with nicer chat"
 
@@ -85,7 +85,7 @@ It is the one that keeps a more honest model of:
 - what the balances are now
 - what changed this month versus where the household stands overall
 
-That is why [Expense Budget Tracker](https://expense-budget-tracker.com/) is a better fit once shared money gets more real. The product is built around accounts, balances, transfers, categories, and reporting inside the same system.
+That is why [Nentaf](https://nentaf.com/) is a better fit once shared money gets more real. The product is built around accounts, balances, transfers, categories, and reporting inside the same system.
 
 That sounds less romantic than "couples finance."
 
@@ -104,7 +104,7 @@ That means:
 - one source of truth for balances and transactions
 - less private spreadsheet drift happening outside the app
 
-Expense Budget Tracker handles this through shared workspaces and invites.
+Nentaf handles this through shared workspaces and invites.
 
 That is a better long-term foundation for a **shared budget app** than trying to keep a household synced through a lighter product layer while the real finance logic stays fuzzy.
 
@@ -136,7 +136,7 @@ That is why **bank statement import** is such a big deal here. When shared finan
 
 If that is your main pain, this article goes deeper:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Multi-currency breaks a lot of "simple couples budgeting"
 
@@ -154,7 +154,7 @@ The calmer model is simpler:
 - keep balances tied to the real account
 - convert later when reporting
 
-Expense Budget Tracker follows that model. It keeps the transaction truth first and reports in the chosen currency later.
+Nentaf follows that model. It keeps the transaction truth first and reports in the chosen currency later.
 
 That is not just a technical preference.
 
@@ -162,7 +162,7 @@ It is why the numbers stay believable.
 
 If multi-currency life is the reason your current tool feels thin, read this next:
 
-- [Multi-Currency Budgeting for Expats in 2026](https://expense-budget-tracker.com/blog/multi-currency-budgeting-for-expats/)
+- [Multi-Currency Budgeting for Expats in 2026](https://nentaf.com/blog/multi-currency-budgeting-for-expats/)
 
 ## Open source matters because shared finance becomes household infrastructure
 
@@ -184,7 +184,7 @@ That is a healthier answer to the **open source budget app** search than yet ano
 
 If ownership matters most, go deeper here:
 
-- [Self-Hosted Open Source Budget Tracker for Developers](https://expense-budget-tracker.com/blog/self-hosted-open-source-budget-tracker-for-developers/)
+- [Self-Hosted Open Source Budget Tracker for Developers](https://nentaf.com/blog/self-hosted-open-source-budget-tracker-for-developers/)
 
 ## So what is the best Honeydue alternative in 2026?
 
@@ -194,10 +194,10 @@ If your finances now involve shared workspaces, real balances, statement imports
 
 It is a different model.
 
-That is why [Expense Budget Tracker](https://expense-budget-tracker.com/) is a stronger **Honeydue alternative** in 2026. Not because it tries to imitate Honeydue perfectly. Because it is built around the parts of shared finance that matter more once the relationship is no longer deciding whether to budget, but deciding whether to trust the system underneath the budget.
+That is why [Nentaf](https://nentaf.com/) is a stronger **Honeydue alternative** in 2026. Not because it tries to imitate Honeydue perfectly. Because it is built around the parts of shared finance that matter more once the relationship is no longer deciding whether to budget, but deciding whether to trust the system underneath the budget.
 
 If you want to explore that direction:
 
-- [Open the app](https://app.expense-budget-tracker.com/)
-- [Read the getting started guide](https://expense-budget-tracker.com/docs/getting-started/)
+- [Open the app](https://app.nentaf.com/)
+- [Read the getting started guide](https://nentaf.com/docs/getting-started/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

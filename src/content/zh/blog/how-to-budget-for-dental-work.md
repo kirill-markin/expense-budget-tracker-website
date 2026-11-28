@@ -223,9 +223,9 @@ KFF 在 2026 年关于可负担性的报告里说，很多家庭本来就已经�
 
 如果这张账单很可能把这个月推进脆弱状态，等眼前治疗处理完以后，这两篇很适合接着看：[2026 年如何重建紧急备用金](/zh/blog/how-to-rebuild-your-emergency-fund/) 和 [2026 年如何追踪紧急备用金](/zh/blog/how-to-track-your-emergency-fund/)。
 
-## Expense Budget Tracker 在这里怎么帮上忙
+## Nentaf 在这里怎么帮上忙
 
-[Expense Budget Tracker](/zh/features/) 在这里有用，是因为牙科预算从来不只是“分类叫什么”这个问题。它同时也是付款时点和账户余额的问题。
+[Nentaf](/zh/features/) 在这里有用，是因为牙科预算从来不只是“分类叫什么”这个问题。它同时也是付款时点和账户余额的问题。
 
 这套实际工作流很直接：
 

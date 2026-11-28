@@ -150,7 +150,7 @@ Bankrate 在 2025 年 12 月公布的数据表明，背着信用卡债务的持�
 
 如果现在最消耗人的恰恰是整理账单这一环，也可以从这里开始：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 当未来月份是空白的，还债会更难
 
@@ -171,7 +171,7 @@ Bankrate 在 2025 年 12 月公布的数据表明，背着信用卡债务的持�
 
 如果你的收入本身也不稳定，这个问题会更明显。如果你还同时受这个因素困扰，更适合先读这篇：
 
-- [2026 年如何为不规律收入做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-irregular-income/)
+- [2026 年如何为不规律收入做预算](https://nentaf.com/zh/blog/how-to-budget-with-irregular-income/)
 
 ## 一款适合还债的预算应用，应该非常清楚地回答几个普通问题
 
@@ -193,9 +193,9 @@ Bankrate 在 2025 年 12 月公布的数据表明，背着信用卡债务的持�
 
 我想要的是一个像诚实总账一样工作的系统，再加上一块能规划未来的平面。
 
-## 为什么 Expense Budget Tracker 比大多数消费级预算应用更适合这件事
+## 为什么 Nentaf 比大多数消费级预算应用更适合这件事
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合处理**如何追踪信用卡还债进度**，因为这个流程需要的关键部件，它本来就已经具备：
+[Nentaf](https://nentaf.com/zh/) 很适合处理**如何追踪信用卡还债进度**，因为这个流程需要的关键部件，它本来就已经具备：
 
 - 按账户维护持续变化的余额
 - 可以查看本月和未来月份的月度预算
@@ -221,9 +221,9 @@ Bankrate 在 2025 年 12 月公布的数据表明，背着信用卡债务的持�
 
 如果你要的正是这种系统，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [阅读自托管指南](https://expense-budget-tracker.com/zh/docs/self-hosting/)
-- [阅读 API 文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [阅读自托管指南](https://nentaf.com/zh/docs/self-hosting/)
+- [阅读 API 文档](https://nentaf.com/zh/docs/api/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)
 
 滚雪球和雪崩法都能奏效。

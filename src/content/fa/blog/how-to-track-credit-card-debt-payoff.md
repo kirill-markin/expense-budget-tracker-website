@@ -140,7 +140,7 @@ keywords:
 
 اگر مرتب‌کردن صورت‌حساب‌ها همین حالا خسته‌کننده‌ترین بخش کار است، از این‌جا شروع کنید:
 
-- [چطور در سال ۲۰۲۶ صورت‌حساب بانکی را وارد رهگیر هزینه کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [چطور در سال ۲۰۲۶ صورت‌حساب بانکی را وارد رهگیر هزینه کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## وقتی ماه‌های آینده خالی می‌مانند، تسویه بدهی سخت‌تر می‌شود
 
@@ -161,7 +161,7 @@ keywords:
 
 این موضوع وقتی درآمدتان نامنظم باشد حتی مهم‌تر هم می‌شود. اگر این هم بخشی از مشکل شماست، این مقالهٔ مکمل مناسب‌تر است:
 
-- [چطور در سال ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-irregular-income/)
+- [چطور در سال ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-irregular-income/)
 
 ## یک اپ بودجه برای تسویه بدهی باید چند سؤال ساده را خیلی روشن جواب بدهد
 
@@ -179,9 +179,9 @@ keywords:
 
 سیستمی می‌خواهم که مثل یک دفتر کل صادقانه عمل کند و در کنار آن یک سطح برنامه‌ریزی هم داشته باشد.
 
-## چرا Expense Budget Tracker برای این کار از بیشتر اپ‌های بودجه‌بندی مصرفی مناسب‌تر است
+## چرا Nentaf برای این کار از بیشتر اپ‌های بودجه‌بندی مصرفی مناسب‌تر است
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای موضوع **چطور تسویه بدهی کارت اعتباری را پیگیری کنیم** انتخاب خوبی است، چون محصول از قبل اجزایی را دارد که این روند به آن‌ها نیاز دارد:
+[Nentaf](https://nentaf.com/fa/) برای موضوع **چطور تسویه بدهی کارت اعتباری را پیگیری کنیم** انتخاب خوبی است، چون محصول از قبل اجزایی را دارد که این روند به آن‌ها نیاز دارد:
 
 - ماندهٔ جاری برای هر حساب
 - برنامه‌ریزی بودجه برای ماه جاری و ماه‌های آینده
@@ -205,9 +205,9 @@ keywords:
 
 اگر دنبال همین هستید، از این‌جا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [راهنمای خودمیزبانی را بخوانید](https://expense-budget-tracker.com/fa/docs/self-hosting/)
-- [مستندات API را بخوانید](https://expense-budget-tracker.com/fa/docs/api/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [راهنمای خودمیزبانی را بخوانید](https://nentaf.com/fa/docs/self-hosting/)
+- [مستندات API را بخوانید](https://nentaf.com/fa/docs/api/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)
 
 روش گلوله‌برفی و روش بهمن هر دو می‌توانند جواب بدهند.

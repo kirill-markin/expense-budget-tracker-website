@@ -67,7 +67,7 @@ The school list is never the full bill. It is just the polite part.
 
 If the spending is split across several cards or accounts, importing transaction history is usually faster than rebuilding it from memory:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Once you have the history, sort each charge into the five buckets above. That usually gives you a better answer than a national average ever will.
 
@@ -124,11 +124,11 @@ If the category hits every year, I would not let it keep operating like a surpri
 
 For the mechanics, this article pairs well:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 And if you want the wider year-level version:
 
-- [How to Make an Annual Budget in 2026](https://expense-budget-tracker.com/blog/how-to-make-an-annual-budget/)
+- [How to Make an Annual Budget in 2026](https://nentaf.com/blog/how-to-make-an-annual-budget/)
 
 ## Keep one list for essentials and one for choices
 
@@ -176,7 +176,7 @@ Those costs matter a lot, but they answer a different question. The school-shopp
 
 If care is the real pressure point, start here:
 
-- [How to Budget for Childcare Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-childcare-expenses/)
+- [How to Budget for Childcare Expenses in 2026](https://nentaf.com/blog/how-to-budget-for-childcare-expenses/)
 
 ## If two adults are paying, one shared view matters more than ever
 
@@ -209,9 +209,9 @@ Total target: $1,050
 
 That total can feel a little rude when it is sitting on one page. Usually that is a good sign. It means the category is finally honest.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because the hard part is not finding a school-only calculator. It is keeping the plan visible while the spending is spread across categories, accounts, and dates.
+[Nentaf](https://nentaf.com/features/) fits this workflow because the hard part is not finding a school-only calculator. It is keeping the plan visible while the spending is spread across categories, accounts, and dates.
 
 - monthly budget categories with planned versus actual comparison
 - balance tracking by real account

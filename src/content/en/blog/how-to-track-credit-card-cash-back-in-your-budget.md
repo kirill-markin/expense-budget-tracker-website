@@ -160,9 +160,9 @@ Use the issuer statement as the source for posted values. Reward dashboards ofte
 
 For a broader month-end process, use [How to Do a Monthly Budget Review in 2026](/blog/how-to-do-a-monthly-budget-review/) and [How to Reconcile Your Budget With Your Bank Balance in 2026](/blog/how-to-reconcile-your-budget-with-your-bank-balance/).
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker's features](/features/) support the bookkeeping side of a **credit card cash back budget**:
+[Nentaf's features](/features/) support the bookkeeping side of a **credit card cash back budget**:
 
 - record manual income, expense, and transfer entries in the account where each event posts
 - compare monthly planned and actual values without deleting original purchases
@@ -171,7 +171,7 @@ For a broader month-end process, use [How to Do a Monthly Budget Review in 2026]
 - use a shared workspace when more than one person reviews cards and rewards
 - run optional, user-directed agent or API workflows to inspect and enter data
 
-Expense Budget Tracker does not connect to an issuer, redeem rewards, passively sync card activity, detect statement credits, categorize or reconcile them automatically, store receipts, pay the card, or send reward and payment reminders. You enter or direct each action. The person reviewing the statement still decides whether a credit is a general reward, a purchase-specific offer, or a true refund.
+Nentaf does not connect to an issuer, redeem rewards, passively sync card activity, detect statement credits, categorize or reconcile them automatically, store receipts, pay the card, or send reward and payment reminders. You enter or direct each action. The person reviewing the statement still decides whether a credit is a general reward, a purchase-specific offer, or a true refund.
 
 ## Credit card cash back FAQ
 

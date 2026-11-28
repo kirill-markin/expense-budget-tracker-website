@@ -2,6 +2,7 @@ import { buildAbsoluteUrl, getLocalizedPath, getResolvedPagePath } from "@/lib/i
 import { getAppUrl } from "@/lib/auth";
 import { resolveMarkdownProductLinks } from "@/lib/content/resolveMarkdownProductLinks";
 import { resolveMarkdownMedia } from "@/lib/content/resolveMarkdownMedia";
+import { API_DISCOVERY_URL, MCP_URL, SITE_NAME, SITE_URL } from "@/lib/site";
 import {
   DEFAULT_LOCALE,
   SUPPORTED_LOCALES,
@@ -31,11 +32,9 @@ import {
 } from "@/lib/content/renderMarkdown";
 
 const SITE_CONTEXT: MarkdownSiteContext = {
-  siteUrl: "https://expense-budget-tracker.com",
+  siteUrl: SITE_URL,
   githubUrl: "https://github.com/kirill-markin/expense-budget-tracker",
 };
-const DISCOVERY_URL = "https://api.expense-budget-tracker.com/v1/";
-const MCP_URL = "https://mcp.expense-budget-tracker.com/mcp";
 
 type MarkdownResult = {
   readonly markdown: string;
@@ -318,7 +317,7 @@ function appendMarkdownFooter(
 
   return `${resolveMarkdownMedia(markdown).trim()}\n\n---\n*[${messages.viewStyledHtml}](${getOriginalPageUrl(
     pagePath
-  )})*\n\n*${messages.mcpNote} \`${MCP_URL}\` ${messages.mcpNoteSuffix}*\n\n*${messages.agentNote} \`GET ${DISCOVERY_URL}\` ${messages.agentNoteSuffix}*\n\n*${messages.tip}*`;
+  )})*\n\n*${messages.mcpNote} \`${MCP_URL}\` ${messages.mcpNoteSuffix}*\n\n*${messages.agentNote} \`GET ${API_DISCOVERY_URL}\` ${messages.agentNoteSuffix}*\n\n*${messages.tip}*`;
 }
 
 function renderMarketingPageMarkdownDocument(pagePath: string): MarkdownResult {
@@ -544,7 +543,7 @@ export function renderLlmsText(): string {
           .join("\n")
       : "- Posts coming soon.";
 
-  return `# Expense Budget Tracker
+  return `# ${SITE_NAME}
 
 > Open-source expense and budget tracker with multi-currency support, budget planning, and financial dashboards.
 
@@ -565,7 +564,7 @@ ${blogSection}
 - [GitHub Repository](${SITE_CONTEXT.githubUrl})
 - [Cloud App](${getAppUrl(DEFAULT_LOCALE)})
 - [Hosted MCP Server](${MCP_URL}): OAuth Bearer access for remote MCP clients; requires \`expenses:read\`. A client can also request optional \`expenses:write\`; it appears on the OAuth consent screen and is required for mutations
-- [Agent API Discovery](${DISCOVERY_URL}): Separate ApiKey onboarding for CLI and direct HTTP agents
+- [Agent API Discovery](${API_DISCOVERY_URL}): Separate ApiKey onboarding for CLI and direct HTTP agents
 
 ## Markdown Access
 

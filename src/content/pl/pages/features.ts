@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_PL = {
         {
           title: "API dla agentów",
           description:
-            "Osobna integracja dla agentów działających w terminalu lub wysyłających bezpośrednie żądania HTTP. Zacznij od GET https://api.expense-budget-tracker.com/v1/. Następnie uwierzytelnij się kluczem ApiKey i wykonuj dozwolone operacje SQL. API egzekwuje reguły RLS i limity żądań, pozwala wybrać obszar roboczy i umożliwia audyt operacji.",
+            "Osobna integracja dla agentów działających w terminalu lub wysyłających bezpośrednie żądania HTTP. Zacznij od GET https://api.nentaf.com/v1/. Następnie uwierzytelnij się kluczem ApiKey i wykonuj dozwolone operacje SQL. API egzekwuje reguły RLS i limity żądań, pozwala wybrać obszar roboczy i umożliwia audyt operacji.",
         },
         {
           title: "Serwer MCP w chmurze",
           description:
-            "Zdalni klienci MCP obsługujący OAuth mogą połączyć się przez https://mcp.expense-budget-tracker.com/mcp i odczytywać dane finansowe w ramach wymaganego zakresu expenses:read. Klient może też poprosić o opcjonalny zakres expenses:write, który pojawia się na ekranie zgody OAuth i jest wymagany do dodawania, zmieniania i usuwania danych.",
+            "Zdalni klienci MCP obsługujący OAuth mogą połączyć się przez https://mcp.nentaf.com/mcp i odczytywać dane finansowe w ramach wymaganego zakresu expenses:read. Klient może też poprosić o opcjonalny zakres expenses:write, który pojawia się na ekranie zgody OAuth i jest wymagany do dodawania, zmieniania i usuwania danych.",
         },
         {
           title: "Czat AI",

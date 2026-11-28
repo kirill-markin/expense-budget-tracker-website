@@ -234,9 +234,9 @@ FSA 则更紧。[HealthCare.gov 的 FSA 页面](https://www.healthcare.gov/have-
 
 你不需要一份有 14 个标签页的表格。你需要的，只是一个让延后报销不再靠记忆和猜测的地方。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](/zh/features/) 适合放在这套流程里的，是“钱的那一层”，而不是文档存储那一层。
+[Nentaf](/zh/features/) 适合放在这套流程里的，是“钱的那一层”，而不是文档存储那一层。
 
 这个区分很重要。
 
@@ -251,7 +251,7 @@ FSA 则更紧。[HealthCare.gov 的 FSA 页面](https://www.healthcare.gov/have-
 
 所以，它很适合承接 HSA 追踪里和现金流有关的那一面。
 
-至于收据文件、EOB PDF 和医疗机构文档，继续留在你本来就用的文件系统里就好。Expense Budget Tracker 不需要假装自己是税务档案库，照样能在这里很有用。
+至于收据文件、EOB PDF 和医疗机构文档，继续留在你本来就用的文件系统里就好。Nentaf 不需要假装自己是税务档案库，照样能在这里很有用。
 
 如果你现在最头疼的是医疗支出散在不同银行卡和账户里，这篇配套文章最合适：
 
