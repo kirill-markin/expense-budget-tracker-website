@@ -26,7 +26,7 @@ Khi bạn kết nối ứng dụng khách AI với dịch vụ MCP do chúng tô
 
 Dịch vụ lưu tên và các URL chuyển hướng của ứng dụng khách đã đăng ký, siêu dữ liệu về kết nối và phạm vi quyền, các mốc thời gian tạo kết nối, hoạt động và thu hồi, cùng các giá trị băm một chiều của mã cấp quyền OAuth, mã thông báo truy cập và mã thông báo làm mới. Dịch vụ không lưu mã thông báo OAuth ở dạng gốc. Dịch vụ MCP nhận từng yêu cầu gọi công cụ và trả về kết quả được yêu cầu. Dịch vụ không ghi cuộc trò chuyện trong ứng dụng khách AI vào lịch sử trò chuyện của Expense Budget Tracker.
 
-Ứng dụng khách AI do một bên thứ ba độc lập cung cấp. Bên đó có thể xử lý hoặc lưu câu lệnh, đối số công cụ và dữ liệu tài chính trả về theo điều khoản và chính sách quyền riêng tư của họ. Hãy xem chính sách của bên cung cấp ứng dụng khách trước khi kết nối. Bạn có thể thu hồi kết nối MCP bất kỳ lúc nào trong **Cài đặt > Quyền truy cập của tác nhân và chương trình**. Bạn có thể xóa tài khoản đăng nhập và dữ liệu liên quan trên đám mây trong Cài đặt như mô tả bên dưới.
+Ứng dụng khách AI do một bên thứ ba độc lập cung cấp. Bên đó có thể xử lý hoặc lưu câu lệnh, đối số công cụ và dữ liệu tài chính trả về theo điều khoản và chính sách quyền riêng tư của họ. Hãy xem chính sách của bên cung cấp ứng dụng khách trước khi kết nối. Bạn có thể thu hồi kết nối MCP bất kỳ lúc nào trong **Cài đặt > Quyền truy cập của tác nhân và chương trình**. Xem mục «Xóa dữ liệu» bên dưới để biết cách yêu cầu xóa tài khoản của bạn trên dịch vụ đám mây.
 
 ## Lưu trữ dữ liệu
 
@@ -38,7 +38,11 @@ Chúng tôi dùng cookie `session` để xác thực (HttpOnly, Secure, SameSite
 
 ## Xóa dữ liệu
 
-Bạn có thể xóa tài khoản đăng nhập và toàn bộ dữ liệu liên quan bất kỳ lúc nào trong phần Cài đặt của ứng dụng. Với bản tự lưu trữ, bạn trực tiếp kiểm soát cơ sở dữ liệu.
+Bạn có thể yêu cầu xóa tài khoản của mình trên dịch vụ đám mây trong phần Cài đặt của ứng dụng. Khi chấp nhận yêu cầu, chúng tôi xóa tài khoản và các bản ghi riêng tư của bạn khỏi cơ sở dữ liệu đang vận hành, đồng thời xóa những không gian làm việc mà bạn là thành viên duy nhất. Sau khi chấp nhận yêu cầu, chúng tôi xử lý riêng việc xóa danh tính dùng để đăng nhập và các tệp trò chuyện đã lưu.
+
+Không gian làm việc dùng chung vẫn giữ các bản ghi tài chính và liên kết công khai, và các thành viên khác vẫn có quyền truy cập. Nếu một không gian làm việc mà bạn là thành viên duy nhất chứa dữ liệu riêng tư của tài khoản khác hoặc một mục chia sẻ công khai theo tháng do tài khoản khác tạo, hãy liên hệ với nhóm hỗ trợ để họ xem xét yêu cầu xóa của bạn.
+
+Các bản sao lưu định kỳ của cơ sở dữ liệu có thể giữ bản sao dữ liệu trong tối đa 35 ngày. Các bản sao lưu khác, nhật ký dịch vụ và nhật ký kiểm tra, cùng các bản sao do bên thứ ba giữ, có thời hạn lưu giữ riêng. Với bản tự lưu trữ, bạn trực tiếp kiểm soát cơ sở dữ liệu.
 
 ## Mã nguồn mở
 

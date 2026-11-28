@@ -16,7 +16,7 @@ Usługę Expense Budget Tracker w chmurze świadczy SAMO DANNI EOOD (VAT: BG2073
 
 ## Twoje dane
 
-Dane należą do Ciebie. Nie rościmy sobie żadnych praw do wprowadzanych przez Ciebie informacji finansowych. W dowolnym momencie możesz wyeksportować lub usunąć swoje dane.
+Dane należą do Ciebie. Nie rościmy sobie żadnych praw do wprowadzanych przez Ciebie informacji finansowych. W dowolnym momencie możesz wyeksportować swoje dane. W ustawieniach aplikacji możesz złożyć wniosek o usunięcie konta w usłudze w chmurze. Z [Polityki prywatności](/pl/privacy/) dowiesz się, które dane usuwamy, a które mogą pozostać zapisane.
 
 ## Zewnętrzni klienci AI
 

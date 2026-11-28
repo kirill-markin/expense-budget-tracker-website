@@ -16,7 +16,7 @@ Layanan cloud Expense Budget Tracker disediakan oleh SAMO DANNI EOOD (VAT: BG207
 
 ## Data Anda
 
-Data Anda adalah milik Anda. Kami tidak mengklaim hak apa pun atas informasi keuangan yang Anda masukkan. Anda dapat mengekspor atau menghapus data Anda kapan saja.
+Data Anda adalah milik Anda. Kami tidak mengklaim hak apa pun atas informasi keuangan yang Anda masukkan. Anda dapat mengekspor data Anda kapan saja. Anda dapat meminta penghapusan akun Anda pada layanan cloud melalui Pengaturan di aplikasi. [Kebijakan Privasi](/id/privacy/) menjelaskan apa yang dihapus dan apa yang mungkin tetap disimpan.
 
 ## Klien AI Eksternal
 

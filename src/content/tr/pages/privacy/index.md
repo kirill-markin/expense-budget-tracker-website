@@ -26,7 +26,7 @@ Barındırılan MCP hizmetine bir yapay zekâ istemcisi bağladığınızda Expe
 
 Hizmet, kayıtlı istemcinin adını ve yönlendirme URL'lerini, bağlantıya ve izin kapsamına ait meta verileri, oluşturma, etkinlik ve iptal zamanlarını saklar. OAuth yetkilendirme kodlarını ve erişim ile yenileme belirteçlerini tek yönlü özet olarak saklar. Ham OAuth belirteçlerini saklamaz. MCP hizmeti her araç isteğini alır ve istenen sonucu döndürür. İstemcide geçen konuşmayı uygulamanın sohbet geçmişine kaydetmez.
 
-Yapay zekâ istemcisi ayrı bir üçüncü taraf hizmetidir. İstemlerinizi, araç parametrelerini ve döndürülen finansal verileri kendi koşulları ve gizlilik politikası uyarınca işleyebilir veya saklayabilir. Bağlanmadan önce istemcinin politikasını inceleyin. MCP bağlantısını **Ayarlar → Yapay zekâ ajanı ve program erişimi** bölümünden dilediğiniz zaman iptal edebilirsiniz. Aşağıda açıklandığı gibi, hesabınızı ve hesabınıza bağlı bulut verilerini **Ayarlar** bölümünden silebilirsiniz.
+Yapay zekâ istemcisi ayrı bir üçüncü taraf hizmetidir. İstemlerinizi, araç parametrelerini ve döndürülen finansal verileri kendi koşulları ve gizlilik politikası uyarınca işleyebilir veya saklayabilir. Bağlanmadan önce istemcinin politikasını inceleyin. MCP bağlantısını **Ayarlar → Yapay zekâ ajanı ve program erişimi** bölümünden dilediğiniz zaman iptal edebilirsiniz. Barındırılan hizmetteki hesabınızın silinmesini nasıl talep edeceğinizi aşağıdaki “Verilerin silinmesi” bölümünde bulabilirsiniz.
 
 ## Verilerin saklanması
 
@@ -38,7 +38,11 @@ Kimlik doğrulama için bir `session` çerezi kullanırız (HttpOnly, Secure, Sa
 
 ## Verilerin silinmesi
 
-Uygulamadaki **Ayarlar** bölümünden hesabınızı ve hesabınızla ilişkili tüm verileri dilediğiniz zaman silebilirsiniz. Kendi sunucunuzda barındırdığınız kurulumlarda veritabanını doğrudan siz yönetirsiniz.
+Uygulamadaki **Ayarlar** bölümünden barındırılan hizmetteki hesabınızın silinmesini talep edebilirsiniz. Talebi kabul ettiğimizde hesabınızı ve özel kayıtlarınızı canlı veritabanından siler, tek üyesi olduğunuz çalışma alanlarını da kaldırırız. Talebi kabul ettikten sonra oturum açmak için kullandığınız kimliği ve saklanan sohbet dosyalarını ayrı olarak sileriz.
+
+Paylaşılan çalışma alanlarındaki finansal kayıtlar ve herkese açık bağlantılar korunur. Diğer üyelerin erişimi devam eder. Tek üyesi olduğunuz bir çalışma alanında başka bir hesaba ait özel veriler veya başka bir hesabın oluşturduğu herkese açık bir aylık paylaşım varsa silme talebinizin incelenmesi için destek ekibiyle iletişime geçin.
+
+Düzenli veritabanı yedekleri, verilerin kopyalarını 35 güne kadar saklayabilir. Diğer yedekler, hizmet ve denetim günlükleri ve üçüncü tarafların elindeki kopyalar için ayrı saklama süreleri geçerlidir. Kendi sunucunuzda barındırdığınız kurulumlarda veritabanını doğrudan siz yönetirsiniz.
 
 ## Açık kaynak
 

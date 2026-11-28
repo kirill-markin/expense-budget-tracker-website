@@ -16,7 +16,7 @@ Il servizio ospitato di Expense Budget Tracker è fornito da SAMO DANNI EOOD (pa
 
 ## I tuoi dati
 
-I tuoi dati ti appartengono. Non rivendichiamo alcun diritto sulle informazioni finanziarie che inserisci. Puoi esportare o eliminare i tuoi dati in qualsiasi momento.
+I tuoi dati ti appartengono. Non rivendichiamo alcun diritto sulle informazioni finanziarie che inserisci. Puoi esportare i tuoi dati in qualsiasi momento. Dalle impostazioni dell’app puoi richiedere l’eliminazione del tuo account sul servizio ospitato. L’[informativa sulla privacy](/it/privacy/) spiega quali dati vengono eliminati e quali possono essere conservati.
 
 ## Client di IA esterni
 

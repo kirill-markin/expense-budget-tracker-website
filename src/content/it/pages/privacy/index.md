@@ -26,7 +26,7 @@ Quando colleghi un client di IA al servizio MCP ospitato, Expense Budget Tracker
 
 Il servizio conserva il nome del client registrato e i suoi URL di reindirizzamento, i metadati della connessione e delle autorizzazioni e le date e gli orari di creazione, attività e revoca. Conserva gli hash unidirezionali dei codici di autorizzazione OAuth e dei token di accesso e di aggiornamento. I token OAuth in chiaro non vengono conservati. Il servizio MCP riceve ogni richiesta di esecuzione di uno strumento e restituisce il risultato richiesto. La conversazione del client di IA non viene salvata tra quelle dell’app.
 
-Il client di IA è un servizio di terze parti e può elaborare o conservare i prompt, gli argomenti degli strumenti e i dati finanziari restituiti secondo le proprie condizioni e la propria informativa sulla privacy. Consulta l’informativa del client prima di collegarlo. Puoi revocare una connessione MCP in qualsiasi momento da **Impostazioni > Accesso per agenti e programmi**. Puoi eliminare il tuo account e i relativi dati ospitati dalle impostazioni, come descritto più avanti.
+Il client di IA è un servizio di terze parti e può elaborare o conservare i prompt, gli argomenti degli strumenti e i dati finanziari restituiti secondo le proprie condizioni e la propria informativa sulla privacy. Consulta l’informativa del client prima di collegarlo. Puoi revocare una connessione MCP in qualsiasi momento da **Impostazioni > Accesso per agenti e programmi**. La sezione «Eliminazione dei dati» qui sotto spiega come richiedere l’eliminazione del tuo account sul servizio ospitato.
 
 ## Conservazione dei dati
 
@@ -38,7 +38,11 @@ Usiamo un cookie `session` per l’autenticazione (HttpOnly, Secure, SameSite=La
 
 ## Eliminazione dei dati
 
-Puoi eliminare il tuo account e tutti i dati associati in qualsiasi momento dalle impostazioni dell’app. Per le istanze in self-hosting, controlli direttamente il database.
+Puoi richiedere l’eliminazione del tuo account sul servizio ospitato dalle impostazioni dell’app. Quando accettiamo la richiesta, rimuoviamo il tuo account e i tuoi dati privati dal database di produzione ed eliminiamo gli spazi di lavoro di cui sei l’unico membro. Dopo aver accettato la richiesta, eliminiamo separatamente l’identità che usi per accedere e i file di chat salvati.
+
+Negli spazi di lavoro condivisi restano i dati finanziari e i link pubblici, e gli altri membri mantengono l’accesso. Se uno spazio di lavoro di cui sei l’unico membro contiene dati privati di un altro account o una condivisione pubblica mensile creata da un altro account, contatta l’assistenza per far esaminare la tua richiesta di eliminazione.
+
+I backup periodici del database possono conservare copie dei dati per un massimo di 35 giorni. Gli altri backup, i registri di servizio e di audit e le copie detenute da terzi seguono tempi di conservazione distinti. Per le istanze in self-hosting, controlli direttamente il database.
 
 ## Open source
 

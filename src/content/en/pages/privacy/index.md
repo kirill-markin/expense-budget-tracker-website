@@ -26,7 +26,7 @@ When you connect an AI client to the hosted MCP service, Expense Budget Tracker 
 
 The service stores the registered client's name and redirect URLs, connection and scope metadata, creation, activity, and revocation timestamps, and one-way hashes of OAuth authorization codes and access and refresh tokens. It does not store the raw OAuth tokens. The MCP service does not store the AI client's conversation as a product conversation, although it receives each tool request and returns the requested result.
 
-The AI client is a separate third party and may process or retain prompts, tool arguments, and returned financial data under its own terms and privacy policy. Review the client's policy before connecting it. You can revoke an MCP connection at any time from **Settings > Agent Access**. You can delete your account and associated hosted data from Settings as described below.
+The AI client is a separate third party and may process or retain prompts, tool arguments, and returned financial data under its own terms and privacy policy. Review the client's policy before connecting it. You can revoke an MCP connection at any time from **Settings > Agent Access**. See Data Deletion below for how to request deletion of your hosted account.
 
 ## Data Storage
 
@@ -38,7 +38,11 @@ We use a `session` cookie for authentication (HttpOnly, Secure, SameSite=Lax). N
 
 ## Data Deletion
 
-You can delete your account and all associated data at any time from Settings in the app. For self-hosted instances, you control the database directly.
+You can request deletion of your hosted account from Settings in the app. When we accept the request, we remove your account and private records from the live database and delete workspaces where you are the only member. We remove your sign-in identity and stored chat files separately after accepting the request.
+
+Shared workspaces keep their financial records and public links, and other members keep their access. If a workspace where you are the only member contains private data belonging to another account or a public monthly share created by another account, contact support to have your deletion request reviewed.
+
+Routine database backups can retain copies for up to 35 days. Other backups, service and audit logs, and copies held by third parties follow separate retention schedules. For self-hosted instances, you control the database directly.
 
 ## Open Source
 

@@ -26,7 +26,7 @@ Quando você conecta um cliente de IA ao serviço MCP hospedado, o Expense Budge
 
 O serviço armazena o nome e as URLs de redirecionamento do cliente registrado, os metadados da conexão e dos escopos, as datas e os horários de criação, atividade e revogação e os hashes unidirecionais dos códigos de autorização OAuth e dos tokens de acesso e de atualização. O serviço armazena somente os hashes dos tokens OAuth. O serviço MCP não salva a conversa do cliente de IA como uma conversa no app, embora receba cada chamada de ferramenta e devolva o resultado solicitado.
 
-O cliente de IA é um terceiro independente e pode processar ou reter prompts, argumentos das ferramentas e dados financeiros retornados, de acordo com seus próprios termos e política de privacidade. Consulte a política do cliente antes de conectá-lo. Você pode revogar uma conexão MCP a qualquer momento em **Configurações > Acesso de agentes e programas**. Nas Configurações, você também pode excluir sua conta de usuário e os dados hospedados associados, conforme descrito abaixo.
+O cliente de IA é um terceiro independente e pode processar ou reter prompts, argumentos das ferramentas e dados financeiros retornados, de acordo com seus próprios termos e política de privacidade. Consulte a política do cliente antes de conectá-lo. Você pode revogar uma conexão MCP a qualquer momento em **Configurações > Acesso de agentes e programas**. Consulte a seção “Exclusão de dados” abaixo para saber como solicitar a exclusão da sua conta no serviço hospedado.
 
 ## Armazenamento de dados
 
@@ -38,7 +38,11 @@ Usamos um cookie `session` para autenticação (HttpOnly, Secure, SameSite=Lax).
 
 ## Exclusão de dados
 
-Você pode excluir sua conta de usuário e todos os dados associados a qualquer momento nas Configurações do app. Em instâncias com hospedagem própria, você controla diretamente o banco de dados.
+Você pode solicitar a exclusão da sua conta no serviço hospedado nas Configurações do app. Ao aceitar a solicitação, removemos sua conta e seus registros privados do banco de dados de produção e excluímos os espaços de trabalho dos quais você é o único membro. Após aceitar a solicitação, removemos separadamente a identidade que você usa para entrar e os arquivos de chat armazenados.
+
+Os espaços de trabalho compartilhados mantêm seus registros financeiros e links públicos, e os demais membros continuam com acesso. Se um espaço de trabalho do qual você é o único membro contiver dados privados de outra conta ou um compartilhamento público mensal criado por outra conta, entre em contato com a equipe de suporte para que ela analise sua solicitação de exclusão.
+
+Os backups de rotina do banco de dados podem manter cópias dos dados por até 35 dias. Outros backups, logs de serviço e auditoria e cópias mantidas por terceiros seguem prazos de retenção próprios. Em instâncias com hospedagem própria, você controla diretamente o banco de dados.
 
 ## Código aberto
 

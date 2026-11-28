@@ -16,7 +16,7 @@ Barındırılan Expense Budget Tracker hizmetini SAMO DANNI EOOD (KDV No BG20739
 
 ## Verileriniz
 
-Verileriniz size aittir. Girdiğiniz finansal bilgiler üzerinde herhangi bir hak iddia etmeyiz. Verilerinizi dilediğiniz zaman dışa aktarabilir veya silebilirsiniz.
+Verileriniz size aittir. Girdiğiniz finansal bilgiler üzerinde herhangi bir hak iddia etmeyiz. Verilerinizi dilediğiniz zaman dışa aktarabilirsiniz. Uygulamadaki **Ayarlar** bölümünden barındırılan hizmetteki hesabınızın silinmesini talep edebilirsiniz. Hangi verilerin silindiği ve hangilerinin saklanabileceği [gizlilik politikasında](/tr/privacy/) açıklanır.
 
 ## Harici yapay zekâ istemcileri
 

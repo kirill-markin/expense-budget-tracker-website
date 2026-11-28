@@ -26,7 +26,7 @@ Saat Anda menghubungkan klien AI ke layanan MCP terkelola, Expense Budget Tracke
 
 Layanan menyimpan nama dan URL pengalihan klien yang terdaftar, metadata koneksi dan cakupan akses, waktu pembuatan, aktivitas, dan pencabutan, serta hash satu arah dari kode otorisasi OAuth, token akses, dan token penyegaran. Layanan tidak menyimpan token OAuth dalam bentuk aslinya. Layanan MCP menerima setiap panggilan alat dan mengembalikan hasil yang diminta. Riwayat percakapan klien AI tidak disimpan sebagai percakapan di dalam Expense Budget Tracker.
 
-Klien AI adalah pihak ketiga yang terpisah dan dapat memproses atau menyimpan prompt, argumen alat, serta data keuangan yang dikembalikan sesuai ketentuan dan kebijakan privasinya sendiri. Tinjau kebijakan klien sebelum menghubungkannya. Anda dapat mencabut koneksi MCP kapan saja melalui **Pengaturan > Akses agen dan program**. Anda dapat menghapus akun beserta data terkait yang tersimpan pada layanan melalui Pengaturan, seperti dijelaskan di bawah.
+Klien AI adalah pihak ketiga yang terpisah dan dapat memproses atau menyimpan prompt, argumen alat, serta data keuangan yang dikembalikan sesuai ketentuan dan kebijakan privasinya sendiri. Tinjau kebijakan klien sebelum menghubungkannya. Anda dapat mencabut koneksi MCP kapan saja melalui **Pengaturan > Akses agen dan program**. Lihat bagian Penghapusan Data di bawah untuk mengetahui cara meminta penghapusan akun Anda pada layanan cloud.
 
 ## Penyimpanan Data
 
@@ -38,7 +38,11 @@ Kami menggunakan cookie `session` untuk autentikasi (HttpOnly, Secure, SameSite=
 
 ## Penghapusan Data
 
-Anda dapat menghapus akun dan semua data yang terkait kapan saja melalui Pengaturan di aplikasi. Pada instalasi mandiri, Anda mengendalikan basis data secara langsung.
+Anda dapat meminta penghapusan akun Anda pada layanan cloud melalui Pengaturan di aplikasi. Saat kami menyetujui permintaan tersebut, kami menghapus akun dan catatan pribadi Anda dari basis data yang digunakan layanan, serta menghapus ruang kerja yang hanya beranggotakan Anda. Setelah permintaan disetujui, kami menghapus secara terpisah identitas yang Anda gunakan untuk masuk dan file percakapan yang tersimpan.
+
+Catatan keuangan dan tautan publik di ruang kerja bersama tetap ada, dan anggota lain tetap memiliki akses. Jika ruang kerja yang hanya beranggotakan Anda berisi data pribadi milik akun lain atau ringkasan bulanan yang dibagikan ke publik melalui akun lain, hubungi tim dukungan agar permintaan penghapusan Anda dapat ditinjau.
+
+Cadangan rutin basis data dapat menyimpan salinan data hingga 35 hari. Cadangan lain, log layanan dan audit, serta salinan yang disimpan pihak ketiga mengikuti jadwal penyimpanan tersendiri. Pada instalasi mandiri, Anda mengendalikan basis data secara langsung.
 
 ## Sumber Terbuka
 

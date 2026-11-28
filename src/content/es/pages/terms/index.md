@@ -16,7 +16,7 @@ El servicio alojado de Expense Budget Tracker es proporcionado por SAMO DANNI EO
 
 ## Tus datos
 
-Tus datos te pertenecen. No reclamamos ningún derecho sobre la información financiera que introduces. Puedes exportar o eliminar tus datos en cualquier momento.
+Tus datos te pertenecen. No reclamamos ningún derecho sobre la información financiera que introduces. Puedes exportar tus datos en cualquier momento. Desde Configuración en la aplicación puedes solicitar la eliminación de tu cuenta del servicio alojado. La [Política de privacidad](/es/privacy/) explica qué datos se eliminan y cuáles pueden conservarse.
 
 ## Clientes externos de IA
 

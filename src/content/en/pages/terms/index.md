@@ -16,7 +16,7 @@ The hosted Expense Budget Tracker service is provided by SAMO DANNI EOOD (VAT: B
 
 ## Your Data
 
-You own your data. We do not claim any rights to the financial information you enter. You can export or delete your data at any time.
+You own your data. We do not claim any rights to the financial information you enter. You can export your data at any time. You can request deletion of your hosted account from Settings in the app. See the [Privacy Policy](/privacy/) for what is deleted and what may be retained.
 
 ## External AI Clients
 

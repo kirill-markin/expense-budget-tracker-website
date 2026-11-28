@@ -26,7 +26,7 @@ Wenn du einen KI-Client mit dem gehosteten MCP-Dienst verbindest, verarbeitet Ex
 
 Der Dienst speichert den Namen und die Weiterleitungs-URLs des registrierten Clients, Metadaten zur Verbindung und zu den Berechtigungen, die Zeitpunkte von Erstellung, Aktivität und Widerruf sowie Einweg-Hashes der OAuth-Autorisierungscodes sowie der Zugriffs- und Refresh-Tokens. Die OAuth-Tokens im Klartext speichern wir nicht. Der MCP-Dienst speichert die Unterhaltung des KI-Clients nicht als Chat in Expense Budget Tracker. Er empfängt die einzelnen Tool-Anfragen und gibt jeweils das angeforderte Ergebnis zurück.
 
-Der KI-Client stammt von einem eigenständigen Drittanbieter. Dieser kann Prompts, Tool-Argumente und zurückgegebene Finanzdaten nach seinen eigenen Nutzungsbedingungen und seiner eigenen Datenschutzerklärung verarbeiten oder aufbewahren. Prüfe die Datenschutzerklärung des Anbieters, bevor du den Client verbindest. Unter **Einstellungen > Zugriff für Agenten und Programme** kannst du eine MCP-Verbindung jederzeit widerrufen. Dein Benutzerkonto und die zugehörigen gehosteten Daten kannst du wie unten beschrieben in den Einstellungen löschen.
+Der KI-Client stammt von einem eigenständigen Drittanbieter. Dieser kann Prompts, Tool-Argumente und zurückgegebene Finanzdaten nach seinen eigenen Nutzungsbedingungen und seiner eigenen Datenschutzerklärung verarbeiten oder aufbewahren. Prüfe die Datenschutzerklärung des Anbieters, bevor du den Client verbindest. Unter **Einstellungen > Zugriff für Agenten und Programme** kannst du eine MCP-Verbindung jederzeit widerrufen. Im Abschnitt „Daten löschen“ weiter unten erfährst du, wie du die Löschung deines Benutzerkontos beim gehosteten Dienst beantragst.
 
 ## Datenspeicherung
 
@@ -38,7 +38,11 @@ Zur Anmeldung verwenden wir ein `session`-Cookie (HttpOnly, Secure, SameSite=Lax
 
 ## Daten löschen
 
-Du kannst dein Benutzerkonto und alle zugehörigen Daten jederzeit in den Einstellungen der App löschen. Bei selbst gehosteten Instanzen kontrollierst du die Datenbank direkt.
+Du kannst in den Einstellungen der App die Löschung deines Benutzerkontos beim gehosteten Dienst beantragen. Wenn wir den Antrag annehmen, entfernen wir dein Benutzerkonto und deine privaten Datensätze aus der produktiven Datenbank und löschen die Arbeitsbereiche, in denen du das einzige Mitglied bist. Deine Anmeldeidentität und gespeicherte Chatdateien löschen wir nach Annahme des Antrags separat.
+
+In gemeinsam genutzten Arbeitsbereichen bleiben die Finanzdaten und öffentlichen Links erhalten, und andere Mitglieder behalten ihren Zugriff. Wenn du das einzige Mitglied eines Arbeitsbereichs bist und dieser private Daten eines anderen Benutzerkontos oder eine über ein anderes Benutzerkonto erstellte öffentliche Monatsübersicht enthält, wende dich an den Support, damit er deinen Löschantrag prüft.
+
+Regelmäßige Datenbanksicherungen können Kopien bis zu 35 Tage lang enthalten. Für andere Sicherungen, Dienst- und Auditprotokolle sowie Kopien bei Drittanbietern gelten eigene Aufbewahrungsfristen. Bei selbst gehosteten Instanzen kontrollierst du die Datenbank direkt.
 
 ## Open Source
 

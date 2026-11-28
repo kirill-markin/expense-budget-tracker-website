@@ -16,7 +16,7 @@ Anbieter des gehosteten Dienstes Expense Budget Tracker ist SAMO DANNI EOOD (USt
 
 ## Deine Daten
 
-Deine Daten gehören dir. Wir beanspruchen keine Rechte an den Finanzdaten, die du eingibst. Du kannst deine Daten jederzeit exportieren oder löschen.
+Deine Daten gehören dir. Wir beanspruchen keine Rechte an den Finanzdaten, die du eingibst. Du kannst deine Daten jederzeit exportieren. In den Einstellungen der App kannst du die Löschung deines Benutzerkontos beim gehosteten Dienst beantragen. In der [Datenschutzerklärung](/de/privacy/) steht, welche Daten gelöscht werden und welche gespeichert bleiben können.
 
 ## Externe KI-Clients
 

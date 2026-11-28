@@ -16,7 +16,7 @@ SAMO DANNI EOOD (VAT: BG207395566) cung cấp dịch vụ Expense Budget Tracker
 
 ## Dữ liệu của bạn
 
-Bạn sở hữu dữ liệu của mình. Chúng tôi không tuyên bố có bất kỳ quyền nào đối với thông tin tài chính bạn nhập. Bạn có thể xuất hoặc xóa dữ liệu bất kỳ lúc nào.
+Bạn sở hữu dữ liệu của mình. Chúng tôi không tuyên bố có bất kỳ quyền nào đối với thông tin tài chính bạn nhập. Bạn có thể xuất dữ liệu bất kỳ lúc nào. Trong phần Cài đặt của ứng dụng, bạn có thể yêu cầu xóa tài khoản của mình trên dịch vụ đám mây. [Chính sách quyền riêng tư](/vi/privacy/) giải thích dữ liệu nào sẽ bị xóa và dữ liệu nào có thể được giữ lại.
 
 ## Ứng dụng khách AI bên ngoài
 

@@ -16,7 +16,7 @@ A SAMO DANNI EOOD (VAT: BG207395566) presta o serviço hospedado do Expense Budg
 
 ## Seus dados
 
-Seus dados pertencem a você. Não reivindicamos direitos sobre as informações financeiras que você insere. Você pode exportar ou excluir seus dados a qualquer momento.
+Seus dados pertencem a você. Não reivindicamos direitos sobre as informações financeiras que você insere. Você pode exportar seus dados a qualquer momento. Nas Configurações do app, você pode solicitar a exclusão da sua conta no serviço hospedado. A [política de privacidade](/pt-br/privacy/) explica o que é excluído e o que pode ser mantido.
 
 ## Clientes externos de IA
 

@@ -16,7 +16,7 @@ Le service hébergé Expense Budget Tracker est fourni par SAMO DANNI EOOD (TVA�
 
 ## Vos données
 
-Vos données vous appartiennent. Nous ne revendiquons aucun droit sur les informations financières que vous saisissez. Vous pouvez exporter ou supprimer vos données à tout moment.
+Vos données vous appartiennent. Nous ne revendiquons aucun droit sur les informations financières que vous saisissez. Vous pouvez exporter vos données à tout moment. Vous pouvez demander la suppression de votre compte sur le service hébergé dans les **Paramètres** de l’application. La [politique de confidentialité](/fr/privacy/) précise quelles données sont supprimées et lesquelles peuvent être conservées.
 
 ## Clients IA externes
 
