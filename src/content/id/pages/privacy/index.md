@@ -40,7 +40,7 @@ Kami menggunakan cookie `session` untuk autentikasi (HttpOnly, Secure, SameSite=
 
 Anda dapat meminta penghapusan akun Anda pada layanan cloud melalui Pengaturan di aplikasi. Saat kami menyetujui permintaan tersebut, kami menghapus akun dan catatan pribadi Anda dari basis data yang digunakan layanan, serta menghapus ruang kerja yang hanya beranggotakan Anda. Setelah permintaan disetujui, kami menghapus secara terpisah identitas yang Anda gunakan untuk masuk dan file percakapan yang tersimpan.
 
-Catatan keuangan dan tautan publik di ruang kerja bersama tetap ada, dan anggota lain tetap memiliki akses. Jika ruang kerja yang hanya beranggotakan Anda berisi data pribadi milik akun lain atau ringkasan bulanan yang dibagikan ke publik melalui akun lain, hubungi tim dukungan agar permintaan penghapusan Anda dapat ditinjau.
+Catatan keuangan dan tautan publik di ruang kerja bersama tetap ada, dan anggota lain tetap memiliki akses. Jika ruang kerja yang hanya beranggotakan Anda berisi data pribadi milik akun lain atau pengaturan berbagi data bulanan yang masih tertaut ke akun lain, meskipun fitur berbagi sudah dinonaktifkan, hubungi tim dukungan agar permintaan penghapusan Anda dapat ditinjau.
 
 Cadangan rutin basis data dapat menyimpan salinan data hingga 35 hari. Cadangan lain, log layanan dan audit, serta salinan yang disimpan pihak ketiga mengikuti jadwal penyimpanan tersendiri. Pada instalasi mandiri, Anda mengendalikan basis data secara langsung.
 

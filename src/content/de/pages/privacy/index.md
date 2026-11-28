@@ -40,7 +40,7 @@ Zur Anmeldung verwenden wir ein `session`-Cookie (HttpOnly, Secure, SameSite=Lax
 
 Du kannst in den Einstellungen der App die Löschung deines Benutzerkontos beim gehosteten Dienst beantragen. Wenn wir den Antrag annehmen, entfernen wir dein Benutzerkonto und deine privaten Datensätze aus der produktiven Datenbank und löschen die Arbeitsbereiche, in denen du das einzige Mitglied bist. Deine Anmeldeidentität und gespeicherte Chatdateien löschen wir nach Annahme des Antrags separat.
 
-In gemeinsam genutzten Arbeitsbereichen bleiben die Finanzdaten und öffentlichen Links erhalten, und andere Mitglieder behalten ihren Zugriff. Wenn du das einzige Mitglied eines Arbeitsbereichs bist und dieser private Daten eines anderen Benutzerkontos oder eine über ein anderes Benutzerkonto erstellte öffentliche Monatsübersicht enthält, wende dich an den Support, damit er deinen Löschantrag prüft.
+In gemeinsam genutzten Arbeitsbereichen bleiben die Finanzdaten und öffentlichen Links erhalten, und andere Mitglieder behalten ihren Zugriff. Wenn du das einzige Mitglied eines Arbeitsbereichs bist und dieser private Daten eines anderen Benutzerkontos oder Einstellungen für die monatliche Freigabe enthält, die weiterhin einem anderen Benutzerkonto zugeordnet sind, auch wenn die Freigabe deaktiviert ist, wende dich an den Support, damit er deinen Löschantrag prüft.
 
 Regelmäßige Datenbanksicherungen können Kopien bis zu 35 Tage lang enthalten. Für andere Sicherungen, Dienst- und Auditprotokolle sowie Kopien bei Drittanbietern gelten eigene Aufbewahrungsfristen. Bei selbst gehosteten Instanzen kontrollierst du die Datenbank direkt.
 

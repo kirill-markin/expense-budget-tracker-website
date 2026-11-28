@@ -40,7 +40,7 @@ Usamos una cookie `session` para la autenticación (HttpOnly, Secure, SameSite=L
 
 Puedes solicitar la eliminación de tu cuenta del servicio alojado desde Configuración en la aplicación. Cuando aceptamos la solicitud, eliminamos tu cuenta y tus registros privados de la base de datos en producción, y borramos los espacios de trabajo en los que eres el único miembro. Una vez aceptada la solicitud, eliminamos por separado tu identidad de inicio de sesión y los archivos de chat almacenados.
 
-Los espacios de trabajo compartidos conservan sus registros financieros y enlaces públicos, y los demás miembros mantienen su acceso. Si un espacio de trabajo en el que eres el único miembro contiene datos privados de otra cuenta o un resumen mensual público creado desde otra cuenta, ponte en contacto con el equipo de soporte para que revise tu solicitud de eliminación.
+Los espacios de trabajo compartidos conservan sus registros financieros y enlaces públicos, y los demás miembros mantienen su acceso. Si un espacio de trabajo en el que eres el único miembro contiene datos privados de otra cuenta o ajustes para compartir datos mensuales que siguen vinculados a otra cuenta, aunque la opción de compartir esté desactivada, ponte en contacto con el equipo de soporte para que revise tu solicitud de eliminación.
 
 Las copias de seguridad habituales de la base de datos pueden conservar copias de los datos durante un máximo de 35 días. Otras copias de seguridad, los registros del servicio y de auditoría, y las copias en poder de terceros tienen plazos de conservación propios. En las instalaciones autoalojadas, controlas directamente la base de datos.
 

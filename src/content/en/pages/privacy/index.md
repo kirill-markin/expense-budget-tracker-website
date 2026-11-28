@@ -40,7 +40,7 @@ We use a `session` cookie for authentication (HttpOnly, Secure, SameSite=Lax). N
 
 You can request deletion of your hosted account from Settings in the app. When we accept the request, we remove your account and private records from the live database and delete workspaces where you are the only member. We remove your sign-in identity and stored chat files separately after accepting the request.
 
-Shared workspaces keep their financial records and public links, and other members keep their access. If a workspace where you are the only member contains private data belonging to another account or a public monthly share created by another account, contact support to have your deletion request reviewed.
+Shared workspaces keep their financial records and public links, and other members keep their access. If a workspace where you are the only member contains private data belonging to another account or monthly sharing settings that are still linked to another account, even if sharing is turned off, contact support to have your deletion request reviewed.
 
 Routine database backups can retain copies for up to 35 days. Other backups, service and audit logs, and copies held by third parties follow separate retention schedules. For self-hosted instances, you control the database directly.
 

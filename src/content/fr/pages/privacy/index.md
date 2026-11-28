@@ -40,7 +40,7 @@ Nous utilisons un cookie `session` pour l’authentification (HttpOnly, Secure, 
 
 Vous pouvez demander la suppression de votre compte sur le service hébergé dans les **Paramètres** de l’application. Lorsque nous acceptons votre demande, nous supprimons votre compte et vos données privées de la base de données de production, ainsi que les espaces de travail dont vous êtes l’unique membre. Après avoir accepté la demande, nous supprimons séparément votre identité de connexion et les fichiers de conversation stockés.
 
-Les espaces de travail partagés conservent leurs données financières et leurs liens publics, et les autres membres gardent leur accès. Si un espace de travail dont vous êtes l’unique membre contient des données privées appartenant à un autre compte ou un partage mensuel public créé depuis un autre compte, contactez l’assistance pour faire examiner votre demande de suppression.
+Les espaces de travail partagés conservent leurs données financières et leurs liens publics, et les autres membres gardent leur accès. Si un espace de travail dont vous êtes l’unique membre contient des données privées appartenant à un autre compte ou des paramètres de partage mensuel encore associés à un autre compte, même si le partage est désactivé, contactez l’assistance pour faire examiner votre demande de suppression.
 
 Les sauvegardes régulières de la base de données peuvent contenir des copies pendant 35 jours au maximum. Les autres sauvegardes, les journaux de service et d’audit ainsi que les copies détenues par des tiers sont soumis à leurs propres durées de conservation. Si vous auto-hébergez l’application, vous contrôlez directement la base de données.
 

@@ -40,7 +40,7 @@ Do uwierzytelniania używamy pliku cookie `session` (HttpOnly, Secure, SameSite=
 
 W ustawieniach aplikacji możesz złożyć wniosek o usunięcie konta w usłudze w chmurze. Gdy zaakceptujemy wniosek, usuwamy Twoje konto i prywatne rekordy z produkcyjnej bazy danych oraz usuwamy obszary robocze, w których jesteś jedynym członkiem. Po zaakceptowaniu wniosku osobno usuwamy Twoją tożsamość używaną do logowania i zapisane pliki czatu.
 
-Dane finansowe i publiczne linki pozostają we współdzielonych obszarach roboczych, a pozostali członkowie zachowują do nich dostęp. Jeśli obszar roboczy, w którym jesteś jedynym członkiem, zawiera prywatne dane należące do innego konta lub dane miesięczne udostępnione publicznie z innego konta, skontaktuj się z zespołem wsparcia w sprawie rozpatrzenia wniosku o usunięcie konta.
+Dane finansowe i publiczne linki pozostają we współdzielonych obszarach roboczych, a pozostali członkowie zachowują do nich dostęp. Jeśli obszar roboczy, w którym jesteś jedynym członkiem, zawiera prywatne dane należące do innego konta lub ustawienia udostępniania danych miesięcznych nadal powiązane z innym kontem, nawet jeśli udostępnianie jest wyłączone, skontaktuj się z zespołem wsparcia w sprawie rozpatrzenia wniosku o usunięcie konta.
 
 W regularnych kopiach zapasowych bazy danych dane mogą pozostać przez maksymalnie 35 dni. Inne kopie zapasowe, logi usługi i audytu oraz kopie przechowywane przez podmioty trzecie podlegają odrębnym okresom przechowywania. W przypadku własnego hostingu bezpośrednio zarządzasz bazą danych.
 

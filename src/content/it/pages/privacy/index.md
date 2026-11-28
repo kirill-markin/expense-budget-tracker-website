@@ -40,7 +40,7 @@ Usiamo un cookie `session` per l’autenticazione (HttpOnly, Secure, SameSite=La
 
 Puoi richiedere l’eliminazione del tuo account sul servizio ospitato dalle impostazioni dell’app. Quando accettiamo la richiesta, rimuoviamo il tuo account e i tuoi dati privati dal database di produzione ed eliminiamo gli spazi di lavoro di cui sei l’unico membro. Dopo aver accettato la richiesta, eliminiamo separatamente l’identità che usi per accedere e i file di chat salvati.
 
-Negli spazi di lavoro condivisi restano i dati finanziari e i link pubblici, e gli altri membri mantengono l’accesso. Se uno spazio di lavoro di cui sei l’unico membro contiene dati privati di un altro account o una condivisione pubblica mensile creata da un altro account, contatta l’assistenza per far esaminare la tua richiesta di eliminazione.
+Negli spazi di lavoro condivisi restano i dati finanziari e i link pubblici, e gli altri membri mantengono l’accesso. Se uno spazio di lavoro di cui sei l’unico membro contiene dati privati di un altro account o impostazioni di condivisione mensile ancora associate a un altro account, anche se la condivisione è disattivata, contatta l’assistenza per far esaminare la tua richiesta di eliminazione.
 
 I backup periodici del database possono conservare copie dei dati per un massimo di 35 giorni. Gli altri backup, i registri di servizio e di audit e le copie detenute da terzi seguono tempi di conservazione distinti. Per le istanze in self-hosting, controlli direttamente il database.
 

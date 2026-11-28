@@ -40,7 +40,7 @@ Usamos um cookie `session` para autenticação (HttpOnly, Secure, SameSite=Lax).
 
 Você pode solicitar a exclusão da sua conta no serviço hospedado nas Configurações do app. Ao aceitar a solicitação, removemos sua conta e seus registros privados do banco de dados de produção e excluímos os espaços de trabalho dos quais você é o único membro. Após aceitar a solicitação, removemos separadamente a identidade que você usa para entrar e os arquivos de chat armazenados.
 
-Os espaços de trabalho compartilhados mantêm seus registros financeiros e links públicos, e os demais membros continuam com acesso. Se um espaço de trabalho do qual você é o único membro contiver dados privados de outra conta ou um compartilhamento público mensal criado por outra conta, entre em contato com a equipe de suporte para que ela analise sua solicitação de exclusão.
+Os espaços de trabalho compartilhados mantêm seus registros financeiros e links públicos, e os demais membros continuam com acesso. Se um espaço de trabalho do qual você é o único membro contiver dados privados de outra conta ou configurações de compartilhamento mensal ainda vinculadas a outra conta, mesmo que o compartilhamento esteja desativado, entre em contato com a equipe de suporte para que ela analise sua solicitação de exclusão.
 
 Os backups de rotina do banco de dados podem manter cópias dos dados por até 35 dias. Outros backups, logs de serviço e auditoria e cópias mantidas por terceiros seguem prazos de retenção próprios. Em instâncias com hospedagem própria, você controla diretamente o banco de dados.
 

@@ -40,7 +40,7 @@ Kimlik doğrulama için bir `session` çerezi kullanırız (HttpOnly, Secure, Sa
 
 Uygulamadaki **Ayarlar** bölümünden barındırılan hizmetteki hesabınızın silinmesini talep edebilirsiniz. Talebi kabul ettiğimizde hesabınızı ve özel kayıtlarınızı canlı veritabanından siler, tek üyesi olduğunuz çalışma alanlarını da kaldırırız. Talebi kabul ettikten sonra oturum açmak için kullandığınız kimliği ve saklanan sohbet dosyalarını ayrı olarak sileriz.
 
-Paylaşılan çalışma alanlarındaki finansal kayıtlar ve herkese açık bağlantılar korunur. Diğer üyelerin erişimi devam eder. Tek üyesi olduğunuz bir çalışma alanında başka bir hesaba ait özel veriler veya başka bir hesabın oluşturduğu herkese açık bir aylık paylaşım varsa silme talebinizin incelenmesi için destek ekibiyle iletişime geçin.
+Paylaşılan çalışma alanlarındaki finansal kayıtlar ve herkese açık bağlantılar korunur. Diğer üyelerin erişimi devam eder. Tek üyesi olduğunuz bir çalışma alanında başka bir hesaba ait özel veriler veya başka bir hesapla hâlâ bağlantılı aylık paylaşım ayarları varsa, paylaşım kapalı olsa bile silme talebinizin incelenmesi için destek ekibiyle iletişime geçin.
 
 Düzenli veritabanı yedekleri, verilerin kopyalarını 35 güne kadar saklayabilir. Diğer yedekler, hizmet ve denetim günlükleri ve üçüncü tarafların elindeki kopyalar için ayrı saklama süreleri geçerlidir. Kendi sunucunuzda barındırdığınız kurulumlarda veritabanını doğrudan siz yönetirsiniz.
 
