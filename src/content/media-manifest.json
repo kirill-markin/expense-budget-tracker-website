@@ -824,6 +824,21 @@
     "bytes": 2049203
   },
   {
+    "publicPath": "/blog/how-to-export-quicken-transactions-to-csv.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/3b5997930a231a16bf0a8923b480a2caa2df3958c1757d19ea1ae36f8f75636f.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3b5997930a231a16bf0a8923b480a2caa2df3958c1757d19ea1ae36f8f75636f",
+    "bytes": 262634,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/962ca9c4d5533ebb143cf9b1db028c7a17ac171d83361fde1abf7797795051e2.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "962ca9c4d5533ebb143cf9b1db028c7a17ac171d83361fde1abf7797795051e2",
+      "bytes": 2849064
+    }
+  },
+  {
     "publicPath": "/blog/how-to-get-out-of-the-paycheck-advance-cycle.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/da91948268eb029a5c47e326648642b3d122cbfb32796ed5f1a32dcfd6e3db4b.png",
     "width": 1672,
