@@ -3,7 +3,6 @@ import {
   getAvailableBlogIndexLocales,
   getAvailableBlogLocales,
   listBlogPosts,
-  readBlogPost,
 } from "@/lib/blog";
 import {
   getAvailableDocIndexLocales,
@@ -39,7 +38,6 @@ function getOptionalAlternates(
 export default function sitemap(): MetadataRoute.Sitemap {
   const availableBlogIndexLocales = getAvailableBlogIndexLocales();
   const availableDocIndexLocales = getAvailableDocIndexLocales();
-  const blogPosts = listBlogPosts("en");
   const docs = listDocs("en");
   if (availableDocIndexLocales.length === 0) {
     throw new Error("Missing docs markdown files for sitemap");
@@ -82,28 +80,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  const blogEntries: SitemapEntry[] = blogPosts.flatMap((post) => {
-    const availableLocales = getAvailableBlogLocales(post.slug);
-    const alternates = getOptionalAlternates(
-      `/blog/${post.slug}/`,
-      availableLocales
-    );
-
-    return availableLocales.map((locale) => {
-      const localizedPost = readBlogPost(post.slug, locale);
-      if (localizedPost === null) {
-        throw new Error(`Missing blog content for sitemap: ${post.slug} (${locale})`);
-      }
-
+  const blogEntries: SitemapEntry[] = availableBlogIndexLocales.flatMap((locale) =>
+    listBlogPosts(locale).map((post) => {
+      const routePath = `/blog/${post.slug}/`;
       return {
-        url: getAbsoluteUrl(getLocalizedPath(locale, `/blog/${post.slug}/`)),
-        lastModified: getSitemapLastModified(localizedPost.updated ?? localizedPost.date),
+        url: getAbsoluteUrl(getLocalizedPath(locale, routePath)),
+        lastModified: getSitemapLastModified(post.updated ?? post.date),
         changeFrequency: "monthly" as const,
         priority: 0.6,
-        alternates,
+        alternates: getOptionalAlternates(routePath, getAvailableBlogLocales(post.slug)),
       };
-    });
-  });
+    })
+  );
 
   const docEntries: SitemapEntry[] = docs.flatMap((doc) => {
     const availableLocales = getAvailableDocLocales(doc.slug);

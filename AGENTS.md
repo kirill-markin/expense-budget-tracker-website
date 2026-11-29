@@ -92,6 +92,6 @@ Mostly text pages stay Markdown-backed:
 - `src/content/<locale>/docs/*.md`
 - `src/content/<locale>/blog/*.md`
 
-Automated blog translations require a live English source and evidence of local readership and useful Nentaf product fit for each target locale.
+Standalone blog originals may be published in any supported locale. Translate from a suitable live version in any language and reuse its slug across locales. Automated blog translations require evidence of local readership and useful Nentaf product fit for each target locale.
 
 Keep typed content models mirrored with the other marketing website repository. Build-time generation must produce both HTML and Markdown from the same source of truth.
