@@ -19,6 +19,7 @@
 .DS_Store
 *.pem
 public/__markdown/
+/public/analytics-catalog.v1.json
 
 # debug
 npm-debug.log*

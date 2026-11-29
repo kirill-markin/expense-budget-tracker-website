@@ -1,5 +1,7 @@
 import { mkdirSync, rmSync, writeFileSync } from "fs";
 import { dirname, join } from "path";
+import { ANALYTICS_CATALOG_PATH } from "../src/lib/websiteAnalytics/catalog";
+import { buildAnalyticsCatalog } from "./buildAnalyticsCatalog";
 import {
   LLMS_ASSET_PATHNAME,
   getMarkdownAssetPathname,
@@ -30,8 +32,8 @@ function writeGeneratedAsset(asset: GeneratedAsset): void {
   writeFileSync(outputFilePath, asset.content, "utf-8");
 }
 
-function generateMarkdownAssets(): ReadonlyArray<GeneratedAsset> {
-  return listMarkdownPagePaths().map((pagePath): GeneratedAsset => {
+function generateMarkdownAssets(pagePaths: ReadonlyArray<string>): ReadonlyArray<GeneratedAsset> {
+  return pagePaths.map((pagePath): GeneratedAsset => {
     const result = renderMarkdownDocument(pagePath);
 
     if (result.status !== 200) {
@@ -54,7 +56,13 @@ function generateLlmsAsset(): GeneratedAsset {
 
 function main(): void {
   const outputDirectory = getOutputDirectory();
-  const assets = [...generateMarkdownAssets(), generateLlmsAsset()];
+  const pagePaths = listMarkdownPagePaths();
+  const catalog = buildAnalyticsCatalog(pagePaths);
+  const assets: ReadonlyArray<GeneratedAsset> = [
+    ...generateMarkdownAssets(pagePaths),
+    generateLlmsAsset(),
+    { assetPathname: ANALYTICS_CATALOG_PATH, content: JSON.stringify(catalog) + "\n" },
+  ];
 
   rmSync(outputDirectory, { recursive: true, force: true });
   assets.forEach(writeGeneratedAsset);

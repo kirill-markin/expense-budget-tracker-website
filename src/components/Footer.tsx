@@ -5,7 +5,9 @@ import type { AppLocale } from "@/lib/i18n/config";
 import { getSiteMessages } from "@/lib/i18n/messages";
 import { getLocalizedPath } from "@/lib/i18n/routing";
 import { SITE_NAME } from "@/lib/site";
+import { analyticsLink, WEBSITE_ANALYTICS_TEST_ENABLED } from "@/lib/websiteAnalytics/development";
 import { LocaleSwitcher } from "./LocaleSwitcher";
+import { WebsiteAnalyticsSettings } from "./WebsiteAnalytics";
 import styles from "./Footer.module.css";
 
 interface FooterProps {
@@ -52,6 +54,7 @@ export const Footer = ({
             <h3>{messages.footer.openSourceTitle}</h3>
             <a
               href="https://github.com/kirill-markin/expense-budget-tracker"
+              {...analyticsLink("github")}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -74,6 +77,7 @@ export const Footer = ({
             <Link href={getLocalizedPath(locale, "/terms/")}>
               {messages.footer.termsOfService}
             </Link>
+            {WEBSITE_ANALYTICS_TEST_ENABLED && <WebsiteAnalyticsSettings placement="footer" />}
           </div>
         </div>
         <div className={styles.bottom}>

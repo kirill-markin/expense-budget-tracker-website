@@ -4,6 +4,7 @@ import { resolveMarketingMediaUrl } from "@/lib/marketingMedia";
 import { AuthButton } from "@/components/AuthButton";
 import { CopyCodeField } from "@/components/CopyCodeField";
 import { SiteFrame } from "@/components/SiteFrame";
+import { WebsiteAnalyticsSettings } from "@/components/WebsiteAnalytics";
 import { getAppUrl } from "@/lib/auth";
 import { renderMarkdownToHtml } from "@/lib/content/renderMarkdownToHtml";
 import {
@@ -21,6 +22,7 @@ import type {
 import type { AppLocale } from "@/lib/i18n/config";
 import { getSiteMessages } from "@/lib/i18n/messages";
 import { createPageMetadata } from "@/lib/seo/createPageMetadata";
+import { analyticsLink, WEBSITE_ANALYTICS_TEST_ENABLED } from "@/lib/websiteAnalytics/development";
 import homeStyles from "@/app/(default)/page.module.css";
 import featuresStyles from "@/app/(default)/features/page.module.css";
 import pricingStyles from "@/app/(default)/pricing/page.module.css";
@@ -126,7 +128,7 @@ function renderHomePage(locale: AppLocale): React.JSX.Element {
                 {messages.home.humanTitle}
               </h2>
               <div className={homeStyles.humanLinks}>
-                <a href={appUrl} className={homeStyles.humanLink}>
+                <a href={appUrl} className={homeStyles.humanLink} {...analyticsLink("app_entry")}>
                   {messages.home.humanWebApp}
                 </a>
               </div>
@@ -276,6 +278,9 @@ async function renderLegalPage(
           {legalSection.lastUpdated}
         </p>
         <div dangerouslySetInnerHTML={{ __html: contentHtml }} />
+        {WEBSITE_ANALYTICS_TEST_ENABLED && slug === "privacy" && (
+          <WebsiteAnalyticsSettings placement="privacy" />
+        )}
       </div>
     </div>
   );
