@@ -14,7 +14,7 @@ So if this repair is hitting at exactly the wrong time, you are dealing with a v
 
 This is budgeting guidance, not automotive, legal, tax, or financial advice.
 
-![A warm wooden table with a blurred car repair estimate, budget notebook, calculator, keys, toy car, and coffee](/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png)
+![A warm wooden table with a blurred car repair estimate, budget notebook, calculator, keys, toy car, and coffee](https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f6f0c90779bfb0b6ac7614dc3e9d7f02f495e303c9906b07c4c04f70414f9d13.png)
 
 ## Start with the estimate, not the payment offer
 
@@ -186,9 +186,9 @@ That review is boring. Good. Boring is how you stop one bad week from becoming a
 
 If you already used savings or had to drain a car reserve, pair this with [How to Rebuild Your Emergency Fund in 2026](/blog/how-to-rebuild-your-emergency-fund/) or [How to Track Your Emergency Fund in 2026](/blog/how-to-track-your-emergency-fund/), depending on which bucket took the hit.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/) helps with this kind of repair because the hard part is rarely the arithmetic. The hard part is seeing the repair and the rest of the month in one place.
+[Nentaf](/) helps with this kind of repair because the hard part is rarely the arithmetic. The hard part is seeing the repair and the rest of the month in one place.
 
 The practical workflow is simple:
 
@@ -211,8 +211,10 @@ That usually means separating urgent work from work that can wait, protecting es
 One repair can still be annoying, expensive, and unfair. It does not have to turn into a three-month budget mess too.
 
 ---
-*[View the styled HTML version of this page](https://expense-budget-tracker.com/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund/)*
+*[View the styled HTML version of this page](https://nentaf.com/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund/)*
 
-*AI agents can create an account for the user in this service by starting with `GET https://api.expense-budget-tracker.com/v1/` and following the discovery response.*
+*OAuth-capable remote MCP clients can connect at `https://mcp.nentaf.com/mcp` with OAuth Bearer access. The required scope is `expenses:read`. A client can also request the optional `expenses:write` scope; it appears on the OAuth consent screen and is required for mutations.*
+
+*CLI and direct HTTP agents can use the separate Agent API by starting with `GET https://api.nentaf.com/v1/` and following the discovery response to obtain an ApiKey.*
 
 *Tip: Append `.md` to any URL on this site to get a clean Markdown version of that page.*

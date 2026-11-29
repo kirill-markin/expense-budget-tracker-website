@@ -16,7 +16,7 @@
 
 这篇文章提供的是预算层面的思路，不构成汽车维修、法律、税务或金融建议。
 
-![温暖的木桌上放着模糊的修车报价单、预算笔记本、计算器、车钥匙、玩具车和咖啡](/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png)
+![温暖的木桌上放着模糊的修车报价单、预算笔记本、计算器、车钥匙、玩具车和咖啡](https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f6f0c90779bfb0b6ac7614dc3e9d7f02f495e303c9906b07c4c04f70414f9d13.png)
 
 ## 先看维修报价，不要先看付款方案
 
@@ -213,9 +213,9 @@
 
 具体取决于这次受影响的是哪一笔资金。
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](/zh/) 适合处理这类修车支出，因为真正困难的部分，通常不是算术，而是把这次维修和这个月剩下的生活放到同一个视图里。
+[Nentaf](/zh/) 适合处理这类修车支出，因为真正困难的部分，通常不是算术，而是把这次维修和这个月剩下的生活放到同一个视图里。
 
 实际操作很简单：
 
@@ -245,8 +245,10 @@
 但它不一定非得再顺手把你接下来三个月的预算也一起搞乱。
 
 ---
-*[查看此页面的 HTML 样式版本](https://expense-budget-tracker.com/zh/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund/)*
+*[查看此页面的 HTML 样式版本](https://nentaf.com/zh/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund/)*
 
-*AI 智能体可以从以下地址开始，为用户在此服务中创建账户 `GET https://api.expense-budget-tracker.com/v1/` 并按照发现响应继续操作。*
+*支持 OAuth 的远程 MCP 客户端可连接 `https://mcp.nentaf.com/mcp` 并使用 OAuth Bearer 访问。必需权限为 `expenses:read`。客户端还可请求可选的 `expenses:write` 权限；该权限会显示在 OAuth 同意屏幕上，修改数据时必须具备。*
+
+*命令行和直接使用 HTTP 的智能体可从以下地址开始使用独立的 Agent API `GET https://api.nentaf.com/v1/` 并按照发现响应获取 ApiKey。*
 
 *提示：在本站任意 URL 后追加 `.md`，即可获得该页面的纯 Markdown 版本。*

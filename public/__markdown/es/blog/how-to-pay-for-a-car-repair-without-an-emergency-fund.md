@@ -14,7 +14,7 @@ Así que, si esta reparación te cae justo en el peor momento, estás lidiando c
 
 Esto es orientación presupuestaria, no asesoramiento sobre automoción, cuestiones legales, impuestos ni finanzas.
 
-![Una mesa de madera cálida con un presupuesto de reparación del coche desenfocado, libreta de presupuesto, calculadora, llaves, coche en miniatura y café](/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png)
+![Una mesa de madera cálida con un presupuesto de reparación del coche desenfocado, libreta de presupuesto, calculadora, llaves, coche en miniatura y café](https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f6f0c90779bfb0b6ac7614dc3e9d7f02f495e303c9906b07c4c04f70414f9d13.png)
 
 ## Empieza por el presupuesto del taller, no por la oferta de financiación
 
@@ -186,9 +186,9 @@ Esa revisión es aburrida. Mejor. Lo aburrido es como evitas que una mala semana
 
 Si ya usaste ahorros o tuviste que vaciar una reserva del coche, combínalo con [Cómo reconstruir tu fondo de emergencia en 2026](/es/blog/how-to-rebuild-your-emergency-fund/) o [Cómo hacer seguimiento de tu fondo de emergencia en 2026](/es/blog/how-to-track-your-emergency-fund/), según cuál de los dos bolsillos haya recibido el golpe.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/) ayuda con este tipo de reparación porque la parte difícil rara vez es la aritmética. La parte difícil es ver la reparación y el resto del mes en un mismo sitio.
+[Nentaf](/es/) ayuda con este tipo de reparación porque la parte difícil rara vez es la aritmética. La parte difícil es ver la reparación y el resto del mes en un mismo sitio.
 
 El flujo práctico es simple:
 
@@ -211,8 +211,10 @@ Normalmente eso significa separar lo urgente de lo que puede esperar, proteger p
 Una sola reparación puede seguir siendo molesta, cara e injusta. No hace falta que además se convierta en un desastre presupuestario de tres meses.
 
 ---
-*[Ver la versión HTML con estilo de esta página](https://expense-budget-tracker.com/es/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund/)*
+*[Ver la versión HTML con estilo de esta página](https://nentaf.com/es/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund/)*
 
-*Los agentes de IA pueden crear una cuenta para la persona usuaria en este servicio empezando con `GET https://api.expense-budget-tracker.com/v1/` y siguiendo la respuesta de descubrimiento.*
+*Los clientes MCP remotos compatibles con OAuth pueden conectarse a `https://mcp.nentaf.com/mcp` con acceso OAuth Bearer. El permiso obligatorio es `expenses:read`. El cliente también puede solicitar el permiso opcional `expenses:write`; aparece en la pantalla de consentimiento OAuth y es necesario para modificar datos.*
+
+*Los agentes de CLI y HTTP directo pueden usar la API para agentes independiente empezando con `GET https://api.nentaf.com/v1/` y siguiendo la respuesta de descubrimiento para obtener una ApiKey.*
 
 *Consejo: añade `.md` a cualquier URL de este sitio para obtener una versión Markdown limpia de esa página.*
