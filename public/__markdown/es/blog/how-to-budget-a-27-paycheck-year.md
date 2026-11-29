@@ -10,7 +10,7 @@ Este es un problema presupuestario real de 2026, no uno de esos mitos de dinero 
 
 Esto es orientación presupuestaria, no asesoramiento de nóminas, legal ni fiscal.
 
-![Calendario de nóminas quincenales, recibo salarial y hoja de presupuesto mensual sobre un escritorio para planificar un año con 27 nóminas](/blog/how-to-budget-a-27-paycheck-year.png)
+![Calendario de nóminas quincenales, recibo salarial y hoja de presupuesto mensual sobre un escritorio para planificar un año con 27 nóminas](https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/7794e2841111602f5c67278372e31b7219da35b33e1eafdd6d1ca3a864a07171.png)
 
 ## Primero, confirma que de verdad tienes un problema de 27 nóminas
 
@@ -174,9 +174,9 @@ El ajuste presupuestario:
 
 Una versión te da más margen. La otra te pide un mes más ajustado. Confundirlas es la forma más rápida de acabar desorientado en abril y otra vez frustrado en octubre.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja bien aquí porque un año con 27 nóminas es, en realidad, un problema de visibilidad:
+[Nentaf](/es/features/) encaja bien aquí porque un año con 27 nóminas es, en realidad, un problema de visibilidad:
 
 - una cifra salarial dice una cosa
 - los recibos salariales reales pueden decir otra
@@ -201,8 +201,10 @@ Es una rareza del calendario de nóminas que cambia la forma en que llega el din
 Ese enfoque es bastante menos emocionante que tratar 2026 como una temporada de dinero gratis. También es la versión que sigue pareciendo inteligente cuando llegue enero.
 
 ---
-*[Ver la versión HTML con estilo de esta página](https://expense-budget-tracker.com/es/blog/how-to-budget-a-27-paycheck-year/)*
+*[Ver la versión HTML con estilo de esta página](https://nentaf.com/es/blog/how-to-budget-a-27-paycheck-year/)*
 
-*Los agentes de IA pueden crear una cuenta para la persona usuaria en este servicio empezando con `GET https://api.expense-budget-tracker.com/v1/` y siguiendo la respuesta de descubrimiento.*
+*Los clientes MCP remotos compatibles con OAuth pueden conectarse a `https://mcp.nentaf.com/mcp` con acceso OAuth Bearer. El permiso obligatorio es `expenses:read`. El cliente también puede solicitar el permiso opcional `expenses:write`; aparece en la pantalla de consentimiento OAuth y es necesario para modificar datos.*
+
+*Los agentes de CLI y HTTP directo pueden usar la API para agentes independiente empezando con `GET https://api.nentaf.com/v1/` y siguiendo la respuesta de descubrimiento para obtener una ApiKey.*
 
 *Consejo: añade `.md` a cualquier URL de este sitio para obtener una versión Markdown limpia de esa página.*

@@ -2,7 +2,7 @@
 
 Marketing website for [Expense Budget Tracker](https://github.com/kirill-markin/expense-budget-tracker). Static Next.js site deployed on Vercel.
 
-**Live:** [expense-budget-tracker.com](https://expense-budget-tracker.com/)
+**Live:** [nentaf.com](https://nentaf.com/)
 
 ## Tech Stack
 

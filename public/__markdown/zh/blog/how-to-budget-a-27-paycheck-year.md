@@ -10,7 +10,7 @@
 
 这篇文章提供的是预算建议，不构成薪资、人事、法律或税务建议。
 
-![桌面上摆着双周发薪日历、工资单和月度预算表，用来规划 2026 年 27 次发薪](/blog/how-to-budget-a-27-paycheck-year.png)
+![桌面上摆着双周发薪日历、工资单和月度预算表，用来规划 2026 年 27 次发薪](https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/7794e2841111602f5c67278372e31b7219da35b33e1eafdd6d1ca3a864a07171.png)
 
 ## 先确认你遇到的真的是 27 次发薪问题
 
@@ -174,9 +174,9 @@
 
 一种情况给了你更多余地，另一种情况要求你把这个月收紧一点。把这两种版本混在一起，就是很多人到了 4 月开始困惑、到 10 月又重新烦一次的原因。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](/zh/features/)在这里有用，是因为 27 次发薪年度本质上是一个可见性问题：
+[Nentaf](/zh/features/)在这里有用，是因为 27 次发薪年度本质上是一个可见性问题：
 
 - 一个年薪数字讲的是一回事
 - 真实工资单可能讲的是另一回事
@@ -203,8 +203,10 @@
 但到了明年 1 月，再回头看，这通常也是更聪明的版本。
 
 ---
-*[查看此页面的 HTML 样式版本](https://expense-budget-tracker.com/zh/blog/how-to-budget-a-27-paycheck-year/)*
+*[查看此页面的 HTML 样式版本](https://nentaf.com/zh/blog/how-to-budget-a-27-paycheck-year/)*
 
-*AI 智能体可以从以下地址开始，为用户在此服务中创建账户 `GET https://api.expense-budget-tracker.com/v1/` 并按照发现响应继续操作。*
+*支持 OAuth 的远程 MCP 客户端可连接 `https://mcp.nentaf.com/mcp` 并使用 OAuth Bearer 访问。必需权限为 `expenses:read`。客户端还可请求可选的 `expenses:write` 权限；该权限会显示在 OAuth 同意屏幕上，修改数据时必须具备。*
+
+*命令行和直接使用 HTTP 的智能体可从以下地址开始使用独立的 Agent API `GET https://api.nentaf.com/v1/` 并按照发现响应获取 ApiKey。*
 
 *提示：在本站任意 URL 后追加 `.md`，即可获得该页面的纯 Markdown 版本。*

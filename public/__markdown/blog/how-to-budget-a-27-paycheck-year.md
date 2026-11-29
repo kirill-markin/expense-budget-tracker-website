@@ -10,7 +10,7 @@ This is a real 2026 budgeting issue, not some internet-money myth. The [Federal 
 
 This is budgeting guidance, not payroll, legal, or tax advice.
 
-![Biweekly payroll calendar, pay stub, and monthly budget sheet laid out on a desk for planning a 27-paycheck year](/blog/how-to-budget-a-27-paycheck-year.png)
+![Biweekly payroll calendar, pay stub, and monthly budget sheet laid out on a desk for planning a 27-paycheck year](https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/7794e2841111602f5c67278372e31b7219da35b33e1eafdd6d1ca3a864a07171.png)
 
 ## First, confirm that you actually have a 27-paycheck problem
 
@@ -174,9 +174,9 @@ The budget move:
 
 One version gives you extra room. The other version asks for a tighter month. Mixing them up is how people end up confused in April and annoyed again in October.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) is useful here because a 27-paycheck year is really a visibility problem:
+[Nentaf](/features/) is useful here because a 27-paycheck year is really a visibility problem:
 
 - one salary number says one thing
 - actual pay stubs may say another
@@ -201,8 +201,10 @@ It is a payroll-calendar quirk that changes how cash arrives. If the checks got 
 That approach is a lot less exciting than treating 2026 like free-money season. It is also the version that still looks smart in January.
 
 ---
-*[View the styled HTML version of this page](https://expense-budget-tracker.com/blog/how-to-budget-a-27-paycheck-year/)*
+*[View the styled HTML version of this page](https://nentaf.com/blog/how-to-budget-a-27-paycheck-year/)*
 
-*AI agents can create an account for the user in this service by starting with `GET https://api.expense-budget-tracker.com/v1/` and following the discovery response.*
+*OAuth-capable remote MCP clients can connect at `https://mcp.nentaf.com/mcp` with OAuth Bearer access. The required scope is `expenses:read`. A client can also request the optional `expenses:write` scope; it appears on the OAuth consent screen and is required for mutations.*
+
+*CLI and direct HTTP agents can use the separate Agent API by starting with `GET https://api.nentaf.com/v1/` and following the discovery response to obtain an ApiKey.*
 
 *Tip: Append `.md` to any URL on this site to get a clean Markdown version of that page.*
