@@ -4,7 +4,7 @@ description: Polityka prywatności Nentaf.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: sierpień 2026
+    lastUpdated: listopad 2026
 ---
 ## Jakie dane zbieramy
 
@@ -34,7 +34,27 @@ Dane w chmurze przechowujemy w AWS RDS (Postgres) w regionie eu-central-1. Codzi
 
 ## Pliki cookie
 
-Do uwierzytelniania używamy pliku cookie `session` (HttpOnly, Secure, SameSite=Lax). Nie używamy śledzących plików cookie ani narzędzi analitycznych innych dostawców.
+Do uwierzytelniania używamy pliku cookie `session` (HttpOnly, Secure, SameSite=Lax). Nie używamy śledzących plików cookie ani narzędzi analitycznych innych dostawców. Na potrzeby własnej analityki witryny zapisujemy w pamięci lokalnej przeglądarki Twoje preferencje i, gdy jest to dozwolone, token identyfikatora odwiedzającego.
+
+## Analityka witryny
+
+W witrynie nentaf.com korzystamy z własnego narzędzia analitycznego, aby zrozumieć, jak użytkownicy trafiają na witrynę i jak z niej korzystają, oraz ulepszać jej strony i nawigację.
+
+Gdy analityka witryny jest włączona w Twojej przeglądarce, rejestrujemy wyświetlenia wybranych publicznych stron, sygnał, że strona była widoczna łącznie przez co najmniej 10 sekund i podjęto na niej działanie, oraz kliknięcia wybranych linków, na przykład linku otwierającego aplikację. Każde zdarzenie obejmuje czas i ustalony z góry identyfikator strony. Kliknięcia obejmują również ustalony z góry identyfikator linku. Przy wyświetleniach stron zapisujemy język strony, ogólny typ urządzenia i sposób dotarcia na stronę, na przykład z wyszukiwarki. Jeśli rozpoznamy witrynę odsyłającą na podstawie ustalonej listy, zapisujemy również jej nazwę.
+
+Żądania analityczne nie zawierają plików cookie służących do logowania, aktywności w aplikacji Nentaf, danych konta, danych finansowych, wpisywanego tekstu, pełnych adresów URL, w tym adresów stron odsyłających, ani parametrów URL.
+
+Gdy analityka jest włączona, ustalamy przybliżony kraj połączenia, by zdecydować, czy poprosić Cię o zgodę. Trwałego identyfikatora odwiedzającego używamy wyłącznie za Twoją zgodą w Europejskim Obszarze Gospodarczym (EOG), Zjednoczonym Królestwie, na Wyspach Alandzkich, w Gujanie Francuskiej, na Gwadelupie i Martynice, we francuskiej części Saint-Martin, na Reunionie i Majotcie, a także gdy nie możemy ustalić kraju. W tych przypadkach wyświetlamy baner z prośbą o zgodę, jeśli nie masz jeszcze zapisanej decyzji. W innych krajach, które możemy ustalić, automatycznie nadajemy własny identyfikator, jeśli pozwalają na to Twoje ustawienia analityki i identyfikator nie został przez Ciebie odrzucony.
+
+Identyfikator jest generowany losowo i pomaga rozpoznawać kolejne wizyty z tej samej przeglądarki. Jego token przechowujemy w pamięci lokalnej przeglądarki (`localStorage`). Każdy token jest ważny przez 90 dni. Możemy też przypisać część interakcji i kliknięć do odpowiedniego wyświetlenia strony.
+
+W przypadku zdarzeń zbieranych bez trwałego identyfikatora, także zanim podejmiesz decyzję lub po odrzuceniu identyfikatora, nasza usługa może utworzyć tymczasowy pseudonim na podstawie adresu IP połączenia uzyskanego z zaufanego źródła i ciągu identyfikującego przeglądarkę (user-agent), jeśli obie informacje nadają się do użycia. Pseudonim pozwala łączyć aktywność tylko w obrębie tego samego dnia kalendarzowego według UTC. Każdego dnia używamy nowego losowego klucza i usuwamy go krótko po zakończeniu dnia. Po usunięciu klucza nie można odtworzyć pseudonimu dla tego dnia na podstawie adresu IP i ciągu user-agent. Zdarzenia już zapisane tego dnia mogą nadal mieć ten sam pseudonim. W danych analitycznych nie przechowujemy adresu IP ani ciągu user-agent w pierwotnej postaci.
+
+Identyfikator możesz odrzucić na banerze. Aby wycofać zgodę i usunąć zapisany token, wyłącz **Zezwól na użycie identyfikatora odwiedzającego** w sekcji **Ustawienia analityki** na dole tej strony lub w stopce witryny. Aby zatrzymać wszystkie żądania analityczne z tej przeglądarki, wyłącz **Analityka witryny**. Token, którego użycie jest nadal dozwolone, pozostaje w pamięci lokalnej. Po wygaśnięciu nie można go użyć. Twoje wybory są zapisywane w tej przeglądarce. Gdy wykryjemy sygnał Global Privacy Control (GPC) lub Do Not Track (DNT), zatrzymujemy żądania analityczne, usuwamy zapisany token i usuwamy wcześniejszą zgodę. Zachowujemy wcześniejszą odmowę, jeśli została zapisana.
+
+Poszczególne rekordy zdarzeń w aktywnej bazie analitycznej można usuwać po 90 dniach. Czyszczenie jest zaplanowane co pięć minut. Po udanym uruchomieniu rekordy, które osiągnęły ten wiek, są usuwane partiami. W zaszyfrowanej kolejce przetwarzania ustawiono jednodniowy okres przechowywania wiadomości, a w zaszyfrowanej kolejce wiadomości, których nie udało się przetworzyć, trzydniowy. Kopie zapasowe RDS są przechowywane przez siedem dni, a codzienne kopie AWS Backup przez 35 dni.
+
+Pytania lub prośby dotyczące analityki witryny możesz zgłosić przez [Pomoc](/pl/support/). Opisana poniżej procedura usuwania konta w aplikacji dotyczy danych konta w usłudze w chmurze.
 
 ## Usuwanie danych
 

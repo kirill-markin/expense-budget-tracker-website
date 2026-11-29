@@ -4,7 +4,7 @@ description: Privacy policy for Nentaf.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: August 2026
+    lastUpdated: November 2026
 ---
 ## What We Collect
 
@@ -34,7 +34,27 @@ Cloud data is stored in AWS RDS (Postgres) in the eu-central-1 region with daily
 
 ## Cookies
 
-We use a `session` cookie for authentication (HttpOnly, Secure, SameSite=Lax). No tracking cookies or third-party analytics.
+We use a `session` cookie for authentication (HttpOnly, Secure, SameSite=Lax). No tracking cookies or third-party analytics. For our own website analytics, we store your preferences and, when permitted, a visitor ID token in the browser’s local storage.
+
+## Website Analytics
+
+We use our own analytics on nentaf.com to understand how people find and use the site and to improve its pages and navigation.
+
+When website analytics is enabled for your browser, we record views of selected public pages, a signal that a page was visible for at least 10 seconds in total and you interacted with it, and clicks on selected links, such as the link that opens the app. Each event includes the time and a preset page ID. Clicks also include a preset link ID. For page views, we record the page language, a broad device type, and how you arrived, such as via search. If we recognize the referring site from a fixed list, we also record its name.
+
+Analytics requests omit sign-in cookies, Nentaf app activity, account data, financial data, text you enter, full URLs (including referrer URLs), and URL parameters.
+
+When analytics is enabled, we use the estimated country of your connection to decide whether to ask for consent. We use a persistent visitor ID only with your consent in the European Economic Area (EEA), the United Kingdom, Åland, French Guiana, Guadeloupe, Martinique, the French part of Saint Martin, Réunion and Mayotte, and when we can’t determine the country. In these cases, we show a consent banner if you haven’t made a choice. In other known countries, we set our own visitor ID automatically if your analytics settings allow it and you haven’t declined.
+
+The ID is random and helps us recognize return visits from the same browser. We store its token in the browser’s local storage (`localStorage`). Each token is valid for 90 days. We can also link some engagement and clicks to the corresponding page view.
+
+For events collected without a persistent ID, including while you’re deciding or after you decline the ID, our service can derive a temporary pseudonym from the connection’s IP address observed through a trusted source and the browser’s user-agent, when both are usable. The pseudonym can link activity only within the same calendar day in UTC. We use a fresh random key each day and delete it shortly after the day ends. After deletion, we can no longer derive that day’s pseudonym from the IP address and user-agent. Events already recorded that day can still share the same pseudonym. We don’t retain the raw IP address or user-agent in analytics.
+
+You can decline the ID in the banner. To remove a saved token and withdraw permission for the ID, turn off **Allow a visitor ID** in **Analytics settings** at the bottom of this page or in the site footer. To stop all website analytics requests from this browser, turn off **Website analytics**. This leaves any still-permitted token in local storage. Once it expires, it can no longer be used. Your choices are stored in this browser. If we detect Global Privacy Control (GPC) or Do Not Track (DNT), we stop analytics requests, remove any saved token and clear any earlier permission. We keep any earlier refusal.
+
+Individual event records in the live analytics database become eligible for deletion after 90 days. Cleanup is scheduled every five minutes, and successful runs remove eligible records in batches. The encrypted processing queue is configured to retain messages for one day, and the encrypted queue for failed messages for three days. RDS backups have a seven-day retention period, and daily AWS Backup copies have a 35-day retention period.
+
+For questions or requests about website analytics, contact [Support](/support/). The in-app account deletion process below covers hosted account data.
 
 ## Data Deletion
 

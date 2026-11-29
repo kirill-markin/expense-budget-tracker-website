@@ -5,7 +5,7 @@ import Link from "next/link";
 import type { AppLocale } from "@/lib/i18n/config";
 import { getSiteMessages } from "@/lib/i18n/messages";
 import { getLocalizedPath } from "@/lib/i18n/routing";
-import { analyticsLink } from "@/lib/websiteAnalytics/development";
+import { analyticsLink } from "@/lib/websiteAnalytics/transport";
 import styles from "./BlogCta.module.css";
 
 interface BlogCtaProps {

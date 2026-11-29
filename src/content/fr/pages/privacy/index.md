@@ -4,7 +4,7 @@ description: Politique de confidentialité de Nentaf.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: août 2026
+    lastUpdated: novembre 2026
 ---
 ## Données collectées
 
@@ -34,7 +34,27 @@ Nous stockons les données de la version cloud dans AWS RDS (Postgres), dans la 
 
 ## Cookies
 
-Nous utilisons un cookie `session` pour l’authentification (HttpOnly, Secure, SameSite=Lax). Nous n’utilisons aucun cookie de suivi ni outil d’analyse tiers.
+Nous utilisons un cookie `session` pour l’authentification (HttpOnly, Secure, SameSite=Lax). Nous n’utilisons aucun cookie de suivi ni outil d’analyse tiers. Pour notre propre analyse du trafic du site, nous conservons vos préférences et, lorsque son utilisation est autorisée, un jeton d’identifiant de visiteur dans le stockage local du navigateur.
+
+## Analyse du trafic du site
+
+Nous utilisons notre propre outil d’analyse du trafic sur nentaf.com pour comprendre comment les internautes trouvent et utilisent le site, et pour améliorer ses pages et la navigation.
+
+Lorsque l’analyse du trafic est activée dans votre navigateur, nous enregistrons les consultations de certaines pages publiques, un signal indiquant qu’une page a été affichée au moins 10 secondes au total et que vous avez interagi avec elle et les clics sur certains liens, par exemple le lien qui ouvre l’application. Chaque événement comprend l’heure et un identifiant de page prédéfini. Pour un clic, nous enregistrons aussi un identifiant de lien prédéfini. Pour une consultation de page, nous relevons la langue de la page, le type général d’appareil et la façon dont vous êtes arrivé sur la page, par exemple depuis un moteur de recherche. Si le site de provenance figure dans une liste prédéfinie, nous enregistrons aussi son nom.
+
+Les requêtes d’analyse excluent les cookies de connexion, l’activité dans l’application Nentaf, les données de votre compte, vos données financières, les textes que vous saisissez, les URL complètes, y compris celles des pages de provenance, ainsi que les paramètres d’URL.
+
+Lorsque l’analyse est activée, nous estimons le pays depuis lequel vous vous connectez pour savoir si votre consentement est nécessaire. Nous utilisons un identifiant de visiteur persistant uniquement avec votre consentement dans l’Espace économique européen (EEE), au Royaume-Uni, à Åland, en Guyane française, en Guadeloupe, en Martinique, dans la partie française de Saint-Martin, à La Réunion et à Mayotte. Il en va de même lorsque nous ne pouvons pas déterminer le pays. Dans ces cas, nous affichons un bandeau de consentement si vous n’avez pas encore fait de choix. Dans les autres pays que nous pouvons identifier, nous attribuons automatiquement notre propre identifiant si vos paramètres d’analyse l’autorisent et si vous ne l’avez pas refusé.
+
+L’identifiant est généré aléatoirement et nous aide à reconnaître les nouvelles visites depuis le même navigateur. Nous conservons son jeton dans le stockage local du navigateur (`localStorage`). Chaque jeton est valable 90 jours. Nous pouvons aussi associer certaines interactions et certains clics à la consultation de page correspondante.
+
+Lorsqu’un événement est collecté sans identifiant persistant, y compris tant que vous n’avez pas fait de choix ou après un refus, notre service peut créer un pseudonyme temporaire à partir de l’adresse IP de la connexion observée via une source fiable et de l’agent utilisateur du navigateur, si ces deux éléments sont utilisables. Le pseudonyme permet de relier des événements uniquement au sein d’une même journée calendaire en UTC. Nous utilisons une nouvelle clé aléatoire chaque jour et la supprimons peu après la fin de la journée. Une fois la clé supprimée, nous ne pouvons plus recréer le pseudonyme de ce jour à partir de l’adresse IP et de l’agent utilisateur. Les événements déjà enregistrés ce jour-là peuvent conserver le même pseudonyme. Nous ne conservons pas l’adresse IP ni l’agent utilisateur sous leur forme brute dans les données d’analyse.
+
+Vous pouvez refuser l’identifiant dans le bandeau. Pour retirer votre autorisation et supprimer un jeton enregistré, désactivez **Autoriser un identifiant de visiteur** dans les **Paramètres d’analyse**, au bas de cette page ou dans le pied de page du site. Pour arrêter toutes les requêtes d’analyse de ce navigateur, désactivez **Analyse du trafic du site**. Tout jeton encore autorisé reste dans le stockage local. Il ne peut plus être utilisé après son expiration. Vos choix sont conservés dans ce navigateur. Si nous détectons un signal Global Privacy Control (GPC) ou Do Not Track (DNT), nous arrêtons les requêtes d’analyse, supprimons le jeton enregistré et effaçons toute autorisation antérieure. Nous conservons un éventuel refus antérieur.
+
+Les événements individuels de la base d’analyse active peuvent être supprimés à partir de 90 jours. Le nettoyage est programmé toutes les cinq minutes. Chaque exécution qui aboutit supprime par lots les enregistrements ayant atteint ce seuil. La file de traitement chiffrée est configurée pour conserver les messages pendant un jour, et la file chiffrée des messages en échec pendant trois jours. La durée de conservation est de sept jours pour les sauvegardes RDS et de 35 jours pour les copies quotidiennes AWS Backup.
+
+Pour toute question ou demande concernant l’analyse du site, contactez l’[Assistance](/fr/support/). La procédure de suppression de compte dans l’application, décrite ci-dessous, concerne les données du compte hébergé.
 
 ## Suppression des données
 
