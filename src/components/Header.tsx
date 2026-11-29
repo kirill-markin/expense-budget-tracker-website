@@ -18,7 +18,7 @@ export const Header = ({ locale }: HeaderProps): React.JSX.Element => {
     <header className={styles.header}>
       <div className={styles.inner}>
         <Link href={getLocalizedPath(locale, "/")} className={styles.logo} lang="en" dir="ltr">
-          {SITE_NAME}: expense budget tracker
+          {SITE_NAME}: Expense budget tracker
         </Link>
 
         <nav className={styles.desktopNav}>
