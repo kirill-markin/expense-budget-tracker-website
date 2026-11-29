@@ -19,9 +19,6 @@
 .logo {
   font-weight: 700;
   font-size: 16px;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  white-space: nowrap;
 }
 
 .logo:hover {
@@ -70,8 +67,13 @@
 
 @media (max-width: 1024px) {
   .inner {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
     row-gap: 0;
+  }
+
+  .logo {
+    justify-self: start;
   }
 
   .desktopNav,
@@ -85,6 +87,6 @@
 
   .mobileNav {
     display: flex;
-    flex-basis: 100%;
+    grid-column: 1 / -1;
   }
 }
