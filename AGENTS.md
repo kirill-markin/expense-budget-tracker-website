@@ -26,7 +26,8 @@ Publish media with `npm run media:add`; commit the manifest and content URL, nev
 
 ## BigQuery Analytics
 
-- BigQuery contains the Google Search Console bulk export for `expense-budget-tracker.com`, enabled on 2026-08-09. Use it for page and query clicks, search impressions, CTR, and average position; do not expect exported data from before this date.
+- The EU BigQuery project `expense-budget-tracker-505006` is the Google Search Console bulk export destination for `expense-budget-tracker.com` (`searchconsole`, enabled 2026-08-09) and `nentaf.com` (`searchconsole_nentaf`). Use them for page and query clicks, search impressions, CTR, and average position.
+- Verify complete daily URL exports in `ExportLog` for each property while its domain served the site in the analysis window, including any migration overlap. Map legacy article URLs to their verified Nentaf destinations, deduplicate overlapping observations, and treat missing exports as coverage gaps.
 - Use `npm run bigquery:query` with GoogleSQL on stdin for Search Console and SEO analysis; the implementation is `scripts/queryBigQuery.ts`.
 - The ignored `.env.bigquery.local` stores the local key path, project ID, location, and per-query byte limit. The service-account JSON stays outside the repository.
 - Never use or modify `gcloud` authentication for this integration, and never commit local configuration or credentials. If the configuration, key, or API access is unavailable, ask the user to provision or restore it instead of falling back to another Google identity.
@@ -90,5 +91,7 @@ Mostly text pages stay Markdown-backed:
 - `src/content/en/pages/terms/index.md`
 - `src/content/<locale>/docs/*.md`
 - `src/content/<locale>/blog/*.md`
+
+Automated blog translations require a live English source and evidence of local readership and useful Nentaf product fit for each target locale.
 
 Keep typed content models mirrored with the other marketing website repository. Build-time generation must produce both HTML and Markdown from the same source of truth.
