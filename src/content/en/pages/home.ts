@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_EN: PageContent = {
   locale: "en",
-  title: "Nentaf: Expense & Budget Tracker",
+  title: "Nentaf: Expense budget tracker",
   description:
     "Track expenses and plan your budget. Nentaf supports multiple currencies and shows where your money goes in clear dashboards.",
   slug: "home",
