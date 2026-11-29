@@ -672,6 +672,21 @@
     "bytes": 2283001
   },
   {
+    "publicPath": "/blog/how-to-budget-fun-money-as-a-couple.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/dd26f1179178c93dd12f97304761e34ec7661e2891d287785a7b58cdefc0ce32.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "dd26f1179178c93dd12f97304761e34ec7661e2891d287785a7b58cdefc0ce32",
+    "bytes": 206272,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/c92d9d8959f21b3e94e3de230f0cf41bbfd1e03fd310aef764622e3b51c073eb.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c92d9d8959f21b3e94e3de230f0cf41bbfd1e03fd310aef764622e3b51c073eb",
+      "bytes": 2567799
+    }
+  },
+  {
     "publicPath": "/blog/how-to-budget-fun-money.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/5e16642a2f3229c37c4b2315c078a9913d3778c2ab646d1fbe9a65601156b3c8.png",
     "width": 1672,
