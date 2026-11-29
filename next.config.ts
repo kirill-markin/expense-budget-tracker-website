@@ -1,5 +1,8 @@
+import { withSentryConfig } from "@sentry/nextjs/config";
 import type { NextConfig } from "next";
+import { PHASE_PRODUCTION_BUILD } from "next/constants";
 import { marketingMediaManifest } from "./src/lib/marketingMedia";
+import { isSentryEnvironment, requirePublicSentryDsn } from "./src/lib/sentryTransport";
 import { APP_ORIGIN, AUTH_ORIGIN, SITE_NAME, SITE_URL } from "./src/lib/site";
 
 const mediaHosts = [...new Set(marketingMediaManifest.map(({ url }) => new URL(url).hostname))];
@@ -84,4 +87,35 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+function getNextConfig(phase: string): NextConfig {
+  if (phase === PHASE_PRODUCTION_BUILD && isSentryEnvironment(process.env.VERCEL_ENV)) {
+    const dsn = process.env.NEXT_PUBLIC_SENTRY_DSN;
+    if (Boolean(dsn) !== Boolean(process.env.SENTRY_AUTH_TOKEN)) {
+      throw new Error("Set both NEXT_PUBLIC_SENTRY_DSN and SENTRY_AUTH_TOKEN in the Vercel build environment for Nentaf monitoring.");
+    }
+    if (dsn) requirePublicSentryDsn(dsn);
+  }
+  return nextConfig;
+}
+
+export default process.env.SENTRY_AUTH_TOKEN ? withSentryConfig(getNextConfig, {
+  org: "samo-danni-eood",
+  project: "nentaf-website",
+  sentryUrl: "https://de.sentry.io/",
+  authToken: process.env.SENTRY_AUTH_TOKEN,
+  errorHandler: (error) => {
+    const secrets = [process.env.SENTRY_AUTH_TOKEN, process.env.NEXT_PUBLIC_SENTRY_DSN];
+    const message = secrets.reduce<string>((message, secret) =>
+      secret ? message.replaceAll(secret, "[redacted]") : message, error.message
+    );
+    throw new Error(`Nentaf Sentry build integration failed: ${message}`);
+  },
+  telemetry: false,
+  buildTimeInstrumentation: false,
+  routeManifestInjection: false,
+  suppressOnRouterTransitionStartWarning: true,
+  bundleSizeOptimizations: { excludeTracing: true },
+  sourcemaps: {
+    deleteSourcemapsAfterUpload: true,
+  },
+}) : getNextConfig;
