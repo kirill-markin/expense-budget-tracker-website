@@ -1,0 +1,48 @@
+name: Vercel preview Markdown
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  deployments: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  vercel-preview-markdown:
+    name: Vercel preview Markdown
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Require a same-repository PR
+        if: github.event.pull_request.head.repo.full_name != github.repository
+        run: |
+          echo '::error::This check requires a same-repository Vercel preview. A maintainer should review the changes and open a PR from a branch in this repository.'
+          exit 1
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Wait for the exact PR head preview
+        id: preview
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: >-
+          node --input-type=module -e 'import { findVercelPreview } from "./scripts/checkVercelPreviewMarkdown.ts";
+          await findVercelPreview();'
+      - name: Probe HTML and Markdown on the preview
+        env:
+          PREVIEW_ORIGIN: ${{ steps.preview.outputs.origin }}
+          VERCEL_PREVIEW_AUTOMATION_SECRET: ${{ secrets.VERCEL_PREVIEW_AUTOMATION_SECRET }}
+        run: >-
+          node --input-type=module -e 'import { checkVercelPreviewMarkdown } from "./scripts/checkVercelPreviewMarkdown.ts";
+          await checkVercelPreviewMarkdown();'

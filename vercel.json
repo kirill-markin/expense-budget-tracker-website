@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "routes": [
+    {
+      "src": "^/(?!(?:_next|api|__markdown)(?:/|$)|(?:analytics-catalog\\.v1\\.json|llms\\.txt|robots\\.txt|sitemap\\.xml)$|.*\\.(?:svg|png|jpe?g|gif|webp|avif|tiff?|ico)$).*$",
+      "caseSensitive": true,
+      "transforms": [
+        {
+          "type": "response.headers",
+          "op": "append",
+          "target": {
+            "key": "vary"
+          },
+          "args": "Accept"
+        }
+      ],
+      "continue": true
+    }
+  ]
+}
