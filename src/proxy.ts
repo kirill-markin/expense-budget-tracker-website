@@ -8,6 +8,7 @@ import {
   getPagePathFromMarkdownPathname,
 } from "./lib/markdownAssetPaths";
 import { LEGACY_SITE_URL, SITE_URL } from "./lib/site";
+import { ANALYTICS_CATALOG_PATH } from "./lib/websiteAnalytics/catalog";
 
 const SITE_HOST = new URL(SITE_URL).hostname;
 const LEGACY_SITE_HOST = new URL(LEGACY_SITE_URL).hostname;
@@ -26,7 +27,7 @@ export function proxy(request: NextRequest): NextResponse {
     return NextResponse.redirect(redirectUrl, 308);
   }
 
-  if (pathname.startsWith("/__markdown/")) {
+  if (pathname.startsWith("/__markdown/") || pathname === ANALYTICS_CATALOG_PATH) {
     return NextResponse.next();
   }
 

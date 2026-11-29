@@ -5,6 +5,7 @@ import Link from "next/link";
 import type { AppLocale } from "@/lib/i18n/config";
 import { getSiteMessages } from "@/lib/i18n/messages";
 import { getLocalizedPath } from "@/lib/i18n/routing";
+import { analyticsLink } from "@/lib/websiteAnalytics/development";
 import styles from "./BlogCta.module.css";
 
 interface BlogCtaProps {
@@ -27,7 +28,7 @@ export const BlogCta = ({ locale }: BlogCtaProps): React.JSX.Element => {
         className={styles.image}
       />
       <p id={headingId} className={styles.heading}>{messages.blogCta.heading}</p>
-      <Link href={homeHref} className={styles.button}>
+      <Link href={homeHref} className={styles.button} {...analyticsLink("blog_home_cta")}>
         {messages.blogCta.buttonLabel}
       </Link>
     </aside>
