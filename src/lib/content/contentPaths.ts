@@ -1,9 +1,6 @@
 import { join } from "path";
 import type { DocSlug } from "@/data/docs";
-import {
-  SUPPORTED_LOCALES,
-  type AppLocale,
-} from "@/lib/i18n/config";
+import type { AppLocale } from "@/lib/i18n/config";
 import type { MarketingPageSlug } from "./types";
 
 export type ContentSection = "blog" | "docs" | "pages";
@@ -100,14 +97,6 @@ export function getContentSectionDirectory(
   }
 }
 
-export function getContentSectionDirectories(
-  section: ContentSection
-): ReadonlyArray<string> {
-  return SUPPORTED_LOCALES.map((locale) =>
-    getContentSectionDirectory(locale, section)
-  );
-}
-
 export function getDocFilePath(slug: DocSlug, locale: AppLocale): string {
   return join(getContentSectionDirectory(locale, "docs"), `${slug}.md`);
 }
@@ -121,86 +110,4 @@ export function getMarkdownPageFilePath(
   locale: AppLocale
 ): string {
   return join(getContentSectionDirectory(locale, "pages"), slug, "index.md");
-}
-
-export function getStructuredMarketingPageSourcePath(
-  slug: StructuredMarketingPageSlug,
-  locale: AppLocale
-): string {
-  switch (slug) {
-    case "home":
-      switch (locale) {
-        case "en": return join(CONTENT_ROOT_DIR, "en", "pages", "home.ts");
-        case "es": return join(CONTENT_ROOT_DIR, "es", "pages", "home.ts");
-        case "ru": return join(CONTENT_ROOT_DIR, "ru", "pages", "home.ts");
-        case "uk": return join(CONTENT_ROOT_DIR, "uk", "pages", "home.ts");
-        case "fa": return join(CONTENT_ROOT_DIR, "fa", "pages", "home.ts");
-        case "zh": return join(CONTENT_ROOT_DIR, "zh", "pages", "home.ts");
-        case "ar": return join(CONTENT_ROOT_DIR, "ar", "pages", "home.ts");
-        case "he": return join(CONTENT_ROOT_DIR, "he", "pages", "home.ts");
-        case "de": return join(CONTENT_ROOT_DIR, "de", "pages", "home.ts");
-        case "fr": return join(CONTENT_ROOT_DIR, "fr", "pages", "home.ts");
-        case "id": return join(CONTENT_ROOT_DIR, "id", "pages", "home.ts");
-        case "it": return join(CONTENT_ROOT_DIR, "it", "pages", "home.ts");
-        case "ja": return join(CONTENT_ROOT_DIR, "ja", "pages", "home.ts");
-        case "ko": return join(CONTENT_ROOT_DIR, "ko", "pages", "home.ts");
-        case "pl": return join(CONTENT_ROOT_DIR, "pl", "pages", "home.ts");
-        case "pt-br": return join(CONTENT_ROOT_DIR, "pt-br", "pages", "home.ts");
-        case "tr": return join(CONTENT_ROOT_DIR, "tr", "pages", "home.ts");
-        case "vi": return join(CONTENT_ROOT_DIR, "vi", "pages", "home.ts");
-        case "zh-hant": return join(CONTENT_ROOT_DIR, "zh-hant", "pages", "home.ts");
-        default:
-          throw new Error(`Unsupported content locale: ${locale}`);
-      }
-    case "features":
-      switch (locale) {
-        case "en": return join(CONTENT_ROOT_DIR, "en", "pages", "features.ts");
-        case "es": return join(CONTENT_ROOT_DIR, "es", "pages", "features.ts");
-        case "ru": return join(CONTENT_ROOT_DIR, "ru", "pages", "features.ts");
-        case "uk": return join(CONTENT_ROOT_DIR, "uk", "pages", "features.ts");
-        case "fa": return join(CONTENT_ROOT_DIR, "fa", "pages", "features.ts");
-        case "zh": return join(CONTENT_ROOT_DIR, "zh", "pages", "features.ts");
-        case "ar": return join(CONTENT_ROOT_DIR, "ar", "pages", "features.ts");
-        case "he": return join(CONTENT_ROOT_DIR, "he", "pages", "features.ts");
-        case "de": return join(CONTENT_ROOT_DIR, "de", "pages", "features.ts");
-        case "fr": return join(CONTENT_ROOT_DIR, "fr", "pages", "features.ts");
-        case "id": return join(CONTENT_ROOT_DIR, "id", "pages", "features.ts");
-        case "it": return join(CONTENT_ROOT_DIR, "it", "pages", "features.ts");
-        case "ja": return join(CONTENT_ROOT_DIR, "ja", "pages", "features.ts");
-        case "ko": return join(CONTENT_ROOT_DIR, "ko", "pages", "features.ts");
-        case "pl": return join(CONTENT_ROOT_DIR, "pl", "pages", "features.ts");
-        case "pt-br": return join(CONTENT_ROOT_DIR, "pt-br", "pages", "features.ts");
-        case "tr": return join(CONTENT_ROOT_DIR, "tr", "pages", "features.ts");
-        case "vi": return join(CONTENT_ROOT_DIR, "vi", "pages", "features.ts");
-        case "zh-hant": return join(CONTENT_ROOT_DIR, "zh-hant", "pages", "features.ts");
-        default:
-          throw new Error(`Unsupported content locale: ${locale}`);
-      }
-    case "pricing":
-      switch (locale) {
-        case "en": return join(CONTENT_ROOT_DIR, "en", "pages", "pricing.ts");
-        case "es": return join(CONTENT_ROOT_DIR, "es", "pages", "pricing.ts");
-        case "ru": return join(CONTENT_ROOT_DIR, "ru", "pages", "pricing.ts");
-        case "uk": return join(CONTENT_ROOT_DIR, "uk", "pages", "pricing.ts");
-        case "fa": return join(CONTENT_ROOT_DIR, "fa", "pages", "pricing.ts");
-        case "zh": return join(CONTENT_ROOT_DIR, "zh", "pages", "pricing.ts");
-        case "ar": return join(CONTENT_ROOT_DIR, "ar", "pages", "pricing.ts");
-        case "he": return join(CONTENT_ROOT_DIR, "he", "pages", "pricing.ts");
-        case "de": return join(CONTENT_ROOT_DIR, "de", "pages", "pricing.ts");
-        case "fr": return join(CONTENT_ROOT_DIR, "fr", "pages", "pricing.ts");
-        case "id": return join(CONTENT_ROOT_DIR, "id", "pages", "pricing.ts");
-        case "it": return join(CONTENT_ROOT_DIR, "it", "pages", "pricing.ts");
-        case "ja": return join(CONTENT_ROOT_DIR, "ja", "pages", "pricing.ts");
-        case "ko": return join(CONTENT_ROOT_DIR, "ko", "pages", "pricing.ts");
-        case "pl": return join(CONTENT_ROOT_DIR, "pl", "pages", "pricing.ts");
-        case "pt-br": return join(CONTENT_ROOT_DIR, "pt-br", "pages", "pricing.ts");
-        case "tr": return join(CONTENT_ROOT_DIR, "tr", "pages", "pricing.ts");
-        case "vi": return join(CONTENT_ROOT_DIR, "vi", "pages", "pricing.ts");
-        case "zh-hant": return join(CONTENT_ROOT_DIR, "zh-hant", "pages", "pricing.ts");
-        default:
-          throw new Error(`Unsupported content locale: ${locale}`);
-      }
-    default:
-      throw new Error(`Unsupported structured marketing page slug: ${slug}`);
-  }
 }

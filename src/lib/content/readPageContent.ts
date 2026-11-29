@@ -11,7 +11,6 @@ import {
 } from "@/lib/i18n/routing";
 import {
   getMarkdownPageFilePath,
-  getStructuredMarketingPageSourcePath,
   type MarkdownBackedPageSlug,
   type StructuredMarketingPageSlug,
 } from "./contentPaths";
@@ -317,24 +316,6 @@ export function getMarketingPageRoutePath(slug: MarketingPageSlug): string {
   }
 
   return `/${slug}/`;
-}
-
-export function getMarketingPageSourcePath(
-  slug: MarketingPageSlug,
-  locale: AppLocale
-): string {
-  if (!getAvailableLocalesForMarketingPage(slug).includes(locale)) {
-    throw new Error(`Missing source file for page ${slug} locale ${locale}`);
-  }
-
-  if (slug in STRUCTURED_PAGE_CONTENT) {
-    return getStructuredMarketingPageSourcePath(
-      slug as StructuredMarketingPageSlug,
-      locale
-    );
-  }
-
-  return getMarkdownPageFilePath(slug as MarkdownBackedPageSlug, locale);
 }
 
 function getAvailableLocalesForStructuredMarketingPage(
