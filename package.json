@@ -29,6 +29,8 @@
     "media:migrate": "tsx scripts/migrateMedia.ts"
   },
   "dependencies": {
+    "@sentry/core": "11.20.0",
+    "@sentry/nextjs": "11.20.0",
     "gray-matter": "^4.0.3",
     "next": "16.4.6",
     "react": "^19.3.1",
