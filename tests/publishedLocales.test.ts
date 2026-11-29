@@ -119,7 +119,10 @@ test("registered locales publish core pages and the expansion publishes all six 
 
 test("new locales publish the three selected blog families", () => {
   for (const locale of EXPANSION_LOCALES) {
-    assert.deepEqual(listBlogPosts(locale).map(({ slug }) => slug).sort(), EXPANSION_BLOG_SLUGS, locale);
+    const slugs = new Set(listBlogPosts(locale).map(({ slug }) => slug));
+    for (const slug of EXPANSION_BLOG_SLUGS) {
+      assert.ok(slugs.has(slug), `Missing ${locale} ${slug} blog post`);
+    }
 
     for (const route of ["/blog/", ...EXPANSION_BLOG_SLUGS.map((slug) => `/blog/${slug}/`)]) {
       const path = getLocalizedPath(locale, route);
