@@ -4,6 +4,7 @@ import { isAnalyticsLinkOnPage, type AnalyticsPage } from "./catalog";
 import type { AnalyticsEvent } from "./contract";
 import {
   getAnalyticsDelivery,
+  getPendingAnalyticsIdentityScope,
   sendAnalyticsEvent,
   subscribeToAnalytics,
   type AnalyticsDelivery,
@@ -24,6 +25,7 @@ interface Visit {
   readonly attribution: PageAttribution;
   attemptedView: boolean;
   acceptedView: AcceptedView | null;
+  pendingIdentityScope: AbortSignal | null;
   visibleMs: number;
   interacted: boolean;
   engaged: boolean;
@@ -32,7 +34,10 @@ interface Visit {
 let currentVisit: Visit | null = null;
 
 function newVisit(pageId: string, locale: AppLocale, attribution: PageAttribution): Visit {
-  return { pageId, locale, attribution, attemptedView: false, acceptedView: null, visibleMs: 0, interacted: false, engaged: false };
+  return {
+    pageId, locale, attribution, attemptedView: false, acceptedView: null,
+    pendingIdentityScope: null, visibleMs: 0, interacted: false, engaged: false,
+  };
 }
 
 function eventFields(
@@ -58,6 +63,41 @@ function getParentViewId(view: AcceptedView | null, delivery: AnalyticsDelivery,
   return view.eventId;
 }
 
+function sendPageView(visit: Visit, delivery: AnalyticsDelivery): boolean {
+  const event = {
+    ...eventFields(visit.pageId, delivery),
+    name: "site_page_viewed" as const,
+    locale: visit.locale,
+    ...visit.attribution,
+    device: classifyDevice(navigator.userAgent),
+  };
+  const sent = sendAnalyticsEvent(event, delivery);
+  if (sent === null) return false;
+
+  visit.attemptedView = true;
+  void sent.then((accepted) => {
+    if (accepted) visit.acceptedView = { eventId: event.eventId, occurredAt: event.occurredAt, delivery };
+  });
+  return true;
+}
+
+function deferPageView(visit: Visit, signal: AbortSignal): void {
+  if (visit.pendingIdentityScope === signal) return;
+  visit.pendingIdentityScope = signal;
+
+  // A visible visit still counts if a CTA changes routes before identity resolves.
+  const unsubscribe = subscribeToAnalytics(() => {
+    if (getPendingAnalyticsIdentityScope() === signal) return;
+    unsubscribe();
+    if (visit.pendingIdentityScope !== signal) return;
+    visit.pendingIdentityScope = null;
+    if (signal.aborted || visit.attemptedView) return;
+
+    const delivery = getAnalyticsDelivery();
+    if (delivery !== null) sendPageView(visit, delivery);
+  });
+}
+
 export function observeAnalyticsPage(page: AnalyticsPage, locale: AppLocale): () => void {
   if (currentVisit?.pageId !== page.id || currentVisit.locale !== locale) {
     const attribution: PageAttribution = currentVisit === null
@@ -79,32 +119,25 @@ export function observeAnalyticsPage(page: AnalyticsPage, locale: AppLocale): ()
 
   function update(): void {
     window.clearTimeout(timer);
-    const delivery = getAnalyticsDelivery();
-    if (currentVisit !== visit || delivery === null || document.visibilityState !== "visible") {
+    if (currentVisit !== visit || document.visibilityState !== "visible") {
       pauseVisibleTime();
       return;
     }
 
-    if (!visit.attemptedView) {
-      const event = {
-        ...eventFields(page.id, delivery),
-        name: "site_page_viewed" as const,
-        locale,
-        ...visit.attribution,
-        device: classifyDevice(navigator.userAgent),
-      };
-      const viewedVisit = visit;
-      const sent = sendAnalyticsEvent(event, delivery);
-      if (sent === null) return;
+    const pendingIdentity = visit.attemptedView ? null : getPendingAnalyticsIdentityScope();
+    if (pendingIdentity !== null) deferPageView(visit, pendingIdentity);
 
-      viewedVisit.attemptedView = true;
-      void sent.then((accepted) => {
-        if (accepted) viewedVisit.acceptedView = { eventId: event.eventId, occurredAt: event.occurredAt, delivery };
-      });
+    const delivery = getAnalyticsDelivery();
+    if (delivery === null) {
+      pauseVisibleTime();
+      return;
     }
 
     const now = performance.now();
     visibleSince ??= now;
+
+    if (!visit.attemptedView && (pendingIdentity !== null || !sendPageView(visit, delivery))) return;
+
     if (!visit.interacted || visit.engaged) return;
 
     const remainingMs = ACTIVE_READ_MS - visit.visibleMs - (now - visibleSince);

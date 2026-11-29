@@ -7,7 +7,6 @@ import {
   type VisitorIdentity,
   type VisitorPolicy,
 } from "./contract";
-import { getLocalAnalyticsBaseUrl } from "./development";
 import {
   ANALYTICS_COLLECTION_STORAGE_KEY,
   ANALYTICS_STORAGE_KEY,
@@ -17,6 +16,7 @@ import {
   readAnalyticsCollectionEnabled,
   type AnalyticsPreferences,
 } from "./preferences";
+import { getAnalyticsBaseUrl, WEBSITE_ANALYTICS_MODE } from "./transport";
 
 interface AnalyticsSettings {
   readonly active: boolean;
@@ -227,7 +227,7 @@ export function startWebsiteAnalytics(): boolean {
     return true;
   }
 
-  baseUrl = getLocalAnalyticsBaseUrl();
+  baseUrl = getAnalyticsBaseUrl(WEBSITE_ANALYTICS_MODE, window.location);
   if (baseUrl === null) return false;
 
   scope = new AbortController();
@@ -301,6 +301,10 @@ export function grantAnalyticsIdentity(): void {
 export function retryAnalyticsIdentity(): void {
   syncBrowserState();
   reconcileIdentity();
+}
+
+export function getPendingAnalyticsIdentityScope(): AbortSignal | null {
+  return requestingIdentity ? scope.signal : null;
 }
 
 export function getAnalyticsDelivery(): AnalyticsDelivery | null {

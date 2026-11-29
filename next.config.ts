@@ -4,6 +4,10 @@ import { PHASE_PRODUCTION_BUILD } from "next/constants";
 import { marketingMediaManifest } from "./src/lib/marketingMedia";
 import { isSentryEnvironment, requirePublicSentryDsn } from "./src/lib/sentryTransport";
 import { APP_ORIGIN, AUTH_ORIGIN, SITE_NAME, SITE_URL } from "./src/lib/site";
+import { resolveAnalyticsBuildMode } from "./src/lib/websiteAnalytics/buildMode";
+
+// Enable only in the release that publishes the approved analytics Privacy disclosures.
+const WEBSITE_ANALYTICS_PRODUCTION_ENABLED = true;
 
 const mediaHosts = [...new Set(marketingMediaManifest.map(({ url }) => new URL(url).hostname))];
 if (mediaHosts.length !== 1 || mediaHosts[0] !== "kisawtnsjrjeautf.public.blob.vercel-storage.com") {
@@ -33,6 +37,10 @@ const nextConfig: NextConfig = {
     SITE_NAME,
     APP_URL: APP_ORIGIN,
     AUTH_URL: AUTH_ORIGIN,
+    NENTAF_WEBSITE_ANALYTICS_MODE: resolveAnalyticsBuildMode(
+      WEBSITE_ANALYTICS_PRODUCTION_ENABLED,
+      process.env,
+    ),
   },
   compiler: {
     removeConsole:

@@ -19,10 +19,11 @@ import type {
   MarketingPageSlug,
   PricingTiersSection,
 } from "@/lib/content/types";
+import { getAnalyticsMessages } from "@/lib/i18n/analyticsMessages";
 import type { AppLocale } from "@/lib/i18n/config";
 import { getSiteMessages } from "@/lib/i18n/messages";
 import { createPageMetadata } from "@/lib/seo/createPageMetadata";
-import { analyticsLink, WEBSITE_ANALYTICS_TEST_ENABLED } from "@/lib/websiteAnalytics/development";
+import { analyticsLink, WEBSITE_ANALYTICS_CONFIGURED } from "@/lib/websiteAnalytics/transport";
 import homeStyles from "@/app/(default)/page.module.css";
 import featuresStyles from "@/app/(default)/features/page.module.css";
 import pricingStyles from "@/app/(default)/pricing/page.module.css";
@@ -278,8 +279,12 @@ async function renderLegalPage(
           {legalSection.lastUpdated}
         </p>
         <div dangerouslySetInnerHTML={{ __html: contentHtml }} />
-        {WEBSITE_ANALYTICS_TEST_ENABLED && slug === "privacy" && (
-          <WebsiteAnalyticsSettings placement="privacy" />
+        {WEBSITE_ANALYTICS_CONFIGURED && slug === "privacy" && (
+          <WebsiteAnalyticsSettings
+            locale={locale}
+            messages={getAnalyticsMessages(locale)}
+            placement="privacy"
+          />
         )}
       </div>
     </div>

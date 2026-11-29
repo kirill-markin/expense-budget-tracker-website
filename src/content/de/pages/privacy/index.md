@@ -4,7 +4,7 @@ description: Datenschutzerklärung für Nentaf.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: August 2026
+    lastUpdated: November 2026
 ---
 ## Welche Daten wir erheben
 
@@ -34,7 +34,27 @@ Die Cloud-Daten liegen in AWS RDS (Postgres) in der Region eu-central-1. Wir sic
 
 ## Cookies
 
-Zur Anmeldung verwenden wir ein `session`-Cookie (HttpOnly, Secure, SameSite=Lax). Wir verwenden keine Tracking-Cookies und keine Analysedienste von Drittanbietern.
+Zur Anmeldung verwenden wir ein `session`-Cookie (HttpOnly, Secure, SameSite=Lax). Wir verwenden keine Tracking-Cookies und keine Analysedienste von Drittanbietern. Für unsere eigene Website-Analyse speichern wir deine Einstellungen im lokalen Speicher des Browsers und, wenn es erlaubt ist, auch ein Besucher-ID-Token.
+
+## Website-Analyse
+
+Wir nutzen auf nentaf.com unsere eigene Website-Analyse, um zu verstehen, wie Menschen auf die Website gelangen und sie nutzen. Damit verbessern wir die Seiten und die Navigation.
+
+Wenn die Website-Analyse in deinem Browser aktiviert ist, erfassen wir Aufrufe ausgewählter öffentlicher Seiten, ein Signal, dass eine Seite insgesamt mindestens 10 Sekunden lang sichtbar war und du mit ihr interagiert hast, und Klicks auf ausgewählte Links, etwa den Link zum Öffnen der App. Jedes Ereignis enthält den Zeitpunkt und eine festgelegte Seiten-ID. Bei Klicks kommt eine festgelegte Link-ID dazu. Bei Seitenaufrufen erfassen wir außerdem die Sprache der Seite, den allgemeinen Gerätetyp und, wie du auf die Seite gelangt bist, etwa über eine Suche. Wenn wir die verweisende Website anhand einer festen Liste erkennen, erfassen wir auch ihren Namen.
+
+Analyseanfragen enthalten keine Anmelde-Cookies, Aktivitäten in der Nentaf-App, Kontodaten, Finanzdaten, Texteingaben, vollständigen URLs, auch nicht die der verweisenden Seiten, oder URL-Parameter.
+
+Wenn die Website-Analyse aktiv ist, schätzen wir das Land deiner Verbindung, um zu entscheiden, ob wir deine Einwilligung einholen. Im Europäischen Wirtschaftsraum (EWR), im Vereinigten Königreich, auf Åland, in Französisch-Guayana, auf Guadeloupe und Martinique, im französischen Teil von Saint-Martin sowie auf Réunion und Mayotte verwenden wir eine dauerhafte Besucher-ID nur mit deiner Einwilligung. Das gilt auch, wenn wir das Land nicht ermitteln können. In diesen Fällen zeigen wir dir ein Einwilligungsbanner, sofern du noch keine Auswahl getroffen hast. In anderen Ländern, die wir ermitteln können, vergeben wir automatisch eine eigene Besucher-ID, wenn deine Analyse-Einstellungen das zulassen und du die ID nicht abgelehnt hast.
+
+Die ID wird zufällig erzeugt und hilft uns, wiederkehrende Besuche aus demselben Browser zu erkennen. Das zugehörige Token speichern wir im lokalen Speicher des Browsers (`localStorage`). Jedes Token ist 90 Tage gültig. Manche Interaktionen und Klicks können wir dem zugehörigen Seitenaufruf zuordnen.
+
+Bei Ereignissen ohne dauerhafte Besucher-ID können wir ein temporäres Pseudonym aus der IP-Adresse der Verbindung und der Browserkennung (User-Agent) ableiten. Dafür muss uns die IP-Adresse aus einer vertrauenswürdigen Quelle vorliegen und beide Angaben müssen nutzbar sein. Das gilt auch, solange du dich noch entscheidest oder wenn du die ID abgelehnt hast. Mit dem Pseudonym lässt sich Aktivität nur innerhalb desselben Kalendertags nach UTC verknüpfen. Für jeden Tag verwenden wir einen neuen zufälligen Schlüssel und löschen ihn kurz nach Tagesende. Danach lässt sich das Pseudonym für diesen Tag aus IP-Adresse und Browserkennung nicht mehr erzeugen. Bereits an diesem Tag erfasste Ereignisse können dasselbe Pseudonym behalten. Die ursprüngliche IP-Adresse und Browserkennung speichern wir in der Website-Analyse nicht.
+
+Du kannst die ID im Banner ablehnen. Um die Einwilligung zu widerrufen und ein gespeichertes Token zu entfernen, schalte **Besucher-ID erlauben** unter **Analyse-Einstellungen** am Ende dieser Seite oder in der Fußzeile aus. Um alle Analyseanfragen aus diesem Browser zu stoppen, schalte **Website-Analyse** aus. Ein weiterhin zulässiges Token bleibt dabei im lokalen Speicher. Nach Ablauf kann es nicht mehr verwendet werden. Deine Auswahl wird in diesem Browser gespeichert. Erkennen wir Global Privacy Control (GPC) oder Do Not Track (DNT), stoppen wir die Analyseanfragen, entfernen das gespeicherte Token und löschen eine frühere Einwilligung. Eine frühere Ablehnung bleibt gespeichert.
+
+Einzelne Ereignisdatensätze in der aktiven Analysedatenbank können nach 90 Tagen gelöscht werden. Die Bereinigung ist alle fünf Minuten vorgesehen. Erfolgreiche Läufe löschen die dafür infrage kommenden Datensätze in Gruppen. Für die verschlüsselte Verarbeitungswarteschlange ist eine Aufbewahrung von einem Tag eingestellt, für die verschlüsselte Warteschlange für fehlgeschlagene Nachrichten sind es drei Tage. RDS-Sicherungen werden sieben Tage aufbewahrt, tägliche Kopien in AWS Backup 35 Tage.
+
+Bei Fragen oder Anfragen zur Website-Analyse wende dich an den [Support](/de/support/). Das unten beschriebene Verfahren zur Kontolöschung in der App betrifft die Daten des gehosteten Kontos.
 
 ## Daten löschen
 

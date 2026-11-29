@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { getAvailableBlogIndexLocales } from "@/lib/blog";
 import { getAvailableDocIndexLocales, getAvailableDocLocales } from "@/lib/docs";
+import { getAnalyticsMessages } from "@/lib/i18n/analyticsMessages";
 import type { AppLocale } from "@/lib/i18n/config";
 import { getSiteMessages } from "@/lib/i18n/messages";
 import { getLocalizedPath } from "@/lib/i18n/routing";
 import { SITE_NAME } from "@/lib/site";
-import { analyticsLink, WEBSITE_ANALYTICS_TEST_ENABLED } from "@/lib/websiteAnalytics/development";
+import { analyticsLink, WEBSITE_ANALYTICS_CONFIGURED } from "@/lib/websiteAnalytics/transport";
 import { LocaleSwitcher } from "./LocaleSwitcher";
 import { WebsiteAnalyticsSettings } from "./WebsiteAnalytics";
 import styles from "./Footer.module.css";
@@ -77,7 +78,13 @@ export const Footer = ({
             <Link href={getLocalizedPath(locale, "/terms/")}>
               {messages.footer.termsOfService}
             </Link>
-            {WEBSITE_ANALYTICS_TEST_ENABLED && <WebsiteAnalyticsSettings placement="footer" />}
+            {WEBSITE_ANALYTICS_CONFIGURED && (
+              <WebsiteAnalyticsSettings
+                locale={locale}
+                messages={getAnalyticsMessages(locale)}
+                placement="footer"
+              />
+            )}
           </div>
         </div>
         <div className={styles.bottom}>

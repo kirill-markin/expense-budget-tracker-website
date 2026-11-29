@@ -4,7 +4,7 @@ description: Kebijakan privasi Nentaf.
 slug: privacy
 sections:
   - type: legal_page
-    lastUpdated: Agustus 2026
+    lastUpdated: November 2026
 ---
 ## Data yang Kami Kumpulkan
 
@@ -34,7 +34,27 @@ Data cloud disimpan di AWS RDS (Postgres) di wilayah eu-central-1 dan dicadangka
 
 ## Cookie
 
-Kami menggunakan cookie `session` untuk autentikasi (HttpOnly, Secure, SameSite=Lax). Kami tidak menggunakan cookie pelacakan. Kami juga tidak menggunakan layanan analitik pihak ketiga.
+Kami menggunakan cookie `session` untuk autentikasi (HttpOnly, Secure, SameSite=Lax). Kami tidak menggunakan cookie pelacakan. Kami juga tidak menggunakan layanan analitik pihak ketiga. Untuk analitik situs kami sendiri, kami menyimpan preferensi Anda dan, jika diizinkan, token ID pengunjung di penyimpanan lokal browser.
+
+## Analitik Situs Web
+
+Kami menggunakan alat analitik kami sendiri di nentaf.com untuk memahami bagaimana orang menemukan dan menggunakan situs ini, serta untuk memperbaiki halaman dan navigasinya.
+
+Saat analitik situs web aktif di browser Anda, kami mencatat kunjungan ke halaman publik tertentu, sinyal bahwa halaman terlihat selama total setidaknya 10 detik dan Anda berinteraksi dengannya, serta klik pada tautan tertentu, seperti tautan untuk membuka aplikasi. Setiap peristiwa mencakup waktu dan ID halaman yang sudah ditetapkan. Untuk klik, kami juga mencatat ID tautan yang sudah ditetapkan. Saat suatu halaman dilihat, kami mencatat bahasa halaman, kategori umum perangkat, dan cara Anda sampai ke halaman tersebut, misalnya melalui pencarian. Jika kami mengenali situs perujuk dari daftar yang sudah ditetapkan, kami juga mencatat namanya.
+
+Permintaan analitik tidak menyertakan cookie login, aktivitas di aplikasi Nentaf, data akun, data keuangan, teks yang Anda masukkan, URL lengkap termasuk URL perujuk, atau parameter URL.
+
+Saat analitik aktif, kami memperkirakan negara asal koneksi Anda untuk menentukan apakah perlu meminta persetujuan. Kami menggunakan ID pengunjung persisten hanya dengan persetujuan Anda di Wilayah Ekonomi Eropa (EEA), Britania Raya, Åland, Guyana Prancis, Guadeloupe, Martinik, bagian Prancis dari Saint Martin, Réunion, dan Mayotte, serta jika kami tidak dapat menentukan negaranya. Dalam kondisi tersebut, kami menampilkan banner persetujuan jika Anda belum memilih. Di negara lain yang dapat kami identifikasi, kami otomatis menetapkan ID pengunjung kami sendiri jika pengaturan analitik Anda mengizinkannya dan Anda belum menolak.
+
+ID dibuat secara acak dan membantu kami mengenali kunjungan kembali dari browser yang sama. Token untuk ID ini disimpan di penyimpanan lokal browser (`localStorage`). Setiap token berlaku selama 90 hari. Kami juga dapat mengaitkan sebagian interaksi dan klik dengan kunjungan ke halaman terkait.
+
+Untuk peristiwa yang dicatat tanpa ID persisten, termasuk saat Anda belum memilih atau setelah Anda menolak ID, layanan kami dapat membuat pseudonim sementara dari alamat IP koneksi yang teramati melalui sumber tepercaya dan user-agent browser, jika kedua data tersebut dapat digunakan. Pseudonim itu hanya dapat mengaitkan aktivitas dalam satu hari kalender UTC yang sama. Kami menggunakan kunci acak baru setiap hari dan menghapusnya tidak lama setelah hari berakhir. Setelah kunci dihapus, alamat IP dan user-agent tidak bisa lagi digunakan untuk membuat ulang pseudonim hari itu. Peristiwa yang sudah tercatat pada hari tersebut tetap dapat memiliki pseudonim yang sama. Kami tidak menyimpan alamat IP atau user-agent mentah dalam data analitik.
+
+Anda dapat menolak ID di banner. Untuk mencabut izin dan menghapus token yang tersimpan, nonaktifkan **Izinkan ID pengunjung** di **Pengaturan analitik** di bagian bawah halaman ini atau di footer situs. Untuk menghentikan semua permintaan analitik dari browser ini, nonaktifkan **Analitik situs web**. Token yang masih diizinkan tetap berada di penyimpanan lokal. Token tidak dapat digunakan setelah kedaluwarsa. Pilihan Anda tersimpan di browser ini. Jika mendeteksi sinyal Global Privacy Control (GPC) atau Do Not Track (DNT), kami menghentikan permintaan analitik, menghapus token yang tersimpan, dan mencabut izin sebelumnya. Kami tetap menyimpan penolakan sebelumnya, jika ada.
+
+Catatan peristiwa di basis data analitik aktif dapat dihapus setelah berumur 90 hari. Pembersihan dijadwalkan setiap lima menit. Jika berhasil, proses ini menghapus secara berkelompok catatan yang sudah mencapai batas usia tersebut. Antrean pemrosesan terenkripsi diatur untuk menyimpan pesan selama satu hari. Antrean terenkripsi untuk pesan yang gagal diproses diatur untuk menyimpannya selama tiga hari. Cadangan RDS disimpan selama tujuh hari dan salinan harian AWS Backup selama 35 hari.
+
+Untuk pertanyaan atau permintaan tentang analitik situs, hubungi [Dukungan](/id/support/). Proses penghapusan akun di aplikasi yang dijelaskan di bawah ini mencakup data akun di layanan cloud.
 
 ## Penghapusan Data
 

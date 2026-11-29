@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useSyncExternalStore } from "react";
-import type { AppLocale } from "@/lib/i18n/config";
+import type { AnalyticsMessages } from "@/lib/i18n/analyticsMessages";
+import { getLanguageTag, getTextDirection, type AppLocale } from "@/lib/i18n/config";
 import { getLocalizedPath } from "@/lib/i18n/routing";
 import type { AnalyticsPage } from "@/lib/websiteAnalytics/catalog";
 import { observeAnalyticsPage } from "@/lib/websiteAnalytics/pageTracking";
@@ -22,12 +23,22 @@ function useAnalyticsSettings() {
   return useSyncExternalStore(subscribeToAnalytics, getAnalyticsSettings, getInactiveAnalyticsSettings);
 }
 
-interface WebsiteAnalyticsProps {
+interface LocalizedAnalyticsProps {
   readonly locale: AppLocale;
-  readonly page: AnalyticsPage;
+  readonly messages: AnalyticsMessages;
 }
 
-export function WebsiteAnalytics({ locale, page }: WebsiteAnalyticsProps): React.JSX.Element | null {
+interface WebsiteAnalyticsProps extends LocalizedAnalyticsProps {
+  readonly page: AnalyticsPage;
+  readonly privacyPolicyLabel: string;
+}
+
+export function WebsiteAnalytics({
+  locale,
+  messages,
+  page,
+  privacyPolicyLabel,
+}: WebsiteAnalyticsProps): React.JSX.Element | null {
   const settings = useAnalyticsSettings();
 
   useEffect(() => {
@@ -38,15 +49,15 @@ export function WebsiteAnalytics({ locale, page }: WebsiteAnalyticsProps): React
 
   return (
     <aside
-      aria-label="Website analytics"
+      aria-label={messages.title}
       className={styles.banner}
       data-analytics-controls
       data-testid="analytics-consent-banner"
-      lang="en"
-      dir="ltr"
+      lang={getLanguageTag(locale)}
+      dir={getTextDirection(locale)}
     >
-      <p>Allow a visitor ID so Nentaf can measure return visits in this browser?</p>
-      <Link href={getLocalizedPath(locale, "/privacy/")}>Privacy policy</Link>
+      <p>{messages.prompt}</p>
+      <Link href={getLocalizedPath(locale, "/privacy/")}>{privacyPolicyLabel}</Link>
       <div className={styles.actions}>
         <button
           data-testid="analytics-consent-allow"
@@ -54,25 +65,25 @@ export function WebsiteAnalytics({ locale, page }: WebsiteAnalyticsProps): React
           onClick={grantAnalyticsIdentity}
           type="button"
         >
-          Allow
+          {messages.allow}
         </button>
         <button data-testid="analytics-consent-decline" onClick={declineAnalyticsIdentity} type="button">
-          Decline
+          {messages.decline}
         </button>
       </div>
     </aside>
   );
 }
 
-const SETTINGS_ERRORS = {
-  storage: "This browser could not save or read your settings. Analytics is paused on this page.",
-  policy: "Website analytics is paused while the visitor policy is unavailable.",
-  identity: "Could not create a visitor ID.",
-} as const;
-
-export function WebsiteAnalyticsSettings({ placement }: {
+interface WebsiteAnalyticsSettingsProps extends LocalizedAnalyticsProps {
   readonly placement: "footer" | "privacy";
-}): React.JSX.Element | null {
+}
+
+export function WebsiteAnalyticsSettings({
+  locale,
+  messages,
+  placement,
+}: WebsiteAnalyticsSettingsProps): React.JSX.Element | null {
   const settings = useAnalyticsSettings();
   if (!settings.active) return null;
 
@@ -81,10 +92,10 @@ export function WebsiteAnalyticsSettings({ placement }: {
       className={styles.settings}
       data-analytics-controls
       data-testid={`analytics-settings-${placement}`}
-      lang="en"
-      dir="ltr"
+      lang={getLanguageTag(locale)}
+      dir={getTextDirection(locale)}
     >
-      <summary>Analytics settings</summary>
+      <summary>{messages.settings}</summary>
       <div className={styles.settingsContent}>
         <label>
           <input
@@ -94,7 +105,7 @@ export function WebsiteAnalyticsSettings({ placement }: {
             onChange={(event) => changeAnalyticsCollection(event.target.checked)}
             type="checkbox"
           />
-          Website analytics
+          {messages.title}
         </label>
         <label>
           <input
@@ -107,12 +118,12 @@ export function WebsiteAnalyticsSettings({ placement }: {
             }}
             type="checkbox"
           />
-          Allow a visitor ID
+          {messages.allowVisitorId}
         </label>
-        {settings.privacySignal && <p>Your browser privacy signal pauses analytics.</p>}
-        {settings.error !== null && <p role="status">{SETTINGS_ERRORS[settings.error]}</p>}
+        {settings.privacySignal && <p>{messages.privacySignal}</p>}
+        {settings.error !== null && <p role="status">{messages.errors[settings.error]}</p>}
         {settings.error === "identity" && settings.canGrant && (
-          <button onClick={retryAnalyticsIdentity} type="button">Retry visitor ID</button>
+          <button onClick={retryAnalyticsIdentity} type="button">{messages.retryIdentity}</button>
         )}
       </div>
     </details>
