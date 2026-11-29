@@ -5,12 +5,12 @@ import { resolveMarkdownMedia } from "@/lib/content/resolveMarkdownMedia";
 import { API_DISCOVERY_URL, MCP_URL, SITE_NAME, SITE_URL } from "@/lib/site";
 import {
   DEFAULT_LOCALE,
+  PREFIXED_LOCALES,
   SUPPORTED_LOCALES,
   type AppLocale,
 } from "@/lib/i18n/config";
 import {
   getAvailableBlogIndexLocales,
-  getAvailableBlogLocales,
   listBlogPosts,
   readBlogPost,
 } from "@/lib/blog";
@@ -532,13 +532,23 @@ export function renderLlmsText(): string {
     )
     .join("\n");
 
-  const posts = getBlogPosts(DEFAULT_LOCALE);
+  const englishPosts = listBlogPosts(DEFAULT_LOCALE);
+  const englishSlugs = new Set(englishPosts.map((post) => post.slug));
+  const posts = [
+    ...englishPosts,
+    ...PREFIXED_LOCALES.flatMap((locale) =>
+      listBlogPosts(locale).filter((post) => !englishSlugs.has(post.slug))
+    ),
+  ];
   const blogSection =
     posts.length > 0
       ? posts
           .map(
             (post) =>
-              `- [${post.title}](${SITE_CONTEXT.siteUrl}/blog/${post.slug}/): ${post.description}`
+              `- [${post.title}](${buildAbsoluteUrl(
+                SITE_CONTEXT.siteUrl,
+                getLocalizedPath(post.locale, `/blog/${post.slug}/`)
+              )}): ${post.description}`
           )
           .join("\n")
       : "- Posts coming soon.";

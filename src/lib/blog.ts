@@ -217,7 +217,6 @@ interface RankedRecommendation {
   readonly score: number;
 }
 
-let cachedBlogPosts: ReadonlyArray<BlogPostRecord> | null = null;
 const cachedBlogPostsByLocale = new Map<AppLocale, ReadonlyArray<BlogPostRecord>>();
 let cachedArticleVectors: ReadonlyMap<string, ArticleTokenVector> | null = null;
 const renderedHtmlBySlug = new Map<string, Promise<string>>();
@@ -277,10 +276,6 @@ function assertValidIsoDateString(
 
 function getSlugFromFileName(fileName: string): string {
   return fileName.replace(/\.md$/, "");
-}
-
-function hasBlogFile(slug: string, locale: AppLocale): boolean {
-  return existsSync(getBlogFilePath(slug, locale));
 }
 
 function isHttpUrl(value: string): boolean {
@@ -393,30 +388,6 @@ function compareByPublishedAtDescending(
   return rightPost.publishedAt - leftPost.publishedAt;
 }
 
-function getDefaultLocaleBlogSlugs(): ReadonlyArray<string> {
-  if (cachedBlogPosts !== null) {
-    return cachedBlogPosts.map((post) => post.slug);
-  }
-
-  const defaultLocaleBlogDirectory = getContentSectionDirectory(
-    DEFAULT_LOCALE,
-    "blog"
-  );
-
-  if (!existsSync(defaultLocaleBlogDirectory)) {
-    cachedBlogPosts = [];
-    return [];
-  }
-
-  cachedBlogPosts = readdirSync(defaultLocaleBlogDirectory)
-    .filter((fileName) => fileName.endsWith(".md"))
-    .map(getSlugFromFileName)
-    .map((slug) => parseBlogPost(slug, DEFAULT_LOCALE))
-    .sort(compareByPublishedAtDescending);
-
-  return cachedBlogPosts.map((post) => post.slug);
-}
-
 function loadBlogPosts(locale: AppLocale): ReadonlyArray<BlogPostRecord> {
   const cachedPosts = cachedBlogPostsByLocale.get(locale);
 
@@ -424,12 +395,14 @@ function loadBlogPosts(locale: AppLocale): ReadonlyArray<BlogPostRecord> {
     return cachedPosts;
   }
 
-  const slugs = getDefaultLocaleBlogSlugs().filter((slug) =>
-    hasBlogFile(slug, locale)
-  );
-  const posts = slugs
-    .map((slug) => parseBlogPost(slug, locale))
-    .sort(compareByPublishedAtDescending);
+  const blogDirectory = getContentSectionDirectory(locale, "blog");
+  const posts = existsSync(blogDirectory)
+    ? readdirSync(blogDirectory)
+        .filter((fileName) => fileName.endsWith(".md"))
+        .map(getSlugFromFileName)
+        .map((slug) => parseBlogPost(slug, locale))
+        .sort(compareByPublishedAtDescending)
+    : [];
 
   cachedBlogPostsByLocale.set(locale, posts);
   return posts;
@@ -838,11 +811,7 @@ function compareRankedRecommendations(
 }
 
 export function getAvailableBlogLocales(slug: string): ReadonlyArray<AppLocale> {
-  if (!getDefaultLocaleBlogSlugs().includes(slug)) {
-    return [];
-  }
-
-  return SUPPORTED_LOCALES.filter((locale) => hasBlogFile(slug, locale));
+  return SUPPORTED_LOCALES.filter((locale) => readBlogPost(slug, locale) !== null);
 }
 
 export function getAvailableBlogIndexLocales(): ReadonlyArray<AppLocale> {
@@ -904,52 +873,27 @@ export function getRecommendedBlogPosts(
   slug: string,
   limit: number
 ): ReadonlyArray<RecommendedBlogPost> {
-  const currentPost = readBlogPost(slug, DEFAULT_LOCALE);
-
-  if (currentPost === null) {
-    throw new Error(`Cannot recommend blog posts for missing slug: ${slug}`);
+  if (readBlogPost(slug, locale) === null) {
+    throw new Error(`Cannot recommend blog posts for missing slug ${slug} in locale ${locale}`);
   }
 
   const articleVectors = buildArticleVectors();
   const currentVector = articleVectors.get(slug);
 
-  if (currentVector === undefined) {
-    throw new Error(`Missing recommendation vector for blog post: ${slug}`);
-  }
+  return loadBlogPosts(locale)
+    .filter((post) => post.slug !== slug)
+    .map((post): RankedRecommendation => {
+      const candidateVector = articleVectors.get(post.slug);
 
-  const rankedRecommendations: RankedRecommendation[] = [];
-
-  for (const post of loadBlogPosts(DEFAULT_LOCALE)) {
-    if (post.slug === slug) {
-      continue;
-    }
-
-    const candidateVector = articleVectors.get(post.slug);
-
-    if (candidateVector === undefined) {
-      throw new Error(
-        `Missing recommendation vector for candidate blog post: ${post.slug}`
-      );
-    }
-
-    rankedRecommendations.push({
-      post,
-      score: getCosineSimilarity(currentVector, candidateVector),
-    });
-  }
-
-  const scoredRecommendations = rankedRecommendations
-    .filter((recommendation) => recommendation.score > 0)
+      return {
+        post,
+        score:
+          currentVector === undefined || candidateVector === undefined
+            ? 0
+            : getCosineSimilarity(currentVector, candidateVector),
+      };
+    })
     .sort(compareRankedRecommendations)
-    .map((recommendation) => toRecommendedBlogPost(recommendation.post));
-  const fallbackRecommendations = rankedRecommendations
-    .filter((recommendation) => recommendation.score <= 0)
-    .sort(compareRankedRecommendations)
-    .map((recommendation) => toRecommendedBlogPost(recommendation.post));
-
-  return [...scoredRecommendations, ...fallbackRecommendations]
-    .map((recommendation) => readBlogPost(recommendation.slug, locale))
-    .filter((post): post is BlogPostRecord => post !== null)
-    .map(toRecommendedBlogPost)
-    .slice(0, limit);
+    .slice(0, limit)
+    .map(({ post }) => toRecommendedBlogPost(post));
 }
