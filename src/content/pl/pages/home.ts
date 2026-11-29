@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_PL = {
   locale: "pl",
-  title: "Nentaf – aplikacja open source do finansów osobistych",
+  title: "Nentaf – śledzenie wydatków i planowanie budżetu",
   description:
-    "Aplikacja z otwartym kodem źródłowym do śledzenia wydatków i planowania budżetu. Obsługuje wiele walut i oferuje panele finansowe, serwer MCP w chmurze oraz API dla agentów.",
+    "Śledź wydatki i planuj budżet. Nentaf obsługuje wiele walut, a czytelne panele ułatwiają sprawdzanie, na co wydajesz pieniądze.",
   slug: "home",
   sections: [
     {
@@ -15,7 +15,7 @@ export const HOME_PAGE_CONTENT_PL = {
         "Zachowaj kontrolę nad danymi.",
       ],
       subtitle:
-        "Aplikacja z otwartym kodem źródłowym do finansów osobistych. Obsługuje wiele walut i oferuje planowanie budżetu, panele finansowe oraz konfigurację przez agenta. Podaj Claude Code, Codex lub OpenClaw adres dokumentu z opisem API i przekaż kod weryfikacyjny z e-maila. Agent zajmie się resztą.",
+        "Rejestruj wydatki w różnych walutach, planuj budżet i sprawdzaj stan swoich finansów w czytelnych panelach. Nentaf ma otwarty kod źródłowy i można go skonfigurować za pomocą agenta. Podaj Claude Code, Codex lub OpenClaw adres dokumentu z opisem API i przekaż kod weryfikacyjny z e-maila. Agent zajmie się resztą.",
       primaryLink: {
         label: "Zacznij korzystać",
         href: "https://app.nentaf.com",

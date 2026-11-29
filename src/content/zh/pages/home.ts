@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_ZH: PageContent = {
   locale: "zh",
-  title: "Nentaf - 开源个人财务与预算工具",
+  title: "Nentaf - 支出记录与预算管理工具",
   description:
-    "开源的个人财务与预算工具，支持多币种、预算规划、财务看板、托管 MCP 服务器和 Agent API。",
+    "记录支出，规划预算。Nentaf 支持多种货币，财务看板让你一眼看清钱花在哪儿。",
   slug: "home",
   sections: [
     {
@@ -15,7 +15,7 @@ export const HOME_PAGE_CONTENT_ZH: PageContent = {
         "数据握在自己手里。",
       ],
       subtitle:
-        "这是一款开源的个人财务与预算工具，支持多币种、预算规划、财务看板，以及面向 Claude Code、Codex 和 OpenClaw 的智能体接入。把同一个 API 发现入口交给 Claude Code、Codex 或 OpenClaw，确认邮件里的验证码后，后续流程就可以交给智能体继续完成。",
+        "记录不同币种的支出，规划预算，并在财务看板上查看收支。Nentaf 是一款开源工具，支持接入 AI 智能体。把同一个 API 发现入口交给 Claude Code、Codex 或 OpenClaw，确认邮件里的验证码后，后续流程就可以交给智能体继续完成。",
       primaryLink: {
         label: "立即开始",
         href: "https://app.nentaf.com",

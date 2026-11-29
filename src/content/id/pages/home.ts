@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_ID: Omit<PageContent, "locale"> & { readonly locale: "id" } = {
   locale: "id",
-  title: "Nentaf - Aplikasi Keuangan Pribadi Sumber Terbuka",
+  title: "Nentaf - Pencatat Pengeluaran dan Perencana Anggaran",
   description:
-    "Aplikasi sumber terbuka untuk mencatat pengeluaran dan mengelola anggaran, dengan dukungan berbagai mata uang, dasbor keuangan, server MCP terkelola, dan API Agen.",
+    "Catat pengeluaran dan rencanakan anggaran Anda. Nentaf mendukung berbagai mata uang dan menampilkan ringkasan keuangan di dasbor yang mudah dibaca.",
   slug: "home",
   sections: [
     {

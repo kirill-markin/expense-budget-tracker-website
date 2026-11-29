@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_TR = {
   locale: "tr",
-  title: "Nentaf – Açık kaynak kişisel finans aracı",
+  title: "Nentaf – Gider ve bütçe takip uygulaması",
   description:
-    "Birden fazla para birimini destekleyen açık kaynak gider ve bütçe takip aracı. Gösterge panelleri, barındırılan MCP sunucusu ve Ajan API'si içerir.",
+    "Giderlerinizi takip edin ve bütçenizi planlayın. Nentaf ile farklı para birimlerinde kayıt tutun ve harcamalarınızı tek bakışta görün.",
   slug: "home",
   sections: [
     {
@@ -15,7 +15,7 @@ export const HOME_PAGE_CONTENT_TR = {
         "Verilerinizin kontrolü sizde olsun.",
       ],
       subtitle:
-        "Açık kaynak kişisel finans aracıyla giderlerinizi farklı para birimlerinde takip edin, bütçe planlayın ve mali durumunuzu gösterge panellerinde inceleyin. Claude Code, Codex veya OpenClaw'a tek bir API keşif adresi verin ve e-postadaki doğrulama kodunu girin. Bağlantının kalan adımlarını ajan sizin için tamamlar.",
+        "Giderlerinizi farklı para birimlerinde takip edin, bütçenizi planlayın ve mali durumunuzu gösterge panellerinde inceleyin. Nentaf açık kaynaklı bir uygulamadır. Claude Code, Codex veya OpenClaw'a tek bir API keşif adresi verin ve e-postadaki doğrulama kodunu girin. Bağlantının kalan adımlarını ajan sizin için tamamlar.",
       primaryLink: {
         label: "Başlayın",
         href: "https://app.nentaf.com",

@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_DE = {
   locale: "de",
-  title: "Nentaf – Open Source für deine Finanzen",
+  title: "Nentaf – Ausgaben erfassen und Budget planen",
   description:
-    "Open-Source-App für Ausgaben und Budgets mit mehreren Währungen, Finanz-Dashboards, einem gehosteten MCP-Server und einer Agent-API.",
+    "Behalte deine Ausgaben im Blick und plane dein Budget. Nentaf unterstützt mehrere Währungen und zeigt deine Finanzen in übersichtlichen Dashboards.",
   slug: "home",
   sections: [
     {
@@ -15,7 +15,7 @@ export const HOME_PAGE_CONTENT_DE = {
         "Deine Daten gehören dir.",
       ],
       subtitle:
-        "Verwalte deine Finanzen mit einer Open-Source-App für mehrere Währungen, Budgetplanung und Finanz-Dashboards. Gib Claude Code, Codex oder OpenClaw zur Einrichtung den Link zum Discovery-Endpunkt der API und bestätige den Code aus deiner E-Mail. Den Rest übernimmt der Agent.",
+        "Erfasse Ausgaben in mehreren Währungen, plane dein Budget und behalte deine Finanzen in übersichtlichen Dashboards im Blick. Nentaf ist eine Open-Source-App. Gib Claude Code, Codex oder OpenClaw zur Einrichtung den Link zum Discovery-Endpunkt der API und bestätige den Code aus deiner E-Mail. Den Rest übernimmt der Agent.",
       primaryLink: {
         label: "Jetzt starten",
         href: "https://app.nentaf.com",
