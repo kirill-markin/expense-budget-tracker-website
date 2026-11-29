@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_JA = {
   locale: "ja",
-  title: "Nentaf｜オープンソースの家計管理ツール",
+  title: "Nentaf｜支出の記録と予算管理",
   description:
-    "複数の通貨で支出や予算を管理できるオープンソースの家計管理ツールです。ダッシュボード、ホスト型 MCP サーバー、Agent API を備えています。",
+    "支出を記録し、予算を立てましょう。複数の通貨に対応したNentafなら、ダッシュボードでお金の流れをひと目で確認できます。",
   slug: "home",
   sections: [
     {

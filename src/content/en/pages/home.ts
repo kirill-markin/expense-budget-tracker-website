@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_EN: PageContent = {
   locale: "en",
-  title: "Nentaf - Open Source Personal Finance",
+  title: "Nentaf: Expense & Budget Tracker",
   description:
-    "Open-source expense and budget tracker with multi-currency support, financial dashboards, a hosted MCP server, and an Agent API.",
+    "Track expenses and plan your budget. Nentaf supports multiple currencies and shows where your money goes in clear dashboards.",
   slug: "home",
   sections: [
     {
@@ -15,7 +15,7 @@ export const HOME_PAGE_CONTENT_EN: PageContent = {
         "Own your data.",
       ],
       subtitle:
-        "Open-source personal finance tracker with multi-currency support, budget planning, financial dashboards, and agent-native setup. Give Claude Code, Codex, or OpenClaw one API discovery URL, confirm the email code, and let the agent handle the rest.",
+        "Track expenses in multiple currencies, plan budgets, and see where your money goes in clear dashboards. Nentaf is open source and supports setup with AI agents. Give Claude Code, Codex, or OpenClaw one API discovery URL, confirm the email code, and let the agent handle the rest.",
       primaryLink: {
         label: "Get Started",
         href: "https://app.nentaf.com",

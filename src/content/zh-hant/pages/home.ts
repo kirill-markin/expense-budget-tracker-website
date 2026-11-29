@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_ZH_HANT = {
   locale: "zh-hant",
-  title: "Nentaf｜開源個人理財工具",
+  title: "Nentaf｜支出記錄與預算規劃工具",
   description:
-    "開源的支出記錄與預算工具，支援多幣別、財務儀表板、託管 MCP 伺服器和 Agent API。",
+    "記錄支出、規劃預算。Nentaf 支援多種幣別，讓你透過財務儀表板一眼看懂錢花在哪裡。",
   slug: "home",
   sections: [
     {
@@ -15,7 +15,7 @@ export const HOME_PAGE_CONTENT_ZH_HANT = {
         "掌握自己的資料。",
       ],
       subtitle:
-        "開源的個人理財工具，支援多幣別、預算規劃和財務儀表板，也能直接由 AI 代理程式完成設定。把 API 探索網址交給 Claude Code、Codex 或 OpenClaw，再用信中的驗證碼確認身分，其餘步驟由代理程式完成。",
+        "記錄不同幣別的支出、規劃預算，並透過財務儀表板掌握收支。Nentaf 是開源工具，也能直接由 AI 代理程式完成設定。把 API 探索網址交給 Claude Code、Codex 或 OpenClaw，再用信中的驗證碼確認身分，其餘步驟由代理程式完成。",
       primaryLink: {
         label: "開始使用",
         href: "https://app.nentaf.com",

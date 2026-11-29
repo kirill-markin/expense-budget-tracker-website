@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_ES: PageContent = {
   locale: "es",
-  title: "Nentaf - Finanzas personales de código abierto",
+  title: "Nentaf - Gestor de gastos y presupuestos",
   description:
-    "Gestor de gastos y presupuestos de código abierto con soporte multidivisa, paneles financieros, un servidor MCP alojado y una API para agentes.",
+    "Registra tus gastos y planifica tu presupuesto. Nentaf admite varias divisas y te muestra adónde va tu dinero en paneles claros.",
   slug: "home",
   sections: [
     {
@@ -15,7 +15,7 @@ export const HOME_PAGE_CONTENT_ES: PageContent = {
         "Tus datos siguen siendo tuyos.",
       ],
       subtitle:
-        "Gestor de finanzas personales de código abierto con soporte multidivisa, planificación presupuestaria, paneles financieros e integración nativa con agentes. Comparte con Claude Code, Codex u OpenClaw una única URL pública de descubrimiento, confirma el código que recibes por correo y deja que el agente se encargue del resto.",
+        "Registra gastos en distintas divisas, planifica tu presupuesto y consulta tus finanzas en paneles claros. Nentaf es de código abierto y se puede configurar con agentes. Comparte con Claude Code, Codex u OpenClaw una única URL pública de descubrimiento, confirma el código que recibes por correo y deja que el agente se encargue del resto.",
       primaryLink: {
         label: "Empezar",
         href: "https://app.nentaf.com",

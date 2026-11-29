@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_PT_BR = {
   locale: "pt-br",
-  title: "Nentaf - Finanças pessoais com código aberto",
+  title: "Nentaf - Controle de despesas e orçamento",
   description:
-    "Controle de despesas e orçamentos com código aberto, suporte a várias moedas, painéis financeiros, servidor MCP hospedado e API para agentes.",
+    "Acompanhe suas despesas e planeje seu orçamento. O Nentaf funciona com várias moedas e mostra para onde vai seu dinheiro em painéis fáceis de entender.",
   slug: "home",
   sections: [
     {
@@ -15,7 +15,7 @@ export const HOME_PAGE_CONTENT_PT_BR = {
         "Controle seus dados.",
       ],
       subtitle:
-        "Um app de código aberto para acompanhar suas finanças em várias moedas, planejar o orçamento e consultar painéis financeiros. Para conectar o Claude Code, o Codex ou o OpenClaw, compartilhe a URL de descoberta da API, confirme o código de verificação enviado por e-mail e deixe o agente concluir a configuração.",
+        "Acompanhe despesas em várias moedas, planeje seu orçamento e veja suas finanças em painéis claros. O Nentaf é um app de código aberto. Para conectar o Claude Code, o Codex ou o OpenClaw, compartilhe a URL de descoberta da API, confirme o código de verificação enviado por e-mail e deixe o agente concluir a configuração.",
       primaryLink: {
         label: "Começar",
         href: "https://app.nentaf.com",

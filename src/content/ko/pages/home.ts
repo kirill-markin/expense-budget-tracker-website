@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_KO = {
   locale: "ko",
-  title: "Nentaf - 오픈 소스 개인 재무 관리",
+  title: "Nentaf - 지출 기록 및 예산 관리 앱",
   description:
-    "여러 통화와 재무 대시보드를 지원하는 오픈 소스 지출·예산 관리 도구입니다. 호스팅형 MCP 서버와 에이전트 API를 제공합니다.",
+    "지출을 기록하고 예산을 세우세요. Nentaf는 여러 통화를 지원하며, 대시보드에서 지출 내역을 한눈에 볼 수 있습니다.",
   slug: "home",
   sections: [
     {

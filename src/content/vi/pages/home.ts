@@ -2,9 +2,9 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_VI: Omit<PageContent, "locale"> & { readonly locale: "vi" } = {
   locale: "vi",
-  title: "Nentaf - Công cụ quản lý tài chính cá nhân mã nguồn mở",
+  title: "Nentaf - Ứng dụng theo dõi chi tiêu và lập ngân sách",
   description:
-    "Công cụ mã nguồn mở để theo dõi chi tiêu và lập ngân sách, hỗ trợ nhiều loại tiền tệ, bảng tổng quan tài chính, máy chủ MCP trên đám mây và Agent API.",
+    "Theo dõi chi tiêu và lập ngân sách. Nentaf hỗ trợ nhiều loại tiền tệ và giúp bạn biết tiền đã chi vào đâu qua bảng tổng quan.",
   slug: "home",
   sections: [
     {
@@ -15,7 +15,7 @@ export const HOME_PAGE_CONTENT_VI: Omit<PageContent, "locale"> & { readonly loca
         "Làm chủ dữ liệu.",
       ],
       subtitle:
-        "Theo dõi tài chính cá nhân bằng công cụ mã nguồn mở hỗ trợ nhiều loại tiền tệ, lập ngân sách và xem bảng tổng quan. Để kết nối Claude Code, Codex hoặc OpenClaw, bạn chỉ cần gửi URL khám phá API và cung cấp mã xác minh nhận qua email. Tác nhân xử lý các bước còn lại.",
+        "Theo dõi chi tiêu bằng nhiều loại tiền tệ, lập ngân sách và xem tình hình tài chính trên bảng tổng quan. Nentaf là ứng dụng mã nguồn mở. Để kết nối Claude Code, Codex hoặc OpenClaw, bạn chỉ cần gửi URL khám phá API và cung cấp mã xác minh nhận qua email. Tác nhân xử lý các bước còn lại.",
       primaryLink: {
         label: "Bắt đầu",
         href: "https://app.nentaf.com",
