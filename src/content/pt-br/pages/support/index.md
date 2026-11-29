@@ -1,6 +1,6 @@
 ---
 title: Suporte
-description: Como pedir suporte e relatar problemas de segurança no Expense Budget Tracker, incluindo o serviço MCP hospedado.
+description: Como pedir suporte e relatar problemas de segurança no Nentaf, incluindo o serviço MCP hospedado.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ Nunca envie senhas, cookies de sessão, códigos OAuth, tokens de acesso ou de a
 
 ## Relatos de problemas de segurança
 
-Se você suspeitar de uma vulnerabilidade, mantenha o relato fora das issues públicas do GitHub. Envie um e-mail para [markinkirill@gmail.com](mailto:markinkirill@gmail.com) com o assunto **Expense Budget Tracker security report** e os passos mínimos para reproduzir o problema, com os dados sensíveis removidos. Ao preparar o relato, remova credenciais ativas e dados financeiros. Se o acesso pode ter sido comprometido, primeiro revogue a conexão em **Configurações > Acesso de agentes e programas** e substitua as demais credenciais afetadas.
+Se você suspeitar de uma vulnerabilidade, mantenha o relato fora das issues públicas do GitHub. Envie um e-mail para [markinkirill@gmail.com](mailto:markinkirill@gmail.com) com o assunto **Nentaf security report** e os passos mínimos para reproduzir o problema, com os dados sensíveis removidos. Ao preparar o relato, remova credenciais ativas e dados financeiros. Se o acesso pode ter sido comprometido, primeiro revogue a conexão em **Configurações > Acesso de agentes e programas** e substitua as demais credenciais afetadas.
 
 ## Bugs, hospedagem própria e perguntas à comunidade
 

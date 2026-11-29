@@ -7,11 +7,11 @@ description: Đăng ký dùng phiên bản đám mây hoặc thiết lập một
 
 Cách nhanh nhất là dùng phiên bản đám mây có sẵn.
 
-1. Truy cập [app.expense-budget-tracker.com](https://app.expense-budget-tracker.com)
+1. Truy cập [app.nentaf.com](https://app.nentaf.com)
 2. Đăng ký bằng email với mã dùng một lần, không cần mật khẩu
 3. Bắt đầu theo dõi chi tiêu trong ứng dụng web
-4. Nếu dùng ứng dụng khách hỗ trợ MCP, hãy thêm `https://mcp.expense-budget-tracker.com/mcp` rồi cấp quyền truy cập trong trình duyệt
-5. Nếu dùng tác nhân qua dòng lệnh hoặc ứng dụng khách gọi HTTP trực tiếp, hãy bắt đầu với `GET https://api.expense-budget-tracker.com/v1/`
+4. Nếu dùng ứng dụng khách hỗ trợ MCP, hãy thêm `https://mcp.nentaf.com/mcp` rồi cấp quyền truy cập trong trình duyệt
+5. Nếu dùng tác nhân qua dòng lệnh hoặc ứng dụng khách gọi HTTP trực tiếp, hãy bắt đầu với `GET https://api.nentaf.com/v1/`
 
 Bạn có thể dùng ngay mà không cần cài đặt hay thiết lập máy chủ. Postgres dùng bảo mật cấp hàng để tách biệt dữ liệu theo từng không gian làm việc.
 
@@ -19,9 +19,9 @@ Bạn có thể dùng ngay mà không cần cài đặt hay thiết lập máy c
 
 Bạn có thể dùng cùng một tài khoản đăng nhập trên đám mây cho cả ba cách truy cập sau.
 
-- Giao diện web tại `https://app.expense-budget-tracker.com`
-- [Trình kết nối MCP](/vi/docs/mcp-connector/) do dịch vụ vận hành tại `https://mcp.expense-budget-tracker.com/mcp`, với bước cấp quyền OAuth trong trình duyệt
-- [Thiết lập Agent API](/vi/docs/agent-setup/) từ `GET https://api.expense-budget-tracker.com/v1/`, sau đó gửi yêu cầu HTTP trực tiếp với `Authorization: ApiKey <key>`
+- Giao diện web tại `https://app.nentaf.com`
+- [Trình kết nối MCP](/vi/docs/mcp-connector/) do dịch vụ vận hành tại `https://mcp.nentaf.com/mcp`, với bước cấp quyền OAuth trong trình duyệt
+- [Thiết lập Agent API](/vi/docs/agent-setup/) từ `GET https://api.nentaf.com/v1/`, sau đó gửi yêu cầu HTTP trực tiếp với `Authorization: ApiKey <key>`
 
 ## Tự lưu trữ
 

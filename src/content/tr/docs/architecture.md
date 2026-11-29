@@ -46,6 +46,6 @@ Her tutar kendi para biriminde saklanır. Veriler okunurken SQL, `exchange_rates
 
 Programatik istemciler için herkese açık keşif uç noktası `GET /v1/` adresidir. Ajan, kimlik doğrulama alan adında e-postadaki tek kullanımlık kodla oturum açar ve uzun süre geçerli bir ApiKey alır. Ardından API Gateway arkasındaki programatik API üzerinden SQL çalıştırır.
 
-MCP destekli istemciler `https://mcp.expense-budget-tracker.com/mcp` adresine ayrı olarak bağlanır. Bu bağlantıyı ayrı bir API Gateway HTTP API'si ve MCP Lambda işlevi yönetir. Kullanıcı, kimlik doğrulama alan adını tarayıcıda açarak OAuth üzerinden erişimi onaylar.
+MCP destekli istemciler `https://mcp.nentaf.com/mcp` adresine ayrı olarak bağlanır. Bu bağlantıyı ayrı bir API Gateway HTTP API'si ve MCP Lambda işlevi yönetir. Kullanıcı, kimlik doğrulama alan adını tarayıcıda açarak OAuth üzerinden erişimi onaylar.
 
 Her kullanıcının ayrı bir çalışma alanı vardır. RLS politikaları, programatik SQL istekleri dahil her sorguda üyeliği denetler.

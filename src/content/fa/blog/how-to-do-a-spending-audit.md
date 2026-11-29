@@ -60,7 +60,7 @@ keywords:
 
 اگر داده‌هایتان پراکنده است، اول صورت‌حساب‌ها را وارد کنید. این مقاله بیشتر وارد بخش ورود داده می‌شود:
 
-- [چطور در ۲۰۲۶ صورت‌حساب بانکی را در یک اپ پیگیری هزینه وارد کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [چطور در ۲۰۲۶ صورت‌حساب بانکی را در یک اپ پیگیری هزینه وارد کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 برای خود ممیزی، قانون ساده است: چیزی را که می‌توانید وارد کنید، حدس نزنید.
 
@@ -121,7 +121,7 @@ keywords:
 
 اگر سیستم دسته‌بندی نقطه‌ضعف اصلی شماست، این مقالهٔ همراه جزئیات بیشتری برای چیدنش دارد:
 
-- [چطور بودجهٔ شخصی را با دسته‌بندی هزینه‌ها مدیریت کنیم](https://expense-budget-tracker.com/fa/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [چطور بودجهٔ شخصی را با دسته‌بندی هزینه‌ها مدیریت کنیم](https://nentaf.com/fa/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 برای ممیزی، عملی بمانید. بهترین فهرست دسته‌بندی همان است که تصمیم بعدی‌تان را واضح می‌کند.
 
@@ -207,8 +207,8 @@ keywords:
 
 اگر بازپرداخت‌ها یا پول مشترک بخش بزرگی از نویز هستند، این مقاله‌ها ادامه‌های خوبی برای مطالعه‌اند:
 
-- [چطور هزینه‌های قابل‌بازپرداخت را در ۲۰۲۶ پیگیری کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-reimbursable-expenses/)
-- [چطور در ۲۰۲۶ هزینه‌ها را با شریک زندگی‌تان تقسیم کنید](https://expense-budget-tracker.com/fa/blog/how-to-split-expenses-with-your-partner/)
+- [چطور هزینه‌های قابل‌بازپرداخت را در ۲۰۲۶ پیگیری کنیم](https://nentaf.com/fa/blog/how-to-track-reimbursable-expenses/)
+- [چطور در ۲۰۲۶ هزینه‌ها را با شریک زندگی‌تان تقسیم کنید](https://nentaf.com/fa/blog/how-to-split-expenses-with-your-partner/)
 
 ممیزی باید قبل از اینکه سراغ راه‌حل بروید، به شما بگوید با چه نوع مشکلی طرفید.
 
@@ -277,13 +277,13 @@ keywords:
 
 اگر می‌خواهید یک عامل را به ابزار پیگیری وصل کنید، از اینجا شروع کنید:
 
-- [چطور با هوش مصنوعی هزینه‌ها را پیگیری کنیم و بودجه را مدیریت کنیم](https://expense-budget-tracker.com/fa/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
-- [راه‌اندازی ابزار پیگیری هزینه با هوش مصنوعی برای Claude Code، Codex و OpenClaw](https://expense-budget-tracker.com/fa/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
-- [مستندات راه‌اندازی عامل هوش مصنوعی](https://expense-budget-tracker.com/fa/docs/agent-setup/)
+- [چطور با هوش مصنوعی هزینه‌ها را پیگیری کنیم و بودجه را مدیریت کنیم](https://nentaf.com/fa/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
+- [راه‌اندازی ابزار پیگیری هزینه با هوش مصنوعی برای Claude Code، Codex و OpenClaw](https://nentaf.com/fa/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
+- [مستندات راه‌اندازی عامل هوش مصنوعی](https://nentaf.com/fa/docs/agent-setup/)
 
-## Expense Budget Tracker چطور در ممیزی هزینه‌ها جا می‌گیرد
+## Nentaf چطور در ممیزی هزینه‌ها جا می‌گیرد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) اینجا مفید است چون دادهٔ ممیزی در یک صفحه‌گستردهٔ جداافتاده زندگی نمی‌کند.
+[Nentaf](https://nentaf.com/fa/) اینجا مفید است چون دادهٔ ممیزی در یک صفحه‌گستردهٔ جداافتاده زندگی نمی‌کند.
 
 همان سیستم می‌تواند این‌ها را نگه دارد:
 
@@ -308,7 +308,7 @@ keywords:
 
 نه چرخهٔ تمیزکاری صفحه‌گسترده. نه فایل ممیزی جدا که فردا کهنه شود. فقط همان دفتر، دسته‌ها، مانده‌ها و برنامهٔ بودجه که به هم وصل می‌مانند.
 
-اگر می‌خواهید این روند را امتحان کنید، با [Expense Budget Tracker](https://expense-budget-tracker.com/fa/) شروع کنید، [راهنمای شروع کار](https://expense-budget-tracker.com/fa/docs/getting-started/) را بخوانید، یا پروژهٔ متن‌باز را در [GitHub](https://github.com/kirill-markin/expense-budget-tracker) ببینید.
+اگر می‌خواهید این روند را امتحان کنید، با [Nentaf](https://nentaf.com/fa/) شروع کنید، [راهنمای شروع کار](https://nentaf.com/fa/docs/getting-started/) را بخوانید، یا پروژهٔ متن‌باز را در [GitHub](https://github.com/kirill-markin/expense-budget-tracker) ببینید.
 
 ## ممیزی وقتی موفق است که ماه بعد واضح‌تر شود
 

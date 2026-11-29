@@ -231,9 +231,9 @@ No es matemáticamente perfecto. Es útil en la práctica.
 
 La idea no es predecir cada barra de pegamento. La idea es evitar que la categoría se convierta en un hábito silencioso de tirar de la tarjeta de crédito.
 
-## Dónde encaja Expense Budget Tracker de forma natural
+## Dónde encaja Nentaf de forma natural
 
-[Expense Budget Tracker](/features/) encaja bien aquí porque el gasto del aula es mitad problema de categorías y mitad problema de flujo de caja.
+[Nentaf](/features/) encaja bien aquí porque el gasto del aula es mitad problema de categorías y mitad problema de flujo de caja.
 
 La configuración práctica es bastante directa:
 

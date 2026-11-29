@@ -94,7 +94,7 @@ keywords:
 
 Если нужен более подробный разбор расходов на переезд, вот отдельная статья:
 
-- [Как заложить расходы на переезд в бюджет в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-for-moving-expenses/)
+- [Как заложить расходы на переезд в бюджет в 2026 году](https://nentaf.com/ru/blog/how-to-budget-for-moving-expenses/)
 
 Смысл простой: не сравнивайте повышение ежемесячной аренды с вымышленным бесплатным переездом.
 
@@ -120,8 +120,8 @@ keywords:
 
 Если хотите быстро увидеть, не съедает ли жилье весь остальной бюджет, полезно начать отсюда:
 
-- [Как применять правило бюджета 50/30/20 в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-use-the-50-30-20-budget-rule/)
-- [Как выйти на месяц вперед в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-get-a-month-ahead/)
+- [Как применять правило бюджета 50/30/20 в 2026 году](https://nentaf.com/ru/blog/how-to-use-the-50-30-20-budget-rule/)
+- [Как выйти на месяц вперед в 2026 году](https://nentaf.com/ru/blog/how-to-get-a-month-ahead/)
 
 ## Пересобирайте месяц в таком порядке
 
@@ -190,7 +190,7 @@ keywords:
 
 Именно поэтому я бы сочетал переписывание аренды с этой статьей:
 
-- [Как использовать календарь платежей для бюджета в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Как использовать календарь платежей для бюджета в 2026 году](https://nentaf.com/ru/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Самая частая ошибка - резать устойчивые категории, которые и держали систему
 
@@ -214,7 +214,7 @@ keywords:
 
 Если вам действительно нужна более жесткая временная версия месяца, лучше собрать ее осознанно:
 
-- [Как собрать урезанный бюджет в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-make-a-bare-bones-budget/)
+- [Как собрать урезанный бюджет в 2026 году](https://nentaf.com/ru/blog/how-to-make-a-bare-bones-budget/)
 
 ## С этим проще, когда аренда, остатки и переводы видны в одной системе
 
@@ -230,7 +230,7 @@ keywords:
 
 Для **бюджета при продлении договора аренды** это плохая схема.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/) хорошо подходит под такой сценарий, потому что повышение аренды не обязано оставаться теорией:
+[Nentaf](https://nentaf.com/ru/) хорошо подходит под такой сценарий, потому что повышение аренды не обязано оставаться теорией:
 
 - можно обновить категорию жилья в Budget Grid
 - можно сравнить план и факт после первого месяца с новой арендой
@@ -241,7 +241,7 @@ keywords:
 
 Если важна и бытовая сторона с соседями, вот связанная статья:
 
-- [Как делить аренду и коммуналку с соседями по квартире в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-split-rent-and-utilities-with-roommates/)
+- [Как делить аренду и коммуналку с соседями по квартире в 2026 году](https://nentaf.com/ru/blog/how-to-split-rent-and-utilities-with-roommates/)
 
 ## Простой порядок действий за месяц до вступления новой аренды в силу
 
@@ -274,9 +274,9 @@ keywords:
 
 Если хотите пересобрать **бюджет при росте расходов на жилье** без уборки в таблицах, начните отсюда:
 
-- [Открыть Expense Budget Tracker](https://expense-budget-tracker.com/ru/)
-- [Посмотреть возможности](https://expense-budget-tracker.com/ru/features/)
-- [Открыть приложение](https://app.expense-budget-tracker.com/)
-- [Прочитать документацию по настройке агента](https://expense-budget-tracker.com/ru/docs/agent-setup/)
+- [Открыть Nentaf](https://nentaf.com/ru/)
+- [Посмотреть возможности](https://nentaf.com/ru/features/)
+- [Открыть приложение](https://app.nentaf.com/)
+- [Прочитать документацию по настройке агента](https://nentaf.com/ru/docs/agent-setup/)
 
 Лучший момент, чтобы исправить влияние повышения аренды, - до того, как новый договор начнет объяснять этот урок на языке списаний с расчетного счета.

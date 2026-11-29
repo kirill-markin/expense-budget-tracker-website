@@ -44,11 +44,11 @@ export const messages = {
     humanWebApp: "App web",
     agentTitle: "Para agentes de IA",
     agentDescription:
-      "Conecte seu agente de IA via MCP. Adicione o servidor do Expense Budget Tracker a um cliente MCP compatível para que ele possa consultar e atualizar seus dados financeiros.",
+      "Conecte seu agente de IA via MCP. Adicione o servidor do Nentaf a um cliente MCP compatível para que ele possa consultar e atualizar seus dados financeiros.",
     showcaseEyebrow: "Interface do app",
     showcaseTitle: "Veja a tela de orçamento antes de conferir os recursos",
     showcaseImageAlt:
-      "Interface do Expense Budget Tracker com chat de IA, categorias do orçamento, despesas realizadas, o mês atual e planos para os próximos meses.",
+      "Interface do Nentaf com chat de IA, categorias do orçamento, despesas realizadas, o mês atual e planos para os próximos meses.",
   },
   docs: {
     title: "Documentação",
@@ -57,7 +57,7 @@ export const messages = {
   },
   blogIndex: {
     title: "Blog",
-    description: "Novidades, tutoriais e análises sobre o Expense Budget Tracker.",
+    description: "Novidades, tutoriais e análises sobre o Nentaf.",
     empty: "Novas publicações em breve.",
   },
   blogPost: {
@@ -66,7 +66,7 @@ export const messages = {
     relatedHeading: "Leia também",
   },
   blogCta: {
-    heading: "Experimente o Expense Budget Tracker",
+    heading: "Experimente o Nentaf",
     buttonLabel: "Experimentar",
   },
   legal: {

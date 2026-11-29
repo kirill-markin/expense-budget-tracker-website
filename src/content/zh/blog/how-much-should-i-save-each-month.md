@@ -305,9 +305,9 @@ CFPB 一份已归档的[目标设定指南](https://www.consumerfinance.gov/arch
 
 一个月看不出所有年度账单，却足以说明基本目标和资金进出时点是否现实。等成本较高的季节到来时，继续检查。
 
-## Expense Budget Tracker 如何帮你执行这套方法
+## Nentaf 如何帮你执行这套方法
 
-[Expense Budget Tracker](/zh/)会把这套计算和用于验证它的账本数据放在一起。
+[Nentaf](/zh/)会把这套计算和用于验证它的账本数据放在一起。
 
 实际流程很简单：
 

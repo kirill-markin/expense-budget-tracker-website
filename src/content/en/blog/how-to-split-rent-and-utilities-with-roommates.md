@@ -116,7 +116,7 @@ Personal snacks, takeout, specialty diet items, and the ingredients for one room
 
 If groceries are the recurring pain point, this companion piece helps with the category side:
 
-- [How to Budget Groceries in 2026](https://expense-budget-tracker.com/blog/how-to-budget-groceries/)
+- [How to Budget Groceries in 2026](https://nentaf.com/blog/how-to-budget-groceries/)
 
 ## Reimbursements should not pretend to be income
 
@@ -135,7 +135,7 @@ That keeps the budget honest in both directions:
 
 If reimbursements are the part that keeps breaking the month, this goes deeper:
 
-- [How to Track Reimbursable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-track-reimbursable-expenses/)
+- [How to Track Reimbursable Expenses in 2026](https://nentaf.com/blog/how-to-track-reimbursable-expenses/)
 
 ## One monthly house check beats 19 tiny settlements
 
@@ -174,15 +174,15 @@ If one system tries to answer both without separating shared and personal lanes,
 
 That is also why bill timing matters. Rent, internet, and utilities may be affordable at the monthly level and still create stress if one person fronts them all from the wrong account. If due dates are part of the problem, this article fits well too:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 And if the money is spread across multiple checking accounts or cards:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Where Expense Budget Tracker fits a roommate setup better
+## Where Nentaf fits a roommate setup better
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for this kind of shared-household workflow because the product already supports the boring accounting pieces roommate budgeting depends on:
+[Nentaf](https://nentaf.com/) is a strong fit for this kind of shared-household workflow because the product already supports the boring accounting pieces roommate budgeting depends on:
 
 - shared workspaces and invites for apartment-level visibility
 - a monthly budget grid where planned versus actual can show whether utilities, supplies, or shared groceries are drifting

@@ -68,7 +68,7 @@ keywords:
 
 这时候，导入过的交易记录会比记忆靠谱得多。如果支出分散在你的借记卡、一张信用卡、兄弟姐妹通过 Venmo 转来的报销，以及父母自己的活期账户里，就应该根据真实交易把全貌重新拼出来：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 回看最近三到六个月，然后把接下来明显能预见的照护节点标到日历上：专科门诊、补药周期、喘息照护周、交通安排变化，或者某个“临时安排”大概率不再临时的日期。
 
@@ -89,7 +89,7 @@ keywords:
 
 如果垫付已经把账搞得很乱，这篇关于具体操作的文章会很有帮助：
 
-- [2026 年如何追踪可报销支出](https://expense-budget-tracker.com/zh/blog/how-to-track-reimbursable-expenses/)
+- [2026 年如何追踪可报销支出](https://nentaf.com/zh/blog/how-to-track-reimbursable-expenses/)
 
 ## 只要进入付费照护，数字很快就会变样
 
@@ -178,11 +178,11 @@ keywords:
 
 如果你家最近也想把自付额、免赔额和处方药安排理得更清楚，这篇会更深入讲医疗支出那部分：
 
-- [2026 年如何为医疗支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-medical-expenses/)
+- [2026 年如何为医疗支出做预算](https://nentaf.com/zh/blog/how-to-budget-for-medical-expenses/)
 
 如果那些零零碎碎的安全用品总是时不时冒出来，也别永远把它们扔进“杂项”：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 设一个月度照护数字，再加一个预备金
 
@@ -223,9 +223,9 @@ keywords:
 
 实际重点很简单：不要把整份预算建立在猜测上。趁照护安排还没彻底失控前，把福利和权限这些问题确认清楚。不同州、不同项目、不同家庭的规则差异太大，所以这里不能当成法律或财务建议来理解。
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 适合这个场景，是因为老人照护预算通常不是动力问题，而是结构问题。
+[Nentaf](https://nentaf.com/zh/) 适合这个场景，是因为老人照护预算通常不是动力问题，而是结构问题。
 
 这个产品已经覆盖了家庭最容易卡住的那些环节：
 

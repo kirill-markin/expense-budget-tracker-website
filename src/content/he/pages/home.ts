@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_HE: PageContent = {
   locale: "he",
-  title: "Expense Budget Tracker - מעקב הוצאות ותכנון תקציב בקוד פתוח",
+  title: "Nentaf - מעקב הוצאות ותכנון תקציב בקוד פתוח",
   description:
     "כלי קוד פתוח לניהול כספים אישיים עם תמיכה בריבוי מטבעות, לוחות מחוונים פיננסיים, שרת MCP מתארח ו-Agent API.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_HE: PageContent = {
         "כלי קוד פתוח לניהול כספים אישיים עם תמיכה בריבוי מטבעות, תכנון תקציב, לוחות מחוונים פיננסיים וחיבור מובנה לסוכנים. פשוט מוסרים ל-Claude Code, ל-Codex או ל-OpenClaw כתובת גילוי אחת של ה-API, מאשרים את הקוד שנשלח למייל, והסוכן משלים את כל השאר.",
       primaryLink: {
         label: "התחילו",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "צפו בפרויקט ב-GitHub",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_HE: PageContent = {
       },
       hintText: "חברו לקוח MCP מרוחק שתומך ב-OAuth:",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_HE: PageContent = {
         {
           title: "MCP ו-Agent API",
           description:
-            "חברו לקוח MCP מרוחק שתומך ב-OAuth כדי לשאול את הנתונים הפיננסיים שלכם עם ההרשאה הנדרשת expenses:read. הלקוח יכול לבקש גם את ההרשאה האופציונלית expenses:write; היא מוצגת במסך ההסכמה של OAuth ונדרשת לביצוע שינויים. לסוכני שורת פקודה או HTTP ישיר, התחילו עם GET https://api.expense-budget-tracker.com/v1/ והשתמשו ב-Agent API עם ApiKey.",
+            "חברו לקוח MCP מרוחק שתומך ב-OAuth כדי לשאול את הנתונים הפיננסיים שלכם עם ההרשאה הנדרשת expenses:read. הלקוח יכול לבקש גם את ההרשאה האופציונלית expenses:write; היא מוצגת במסך ההסכמה של OAuth ונדרשת לביצוע שינויים. לסוכני שורת פקודה או HTTP ישיר, התחילו עם GET https://api.nentaf.com/v1/ והשתמשו ב-Agent API עם ApiKey.",
         },
         {
           title: "הפרדת מרחבי עבודה",

@@ -162,7 +162,7 @@ Los $225 pagados durante la semana para poder trabajar responden a una pregunta 
 
 Ambas cifras pueden diferir porque las normas aplicables pueden permitir, limitar, distribuir entre periodos, capitalizar o rechazar determinados gastos. Las deducciones relacionadas con vehículos hacen especialmente visible esta diferencia. El presupuesto debe reflejar los pagos reales; el proceso fiscal, por su parte, debe utilizar los registros y el método exigidos para la declaración.
 
-Expense Budget Tracker no calcula el beneficio del negocio ni decide qué gastos son deducibles. Ese cálculo debe hacerse mediante un proceso fiscal cualificado a partir de la contabilidad formal y sus justificantes.
+Nentaf no calcula el beneficio del negocio ni decide qué gastos son deducibles. Ese cálculo debe hacerse mediante un proceso fiscal cualificado a partir de la contabilidad formal y sus justificantes.
 
 ## La tarifa por kilometraje de 2026 no es el coste real de tu coche
 
@@ -249,9 +249,9 @@ El presupuesto personal puede utilizar esa transferencia como entrada disponible
 
 Los comentarios del presupuesto sirven como notas de conciliación. No sustituyen los extractos de las plataformas, los recibos, los registros de kilometraje, la contabilidad formal ni los papeles de trabajo fiscales.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) puede encargarse del libro mayor y de la planificación doméstica de este proceso:
+[Nentaf](/es/features/) puede encargarse del libro mayor y de la planificación doméstica de este proceso:
 
 - guardar las transacciones en sus monedas originales
 - mantener la cuenta corriente del negocio, los ahorros para impuestos, la cuenta corriente personal y el efectivo como cuentas distintas, con saldos acumulados derivados del libro mayor

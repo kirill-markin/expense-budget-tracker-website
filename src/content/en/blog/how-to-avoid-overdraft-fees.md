@@ -235,7 +235,7 @@ You do not need a nightly finance ceremony.
 
 You need a repeatable review that catches timing trouble while it is still boring.
 
-This is where Expense Budget Tracker can help in a practical way. It keeps the monthly budget grid, account balances, transfers, categories, and dashboards in one place, which makes it easier to compare plan versus actual without juggling bank tabs and half-remembered notes. If you are setting it up from scratch, start with the [features page](/features/) and the [getting started guide](/docs/getting-started/).
+This is where Nentaf can help in a practical way. It keeps the monthly budget grid, account balances, transfers, categories, and dashboards in one place, which makes it easier to compare plan versus actual without juggling bank tabs and half-remembered notes. If you are setting it up from scratch, start with the [features page](/features/) and the [getting started guide](/docs/getting-started/).
 
 Software does not remove judgment. It just gives you less mess to judge.
 

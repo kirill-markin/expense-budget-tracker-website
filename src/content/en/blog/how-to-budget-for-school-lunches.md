@@ -209,7 +209,7 @@ Funded across ten school months:
 
 `$461.50 ÷ 10 = $46.15 per month`
 
-A flat contribution is easier to remember, but it needs enough opening money to cover an expensive early month. A small [sinking fund](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) can hold the difference. If cash flow is tight, keep the calendar-specific amounts instead.
+A flat contribution is easier to remember, but it needs enough opening money to cover an expensive early month. A small [sinking fund](https://nentaf.com/blog/how-to-track-sinking-funds/) can hold the difference. If cash flow is tight, keep the calendar-specific amounts instead.
 
 ## Packed lunch vs school lunch cost
 
@@ -234,7 +234,7 @@ Against a $3.25 cafeteria lunch, the example packed lunch has a $1.10 lower cash
 
 This does not prove that packed lunch is always cheaper. Grocery prices, package yield, portions, waste, and the local school price can reverse the result. Use recent receipts and divide each package price by the number of usable portions your household actually gets. That way, routine waste is already reflected in the per-lunch cost.
 
-This is a cost comparison, not a nutrition judgment. [How to Budget Groceries in 2026](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) has a practical method for turning food purchases into monthly spending.
+This is a cost comparison, not a nutrition judgment. [How to Budget Groceries in 2026](https://nentaf.com/blog/how-to-budget-groceries/) has a practical method for turning food purchases into monthly spending.
 
 ## Check free and reduced lunch eligibility for 2026–27
 
@@ -262,7 +262,7 @@ A clear school lunch budget needs a boundary. Include:
 
 Packed-lunch ingredients usually fit better in groceries because they arrive in the same supermarket shop as food eaten at home. Tag them temporarily if you want a precise packed-vs-cafeteria comparison. Keep lunchboxes, bottles, and reusable containers in back-to-school supplies rather than recurring meals.
 
-The broader guide, [How to Budget for Back-to-School Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/), separates the August shopping wave from costs that continue through the year.
+The broader guide, [How to Budget for Back-to-School Expenses in 2026](https://nentaf.com/blog/how-to-budget-for-back-to-school/), separates the August shopping wave from costs that continue through the year.
 
 ## Record the school meal account without double counting
 
@@ -294,7 +294,7 @@ This method shows opening value, additions, meal consumption, and ending value. 
 | Child buys a $3.25 lunch | Do not record it again | $3.25 school-meals expense |
 | Month-end cafeteria balance | Check the portal | Derive from recorded entries |
 
-Do not record the $50 top-up as an expense and then record the meals bought with it as more expenses. That counts the same spending twice. [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) explains the same transfer principle across a wider household setup.
+Do not record the $50 top-up as an expense and then record the meals bought with it as more expenses. That counts the same spending twice. [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) explains the same transfer principle across a wider household setup.
 
 ## Review the plan once a month
 
@@ -308,11 +308,11 @@ At month-end, compare:
 
 Name the reason for a difference before changing the next budget. An absence, an extra packed-lunch week, and recurring snack purchases are three different situations. One 22-day month is not evidence that every future month needs the same amount.
 
-[How to Make a Monthly Budget in 2026](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) covers the same planned-versus-actual rhythm for the rest of the household.
+[How to Make a Monthly Budget in 2026](https://nentaf.com/blog/how-to-make-a-monthly-budget/) covers the same planned-versus-actual rhythm for the rest of the household.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) can hold a monthly school-meals category with planned and actual values. Its ledger derives account balances from recorded entries and treats transfers between your own tracked accounts as transfers rather than expenses.
+[Nentaf](https://nentaf.com/features/) can hold a monthly school-meals category with planned and actual values. Its ledger derives account balances from recorded entries and treats transfers between your own tracked accounts as transfers rather than expenses.
 
 With the simple method, record each cafeteria top-up and portal fee as expenses, then stop there. With the detailed method, track the cafeteria balance as a separate account, record the top-up as a transfer, record the portal fee from checking, and record consumed meals as expenses. The app cannot know what the school portal charged unless you add those entries, so the portal remains the source for meal-level activity.
 

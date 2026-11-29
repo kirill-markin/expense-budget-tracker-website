@@ -234,9 +234,9 @@ Compartir la vivienda puede reducir el costo individual, pero el acuerdo debe de
 
 Quedarte con tu familia mientras completas el fondo o mejoras el margen mensual es una decisión financiera válida. Puede darte el tiempo necesario para que la mudanza sea menos frágil. Si compartir la vivienda actual es difícil o inseguro, entran en juego prioridades que un presupuesto no puede medir; los servicios locales de vivienda y apoyo pueden ser más importantes que un objetivo de ahorro teórico.
 
-## Mantén el plan visible en Expense Budget Tracker
+## Mantén el plan visible en Nentaf
 
-[Expense Budget Tracker](/es/features/) puede encargarse de la planificación y del libro mayor de un **presupuesto para mudarse**:
+[Nentaf](/es/features/) puede encargarse de la planificación y del libro mayor de un **presupuesto para mudarse**:
 
 - crear partidas mensuales previstas de ingresos y gastos para el presupuesto de la futura vivienda
 - registrar movimientos reales en el libro mayor a medida que se produzcan los cargos de solicitud, conexión y mudanza

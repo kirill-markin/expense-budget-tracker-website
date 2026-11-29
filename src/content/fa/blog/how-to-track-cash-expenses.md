@@ -171,11 +171,11 @@ keywords:
 
 برای سمت واردکردن این گردش‌کار، این راهنما هم خیلی مناسب است:
 
-- [چطور در سال ۲۰۲۶ صورت‌حساب بانکی را وارد رهگیر هزینه کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [چطور در سال ۲۰۲۶ صورت‌حساب بانکی را وارد رهگیر هزینه کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 اگر مشکل بزرگ‌تر حریم خصوصی است و اصلاً نمی‌خواهید حساب بانکی را لینک کنید، این یکی مرتبط است:
 
-- [اپ بودجه بدون اتصال بانکی در سال ۲۰۲۶](https://expense-budget-tracker.com/fa/blog/budget-app-without-bank-linking/)
+- [اپ بودجه بدون اتصال بانکی در سال ۲۰۲۶](https://nentaf.com/fa/blog/budget-app-without-bank-linking/)
 
 ## تطبیق هفتگی همان چیزی است که نمی‌گذارد پول نقد تبدیل به افسانه شود
 
@@ -213,11 +213,11 @@ keywords:
 
 و اگر در حال تقسیم هزینه‌های سفر یا هزینه‌های مشترک هستید، این مقاله روی مشکل مجاور تمرکز می‌کند:
 
-- [چطور در سال ۲۰۲۶ هزینه‌های سفر مشترک را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-shared-travel-expenses/)
+- [چطور در سال ۲۰۲۶ هزینه‌های سفر مشترک را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-shared-travel-expenses/)
 
-## چرا Expense Budget Tracker برای این کار بهتر از بیشتر اپ‌های بودجه جواب می‌دهد
+## چرا Nentaf برای این کار بهتر از بیشتر اپ‌های بودجه جواب می‌دهد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای **چطور هزینه‌های نقدی را دنبال کنیم** انتخاب قدرتمندی است، چون این گردش‌کار به همان اجزایی نیاز دارد که محصول بر پایهٔ آن‌ها ساخته شده:
+[Nentaf](https://nentaf.com/fa/) برای **چطور هزینه‌های نقدی را دنبال کنیم** انتخاب قدرتمندی است، چون این گردش‌کار به همان اجزایی نیاز دارد که محصول بر پایهٔ آن‌ها ساخته شده:
 
 - حساب‌ها و مانده‌حساب‌های جداگانه
 - انتقال بین حساب‌ها
@@ -249,10 +249,10 @@ keywords:
 
 اگر یک گردش‌کار عملی شبیه **اپ بودجهٔ پاکتی نقدی** می‌خواهید بدون اینکه زندگی مالی‌تان را به چند سیستم جدا بشکنید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [اپ را باز کنید](https://app.expense-budget-tracker.com/)
-- [راهنمای خودمیزبانی را بخوانید](https://expense-budget-tracker.com/fa/docs/self-hosting/)
-- [مستندات API را بخوانید](https://expense-budget-tracker.com/fa/docs/api/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [اپ را باز کنید](https://app.nentaf.com/)
+- [راهنمای خودمیزبانی را بخوانید](https://nentaf.com/fa/docs/self-hosting/)
+- [مستندات API را بخوانید](https://nentaf.com/fa/docs/api/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)
 
 پول نقد سخت نیست چون ریاضی‌اش سخت است.

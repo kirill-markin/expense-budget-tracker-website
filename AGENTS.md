@@ -1,6 +1,6 @@
 # expense-budget-tracker-website
 
-Marketing website for Expense Budget Tracker. Static Next.js site deployed on Vercel.
+Marketing website for Nentaf. Static Next.js site deployed on Vercel.
 
 **Git Workflow**: use a PR to `main`; require the `Media Git guard` check before merging. Deploy is automatic after merge.
 
@@ -59,21 +59,23 @@ Publish media with `npm run media:add`; commit the manifest and content URL, nev
 
 ## Auth Integration
 
-The site has zero auth logic. It only checks whether the `session` cookie is present (set by `auth.expense-budget-tracker.com` on `.expense-budget-tracker.com`) to switch between "Log In / Sign Up" and "Open App" buttons. There is no JWT verification.
+Use the browser-visible `logged_in` marker only to choose between "Log In / Sign Up" and "Open App". Keep authentication on the product hosts.
 
 ## Domain Layout
 
 | Domain | What | Where |
 | --- | --- | --- |
-| `expense-budget-tracker.com` | This marketing site | Vercel |
-| `app.expense-budget-tracker.com` | Main app | AWS ECS |
-| `auth.expense-budget-tracker.com` | Cognito auth | AWS ECS |
-| `api.expense-budget-tracker.com` | SQL API | AWS API Gateway |
+| `nentaf.com` | Marketing site | Vercel |
+| `app.nentaf.com` | Main app | AWS ECS |
+| `auth.nentaf.com` | Cognito sign-in and MCP OAuth | AWS ECS |
+| `api.nentaf.com` | Agent API | AWS API Gateway |
+| `mcp.nentaf.com` | MCP | AWS API Gateway |
+
+Keep existing API, MCP and OAuth links on `expense-budget-tracker.com` available for legacy clients.
 
 ## Client Entry Points
 
-- Hosted web app for humans starts at `https://app.expense-budget-tracker.com`
-- Terminal / AI-agent onboarding starts at `GET https://app.expense-budget-tracker.com/api/agent`
+- Use `https://app.nentaf.com` for browser entry, `GET https://api.nentaf.com/v1/` for Agent API discovery, and `https://mcp.nentaf.com/mcp` for MCP.
 - Start here for instructions: `src/content/en/docs/getting-started.md`, `src/content/en/docs/agent-setup.md`, and `src/content/en/docs/api.md`
 
 ## Content

@@ -112,7 +112,7 @@ If the goal matters this year, it belongs in the annual plan.
 
 If you are still separating planned savings from true safety cash, this companion article helps:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## Start with the next 12 months, not the calendar year fantasy version
 
@@ -152,7 +152,7 @@ That matters because **how to make an annual budget** is usually not a creativit
 
 If the raw data is still scattered, this article helps with the cleanup side:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## The annual budget should name real expenses, not vague future stress
 
@@ -177,7 +177,7 @@ The annual budget answers a planning question: what does the whole year require,
 
 If you need the category-level version of that system, start here:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Convert yearly totals into monthly jobs
 
@@ -223,7 +223,7 @@ For example:
 
 If your spending swings month to month, this companion article fits well with the annual view:
 
-- [How to Budget Variable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/)
+- [How to Budget Variable Expenses in 2026](https://nentaf.com/blog/how-to-budget-variable-expenses/)
 
 ## A good annual budget still has to respect actual balances
 
@@ -251,7 +251,7 @@ If those two stop talking, the plan gets flattering and unreliable.
 
 If due-date timing is part of the problem, this article goes deeper:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Three mistakes that make annual budgets feel useless
 
@@ -305,12 +305,12 @@ It is not supposed to cover for categories that were never realistic to begin wi
 
 These articles help tighten the monthly side first if that is the weaker part:
 
-- [How to Track Subscriptions in 2026](https://expense-budget-tracker.com/blog/how-to-track-subscriptions/)
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Track Subscriptions in 2026](https://nentaf.com/blog/how-to-track-subscriptions/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a good fit for **how to make an annual budget** because annual planning only works when the yearly view and the monthly execution share the same source of truth.
+[Nentaf](https://nentaf.com/) is a good fit for **how to make an annual budget** because annual planning only works when the yearly view and the monthly execution share the same source of truth.
 
 The useful pieces here are already in the product:
 

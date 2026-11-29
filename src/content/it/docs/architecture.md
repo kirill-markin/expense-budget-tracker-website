@@ -46,6 +46,6 @@ La variabile d’ambiente `AUTH_MODE` prevede due modalità:
 
 Per i client programmatici, l’endpoint pubblico di discovery è `GET /v1/`. Durante la configurazione, l’agente usa il codice di verifica monouso ricevuto via email sul dominio di autenticazione e riceve un’ApiKey di lunga durata. Può quindi eseguire istruzioni SQL tramite l’API per client programmatici esposta da API Gateway.
 
-I client compatibili con MCP si collegano separatamente a `https://mcp.expense-budget-tracker.com/mcp`. La connessione passa per un’API HTTP di API Gateway e una funzione Lambda dedicate a MCP. L’autorizzazione interattiva avviene nel browser tramite OAuth sul dominio di autenticazione.
+I client compatibili con MCP si collegano separatamente a `https://mcp.nentaf.com/mcp`. La connessione passa per un’API HTTP di API Gateway e una funzione Lambda dedicate a MCP. L’autorizzazione interattiva avviene nel browser tramite OAuth sul dominio di autenticazione.
 
 Ogni utente ha uno spazio di lavoro isolato. Le policy RLS verificano l’appartenenza allo spazio a ogni query, anche per le richieste SQL dei client programmatici.

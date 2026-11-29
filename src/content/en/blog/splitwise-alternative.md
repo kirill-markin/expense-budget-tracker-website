@@ -21,15 +21,15 @@ For two people splitting a $120 grocery run evenly, the same purchase can produc
 
 That is the real decision behind choosing a **Splitwise alternative in 2026**. If you need a better way to calculate who owes whom, compare like-for-like expense splitters. If you need planned-versus-actual budgets, real account balances, transfers, and household reporting, you are looking for a different kind of ledger.
 
-[Expense Budget Tracker](/features/) fits the second case. It is not a drop-in replacement for Splitwise, and that distinction matters more than a long feature list.
+[Nentaf](/features/) fits the second case. It is not a drop-in replacement for Splitwise, and that distinction matters more than a long feature list.
 
 ## The short answer
 
 Splitwise is built for shared expenses: record who paid, split the cost equally, unequally, by percentage, or by shares, maintain group balances, simplify debts, and settle up. It also supports recurring expenses. If a trip, dinner, or household mostly needs an answer to “who should repay whom?”, those are exactly the right tools ([Splitwise overview](https://secure.splitwise.com/)).
 
-Expense Budget Tracker does **not** calculate who owes whom, simplify debts, scan receipts, connect to banks, or offer a one-click Splitwise importer. If any of those capabilities is essential, keep Splitwise or choose another group expense tracker.
+Nentaf does **not** calculate who owes whom, simplify debts, scan receipts, connect to banks, or offer a one-click Splitwise importer. If any of those capabilities is essential, keep Splitwise or choose another group expense tracker.
 
-Expense Budget Tracker becomes useful when recurring shared finances need one complete picture: shared workspaces, multiple real accounts, planned-versus-actual budgets, balances derived from ledger entries, first-class transfers, original-currency records, and reporting in a chosen currency. It is open source and supports self-hosting for full control of the data, while the managed service provides a hosted MCP connector and HTTP Agent API.
+Nentaf becomes useful when recurring shared finances need one complete picture: shared workspaces, multiple real accounts, planned-versus-actual budgets, balances derived from ledger entries, first-class transfers, original-currency records, and reporting in a chosen currency. It is open source and supports self-hosting for full control of the data, while the managed service provides a hosted MCP connector and HTTP Agent API.
 
 A **Splitwise alternative for couples** can therefore mean two very different things. Some couples need a shared expense tracker with better settle-up rules. Others have outgrown settlement as their main question and need a shared budget app.
 
@@ -53,7 +53,7 @@ The [guide to splitting expenses with your partner](/blog/how-to-split-expenses-
 
 ## What each product is better at
 
-| Need | Splitwise | Expense Budget Tracker |
+| Need | Splitwise | Nentaf |
 | --- | --- | --- |
 | Divide one expense among people | Equal, unequal, percentage, or shares-based splits | No owe or split calculation |
 | Show who should repay whom | Core balance and settlement workflow | No person-to-person debt ledger |
@@ -73,13 +73,13 @@ Imagine a travel group with EUR restaurant bills, a USD hotel charge, and one pe
 
 That is convenient when the goal is one amount to settle after a trip. A [shared travel expense tracker](/blog/how-to-track-shared-travel-expenses/) still needs to show who fronted each bill, so Splitwise may remain the better tool.
 
-A household whose accounts actually remain in EUR, USD, and GBP needs something else: each account must reconcile in its native currency. Expense Budget Tracker stores the original amount and currency on each ledger entry. Daily rates convert records into the workspace reporting currency at read time without replacing the native amount. You can check the USD account against its statement and still view a combined EUR report.
+A household whose accounts actually remain in EUR, USD, and GBP needs something else: each account must reconcile in its native currency. Nentaf stores the original amount and currency on each ledger entry. Daily rates convert records into the workspace reporting currency at read time without replacing the native amount. You can check the USD account against its statement and still view a combined EUR report.
 
 Neither model wins every case. Current-rate conversion works well for settling a temporary group. Original-currency storage is better suited to an ongoing ledger whose source accounts must continue balancing months later.
 
 ## A shared workspace does not change account ownership
 
-Expense Budget Tracker lets several users work in the same workspace with the same budget, ledger, accounts, and reports. Postgres Row-Level Security isolates that workspace from others.
+Nentaf lets several users work in the same workspace with the same budget, ledger, accounts, and reports. Postgres Row-Level Security isolates that workspace from others.
 
 Access to a workspace does not make separate money legally joint. It does not decide which costs are fair, how much either partner should contribute, or who owns the underlying bank account. Those decisions still depend on the people involved, their account agreements, and applicable law.
 
@@ -87,7 +87,7 @@ The benefit is practical and narrower: everyone in the workspace can plan and re
 
 ## How to move a Splitwise export CSV without double-counting
 
-Expense Budget Tracker has no one-click Splitwise import. A safe move starts by separating real purchases from the obligations and repayments those purchases created.
+Nentaf has no one-click Splitwise import. A safe move starts by separating real purchases from the obligations and repayments those purchases created.
 
 ### 1. Export one group or friendship
 
@@ -150,7 +150,7 @@ Keep the Splitwise export and old group untouched until account balances, spendi
 
 ## A hybrid setup is often the right answer
 
-One app does not have to serve every group. Keep Splitwise for trips, roommates, dinners, and any group that needs arbitrary split rules or simplified debts. Use Expense Budget Tracker for the smaller set of people managing recurring income, account balances, category plans, savings movements, and household reporting together.
+One app does not have to serve every group. Keep Splitwise for trips, roommates, dinners, and any group that needs arbitrary split rules or simplified debts. Use Nentaf for the smaller set of people managing recurring income, account balances, category plans, savings movements, and household reporting together.
 
 In a hybrid setup, one shared trip purchase may appear once in Splitwise for settlement and once in the household ledger for budgeting. That is expected: each system records a different view of the same event. Double counting happens when the household ledger also records the Splitwise shares or IOU balance as new expenses.
 
@@ -168,7 +168,7 @@ Keep Splitwise when you need:
 
 Choose a like-for-like Splitwise alternative when those same jobs matter but you prefer another shared-expense product.
 
-Test Expense Budget Tracker when you need:
+Test Nentaf when you need:
 
 - one shared planned-versus-actual budget
 - several real accounts with ledger-derived balances
@@ -179,4 +179,4 @@ Test Expense Budget Tracker when you need:
 
 For couples, separate the fairness decision from the recordkeeping decision. Agree on the contribution rule, keep legal account ownership explicit, and choose the ledger that answers the questions you actually ask each month.
 
-[Open Expense Budget Tracker](https://app.expense-budget-tracker.com/) and test one closed month while keeping your Splitwise group intact. Move only after the new ledger reconciles—and keep Splitwise afterward if you still need its IOU calculations.
+[Open Nentaf](https://app.nentaf.com/) and test one closed month while keeping your Splitwise group intact. Move only after the new ledger reconciles—and keep Splitwise afterward if you still need its IOU calculations.

@@ -251,9 +251,9 @@ A simple January reset looks like this:
 
 If January opens with a balance you cannot clear, the issue usually started earlier. The holiday plan ended at checkout instead of following the money through the bill.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) fits this workflow because holiday spending makes more sense when it lives inside the same budget as the rest of the month.
+[Nentaf](/features/) fits this workflow because holiday spending makes more sense when it lives inside the same budget as the rest of the month.
 
 It is useful here if you want to:
 

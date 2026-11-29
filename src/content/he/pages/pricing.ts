@@ -42,7 +42,7 @@ export const PRICING_PAGE_CONTENT_HE: PageContent = {
           ],
           cta: {
             label: "התחילו עכשיו",
-            href: "https://app.expense-budget-tracker.com",
+            href: "https://app.nentaf.com",
           },
         },
       ],

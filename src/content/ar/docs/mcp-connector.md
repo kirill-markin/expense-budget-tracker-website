@@ -1,13 +1,13 @@
 ---
 title: موصّل MCP
-description: صِل عميل MCP بخدمة Expense Budget Tracker عبر OAuth لقراءة البيانات المالية أو تعديلها بأمان.
+description: صِل عميل MCP بخدمة Nentaf عبر OAuth لقراءة البيانات المالية أو تعديلها بأمان.
 ---
 
 ## نظرة عامة
 
-يوفّر Expense Budget Tracker موصّلًا مستضافًا لبروتوكول Model Context Protocol ‏(MCP) على العنوان:
+يوفّر Nentaf موصّلًا مستضافًا لبروتوكول Model Context Protocol ‏(MCP) على العنوان:
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 تستخدم نقطة الاتصال Streamable HTTP وOAuth. قدّم هذا العنوان إلى عميل MCP يدعم خوادم Streamable HTTP البعيدة واكتشاف OAuth. يفتح مسار التفويض المتصفح لتسجيل الدخول والموافقة على الوصول.
 
@@ -17,15 +17,15 @@ description: صِل عميل MCP بخدمة Expense Budget Tracker عبر OAuth 
 
 ينشر الموصّل المستضاف بيانات تعريف المورد المحمي على العنوان:
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 توجّه هذه البيانات العميل إلى خادم التفويض. تتوفر بيانات تعريف ذلك الخادم على العنوان:
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 يتبع العميل المتوافق المسار التالي:
 
-1. يتصل بـ `https://mcp.expense-budget-tracker.com/mcp` ويكتشف بيانات تعريف المورد المحمي.
+1. يتصل بـ `https://mcp.nentaf.com/mcp` ويكتشف بيانات تعريف المورد المحمي.
 2. يسجّل نفسه ديناميكيًا كعميل OAuth عام. لا يُستخدم سر للعميل.
 3. يبدأ مسار Authorization Code ويفتح عنوان التفويض في متصفح المستخدم.
 4. يستخدم PKCE في كل طلب تفويض. طريقة تحدي الرمز الوحيدة المدعومة هي `S256`.
@@ -84,4 +84,4 @@ description: صِل عميل MCP بخدمة Expense Budget Tracker عبر OAuth 
 
 يستطيع عميل MCP المصرّح له قراءة البيانات المالية، كما يستطيع تغييرها عند منحه `expenses:write`. راجع [سياسة الخصوصية](/ar/privacy/) وسياسة معالجة البيانات الخاصة بالعميل قبل توصيله.
 
-تنطبق العناوين المستضافة أعلاه على خدمة Expense Budget Tracker المُدارة فقط. لعملية النشر الخاصة بك، ابدأ من [دليل الاستضافة الذاتية](/ar/docs/self-hosting/) واضبط نقطة اتصال MCP وبيانات تعريف OAuth لنطاقاتك. يتوفر التنفيذ في [مستودع الشيفرة المصدرية](https://github.com/kirill-markin/expense-budget-tracker).
+تنطبق العناوين المستضافة أعلاه على خدمة Nentaf المُدارة فقط. لعملية النشر الخاصة بك، ابدأ من [دليل الاستضافة الذاتية](/ar/docs/self-hosting/) واضبط نقطة اتصال MCP وبيانات تعريف OAuth لنطاقاتك. يتوفر التنفيذ في [مستودع الشيفرة المصدرية](https://github.com/kirill-markin/expense-budget-tracker).

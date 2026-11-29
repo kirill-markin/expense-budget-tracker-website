@@ -155,7 +155,7 @@ Los saldos deberían seguir siendo legibles por cuenta.
 
 Si los ingresos llegan en otra moneda, el sistema debería respetar la transacción original y convertirla solo al informar. Si esta parte es la que hoy vuelve resbaladizo tu presupuesto, este artículo complementario profundiza más:
 
-- [Presupuesto multidivisa para expatriados en 2026](https://expense-budget-tracker.com/es/blog/multi-currency-budgeting-for-expats/)
+- [Presupuesto multidivisa para expatriados en 2026](https://nentaf.com/es/blog/multi-currency-budgeting-for-expats/)
 
 ## Sólo me importa la automatización si elimina el trabajo administrativo
 
@@ -177,7 +177,7 @@ Ahí es donde la automatización se gana el sueldo. Si el resultado es simplemen
 
 Si el gran problema son las importaciones, empieza también por aquí:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Lo que querría de una app de presupuestos para ingresos irregulares
 
@@ -192,9 +192,9 @@ Mis requisitos serían deliberadamente aburridos.
 
 Confío mucho más en ese tipo de producto que en otra app financiera construida como si todo el mundo viviera con una nómina simple y predecible.
 
-## Por qué Expense Budget Tracker se adapta mejor a esto que la mayoría de las herramientas económicas
+## Por qué Nentaf se adapta mejor a esto que la mayoría de las herramientas económicas
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja mejor con **los presupuestos con ingresos irregulares** que muchas herramientas de finanzas personales porque ya tiene la estructura adecuada:
+[Nentaf](https://nentaf.com/es/) encaja mejor con **los presupuestos con ingresos irregulares** que muchas herramientas de finanzas personales porque ya tiene la estructura adecuada:
 
 - planificación del presupuesto mensual
 - seguimiento del saldo por cuenta
@@ -204,7 +204,7 @@ Confío mucho más en ese tipo de producto que en otra app financiera construida
 
 Eso importa porque los ingresos variables rara vez son un solo problema. Suelen convertirse en tres problemas a la vez: planificación, calendario y contabilidad. Si cada uno vive en una herramienta distinta, el sistema se vuelve frágil muy rápido.
 
-Expense Budget Tracker mantiene esas piezas en un solo lugar.
+Nentaf mantiene esas piezas en un solo lugar.
 
 ## La regla a la que sigo volviendo
 

@@ -241,9 +241,9 @@ image: "/blog/how-to-budget-for-higher-electric-bills.png"
 
 如果电费总是从多个账户里拆着支付，或者一个人负责电费、另一个人负责房租和买菜，那更适合的整理文章是[2026 年如何在多个银行账户之间做预算](/zh/blog/how-to-budget-with-multiple-bank-accounts/)。如果分类金额和账户余额已经对不上了，就看[2026 年如何让预算和银行余额对账](/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](/zh/features/) 在这里有用，是因为高电费账单很少只是一个单独的数字。
+[Nentaf](/zh/features/) 在这里有用，是因为高电费账单很少只是一个单独的数字。
 
 真正需要同时看清楚的，通常有四件事：
 

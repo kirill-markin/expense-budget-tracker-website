@@ -17,7 +17,7 @@ keywords:
 
 要安全地**将银行对账单导入记账工具**，先保留银行提供的原始资料，让 AI 智能体整理出一份可审阅的草稿，只批准你能确认来龙去脉的记录，最后核对所有受影响账户的余额。
 
-Expense Budget Tracker 没有原生的 CSV 或 PDF 一键上传向导，也不会与你的银行保持长期连接。这套流程由外部 AI 智能体或脚本读取对账单，并与记账工具交互。文件交给智能体处理；具体写入账本的内容，仍由你审阅和控制。
+Nentaf 没有原生的 CSV 或 PDF 一键上传向导，也不会与你的银行保持长期连接。这套流程由外部 AI 智能体或脚本读取对账单，并与记账工具交互。文件交给智能体处理；具体写入账本的内容，仍由你审阅和控制。
 
 ![邮政工作人员在分拣门前核对一批包裹，并将一件重复包裹放在一旁](/blog/how-to-import-bank-statements-into-an-expense-tracker-v2.png)
 
@@ -66,7 +66,7 @@ Expense Budget Tracker 没有原生的 CSV 或 PDF 一键上传向导，也不�
 对于终端智能体或直接调用 HTTP 的脚本，从这里开始：
 
 ```text
-GET https://api.expense-budget-tracker.com/v1/
+GET https://api.nentaf.com/v1/
 ```
 
 按照服务发现响应中的指引完成邮箱验证码流程，并把返回的长期有效 `ApiKey` 保存在聊天上下文之外。已认证请求使用 `Authorization: ApiKey <key>`。[智能体设置指南](/zh/docs/agent-setup/)介绍了完整的接入流程。
@@ -84,7 +84,7 @@ GET https://api.expense-budget-tracker.com/v1/
 支持 MCP 的客户端也可以改为连接：
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 这条路径使用浏览器 OAuth，而不是 `ApiKey`。申请 `expenses:read` 权限范围，即可使用 `list_workspaces`、`get_schema` 和 `sql_query`。只有客户端准备调用 `sql_execute` 时，才添加可选的 `expenses:write` 权限范围。[MCP 连接器指南](/zh/docs/mcp-connector/)解释了连接和批准机制。
@@ -194,7 +194,7 @@ CSV 交易导出文件可能不包含期初和期末余额。在这种情况下�
 
 你选择的 AI 客户端或模型提供商可能会处理 CSV 或 PDF，以及其中包含的财务文本。请查看该提供商的数据处理条款，并且只授予完成任务所需的文件访问权限。在本文所述流程中，智能体会把 SQL 请求和经过批准的结构化写入提交给记账工具，再接收选定的结构化记录。原始对账单文件不会上传到记账工具。
 
-自托管 Expense Budget Tracker，并不会自动把 AI 智能体、OCR 工具或模型提供商也改为自托管。它们是不同的系统，各有自己的数据边界。如果你的首要目标是避免持续开放银行访问权限，请阅读[预算应用如何在不连接银行的情况下运行](/zh/blog/budget-app-without-bank-linking/)，并据此选择流程中的每个组成部分。
+自托管 Nentaf，并不会自动把 AI 智能体、OCR 工具或模型提供商也改为自托管。它们是不同的系统，各有自己的数据边界。如果你的首要目标是避免持续开放银行访问权限，请阅读[预算应用如何在不连接银行的情况下运行](/zh/blog/budget-app-without-bank-linking/)，并据此选择流程中的每个组成部分。
 
 ## 可重复使用的提示词
 
@@ -206,7 +206,7 @@ Budget Tracker。目标工作区是 [name]，账户是 [name]，覆盖日期为 
 扫描版/图片 PDF，并说明所有提取限制。排除待处理交易。严格按照本文创建审阅表，
 为每一笔已入账记录保留来源引用、原始描述、原始金额、标准化后的账本金额和不确定项。
 
-如果直接使用 HTTP，从 https://api.expense-budget-tracker.com/v1/ 开始，按照其
+如果直接使用 HTTP，从 https://api.nentaf.com/v1/ 开始，按照其
 服务发现响应中的指引操作，使用返回或已保存的长期有效 ApiKey，确认 /me 和确切的工作区，
 查看 /v1/schema，并通过 /v1/sql/query 读取。对于 MCP，使用带 expenses:read 的
 list_workspaces、get_schema 和 sql_query；只有写入已获批准并准备通过 sql_execute

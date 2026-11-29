@@ -1,6 +1,6 @@
 ---
 title: Support
-description: Support and security-reporting guidance for Expense Budget Tracker, including the hosted MCP service.
+description: Support and security-reporting guidance for Nentaf, including the hosted MCP service.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ Never send passwords, session cookies, OAuth codes, access or refresh tokens, AP
 
 ## Security Reports
 
-Do not disclose a suspected vulnerability in a public GitHub issue. Email [markinkirill@gmail.com](mailto:markinkirill@gmail.com) with the subject **Expense Budget Tracker security report** and a minimal, sanitized reproduction. Do not include live credentials or financial data. If access may have been exposed, first revoke the connection from **Settings > Agent Access** and rotate any other affected credential.
+Do not disclose a suspected vulnerability in a public GitHub issue. Email [markinkirill@gmail.com](mailto:markinkirill@gmail.com) with the subject **Nentaf security report** and a minimal, sanitized reproduction. Do not include live credentials or financial data. If access may have been exposed, first revoke the connection from **Settings > Agent Access** and rotate any other affected credential.
 
 ## Bugs, Self-Hosting, And Community Questions
 

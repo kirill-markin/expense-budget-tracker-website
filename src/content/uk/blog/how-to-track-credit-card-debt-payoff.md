@@ -140,7 +140,7 @@ Avalanche означає, що ви атакуєте борг із найвищ�
 
 Якщо зараз найбільше виснажує саме чистка виписок, почніть і тут звідси:
 
-- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://nentaf.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Погашення боргу стає складнішим, коли майбутні місяці лишаються порожніми
 
@@ -161,7 +161,7 @@ Avalanche означає, що ви атакуєте борг із найвищ�
 
 Це ще важливіше, якщо дохід нерівний. Якщо це теж частина вашої проблеми, краще підійде ось цей матеріал:
 
-- [Як планувати бюджет за нерегулярного доходу у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-irregular-income/)
+- [Як планувати бюджет за нерегулярного доходу у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-irregular-income/)
 
 ## Застосунок для бюджету погашення боргів має дуже чітко відповідати на кілька нудних питань
 
@@ -179,9 +179,9 @@ Avalanche означає, що ви атакуєте борг із найвищ�
 
 Мені потрібна система, що поводиться як чесний ledger із поверхнею для планування зверху.
 
-## Чому Expense Budget Tracker підходить для цього краще за більшість споживчих бюджетних застосунків
+## Чому Nentaf підходить для цього краще за більшість споживчих бюджетних застосунків
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для теми **як відстежувати погашення боргу по кредитних картках**, тому що в продукті вже є частини, які потрібні цьому флоу:
+[Nentaf](https://nentaf.com/uk/) добре підходить для теми **як відстежувати погашення боргу по кредитних картках**, тому що в продукті вже є частини, які потрібні цьому флоу:
 
 - поточні баланси по кожному рахунку
 - місячне планування бюджету для поточного та майбутніх місяців
@@ -205,9 +205,9 @@ Avalanche означає, що ви атакуєте борг із найвищ�
 
 Якщо вам потрібен саме такий підхід, почніть тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Прочитати гайд із self-hosting](https://expense-budget-tracker.com/uk/docs/self-hosting/)
-- [Прочитати довідник API](https://expense-budget-tracker.com/uk/docs/api/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Прочитати гайд із self-hosting](https://nentaf.com/uk/docs/self-hosting/)
+- [Прочитати довідник API](https://nentaf.com/uk/docs/api/)
 - [Подивитися код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 І snowball, і avalanche можуть працювати.

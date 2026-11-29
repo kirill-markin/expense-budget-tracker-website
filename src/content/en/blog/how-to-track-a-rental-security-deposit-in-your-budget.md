@@ -101,9 +101,9 @@ For U.S. renters, [USAGov's tenant-rights guidance](https://www.usa.gov/tenant-r
 
 New York rules aren't universal. Check the rules where the property is located for return deadlines and allowable deductions. The register records your budgeting position; marking an amount open or closed doesn't establish a legal right or settle a dispute.
 
-## Using Expense Budget Tracker
+## Using Nentaf
 
-Expense Budget Tracker supports monthly category plans and signed spending entries. For the cash-outlay method, use a negative amount with `kind='spend'` for the deposit payment and a positive amount with `kind='spend'` for returned principal, both in Refundable deposits. Use the actual account, currency, and posting date. The [refund guide](/blog/how-to-track-refunds-in-your-budget/) explains those signs in detail.
+Nentaf supports monthly category plans and signed spending entries. For the cash-outlay method, use a negative amount with `kind='spend'` for the deposit payment and a positive amount with `kind='spend'` for returned principal, both in Refundable deposits. Use the actual account, currency, and posting date. The [refund guide](/blog/how-to-track-refunds-in-your-budget/) explains those signs in detail.
 
 Keep the deposit register manually outside the app. There is no dedicated deposit workflow or automatic exclusion of a deposit asset from available cash. Check payment dates alongside your monthly plan when two leases overlap.
 

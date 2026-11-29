@@ -186,9 +186,9 @@ El ajuste presupuestario:
 
 Una versión te da más margen. La otra te pide un mes más ajustado. Confundirlas es la forma más rápida de acabar desorientado en abril y otra vez frustrado en octubre.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja bien aquí porque un año con 27 nóminas es, en realidad, un problema de visibilidad:
+[Nentaf](/es/features/) encaja bien aquí porque un año con 27 nóminas es, en realidad, un problema de visibilidad:
 
 - una cifra salarial dice una cosa
 - los recibos salariales reales pueden decir otra

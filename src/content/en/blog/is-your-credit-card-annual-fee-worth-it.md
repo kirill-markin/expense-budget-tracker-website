@@ -106,7 +106,7 @@ Copy this table into a note and attach the statements and terms behind the numbe
 
 Reward estimates belong in this decision worksheet. Actual redemptions belong in the ledger when they post. A $200 redemption from points accumulated over several years isn't $200 earned this year, and you shouldn't add it to this year's earned-reward estimate. Follow the [cash-back tracking guide](/blog/how-to-track-credit-card-cash-back-in-your-budget/) for the posted entry.
 
-In Expense Budget Tracker, keep actual purchases in their categories and record the annual fee as a fee expense when charged. The later card payment remains a transfer, as explained in [credit card budgeting](/blog/how-to-budget-with-credit-cards/). You can use those records to fill in the worksheet manually.
+In Nentaf, keep actual purchases in their categories and record the annual fee as a fee expense when charged. The later card payment remains a transfer, as explained in [credit card budgeting](/blog/how-to-budget-with-credit-cards/). You can use those records to fill in the worksheet manually.
 
 If you keep the $95 card, reserving $7.92 monthly can prepare for its next fee using a [sinking fund](/blog/how-to-track-sinking-funds/). That reserve is a plan; it doesn't turn the annual charge into twelve monthly expenses.
 

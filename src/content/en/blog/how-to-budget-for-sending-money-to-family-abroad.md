@@ -89,6 +89,6 @@ If you first fund your own tracked payment wallet, record the amount moved betwe
 
 Save the target received amount, quoted rate, total sender debit, identifiable fees, actual amount received, arrival date, and transaction reference. These details help you distinguish a more expensive transfer from a larger family request.
 
-[Expense Budget Tracker](/features/) supports monthly category plans and actuals, native-currency transactions, and ledger balances. You can plan family support and fees there while retaining the provider's receipt separately. For accounts you hold in several currencies, use the [multi-currency budgeting workflow](/blog/multi-currency-budgeting-for-expats/).
+[Nentaf](/features/) supports monthly category plans and actuals, native-currency transactions, and ledger balances. You can plan family support and fees there while retaining the provider's receipt separately. For accounts you hold in several currencies, use the [multi-currency budgeting workflow](/blog/multi-currency-budgeting-for-expats/).
 
 At month-end, [reconcile the account against its statement](/blog/how-to-reconcile-your-budget-with-your-bank-balance/). In this example, the support payment accounts for $505 of outflows and leaves $695 immediately afterward; other transactions will change the closing balance. Then check the next quote against your $550 limit and discuss any shortfall before your relative needs the money.

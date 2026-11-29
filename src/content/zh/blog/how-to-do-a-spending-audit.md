@@ -60,7 +60,7 @@ keywords:
 
 如果你的数据散在各处，先导入账单。这篇文章更详细地讲了导入这件事：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 对审计本身来说，规则很简单：能导入的东西，就不要靠估算。
 
@@ -119,7 +119,7 @@ keywords:
 
 如果你的分类系统本身就是主要薄弱点，这篇配套文章讲得更细：
 
-- [如何用支出分类管理个人预算](https://expense-budget-tracker.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [如何用支出分类管理个人预算](https://nentaf.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 对审计来说，保持实用就好。最好的分类清单，就是能让你下一步决定变明显的那一套。
 
@@ -205,8 +205,8 @@ keywords:
 
 如果报销或共享支出是主要噪音，可以接着看这些文章：
 
-- [2026 年如何追踪可报销支出](https://expense-budget-tracker.com/zh/blog/how-to-track-reimbursable-expenses/)
-- [2026 年如何和伴侣分摊支出](https://expense-budget-tracker.com/zh/blog/how-to-split-expenses-with-your-partner/)
+- [2026 年如何追踪可报销支出](https://nentaf.com/zh/blog/how-to-track-reimbursable-expenses/)
+- [2026 年如何和伴侣分摊支出](https://nentaf.com/zh/blog/how-to-split-expenses-with-your-partner/)
 
 审计应该先告诉你问题属于哪一类，然后你再去解决。
 
@@ -275,13 +275,13 @@ keywords:
 
 如果你想把代理连接到记账系统，可以从这里开始：
 
-- [如何用 AI 追踪支出并管理预算](https://expense-budget-tracker.com/zh/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
-- [Claude Code、Codex 与 OpenClaw 的 AI 记账接入指南](https://expense-budget-tracker.com/zh/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
-- [AI 代理设置文档](https://expense-budget-tracker.com/zh/docs/agent-setup/)
+- [如何用 AI 追踪支出并管理预算](https://nentaf.com/zh/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
+- [Claude Code、Codex 与 OpenClaw 的 AI 记账接入指南](https://nentaf.com/zh/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
+- [AI 代理设置文档](https://nentaf.com/zh/docs/agent-setup/)
 
-## Expense Budget Tracker 如何配合支出审计
+## Nentaf 如何配合支出审计
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 在这里有用，是因为审计数据不会被困在一张孤立的表格里。
+[Nentaf](https://nentaf.com/zh/) 在这里有用，是因为审计数据不会被困在一张孤立的表格里。
 
 同一个系统可以保存：
 
@@ -306,7 +306,7 @@ keywords:
 
 没有反复整理表格的循环。没有明天就过期的独立审计文件。只是同一套总账、分类、余额和预算计划始终连在一起。
 
-如果你想试试这套流程，可以从 [Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 开始，阅读 [入门指南](https://expense-budget-tracker.com/zh/docs/getting-started/)，或者在 [GitHub](https://github.com/kirill-markin/expense-budget-tracker) 上查看开源项目。
+如果你想试试这套流程，可以从 [Nentaf](https://nentaf.com/zh/) 开始，阅读 [入门指南](https://nentaf.com/zh/docs/getting-started/)，或者在 [GitHub](https://github.com/kirill-markin/expense-budget-tracker) 上查看开源项目。
 
 ## 下个月变清楚了，审计就成功了
 

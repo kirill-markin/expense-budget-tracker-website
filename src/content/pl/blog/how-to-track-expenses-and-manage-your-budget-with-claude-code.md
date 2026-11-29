@@ -1,6 +1,6 @@
 ---
 title: "Jak śledzić wydatki z Claude Code: połączenie, import i uzgadnianie sald"
-description: "Połącz Claude Code z Expense Budget Tracker jednym linkiem. Sprawdź i zatwierdź import wyciągów, uzgodnij salda i zaktualizuj budżet bez łączenia z bankiem."
+description: "Połącz Claude Code z Nentaf jednym linkiem. Sprawdź i zatwierdź import wyciągów, uzgodnij salda i zaktualizuj budżet bez łączenia z bankiem."
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ Nawet przy czterech pozycjach na wyciągu saldo może zgadzać się co do centa 
 
 Przy śledzeniu wydatków za pomocą Claude Code sprawdź dwie rzeczy. Po pierwsze, operacje zapisane w rejestrze transakcji powinny dawać takie samo saldo końcowe jak wyciąg. Po drugie, przypisane kategorie powinny zgadzać się z tym, co ustalisz po przejrzeniu wyciągu. Claude Code może odczytać plik, wykonać obliczenia i wywołać API. Ty wybierasz konto i kategorie, przeglądasz proponowane zapisy i zatwierdzasz konkretne zmiany.
 
-Przy tym sposobie pracy Expense Budget Tracker nie łączy się bezpośrednio z bankiem i nie przyjmuje plików z wyciągami. Wyeksportuj wyciąg samodzielnie, zapisz go w miejscu, do którego Claude Code ma dostęp, i prześlij wyłącznie zatwierdzone wpisy przez zarządzane API dla agentów. Jeśli przede wszystkim chcesz uniknąć stałego połączenia z bankiem, [poradnik o budżetowaniu bez łączenia z bankiem](/blog/budget-app-without-bank-linking/) (po angielsku) opisuje szerzej zalety i ograniczenia tego podejścia.
+Przy tym sposobie pracy Nentaf nie łączy się bezpośrednio z bankiem i nie przyjmuje plików z wyciągami. Wyeksportuj wyciąg samodzielnie, zapisz go w miejscu, do którego Claude Code ma dostęp, i prześlij wyłącznie zatwierdzone wpisy przez zarządzane API dla agentów. Jeśli przede wszystkim chcesz uniknąć stałego połączenia z bankiem, [poradnik o budżetowaniu bez łączenia z bankiem](/blog/budget-app-without-bank-linking/) (po angielsku) opisuje szerzej zalety i ograniczenia tego podejścia.
 
 ![Konserwator mozaiki wyjmuje źle ułożoną niebieską płytkę z pasa terakoty obok mosiężnej wagi w równowadze](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Zainstaluj Claude Code i zaloguj się zgodnie z [oficjalną instrukcją Anthropi
 Uruchom `claude` w katalogu zawierającym wyciąg lub przyznaj dostęp do tego katalogu metodą obsługiwaną w Twojej konfiguracji. Następnie wklej poniższe polecenie:
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-[Link dla agentów w domenie aplikacji](https://app.expense-budget-tracker.com/api/agent) zwraca aktualny dokument z opisem API. Obecnie podaje `https://api.expense-budget-tracker.com/v1/` jako adres bazowy API, a także adresy do uwierzytelniania i operacji SQL. Wklej link z domeny aplikacji. Claude Code powinien korzystać z adresów zwróconych przez usługę bez zapamiętywania wewnętrznej kolejności wywołań.
+[Link dla agentów w domenie aplikacji](https://app.nentaf.com/api/agent) zwraca aktualny dokument z opisem API. Obecnie podaje `https://api.nentaf.com/v1/` jako adres bazowy API, a także adresy do uwierzytelniania i operacji SQL. Wklej link z domeny aplikacji. Claude Code powinien korzystać z adresów zwróconych przez usługę bez zapamiętywania wewnętrznej kolejności wywołań.
 
 Rejestracja i logowanie korzystają z tej samej procedury opartej na e-mailu. Po podaniu 8-cyfrowego kodu weryfikacyjnego Claude Code otrzyma klucz `ApiKey` o długim okresie ważności. Zatwierdź konkretne miejsce zapisu, np. plik z danymi uwierzytelniającymi wykluczony z kontroli wersji. Nie zapisuj klucza w `CLAUDE.md` ani nie dodawaj go do repozytorium. [Instrukcja konfiguracji agenta AI](/pl/docs/agent-setup/) opisuje kroki uwierzytelniania i wyboru obszaru roboczego.
 
@@ -55,7 +55,7 @@ Rejestracja i logowanie korzystają z tej samej procedury opartej na e-mailu. Po
 | | Claude Code z API dla agentów | Claude lub Claude Desktop z MCP |
 |---|---|---|
 | Najlepsze zastosowanie | Praca w terminalu z dostępnymi lokalnie plikami i bezpośrednimi żądaniami HTTP | Rozmowy w kliencie Claude obsługującym MCP |
-| Punkt wyjścia | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| Punkt wyjścia | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | Uwierzytelnianie | Jednorazowy kod z e-maila, potem klucz `ApiKey` o długim okresie ważności | OAuth w przeglądarce |
 | Dostęp do danych | Dokument z opisem API wskazuje adresy punktów końcowych odczytu i zapisu | Narzędzie `sql_query` i opcjonalne `sql_execute` |
 | Dostęp do wyciągu | Pliki i katalogi dostępne w danej sesji Claude Code | Zdalny konektor nie zapewnia dostępu do lokalnych plików |
@@ -64,7 +64,7 @@ Dane uwierzytelniające tych integracji nie są wymienne. Jeśli korzystasz z Cl
 
 Zwróć uwagę na jeszcze dwie rzeczy:
 
-- Dostawca modelu przetwarza dane niezależnie od API i sposobu przechowywania danych w Expense Budget Tracker. Zanim udostępnisz dane z wyciągu, przeczytaj [dokumentację Claude Code o przetwarzaniu danych](https://code.claude.com/docs/en/data-usage) (po angielsku) i warunki dostawcy skonfigurowanego w Twojej instalacji.
+- Dostawca modelu przetwarza dane niezależnie od API i sposobu przechowywania danych w Nentaf. Zanim udostępnisz dane z wyciągu, przeczytaj [dokumentację Claude Code o przetwarzaniu danych](https://code.claude.com/docs/en/data-usage) (po angielsku) i warunki dostawcy skonfigurowanego w Twojej instalacji.
 - Lokalna konfiguracja Docker Compose opisana w [instrukcji uruchomienia na własnym serwerze](/pl/docs/self-hosting/) uruchamia aplikację webową, usługę uwierzytelniania, bazę danych i proces pobierania kursów walut. Nie udostępnia zarządzanego API dla agentów używanego w tym poradniku. Wdrożenie AWS z repozytorium to osobna konfiguracja, która obejmuje publiczne API.
 
 ## Ustal dokładny zakres importu
@@ -85,9 +85,9 @@ Pomiń transakcje oczekujące, dopóki bank ich nie zaksięguje. Zachowaj plik �
 Takie reguły możesz zapisać w lokalnym pliku `CLAUDE.md` w katalogu z finansami:
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ Duży wydatek może być jednorazowy. Pozorne przekroczenie budżetu może wynik
 
 Dla każdego wyciągu wykonaj te kroki w tej samej kolejności:
 
-1. Zacznij od `https://app.expense-budget-tracker.com/api/agent` i postępuj według instrukcji w dokumencie z opisem API.
+1. Zacznij od `https://app.nentaf.com/api/agent` i postępuj według instrukcji w dokumencie z opisem API.
 2. Pobierz informacje o koncie, potwierdź obszar roboczy i sprawdź aktualny schemat.
 3. Daj Claude Code dostęp do jednego pliku z wyciągiem i podaj dokładny okres, saldo początkowe i saldo końcowe.
 4. Odczytaj zapisy w rejestrze transakcji z tego samego okresu i przygotuj pełny podgląd importu.

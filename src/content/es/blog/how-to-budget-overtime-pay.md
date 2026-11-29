@@ -199,9 +199,9 @@ Mover el dinero de las horas extra de la cuenta corriente a la de ahorro no es u
 
 Compara el registro con los saldos bancarios, confirma cada nómina y transferencia y no arrastres ningún excedente imaginario al mes siguiente. [Cómo conciliar tu presupuesto con tu saldo bancario](/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/) ofrece un proceso completo.
 
-## Cómo encaja Expense Budget Tracker
+## Cómo encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) permite mantener visible la parte presupuestaria de las horas extra sin intentar tomar decisiones fiscales o de nómina:
+[Nentaf](/es/features/) permite mantener visible la parte presupuestaria de las horas extra sin intentar tomar decisiones fiscales o de nómina:
 
 - registra cada nómina ya abonada como un ingreso manual
 - usa comentarios para anotar el importe base, el excedente de horas extra, el periodo de nómina o una deducción de nómina inusual

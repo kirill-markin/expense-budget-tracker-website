@@ -97,8 +97,8 @@ keywords:
 
 إذا كان توقيت الدخل نفسه فوضويًا، فهذه المقالات المكملة تناسبك أيضًا:
 
-- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-irregular-income/)
-- [كيف تضع ميزانية لرواتب كل أسبوعين في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-biweekly-paychecks/)
+- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://nentaf.com/ar/blog/how-to-budget-with-irregular-income/)
+- [كيف تضع ميزانية لرواتب كل أسبوعين في 2026](https://nentaf.com/ar/blog/how-to-budget-biweekly-paychecks/)
 
 ## الرصيد هو الحقيقة. وخطة الفئات هي التفسير.
 
@@ -155,8 +155,8 @@ keywords:
 
 إذا كنت تحاول تحديد موقع هذا الهامش بالنسبة لبقية الأهداف، فهذه القراءات المكملة مفيدة:
 
-- [كيف تتابع صندوق الطوارئ الخاص بك في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
-- [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-credit-card-debt-payoff/)
+- [كيف تتابع صندوق الطوارئ الخاص بك في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://nentaf.com/ar/blog/how-to-track-credit-card-debt-payoff/)
 
 ## قاعدة مفيدة هي "غطِّ التالي، ثم قرر"
 
@@ -196,9 +196,9 @@ keywords:
 
 الفكرة ليست الكمال. الفكرة إزالة الارتجال المذعور الذي يجعل الأسبوع السيئ أكثر كلفة عادة.
 
-## لماذا يناسب Expense Budget Tracker هذا أكثر من معظم تطبيقات الميزانية
+## لماذا يناسب Nentaf هذا أكثر من معظم تطبيقات الميزانية
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا كـ **تطبيق ميزانية من راتب إلى راتب** لأن المنتج يتعامل أصلًا مع الأجزاء التي يجعلها هذا النوع من الأشهر مؤلمة:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا كـ **تطبيق ميزانية من راتب إلى راتب** لأن المنتج يتعامل أصلًا مع الأجزاء التي يجعلها هذا النوع من الأشهر مؤلمة:
 
 - تخطيط ميزانية شهرية مع أشهر مستقبلية
 - أرصدة حقيقية عبر الحسابات
@@ -231,7 +231,7 @@ keywords:
 
 إذا كانت هذه هي المشكلة التي تحاول حلها، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اطلع على المزايا](https://expense-budget-tracker.com/ar/features/)
-- [افتح التطبيق](https://app.expense-budget-tracker.com/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اطلع على المزايا](https://nentaf.com/ar/features/)
+- [افتح التطبيق](https://app.nentaf.com/)
 - [شاهد الشيفرة على GitHub](https://github.com/kirill-markin/expense-budget-tracker)

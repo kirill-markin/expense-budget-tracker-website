@@ -7,17 +7,17 @@ description: Передайте Claude Code, Codex або OpenClaw одну ад
 
 Передайте цю точну адресу:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Це канонічна публічна точка входу для AI-агентів. Вона пояснює агенту, як розпочати автентифікацію, які ендпоїнти викликати далі, який спосіб автентифікації використовувати після входу і де знайти runtime-схему та відкритий вихідний код реалізації.
 
-Цей посібник описує пряме підключення через Agent API для термінальних агентів і HTTP-клієнтів. Якщо ваш клієнт підтримує MCP, скористайтеся розміщеним [MCP-конектором](/uk/docs/mcp-connector/): він підключається до `https://mcp.expense-budget-tracker.com/mcp` та інтерактивно авторизується через OAuth у браузері без цього процесу отримання `ApiKey`.
+Цей посібник описує пряме підключення через Agent API для термінальних агентів і HTTP-клієнтів. Якщо ваш клієнт підтримує MCP, скористайтеся розміщеним [MCP-конектором](/uk/docs/mcp-connector/): він підключається до `https://mcp.nentaf.com/mcp` та інтерактивно авторизується через OAuth у браузері без цього процесу отримання `ApiKey`.
 
 ## Що має зробити користувач
 
 1. Відкрийте Claude Code, Codex, OpenClaw або іншого агента, який уміє виконувати HTTP-запити.
-2. Скажіть агенту підключитися до Expense Budget Tracker через `https://api.expense-budget-tracker.com/v1/`.
-3. Коли агент попросить адресу електронної пошти, вкажіть email, який ви використовуєте для Expense Budget Tracker.
+2. Скажіть агенту підключитися до Nentaf через `https://api.nentaf.com/v1/`.
+3. Коли агент попросить адресу електронної пошти, вкажіть email, який ви використовуєте для Nentaf.
 4. Перевірте пошту й знайдіть 8-значний код.
 5. Передайте цей код агенту.
 6. Дозвольте агенту зберегти отриманий ApiKey поза пам'яттю чату, а потім перейти до імпорту, запиту або роботи з бюджетом.
@@ -28,20 +28,20 @@ description: Передайте Claude Code, Codex або OpenClaw одну ад
 
 Повна послідовність виглядає так:
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Прочитати початкову відповідь і виконувати дії, які вона повертає, замість того щоб покладатися на жорстко зашиті наступні кроки
 3. Надіслати `POST` з email користувача на повернений `bootstrapUrl`
 4. Отримати `otpSessionToken` і дію `verify_code`
 5. Запитати в користувача 8-значний код із листа
-6. Надіслати `POST` з `code`, `otpSessionToken` і міткою підключення `label` на `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. Надіслати `POST` з `code`, `otpSessionToken` і міткою підключення `label` на `https://auth.nentaf.com/api/agent/verify-code`
 7. Отримати новий `ApiKey`
 8. Зберегти цей ключ поза пам'яттю чату, бажано як `EXPENSE_BUDGET_TRACKER_API_KEY`
-9. Виконати `GET https://api.expense-budget-tracker.com/v1/me` з `Authorization: ApiKey <key>`
-10. Виконати `GET https://api.expense-budget-tracker.com/v1/workspaces`
+9. Виконати `GET https://api.nentaf.com/v1/me` з `Authorization: ApiKey <key>`
+10. Виконати `GET https://api.nentaf.com/v1/workspaces`
 11. За потреби створити робочий простір через `POST /v1/workspaces`
 12. Зберегти робочий простір за замовчуванням через `POST /v1/workspaces/{workspaceId}/select`
-13. Переглянути дозволені зв'язки через `GET https://api.expense-budget-tracker.com/v1/schema`
-14. Читати дані через `POST https://api.expense-budget-tracker.com/v1/sql/query`, а схвалені зміни надсилати через `POST https://api.expense-budget-tracker.com/v1/sql/execute`
+13. Переглянути дозволені зв'язки через `GET https://api.nentaf.com/v1/schema`
+14. Читати дані через `POST https://api.nentaf.com/v1/sql/query`, а схвалені зміни надсилати через `POST https://api.nentaf.com/v1/sql/execute`
 
 Вибір робочого простору задається явно, але не скидається після кожного запиту. Після `POST /v1/workspaces/{workspaceId}/select` вибраний робочий простір зберігається для цього API-ключа, тому в наступних викликах `/v1/sql/query` і `/v1/sql/execute` можна не передавати `X-Workspace-Id`. За потреби ви все одно можете надіслати `X-Workspace-Id`, щоб тимчасово перевизначити збережений робочий простір для конкретного запиту. Сумісний маршрут `POST /v1/sql` призначений лише для атомарних сценаріїв із кількох інструкцій, а не для звичайного читання чи запису.
 
@@ -64,7 +64,7 @@ description: Передайте Claude Code, Codex або OpenClaw одну ад
 Почніть із:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 Потім виконуйте дії, які поверне сервер. Не припускайте наперед жорстко задані наступні кроки, якщо початкова відповідь уже містить потрібні інструкції.
@@ -81,21 +81,21 @@ curl https://api.expense-budget-tracker.com/v1/
 ### Claude Code
 
 ```text
-Підключися до Expense Budget Tracker через https://api.expense-budget-tracker.com/v1/.
+Підключися до Nentaf через https://api.nentaf.com/v1/.
 Коли буде потрібно, використай email мого облікового запису, попроси мене ввести 8-значний код, збережи отриманий ApiKey поза пам'яттю чату, а потім імпортуй мою останню банківську виписку з ~/Downloads.
 ```
 
 ### Codex
 
 ```text
-Використай https://api.expense-budget-tracker.com/v1/, щоб підключитися до мого облікового запису Expense Budget Tracker.
+Використай https://api.nentaf.com/v1/, щоб підключитися до мого облікового запису Nentaf.
 Запитай мій email, дочекайся коду з листа, збережи ключ, переглянь /schema, а потім покажи мої останні транзакції.
 ```
 
 ### OpenClaw
 
 ```text
-Підключися до Expense Budget Tracker через https://api.expense-budget-tracker.com/v1/.
+Підключися до Nentaf через https://api.nentaf.com/v1/.
 Після входу покажи список моїх робочих просторів, збережи один із них як робочий простір за замовчуванням для цього ключа й імпортуй новий CSV-файл, який я завантажив.
 ```
 

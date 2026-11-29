@@ -65,8 +65,8 @@ keywords:
 
 如果你现在的预算里，这条线本来就已经模糊了，这两篇相关文章会很有帮助：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
-- [2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪紧急备用金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
 
 ## 1% 法则只是起点，不是保证
 
@@ -210,7 +210,7 @@ keywords:
 
 如果你的预算本来就涉及多个账户，这篇配套文章会很适合一起看：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## 遇到大修该怎么处理
 
@@ -234,7 +234,7 @@ keywords:
 
 如果你已经知道某个大项目快要来了，它应该进入年度计划，而不是继续躺在脑子里那个“以后再说”的区域：
 
-- [2026 年如何制定年度预算](https://expense-budget-tracker.com/zh/blog/how-to-make-an-annual-budget/)
+- [2026 年如何制定年度预算](https://nentaf.com/zh/blog/how-to-make-an-annual-budget/)
 
 ## 保险、HOA 和与公用事业相关的开销，分别该放在哪里
 
@@ -264,9 +264,9 @@ keywords:
 
 我通常会把这些放在房屋维护里，而不是公用事业账单分类里。它们是在维护系统本身，不是在为使用服务付费。
 
-## Expense Budget Tracker 如何支持这套做法
+## Nentaf 如何支持这套做法
 
-如果你想在软件里把这件事管理顺，[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 覆盖了房屋维护预算在简单工具里最容易变得别扭的几个关键点：
+如果你想在软件里把这件事管理顺，[Nentaf](https://nentaf.com/zh/) 覆盖了房屋维护预算在简单工具里最容易变得别扭的几个关键点：
 
 - 可以为房屋维护单独做月度分类规划
 - 可以从账单和导出文件导入真实交易，帮助你用历史记录估算起始数字

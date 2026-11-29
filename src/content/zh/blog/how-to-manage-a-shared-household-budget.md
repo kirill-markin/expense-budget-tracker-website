@@ -188,9 +188,9 @@ keywords:
 - [2026 年如何让预算和银行余额对上](/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 - [2026 年如何用多个银行账户做预算](/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Expense Budget Tracker 适合放在什么位置
+## Nentaf 适合放在什么位置
 
-[Expense Budget Tracker](/zh/) 很适合 **共享家庭预算** 这类场景，因为产品能力刚好对上了共同生活里最容易出问题的几个地方：
+[Nentaf](/zh/) 很适合 **共享家庭预算** 这类场景，因为产品能力刚好对上了共同生活里最容易出问题的几个地方：
 
 - 共享工作区和邀请功能，让不止一个成年人能在同一套系统里协作
 - 月度预算表格，可以直接对照计划支出和实际支出
@@ -206,7 +206,7 @@ keywords:
 - [功能页](/zh/features/)
 - [入门指南](/zh/docs/getting-started/)
 - [自托管指南](/zh/docs/self-hosting/)
-- [打开应用](https://app.expense-budget-tracker.com/)
+- [打开应用](https://app.nentaf.com/)
 
 ## 最值得记住的版本
 

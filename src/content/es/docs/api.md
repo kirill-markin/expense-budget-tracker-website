@@ -5,9 +5,9 @@ description: "Guía de configuración para agentes y referencia de la API SQL pa
 
 ## Descripción general
 
-Expense Budget Tracker expone una API pública en:
+Nentaf expone una API pública en:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Puedes acceder a esta misma API de dos maneras:
 
@@ -16,13 +16,13 @@ Puedes acceder a esta misma API de dos maneras:
 
 Todas las solicitudes se someten a la misma seguridad a nivel de fila de Postgres que usa la aplicación web.
 
-Si tu cliente habla MCP, usa el [conector MCP](/es/docs/mcp-connector/) alojado en `https://mcp.expense-budget-tracker.com/mcp` y autorízalo mediante OAuth en el navegador. Esta página describe el flujo independiente de la Agent API y el contrato HTTP directo, que usan una `ApiKey` de larga duración.
+Si tu cliente habla MCP, usa el [conector MCP](/es/docs/mcp-connector/) alojado en `https://mcp.nentaf.com/mcp` y autorízalo mediante OAuth en el navegador. Esta página describe el flujo independiente de la Agent API y el contrato HTTP directo, que usan una `ApiKey` de larga duración.
 
 ## Descubrimiento, código fuente y esquema en tiempo de ejecución
 
 Empieza aquí:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 La respuesta de descubrimiento indica a los agentes cómo iniciar la autenticación y qué llamadas hacer a continuación. También enlaza al README y al código fuente de la implementación. La API expone:
 
@@ -37,20 +37,20 @@ Si quieres que Claude Code, Codex, OpenClaw u otro agente se conecte por sí sol
 
 ### Flujo de autenticación
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Lee la acción `send_code` que devuelve la respuesta y `bootstrapUrl`
-3. Haz `POST` con el correo electrónico del usuario a `https://auth.expense-budget-tracker.com/api/agent/send-code`
+3. Haz `POST` con el correo electrónico del usuario a `https://auth.nentaf.com/api/agent/send-code`
 4. Recibe `otpSessionToken`
 5. Pide al usuario el código de 8 dígitos que ha recibido por correo electrónico
-6. Haz `POST` con `code`, `otpSessionToken` y `label` a `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. Haz `POST` con `code`, `otpSessionToken` y `label` a `https://auth.nentaf.com/api/agent/verify-code`
 7. Recibe una `ApiKey` de larga duración
 8. Guarda esa clave fuera de la memoria del chat
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. Opcionalmente, haz `POST https://api.expense-budget-tracker.com/v1/workspaces` para crear un espacio de trabajo
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. Lee con `POST https://api.expense-budget-tracker.com/v1/sql/query` y envía escrituras aprobadas con `POST https://api.expense-budget-tracker.com/v1/sql/execute`
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. Opcionalmente, haz `POST https://api.nentaf.com/v1/workspaces` para crear un espacio de trabajo
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. Lee con `POST https://api.nentaf.com/v1/sql/query` y envía escrituras aprobadas con `POST https://api.nentaf.com/v1/sql/execute`
 
 ### Cabecera de autenticación
 
@@ -74,7 +74,7 @@ Los scripts, las tareas cron, los paneles y las aplicaciones personalizadas pued
 Pasa la clave en una cabecera de autenticación `ApiKey`:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

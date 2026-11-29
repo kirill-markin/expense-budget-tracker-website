@@ -5,9 +5,9 @@ description: Hướng dẫn kết nối tác nhân và tài liệu tham chiếu 
 
 ## Tổng quan
 
-Expense Budget Tracker cung cấp một API công khai mà các chương trình có thể gọi tại địa chỉ sau.
+Nentaf cung cấp một API công khai mà các chương trình có thể gọi tại địa chỉ sau.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Bạn có thể dùng API này theo hai cách.
 
@@ -16,13 +16,13 @@ Bạn có thể dùng API này theo hai cách.
 
 Mọi yêu cầu đều tuân theo cơ chế bảo mật cấp hàng của Postgres như trong ứng dụng web.
 
-Nếu ứng dụng khách hỗ trợ MCP, hãy dùng [trình kết nối MCP](/vi/docs/mcp-connector/) do dịch vụ vận hành tại `https://mcp.expense-budget-tracker.com/mcp` rồi cấp quyền qua OAuth trong trình duyệt. Trang này trình bày cách kết nối qua Agent API và cách gọi HTTP trực tiếp bằng `ApiKey` có hiệu lực lâu dài.
+Nếu ứng dụng khách hỗ trợ MCP, hãy dùng [trình kết nối MCP](/vi/docs/mcp-connector/) do dịch vụ vận hành tại `https://mcp.nentaf.com/mcp` rồi cấp quyền qua OAuth trong trình duyệt. Trang này trình bày cách kết nối qua Agent API và cách gọi HTTP trực tiếp bằng `ApiKey` có hiệu lực lâu dài.
 
 ## Khám phá API, mã nguồn và lược đồ đang dùng
 
 Hãy bắt đầu tại địa chỉ sau.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Phản hồi từ điểm cuối khám phá API hướng dẫn tác nhân cách bắt đầu xác thực và gọi điểm cuối tiếp theo. Phản hồi cũng có đường dẫn tới README và mã nguồn triển khai. API cung cấp các điểm cuối sau.
 
@@ -37,20 +37,20 @@ Dùng `schema` khi cần danh sách chính xác các quan hệ và cột đượ
 
 ### Quy trình xác thực
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Đọc hành động `send_code` và `bootstrapUrl` được trả về
-3. Dùng `POST` để gửi email của người dùng tới `https://auth.expense-budget-tracker.com/api/agent/send-code`
+3. Dùng `POST` để gửi email của người dùng tới `https://auth.nentaf.com/api/agent/send-code`
 4. Nhận `otpSessionToken`
 5. Hỏi người dùng mã xác minh 8 chữ số trong email
-6. Dùng `POST` để gửi `code`, `otpSessionToken` và `label` tới `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. Dùng `POST` để gửi `code`, `otpSessionToken` và `label` tới `https://auth.nentaf.com/api/agent/verify-code`
 7. Nhận `ApiKey` có hiệu lực lâu dài
 8. Lưu khóa bên ngoài bộ nhớ cuộc trò chuyện
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. Nếu cần, dùng `POST https://api.expense-budget-tracker.com/v1/workspaces` để tạo không gian làm việc
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. Đọc dữ liệu bằng `POST https://api.expense-budget-tracker.com/v1/sql/query` và gửi thao tác ghi đã được chấp thuận bằng `POST https://api.expense-budget-tracker.com/v1/sql/execute`
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. Nếu cần, dùng `POST https://api.nentaf.com/v1/workspaces` để tạo không gian làm việc
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. Đọc dữ liệu bằng `POST https://api.nentaf.com/v1/sql/query` và gửi thao tác ghi đã được chấp thuận bằng `POST https://api.nentaf.com/v1/sql/execute`
 
 ### Header xác thực
 
@@ -74,7 +74,7 @@ Tập lệnh, tác vụ cron, bảng tổng quan và ứng dụng tùy chỉnh c
 Gửi khóa theo dạng ApiKey trong header xác thực như ví dụ sau.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

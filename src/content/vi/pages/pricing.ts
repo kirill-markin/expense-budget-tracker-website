@@ -4,7 +4,7 @@ export const PRICING_PAGE_CONTENT_VI: Omit<PageContent, "locale"> & { readonly l
   locale: "vi",
   title: "Bảng giá",
   description:
-    "Tự lưu trữ miễn phí hoặc dùng dịch vụ đám mây do Expense Budget Tracker vận hành. Mã nguồn mở, đầy đủ tính năng ở mọi gói.",
+    "Tự lưu trữ miễn phí hoặc dùng dịch vụ đám mây do Nentaf vận hành. Mã nguồn mở, đầy đủ tính năng ở mọi gói.",
   slug: "pricing",
   sections: [
     {
@@ -43,7 +43,7 @@ export const PRICING_PAGE_CONTENT_VI: Omit<PageContent, "locale"> & { readonly l
           ],
           cta: {
             label: "Bắt đầu",
-            href: "https://app.expense-budget-tracker.com",
+            href: "https://app.nentaf.com",
           },
         },
       ],

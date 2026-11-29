@@ -203,9 +203,9 @@ Aquí no pasó nada mágico. El dinero simplemente recibió una tarea antes de d
 
 Si los costes anuales siguen siendo el problema oculto, [Cómo llevar el control de tus fondos para gastos previstos en 2026](/es/blog/how-to-track-sinking-funds/) y [Cómo llevar el control de las suscripciones en 2026](/es/blog/how-to-track-subscriptions/) suelen explicar bastante bien a dónde se fue el dinero que faltaba.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja bien en este flujo porque una subida cambia varias cosas a la vez:
+[Nentaf](/es/features/) encaja bien en este flujo porque una subida cambia varias cosas a la vez:
 
 - hay que actualizar los objetivos mensuales por categoría
 - los saldos reales de las cuentas tienen que seguir visibles
@@ -223,7 +223,7 @@ Normalmente desaparece por una mezcla de:
 - una o dos mejoras de calidad de vida que por separado estaban bien
 - ninguna revisión mensual cuando se pasa la emoción del principio
 
-Expense Budget Tracker ayuda porque puedes actualizar los objetivos por categoría, comparar gasto planificado frente al real, mantener honestos los saldos y revisar si la subida está haciendo el trabajo que le diste.
+Nentaf ayuda porque puedes actualizar los objetivos por categoría, comparar gasto planificado frente al real, mantener honestos los saldos y revisar si la subida está haciendo el trabajo que le diste.
 
 Si quieres la revisión de ajuste después del primer mes con la subida, [Cómo hacer una revisión mensual del presupuesto en 2026](/es/blog/how-to-do-a-monthly-budget-review/) es la mejor guía complementaria.
 

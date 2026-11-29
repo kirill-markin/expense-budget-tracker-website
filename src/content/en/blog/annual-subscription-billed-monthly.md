@@ -96,9 +96,9 @@ Include €20 in each affected month's spending plan. If your subscription categ
 
 After October's charge posts, the expense history becomes €100 and the remaining commitment becomes €140. Their sum is still €240. Repeat that update using actual charges, rather than reducing the balance merely because a calendar month has passed. A missed or changed charge needs checking against the merchant's account.
 
-## Record the charges in Expense Budget Tracker
+## Record the charges in Nentaf
 
-Expense Budget Tracker can hold the transactions and monthly category plans. Keep the commitment table in your own note or spreadsheet and the dates in your calendar; the app doesn't provide a native commitment register or cancel subscriptions for you.
+Nentaf can hold the transactions and monthly category plans. Keep the commitment table in your own note or spreadsheet and the dates in your calendar; the app doesn't provide a native commitment register or cancel subscriptions for you.
 
 Enter each posted charge once with its actual date, account, amount, currency, and category. If you use AI to help enter statement data, review the entries against that statement. The [getting started guide](/docs/getting-started/) covers access to the app.
 

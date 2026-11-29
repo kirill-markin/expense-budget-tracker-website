@@ -116,7 +116,7 @@ keywords:
 
 Якщо ви ще відділяєте планові заощадження від справжньої фінансової подушки, ось корисний суміжний матеріал:
 
-- [Як відстежувати фінансову подушку у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-your-emergency-fund/)
+- [Як відстежувати фінансову подушку у 2026 році](https://nentaf.com/uk/blog/how-to-track-your-emergency-fund/)
 
 ## Починайте з наступних 12 місяців, а не з фантазії про календарний рік
 
@@ -156,7 +156,7 @@ keywords:
 
 Якщо сирі дані досі розкидані, з прибиранням тут допоможе ось цей матеріал:
 
-- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://nentaf.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Річний бюджет має називати реальні витрати, а не розмите майбутнє напруження
 
@@ -181,7 +181,7 @@ keywords:
 
 Якщо вам потрібна саме категорійна версія цієї системи, починайте тут:
 
-- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
+- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
 
 ## Перетворюйте річні суми на щомісячні завдання
 
@@ -227,7 +227,7 @@ keywords:
 
 Якщо ваші витрати помітно коливаються від місяця до місяця, цей суміжний матеріал добре лягає поруч із річним підходом:
 
-- [Як планувати бюджет для змінних витрат у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-variable-expenses/)
+- [Як планувати бюджет для змінних витрат у 2026 році](https://nentaf.com/uk/blog/how-to-budget-variable-expenses/)
 
 ## Хороший річний бюджет усе одно має поважати реальні баланси
 
@@ -255,7 +255,7 @@ keywords:
 
 Якщо частина проблеми саме в строках оплат, ось тут тема розкрита глибше:
 
-- [Як користуватися календарем платежів для бюджету у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Як користуватися календарем платежів для бюджету у 2026 році](https://nentaf.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Три помилки, через які річний бюджет здається марним
 
@@ -311,12 +311,12 @@ keywords:
 
 Якщо спочатку треба підтягнути саме місячну частину, ось ці матеріали добре допомагають:
 
-- [Як відстежувати підписки у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-subscriptions/)
-- [Як вийти на місяць уперед у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-get-a-month-ahead/)
+- [Як відстежувати підписки у 2026 році](https://nentaf.com/uk/blog/how-to-track-subscriptions/)
+- [Як вийти на місяць уперед у 2026 році](https://nentaf.com/uk/blog/how-to-get-a-month-ahead/)
 
-## Де тут стає корисним Expense Budget Tracker
+## Де тут стає корисним Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для теми **як скласти річний бюджет**, тому що річне планування працює лише тоді, коли річний огляд і місячне виконання спираються на одне й те саме джерело правди.
+[Nentaf](https://nentaf.com/uk/) добре підходить для теми **як скласти річний бюджет**, тому що річне планування працює лише тоді, коли річний огляд і місячне виконання спираються на одне й те саме джерело правди.
 
 Корисні елементи тут уже є в продукті:
 

@@ -1,13 +1,13 @@
 ---
 title: رابط MCP
-description: یک کلاینت MCP را با OAuth به Expense Budget Tracker متصل کنید و داده‌های مالی را با ایمنی بخوانید یا تغییر دهید.
+description: یک کلاینت MCP را با OAuth به Nentaf متصل کنید و داده‌های مالی را با ایمنی بخوانید یا تغییر دهید.
 ---
 
 ## نمای کلی
 
-Expense Budget Tracker یک رابط میزبانی‌شدهٔ Model Context Protocol (MCP) در این نشانی ارائه می‌کند:
+Nentaf یک رابط میزبانی‌شدهٔ Model Context Protocol (MCP) در این نشانی ارائه می‌کند:
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 این نقطهٔ اتصال از Streamable HTTP و OAuth استفاده می‌کند. این نشانی را به کلاینت MCP بدهید که از سرورهای راه دور Streamable HTTP و کشف OAuth پشتیبانی می‌کند. جریان مجوزدهی، مرورگر را باز می‌کند تا وارد حساب شوید و دسترسی را تأیید کنید.
 
@@ -17,15 +17,15 @@ Expense Budget Tracker یک رابط میزبانی‌شدهٔ Model Context Pro
 
 رابط میزبانی‌شده فرادادهٔ منبع محافظت‌شده را در این نشانی منتشر می‌کند:
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 این فراداده کلاینت را به سرور مجوزدهی هدایت می‌کند. فرادادهٔ آن سرور در این نشانی در دسترس است:
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 یک کلاینت سازگار این مراحل را دنبال می‌کند:
 
-1. به `https://mcp.expense-budget-tracker.com/mcp` متصل می‌شود و فرادادهٔ منبع محافظت‌شده را پیدا می‌کند.
+1. به `https://mcp.nentaf.com/mcp` متصل می‌شود و فرادادهٔ منبع محافظت‌شده را پیدا می‌کند.
 2. به‌صورت پویا به‌عنوان یک کلاینت عمومی OAuth ثبت می‌شود. از رمز کلاینت استفاده نمی‌شود.
 3. جریان Authorization Code را شروع می‌کند و نشانی مجوزدهی را در مرورگر کاربر باز می‌کند.
 4. برای هر درخواست مجوزدهی از PKCE استفاده می‌کند. تنها روش پشتیبانی‌شده برای code challenge، مقدار `S256` است.
@@ -84,4 +84,4 @@ SQL محدودی را اجرا می‌کند که داده‌های فضای ک�
 
 یک کلاینت MCP مجاز می‌تواند داده‌های مالی را بخواند و با `expenses:write` آن‌ها را تغییر دهد. پیش از اتصال، [سیاست حفظ حریم خصوصی](/fa/privacy/) و سیاست پردازش دادهٔ خود کلاینت را بررسی کنید.
 
-نشانی‌های میزبانی‌شدهٔ بالا فقط برای سرویس مدیریت‌شدهٔ Expense Budget Tracker هستند. برای استقرار خودتان، از [راهنمای میزبانی شخصی](/fa/docs/self-hosting/) شروع کنید و نقطهٔ اتصال MCP و فرادادهٔ OAuth را برای دامنه‌های خود پیکربندی کنید. پیاده‌سازی در [مخزن کد منبع](https://github.com/kirill-markin/expense-budget-tracker) موجود است.
+نشانی‌های میزبانی‌شدهٔ بالا فقط برای سرویس مدیریت‌شدهٔ Nentaf هستند. برای استقرار خودتان، از [راهنمای میزبانی شخصی](/fa/docs/self-hosting/) شروع کنید و نقطهٔ اتصال MCP و فرادادهٔ OAuth را برای دامنه‌های خود پیکربندی کنید. پیاده‌سازی در [مخزن کد منبع](https://github.com/kirill-markin/expense-budget-tracker) موجود است.

@@ -102,7 +102,7 @@ keywords:
 
 إذا أردت جانب صناديق الادخار بتفصيل أكبر، فابدأ هنا:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## الميزانية المرحّلة وصناديق الادخار قريبتان، لكنهما ليستا توأمين
 
@@ -161,8 +161,8 @@ keywords:
 
 إذا كان الشهر كله غير مستقر أيضًا، فهاتان المقالتان المكملتان مناسبتان:
 
-- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-irregular-income/)
-- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
+- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://nentaf.com/ar/blog/how-to-budget-with-irregular-income/)
+- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://nentaf.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## الإعداد الذي سأستخدمه فعلًا
 
@@ -195,9 +195,9 @@ keywords:
 
 يجب أن يمتص الترحيل التفاوت، لا أن يخفي الفجوات البنيوية.
 
-## أين يناسب Expense Budget Tracker هذا الاحتياج
+## أين يناسب Nentaf هذا الاحتياج
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جيدًا لسير عمل **تطبيق ميزانية مع ترحيل** لأنه يمنحك أصلًا الأجزاء الأهم:
+[Nentaf](https://nentaf.com/ar/) مناسب جيدًا لسير عمل **تطبيق ميزانية مع ترحيل** لأنه يمنحك أصلًا الأجزاء الأهم:
 
 - رؤية شهرية للفئات في شبكة الميزانية بين المخطط والفعلي
 - أرصدة حسابات حقيقية، حتى لا ينجرف الترحيل بعيدًا عن النقد الحقيقي
@@ -210,7 +210,7 @@ keywords:
 
 إذا كانت الخصوصية أهم لك من المزامنة البنكية، فهذه المقالة قريبة من هذا الموضوع:
 
-- [تطبيق ميزانية من دون ربط بنكي في 2026](https://expense-budget-tracker.com/ar/blog/budget-app-without-bank-linking/)
+- [تطبيق ميزانية من دون ربط بنكي في 2026](https://nentaf.com/ar/blog/budget-app-without-bank-linking/)
 
 ## القاعدة المفيدة
 

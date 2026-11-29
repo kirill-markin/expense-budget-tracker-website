@@ -146,9 +146,9 @@ Create calendar entries for:
 
 Include the card name, the planned amount, and where to confirm the posted balance. A [bill calendar](/blog/how-to-use-a-bill-calendar-for-budgeting/) is useful here because it shows the payoff beside paychecks and essential due dates instead of leaving the promotion in an email subject line.
 
-## Use Expense Budget Tracker without turning principal into spending
+## Use Nentaf without turning principal into spending
 
-[Expense Budget Tracker](/) can keep the card balance, ordinary budget, and actual payments in one ledger. Keep the exact promo schedule and issuer deadline in the external worksheet and calendar you built above.
+[Nentaf](/) can keep the card balance, ordinary budget, and actual payments in one ledger. Keep the exact promo schedule and issuer deadline in the external worksheet and calendar you built above.
 
 Use this workflow:
 
@@ -162,7 +162,7 @@ Use this workflow:
 
 You can enter and review the budget and ledger records in the product interface, through the hosted MCP connector, or through the Agent API. Start with [Getting Started](/docs/getting-started/) for the available setup paths. If you want a fuller running-balance workflow, use [How to Track Credit Card Debt Payoff](/blog/how-to-track-credit-card-debt-payoff/).
 
-Expense Budget Tracker does **not** connect to your issuer to read card terms, store promotional terms in account metadata, calculate APR interest, plan transfers, or send deadline reminders. The issuer’s agreement and posted balance remain authoritative. The external worksheet owns the schedule, and your calendar owns the reminders.
+Nentaf does **not** connect to your issuer to read card terms, store promotional terms in account metadata, calculate APR interest, plan transfers, or send deadline reminders. The issuer’s agreement and posted balance remain authoritative. The external worksheet owns the schedule, and your calendar owns the reminders.
 
 ## Finish with a posted zero, not a submitted payment
 

@@ -311,9 +311,9 @@ Utiliza la situación real del hogar. No presupongas que se trata de un bebé, q
 
 El presupuesto de transición merece su propia revisión después del primer mes completo. Una tarifa del proveedor que ya no se aplique no debe convertirse en un objetivo recurrente del hogar. Un coste continuo de cuidados o transporte no debe permanecer oculto en una categoría de adopción puntual.
 
-## Cómo encaja Expense Budget Tracker
+## Cómo encaja Nentaf
 
-Las [funciones de Expense Budget Tracker](/es/features/) cubren la parte de registro de un **presupuesto de adopción**:
+Las [funciones de Nentaf](/es/features/) cubren la parte de registro de un **presupuesto de adopción**:
 
 - registros manuales de ingresos, gastos y transferencias
 - importes mensuales previstos y reales por categoría

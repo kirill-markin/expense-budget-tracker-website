@@ -56,7 +56,7 @@ I would build the first draft from the real family calendar:
 
 If the spending is scattered across several cards or accounts, importing the history is a lot faster than rebuilding it from memory:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 You do not need a perfect reconstruction. You need a version that stops flattering the month.
 
@@ -116,7 +116,7 @@ That sounds small, but it fixes a common budget problem. If necessary childcare 
 
 If variable categories already tend to wander in your budget, this is the related mechanics article:
 
-- [How to Budget Variable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/)
+- [How to Budget Variable Expenses in 2026](https://nentaf.com/blog/how-to-budget-variable-expenses/)
 
 ## School breaks and summer care should be planned before they feel urgent
 
@@ -138,11 +138,11 @@ If school is out for 10 weeks and your current arrangements cover only 6, the bu
 
 If timing is the part that keeps slipping, put those due dates somewhere visible:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 And if you want camp fees and break programs to stop punching one month at a time, fund them gradually:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## New to daycare? Build the first estimate from the full care week
 
@@ -193,9 +193,9 @@ If sick days, early-release coverage, or closure days keep happening, that is ch
 
 The monthly bill is only part of the story. Registration fees, camp deposits, and school-break programs are usually what make the annual total drift upward.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because the useful part is not some childcare-only module. It is the budgeting structure:
+[Nentaf](https://nentaf.com/features/) fits this workflow because the useful part is not some childcare-only module. It is the budgeting structure:
 
 - separate categories for daycare, babysitters, camps, and school-break care
 - planned amounts versus actual spending so seasonal spikes stay visible

@@ -175,7 +175,7 @@ Project the formula by actual provider, payroll, and expected deposit date. The 
 
 The paycheck deduction, provider payment, and reimbursement belong to one benefits workflow. In the bank ledger, they are three separate facts.
 
-Use this model in Expense Budget Tracker:
+Use this model in Nentaf:
 
 | Event | Ledger entry |
 | --- | --- |
@@ -208,7 +208,7 @@ Keep a separate claim log with:
 - approved but unpaid amount
 - claim deadline and documentation status
 
-Expense Budget Tracker handles the cash ledger. It does not decide eligibility, submit claims, store claim documents, or reconcile an administrator's claim balance automatically. [How to Track Reimbursable Expenses in 2026](/blog/how-to-track-reimbursable-expenses/) explains the same ledger pattern for other reimbursements.
+Nentaf handles the cash ledger. It does not decide eligibility, submit claims, store claim documents, or reconcile an administrator's claim balance automatically. [How to Track Reimbursable Expenses in 2026](/blog/how-to-track-reimbursable-expenses/) explains the same ledger pattern for other reimbursements.
 
 ## One household means one coordination sheet
 
@@ -262,9 +262,9 @@ Put the service deadline and submission deadline on the calendar as separate dat
 
 A normal [monthly budget review](/blog/how-to-do-a-monthly-budget-review/) can cover balances and category totals. Keep this benefits reconciliation open until every contribution, claim, reimbursement, and deadline is settled.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) keeps the cash-flow side auditable:
+[Nentaf](/features/) keeps the cash-flow side auditable:
 
 - record actual net pay, provider payments, and reimbursements as separate ledger entries
 - keep dependent care in a consistent category

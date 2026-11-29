@@ -9,12 +9,12 @@ keywords:
   - "app de presupuesto autoalojada"
   - "app de presupuesto sin vincular el banco"
   - "alternativa a la negociación de facturas de Rocket Money"
-  - "Rocket Money vs Expense Budget Tracker"
+  - "Rocket Money vs Nentaf"
 ---
 
 Una exportación de Rocket Money contiene las transacciones incluidas después de elegir un periodo y aplicar los filtros. No demuestra que todas las operaciones contabilizadas por el banco o el emisor de la tarjeta hayan llegado a la app. Para comprobarlo, hay que comparar un periodo cerrado con los extractos definitivos.
 
-Esta diferencia importa más que una larga lista de funciones. Rocket Money reúne cuentas conectadas, detección de cargos recurrentes, presupuestos personales y servicios que pueden cancelar suscripciones o negociar facturas. Expense Budget Tracker es un libro mayor de código abierto que puedes autoalojar, inspeccionar y consultar mediante agentes o SQL restringido. No sustituye la capa de servicios de Rocket Money.
+Esta diferencia importa más que una larga lista de funciones. Rocket Money reúne cuentas conectadas, detección de cargos recurrentes, presupuestos personales y servicios que pueden cancelar suscripciones o negociar facturas. Nentaf es un libro mayor de código abierto que puedes autoalojar, inspeccionar y consultar mediante agentes o SQL restringido. No sustituye la capa de servicios de Rocket Money.
 
 Esta **alternativa a Rocket Money en 2026** tiene sentido si el control del libro mayor y de su infraestructura compensa el trabajo de introducir o revisar las transacciones. Si lo principal es localizar suscripciones y obtener ayuda para gestionarlas, Rocket Money probablemente sea la mejor opción.
 
@@ -24,13 +24,13 @@ Esta **alternativa a Rocket Money en 2026** tiene sentido si el control del libr
 
 Mantén Rocket Money si la sincronización de cuentas, la detección de cargos recurrentes, la cancelación de suscripciones, la negociación de facturas, las herramientas de crédito, el seguimiento del patrimonio neto o el ahorro automatizado resuelven tareas que tu hogar no haría de forma constante por su cuenta. El plan gratuito incluye funciones básicas como el seguimiento de suscripciones, los presupuestos y los recordatorios de facturas. Premium añade cancelaciones y más opciones de personalización y automatización ([guía de precios de Rocket Money](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost)).
 
-Prueba [Expense Budget Tracker](/features/) si necesitas un libro mayor auditable que conserve la moneda original, saldos calculados a partir de los apuntes, transferencias como movimientos propios, un espacio de trabajo compartido, un conector MCP con OAuth, acceso directo mediante Agent API o un despliegue Docker/Postgres bajo tu control. El autoalojamiento es gratuito y la versión gestionada en la nube es [gratuita durante la beta](/pricing/).
+Prueba [Nentaf](/features/) si necesitas un libro mayor auditable que conserve la moneda original, saldos calculados a partir de los apuntes, transferencias como movimientos propios, un espacio de trabajo compartido, un conector MCP con OAuth, acceso directo mediante Agent API o un despliegue Docker/Postgres bajo tu control. El autoalojamiento es gratuito y la versión gestionada en la nube es [gratuita durante la beta](/pricing/).
 
-La contrapartida es clara. Expense Budget Tracker no ofrece conexión bancaria, detección automática de suscripciones, servicio de cancelación, negociación de facturas, control de crédito ni ahorro automatizado. Tampoco permite importar Rocket Money con un solo clic. Las transacciones se introducen manualmente en la web o mediante un proceso con archivos que ejecuta un agente externo en terminal y que después revisas.
+La contrapartida es clara. Nentaf no ofrece conexión bancaria, detección automática de suscripciones, servicio de cancelación, negociación de facturas, control de crédito ni ahorro automatizado. Tampoco permite importar Rocket Money con un solo clic. Las transacciones se introducen manualmente en la web o mediante un proceso con archivos que ejecuta un agente externo en terminal y que después revisas.
 
-## Rocket Money vs. Expense Budget Tracker
+## Rocket Money vs. Nentaf
 
-| Decisión | Rocket Money | Expense Budget Tracker |
+| Decisión | Rocket Money | Nentaf |
 | --- | --- | --- |
 | Función principal | Centro de finanzas personales conectado, con gastos, presupuestos, cargos recurrentes y servicios opcionales con asistencia humana | Libro mayor y presupuesto mensual que compara lo planificado con lo real, con control explícito sobre los datos y el despliegue |
 | Registro de transacciones | Sincroniza cuentas financieras vinculadas de EE. UU.; Premium también admite transacciones manuales, solo desde el móvil | Entrada manual en la web o proceso supervisado con archivos mediante un agente externo en terminal; sin conexión bancaria |
@@ -43,29 +43,29 @@ La contrapartida es clara. Expense Budget Tracker no ofrece conexión bancaria, 
 | Moneda y disponibilidad | Disponible para usuarios que se encuentren en EE. UU. y utilicen bancos estadounidenses | Conserva cada apunte en su moneda original y lo convierte a la moneda de informes del espacio de trabajo al consultarlo |
 | Alojamiento y acceso | Producto de consumo gestionado y alojado en la nube; Premium permite exportar transacciones de periodos seleccionados | Nube gestionada o autoalojamiento de código abierto, conector MCP alojado con OAuth y SQL restringido con autenticación mediante ApiKey |
 
-Rocket Money destaca claramente en automatización y servicios. Expense Budget Tracker encaja mejor cuando el registro financiero debe poder inspeccionarse o quedar disponible para software personalizado.
+Rocket Money destaca claramente en automatización y servicios. Nentaf encaja mejor cuando el registro financiero debe poder inspeccionarse o quedar disponible para software personalizado.
 
 Por eso, presentarlo como una **alternativa de código abierto a Rocket Money** sin más puede inducir a error. Es una alternativa a su registro de transacciones y a su capa presupuestaria, no un clon de código abierto de los servicios de suscripción, negociación, crédito y ahorro que los acompañan.
 
-El ámbito de Rocket Money también es concreto: está disponible para usuarios que se encuentren en Estados Unidos y utilicen bancos estadounidenses ([compatibilidad con bancos internacionales](https://help.rocketmoney.com/en/articles/79778-does-rocket-money-support-international-banks)). Expense Budget Tracker permite guardar cuentas en su moneda original, pero eso no crea una conexión con bancos internacionales. De hecho, no se conecta a ningún banco.
+El ámbito de Rocket Money también es concreto: está disponible para usuarios que se encuentren en Estados Unidos y utilicen bancos estadounidenses ([compatibilidad con bancos internacionales](https://help.rocketmoney.com/en/articles/79778-does-rocket-money-support-international-banks)). Nentaf permite guardar cuentas en su moneda original, pero eso no crea una conexión con bancos internacionales. De hecho, no se conecta a ningún banco.
 
 ## Cada producto resuelve un trabajo distinto
 
 Rocket Money parte de las cuentas financieras conectadas. Localiza transacciones, categoriza gastos, identifica cargos recurrentes y convierte algunos hallazgos en acciones. Los usuarios del plan gratuito pueden ver y seguir sus suscripciones. Los miembros Premium pueden pedir a Rocket Money que las cancele, aunque algunos proveedores no son compatibles y exigen una cancelación directa ([instrucciones para cancelar suscripciones](https://help.rocketmoney.com/en/articles/934402-how-do-i-cancel-a-subscription-on-rocket-money)).
 
-Expense Budget Tracker parte de los apuntes del libro mayor. Cada movimiento contabilizado pertenece a una cuenta, conserva su moneda original y modifica el saldo acumulado. Una cuadrícula mensual compara el plan con los importes reales calculados a partir del libro mayor. El dinero que pasa entre dos cuentas propias se registra como transferencia, no como un nuevo ingreso o gasto.
+Nentaf parte de los apuntes del libro mayor. Cada movimiento contabilizado pertenece a una cuenta, conserva su moneda original y modifica el saldo acumulado. Una cuadrícula mensual compara el plan con los importes reales calculados a partir del libro mayor. El dinero que pasa entre dos cuentas propias se registra como transferencia, no como un nuevo ingreso o gasto.
 
 Este modelo sirve para responder preguntas a partir del registro, inspeccionar el esquema o construir un proceso alrededor de los datos. El conector MCP alojado utiliza OAuth en el navegador. La Agent API directa utiliza una ApiKey de larga duración, selección del espacio de trabajo, inspección del esquema, consultas de lectura restringidas y sentencias de escritura aprobadas. La [guía de configuración para agentes](/docs/agent-setup/) explica este acceso.
 
 Pero un libro mayor no se convierte por ello en un servicio de suscripciones. Un cargo recurrente de Netflix puede estar bien categorizado como gasto y, aun así, no contener información sobre el titular, las condiciones de renovación, el estado de la cancelación o la fecha en la que termina el servicio. Guarda esos datos en un registro de renovaciones aparte; la [guía para controlar suscripciones](/blog/how-to-track-subscriptions/) propone una estructura práctica.
 
-El mismo límite se aplica a la negociación de facturas. Expense Budget Tracker no es una **alternativa a la negociación de facturas de Rocket Money** entendida como servicio. Cuando una negociación tiene éxito, Rocket Money cobra entre el 35 % y el 60 % del ahorro del primer año; el usuario elige el porcentaje dentro de ese intervalo ([precios y comisiones de negociación de Rocket Money](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost)). Un libro mayor puede mostrar cuánto cobraba el proveedor antes y después. No puede llamarlo ni negociar la tarifa.
+El mismo límite se aplica a la negociación de facturas. Nentaf no es una **alternativa a la negociación de facturas de Rocket Money** entendida como servicio. Cuando una negociación tiene éxito, Rocket Money cobra entre el 35 % y el 60 % del ahorro del primer año; el usuario elige el porcentaje dentro de ese intervalo ([precios y comisiones de negociación de Rocket Money](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost)). Un libro mayor puede mostrar cuánto cobraba el proveedor antes y después. No puede llamarlo ni negociar la tarifa.
 
 ## Vincular el banco ahorra trabajo, pero también define por dónde pasan los datos
 
 Rocket Money utiliza Plaid para la mayoría de las conexiones y Akoya para Fidelity. Según Rocket Money, no recibe ni almacena las credenciales de acceso al banco; los datos de las cuentas conectadas se alojan en la nube y se cifran tanto en tránsito como en reposo ([seguridad de Rocket Money](https://www.rocketmoney.com/security)). No vincular un banco no debe presentarse como una forma de escapar de un producto intrínsecamente inseguro.
 
-La elección real es operativa. Con Rocket Money, los datos llegan con mucho menos trabajo rutinario. Con Expense Budget Tracker, tú eliges el archivo de origen y el periodo, pero alguien debe introducir o importar las filas y conciliar el resultado.
+La elección real es operativa. Con Rocket Money, los datos llegan con mucho menos trabajo rutinario. Con Nentaf, tú eliges el archivo de origen y el periodo, pero alguien debe introducir o importar las filas y conciliar el resultado.
 
 El autoalojamiento cambia dónde terminan los datos, no todos los sistemas por los que pasan. Tú te haces cargo del acceso al servidor, las copias de seguridad de Postgres, las actualizaciones, las credenciales y la recuperación. Si un agente externo en terminal o un proveedor de IA procesa un extracto, sigue formando parte de ese recorrido aunque el libro mayor se ejecute en tu servidor. La [guía sobre apps de presupuesto sin vincular el banco](/blog/budget-app-without-bank-linking/) explica esta contrapartida sin asumir que trabajar con archivos manuales sea automáticamente privado.
 
@@ -77,7 +77,7 @@ Rocket Money ofrece un plan gratuito y otro Premium. A 30 de agosto de 2026, su 
 
 La negociación de facturas lleva aparte una comisión condicionada al éxito. Puede compensar si el ahorro negociado supera tanto esa comisión como el valor del tiempo que habrías dedicado a negociar por tu cuenta. Consulta las condiciones vigentes antes de enviar una factura.
 
-La edición autoalojada de Expense Budget Tracker es gratuita e incluye el código fuente. El alojamiento en la nube también es gratuito durante la beta, con todas las funciones activadas. Una comparación de costes justa debe sumar el servidor, las copias de seguridad, el mantenimiento y el tiempo de revisión de los archivos. «Autoalojamiento gratuito» describe el precio del software, no una rutina financiera sin esfuerzo.
+La edición autoalojada de Nentaf es gratuita e incluye el código fuente. El alojamiento en la nube también es gratuito durante la beta, con todas las funciones activadas. Una comparación de costes justa debe sumar el servidor, las copias de seguridad, el mantenimiento y el tiempo de revisión de los archivos. «Autoalojamiento gratuito» describe el precio del software, no una rutina financiera sin esfuerzo.
 
 ## El CSV sirve como prueba, no como copia de seguridad completa
 
@@ -104,7 +104,7 @@ Esta distinción es la base de una migración segura. Un CSV impecable aún pued
 
 Rocket Money no considera que todos los depósitos sean ingresos. Su guía actual separa de los ingresos las transferencias internas y los reembolsos de compras, facturas y gastos de empresa ([guía sobre transacciones de ingresos](https://help.rocketmoney.com/en/articles/3584528-fixing-your-income-transactions)). Respeta esa distinción en lugar de convertir cualquier importe positivo en ingreso.
 
-| Evidencia en Rocket Money | Tratamiento en Expense Budget Tracker | Qué comprobar en otra fuente |
+| Evidencia en Rocket Money | Tratamiento en Nentaf | Qué comprobar en otra fuente |
 | --- | --- | --- |
 | Compra contabilizada | Un apunte de gasto en la cuenta desde la que se pagó, en la moneda de origen | Fecha del extracto, importe, comercio y si está duplicada |
 | Nómina u otro ingreso externo | Un apunte de ingreso en la cuenta receptora | Que el depósito sea realmente un ingreso y no una transferencia o un reembolso |
@@ -122,7 +122,7 @@ Antes de clasificar filas como transferencias, define qué cuentas quedan dentro
 
 ## Prueba un único periodo cerrado
 
-Expense Budget Tracker no permite importar Rocket Money con un solo clic, así que mantén Rocket Money activo durante la prueba piloto. Un periodo de extracto ya cerrado es lo bastante amplio como para descubrir fallos de conexión, duplicados, devoluciones, transferencias y categorías mal asignadas, pero sigue siendo lo bastante pequeño para revisarlo a mano.
+Nentaf no permite importar Rocket Money con un solo clic, así que mantén Rocket Money activo durante la prueba piloto. Un periodo de extracto ya cerrado es lo bastante amplio como para descubrir fallos de conexión, duplicados, devoluciones, transferencias y categorías mal asignadas, pero sigue siendo lo bastante pequeño para revisarlo a mano.
 
 ### 1. Conserva la información de Rocket Money antes de cambiar nada
 
@@ -201,7 +201,7 @@ Elige Rocket Money si quieres:
 - funciones de patrimonio neto, crédito, Financial Goals, ahorro automatizado o cuentas compartidas
 - un producto de consumo estadounidense gestionado, en lugar de operar software financiero
 
-Elige Expense Budget Tracker si necesitas:
+Elige Nentaf si necesitas:
 
 - una **app de presupuesto autoalojada** y de código abierto, o la versión gestionada del mismo modelo de libro mayor
 - una [app de presupuesto sin vincular el banco](/blog/budget-app-without-bank-linking/)
@@ -214,4 +214,4 @@ Algunos hogares pueden decidir, con razón, conservar ambos: Rocket Money para l
 
 Esta comparación es educativa y no constituye asesoramiento financiero personalizado. Antes de mover dinero o eliminar datos, comprueba los precios actuales, los requisitos de los servicios, las condiciones de seguridad, el tratamiento fiscal y las consecuencias del cierre de cuentas en tu situación.
 
-La opción más segura no consiste en cambiar de golpe. [Abre Expense Budget Tracker](https://app.expense-budget-tracker.com/) junto a Rocket Money, traslada un periodo cerrado y conserva tanto los procesos anteriores como los justificantes originales hasta que las cifras coincidan.
+La opción más segura no consiste en cambiar de golpe. [Abre Nentaf](https://app.nentaf.com/) junto a Rocket Money, traslada un periodo cerrado y conserva tanto los procesos anteriores como los justificantes originales hasta que las cifras coincidan.

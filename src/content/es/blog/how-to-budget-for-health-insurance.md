@@ -212,9 +212,9 @@ Esta configuración responde rápido a preguntas útiles:
 
 Si mantienes todo esto dentro de un único cajón llamado `médico`, pierdes justo la señal que necesitabas.
 
-## Dónde encaja Expense Budget Tracker de forma natural
+## Dónde encaja Nentaf de forma natural
 
-[Expense Budget Tracker](/es/) encaja bien aquí porque el seguro médico es mitad problema de categorías y mitad problema de flujo de caja.
+[Nentaf](/es/) encaja bien aquí porque el seguro médico es mitad problema de categorías y mitad problema de flujo de caja.
 
 La ventaja práctica es que puedes mantener:
 

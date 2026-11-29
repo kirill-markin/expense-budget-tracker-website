@@ -1,6 +1,6 @@
 ---
 title: "Claude Code로 지출 관리하기: 연결, 거래 내역 가져오기, 잔액 대사"
-description: "링크 하나로 Claude Code를 Expense Budget Tracker에 연결하세요. 가져올 거래를 미리 보고 승인한 다음 은행 연동 없이 잔액을 대조하고 예산을 수정할 수 있습니다."
+description: "링크 하나로 Claude Code를 Nentaf에 연결하세요. 가져올 거래를 미리 보고 승인한 다음 은행 연동 없이 잔액을 대조하고 예산을 수정할 수 있습니다."
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ keywords:
 
 Claude Code로 지출을 관리할 때는 두 가지를 확인해야 합니다. 장부에 기록한 입출금으로 은행 잔액이 계산되는지, 카테고리가 검토한 명세서 내역과 맞는지 확인하세요. 파일 읽기, 계산, API 호출은 Claude Code가 맡을 수 있습니다. 계좌와 카테고리는 직접 고르고, 기록할 내용을 검토한 뒤 그 변경을 승인하세요.
 
-이 방식에서는 Expense Budget Tracker가 은행 연결을 유지하거나 명세서 파일을 직접 받아 주지 않습니다. 명세서를 직접 내보내 Claude Code가 읽을 수 있는 곳에 두고, 승인한 기록만 관리형 에이전트 API로 보내세요. 은행 계좌에 상시 접근 권한을 주고 싶지 않다면 [은행 연동 없이 쓰는 예산 앱(영어)](/blog/budget-app-without-bank-linking/)에서 장단점을 더 살펴볼 수 있습니다.
+이 방식에서는 Nentaf가 은행 연결을 유지하거나 명세서 파일을 직접 받아 주지 않습니다. 명세서를 직접 내보내 Claude Code가 읽을 수 있는 곳에 두고, 승인한 기록만 관리형 에이전트 API로 보내세요. 은행 계좌에 상시 접근 권한을 주고 싶지 않다면 [은행 연동 없이 쓰는 예산 앱(영어)](/blog/budget-app-without-bank-linking/)에서 장단점을 더 살펴볼 수 있습니다.
 
 ![모자이크 복원가가 수평을 유지하는 황동 저울 옆에서 테라코타 띠에 잘못 놓인 파란 타일을 들어 올리는 모습](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Anthropic의 [공식 빠른 시작 가이드(영어)](https://code.claude.com/do
 명세서가 있는 디렉터리에서 `claude`를 실행하거나, 현재 환경에서 지원되는 방식으로 해당 디렉터리에 대한 접근 권한을 부여하세요. 그런 다음 아래 프롬프트를 붙여 넣으세요.
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-[앱 도메인의 에이전트 연결 링크](https://app.expense-budget-tracker.com/api/agent)는 서비스의 최신 연결 정보를 반환합니다. 현재 API 기본 주소는 `https://api.expense-budget-tracker.com/v1/`이며, 인증과 SQL 작업에 필요한 URL도 함께 제공됩니다. 앱 도메인 링크를 붙여 넣으면 Claude Code가 내부 호출 순서를 미리 정해 두지 않고 서비스가 반환한 URL을 따를 수 있습니다.
+[앱 도메인의 에이전트 연결 링크](https://app.nentaf.com/api/agent)는 서비스의 최신 연결 정보를 반환합니다. 현재 API 기본 주소는 `https://api.nentaf.com/v1/`이며, 인증과 SQL 작업에 필요한 URL도 함께 제공됩니다. 앱 도메인 링크를 붙여 넣으면 Claude Code가 내부 호출 순서를 미리 정해 두지 않고 서비스가 반환한 URL을 따를 수 있습니다.
 
 가입과 로그인에 같은 이메일 인증 절차를 사용합니다. 8자리 인증 코드를 알려 주면 Claude Code가 장기간 유효한 `ApiKey`를 받습니다. 버전 관리에서 제외한 비밀 정보 파일처럼 구체적인 저장 위치를 정하고 승인하세요. 키를 `CLAUDE.md`에 넣거나 저장소에 커밋하면 안 됩니다. 인증과 워크스페이스 설정 순서는 [AI 에이전트 설정](/ko/docs/agent-setup/)에 나와 있습니다.
 
@@ -55,7 +55,7 @@ workspace. Do not write financial data.
 | | 에이전트 API를 사용하는 Claude Code | MCP를 사용하는 Claude 또는 Claude Desktop |
 |---|---|---|
 | 적합한 작업 | 로컬 파일을 읽고 HTTP를 직접 호출하는 터미널 작업 | MCP를 지원하는 Claude 클라이언트에서의 대화 |
-| 시작 주소 | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| 시작 주소 | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | 인증 | 이메일 일회용 인증 코드 확인 후 장기간 유효한 `ApiKey` 발급 | 브라우저 OAuth |
 | 데이터 접근 | API 안내 응답에서 조회 및 실행 엔드포인트를 제공 | `sql_query` 및 선택 사항인 `sql_execute` 도구 |
 | 명세서 접근 | 해당 Claude Code 세션에서 접근할 수 있는 파일과 디렉터리 | 원격 커넥터는 로컬 파일 접근 기능을 제공하지 않음 |
@@ -64,7 +64,7 @@ workspace. Do not write financial data.
 
 두 가지를 더 확인하세요.
 
-- 모델 제공업체의 데이터 처리는 Expense Budget Tracker의 API 및 저장소와 별개입니다. 명세서 데이터를 공유하기 전에 [Claude Code 데이터 사용 문서(영어)](https://code.claude.com/docs/en/data-usage)와 현재 설정한 모델 제공업체의 약관을 확인하세요.
+- 모델 제공업체의 데이터 처리는 Nentaf의 API 및 저장소와 별개입니다. 명세서 데이터를 공유하기 전에 [Claude Code 데이터 사용 문서(영어)](https://code.claude.com/docs/en/data-usage)와 현재 설정한 모델 제공업체의 약관을 확인하세요.
 - [자체 호스팅 가이드](/ko/docs/self-hosting/)의 로컬 Docker Compose 구성은 웹 앱, 인증 서비스, 데이터베이스, 환율 작업 프로세스를 실행합니다. 여기서 사용하는 관리형 에이전트 API는 제공하지 않습니다. 저장소에 있는 AWS 배포 구성은 별도이며 프로그램용 공개 API를 포함합니다.
 
 ## 가져올 범위를 정확히 정하기
@@ -85,9 +85,9 @@ Claude Code에 다음 여섯 가지 정보를 알려 주세요.
 재무 작업 디렉터리의 로컬 `CLAUDE.md`에는 다음 규칙을 넣어 둘 수 있습니다.
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ read. Report any stored value that differs from the approved proposal.
 
 명세서마다 이 순서를 유지하세요.
 
-1. `https://app.expense-budget-tracker.com/api/agent`에서 시작해 API 안내 응답의 지시를 따릅니다.
+1. `https://app.nentaf.com/api/agent`에서 시작해 API 안내 응답의 지시를 따릅니다.
 2. 사용자 계정 정보를 불러오고 워크스페이스를 확인한 뒤 현재 스키마를 살펴봅니다.
 3. Claude Code가 읽을 수 있는 명세서 하나를 지정하고 잔액과 기간의 기준을 명확히 알려 줍니다.
 4. 같은 기간의 장부 항목을 조회하고 가져올 내역 전체의 미리보기를 만듭니다.

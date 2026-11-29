@@ -94,7 +94,7 @@ keywords:
 
 إذا كنت تحتاج إلى تفصيل أوسع لجانب الانتقال، فهذه المقالة تتوسع أكثر:
 
-- [كيف تضع ميزانية لمصاريف الانتقال في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-for-moving-expenses/)
+- [كيف تضع ميزانية لمصاريف الانتقال في 2026](https://nentaf.com/ar/blog/how-to-budget-for-moving-expenses/)
 
 الفكرة بسيطة: لا تقارن زيادة شهرية في الإيجار بانتقال متخيَّل وكأنه مجاني.
 
@@ -120,8 +120,8 @@ keywords:
 
 إذا كنت تريد طريقة أوضح لرؤية ما إذا كان السكن يبتلع بقية الميزانية، فهذه الأدلة المرتبطة مفيدة:
 
-- [كيف تستخدم قاعدة ميزانية 50/30/20 في 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-the-50-30-20-budget-rule/)
-- [كيف تسبق ميزانيتك بشهر في 2026](https://expense-budget-tracker.com/ar/blog/how-to-get-a-month-ahead/)
+- [كيف تستخدم قاعدة ميزانية 50/30/20 في 2026](https://nentaf.com/ar/blog/how-to-use-the-50-30-20-budget-rule/)
+- [كيف تسبق ميزانيتك بشهر في 2026](https://nentaf.com/ar/blog/how-to-get-a-month-ahead/)
 
 ## أعد بناء الشهر بهذا الترتيب
 
@@ -190,7 +190,7 @@ keywords:
 
 ولهذا من المفيد أن تربط إعادة كتابة بند الإيجار بهذا الدليل:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## الخطأ هو السحب من الفئات المستقرة التي كانت تؤدي عملًا حقيقيًا
 
@@ -214,7 +214,7 @@ keywords:
 
 إذا كنت فعلًا تحتاج إلى نسخة مؤقتة أكثر تقشفًا من الشهر، فاستخدم خطة متعمدة ومخففة:
 
-- [كيف تضع ميزانية بالحد الأدنى في 2026](https://expense-budget-tracker.com/ar/blog/how-to-make-a-bare-bones-budget/)
+- [كيف تضع ميزانية بالحد الأدنى في 2026](https://nentaf.com/ar/blog/how-to-make-a-bare-bones-budget/)
 
 ## يصبح الأمر أسهل عندما تظهر زيادة الإيجار داخل النظام نفسه الذي ترى فيه الأرصدة والتحويلات
 
@@ -230,7 +230,7 @@ keywords:
 
 وهذا إعداد ضعيف لأي **ميزانية تجديد عقد الإيجار**.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لهذا المسار العملي لأن تغيّر الإيجار لا يحتاج إلى أن يبقى نظريًا:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لهذا المسار العملي لأن تغيّر الإيجار لا يحتاج إلى أن يبقى نظريًا:
 
 - حدّث فئة السكن في شبكة الميزانية
 - قارن بين المخطط والفعل بعد أول شهر من التجديد
@@ -241,7 +241,7 @@ keywords:
 
 إذا كان جانب السكن المشترك مهمًا أيضًا، فهذه المقالة مرتبطة مباشرة:
 
-- [كيف تقسّم الإيجار والمرافق مع زملاء السكن في 2026](https://expense-budget-tracker.com/ar/blog/how-to-split-rent-and-utilities-with-roommates/)
+- [كيف تقسّم الإيجار والمرافق مع زملاء السكن في 2026](https://nentaf.com/ar/blog/how-to-split-rent-and-utilities-with-roommates/)
 
 ## سير عمل بسيط للشهر الذي يسبق بدء الإيجار الجديد
 
@@ -274,9 +274,9 @@ keywords:
 
 إذا كنت تريد إعادة بناء **ميزانية ارتفاع تكاليف السكن** من دون الغرق في تنظيف الجداول، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اطّلع على المزايا](https://expense-budget-tracker.com/ar/features/)
-- [افتح التطبيق](https://app.expense-budget-tracker.com/)
-- [اقرأ دليل إعداد الوكيل](https://expense-budget-tracker.com/ar/docs/agent-setup/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اطّلع على المزايا](https://nentaf.com/ar/features/)
+- [افتح التطبيق](https://app.nentaf.com/)
+- [اقرأ دليل إعداد الوكيل](https://nentaf.com/ar/docs/agent-setup/)
 
 أفضل وقت لمعالجة زيادة الإيجار هو قبل أن يبدأ العقد الجديد في تلقينك الدرس عبر رصيد الحساب الجاري.

@@ -105,7 +105,7 @@ While the question is open, preserve the actual posted amounts and note what rem
 
 ## Put the evidence into your budget
 
-In Expense Budget Tracker, a merchant refund is a positive `spend` entry in the original purchase category, using the actual receiving account, currency, and posting time. The [refund recording guide](/blog/how-to-track-refunds-in-your-budget/) covers the exact sign convention and refunds across months.
+In Nentaf, a merchant refund is a positive `spend` entry in the original purchase category, using the actual receiving account, currency, and posting time. The [refund recording guide](/blog/how-to-track-refunds-in-your-budget/) covers the exact sign convention and refunds across months.
 
 You can enter the movements manually and use multi-currency reporting to review the totals. The product doesn't automatically match refunds to purchases. Compare the worksheet yourself, or review an agent's proposed entries against the source documents before approving a write. Match any entry already in your budget to the evidence before adding another copy.
 

@@ -45,7 +45,7 @@ With a **budget weekly income** setup, the trick is not guessing what might come
 
 If your income amount is actually unstable, this companion guide is a better fit:
 
-- [How to Budget With Irregular Income in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
+- [How to Budget With Irregular Income in 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
 
 ## The big mistake is turning one month into four tiny budgets
 
@@ -135,7 +135,7 @@ That is also why category tracking matters more than paycheck buckets alone. The
 
 If you want the category side in more detail, this one pairs well with weekly-pay budgeting:
 
-- [How to Manage a Personal Budget with Expense Categories](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [How to Manage a Personal Budget with Expense Categories](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## The weekly check-in should be short and slightly boring
 
@@ -183,9 +183,9 @@ That is one reason weekly pay can feel deceptively comfortable. The money shows 
 
 If you want a better home for those extra-paycheck months, these are the useful companion topics:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
-- [How to Track Credit Card Debt Payoff in 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Credit Card Debt Payoff in 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
 ## The budget should know the difference between spending and transfers
 
@@ -214,7 +214,7 @@ That is why I want a **weekly paycheck budget app** or workflow that keeps three
 
 If multiple accounts are already the stressful part, this article is the better side read:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## The real risk is spending like every Friday resets the month
 
@@ -234,8 +234,8 @@ This matters even more if you are using cards heavily for day-to-day spending. T
 
 If credit cards are part of what keeps distorting the month, start here too:
 
-- [How to Budget With Credit Cards in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
-- [How to Get Off the Credit Card Float in 2026](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/)
+- [How to Budget With Credit Cards in 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
+- [How to Get Off the Credit Card Float in 2026](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/)
 
 ## Weekly pay can help you get a month ahead, but only if the system stays monthly
 
@@ -255,11 +255,11 @@ That is anticipation, not buffer. Real buffer means next week's bills and part o
 
 If building that cushion is the main goal, this companion article goes deeper:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## Where Expense Budget Tracker can help
+## Where Nentaf can help
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits **how to budget when paid weekly** because it already covers the parts that usually break this kind of setup.
+[Nentaf](https://nentaf.com/) fits **how to budget when paid weekly** because it already covers the parts that usually break this kind of setup.
 
 Weekly-pay budgeting is not just about assigning Friday's money a job. It is about keeping one monthly plan connected to real balances and real movement.
 
@@ -292,4 +292,4 @@ Trust balances more than vibes.
 
 That is the version of **budgeting weekly paychecks** I would actually want to live with. It is simple enough to keep using in a normal month and honest enough to still work when the due dates bunch up and Friday suddenly feels farther away than it did on Tuesday.
 
-If you want to see that setup in practice, start with [Expense Budget Tracker](https://expense-budget-tracker.com/), take a look at the [features page](https://expense-budget-tracker.com/features/), or [view the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+If you want to see that setup in practice, start with [Nentaf](https://nentaf.com/), take a look at the [features page](https://nentaf.com/features/), or [view the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker).

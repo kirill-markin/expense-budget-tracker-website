@@ -241,9 +241,9 @@ Look for these before calling the new number "normal":
 
 If the bill keeps hitting from multiple accounts, or one person pays the utility while another handles rent and groceries, [How to Budget With Multiple Bank Accounts in 2026](/blog/how-to-budget-with-multiple-bank-accounts/) is the right cleanup guide. If the category and account balances no longer agree, read [How to Reconcile Your Budget With Your Bank Balance in 2026](/blog/how-to-reconcile-your-budget-with-your-bank-balance/).
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) helps here because a high electric bill is rarely just one number.
+[Nentaf](/features/) helps here because a high electric bill is rarely just one number.
 
 The practical job is to keep four things visible at once:
 

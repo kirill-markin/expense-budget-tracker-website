@@ -213,11 +213,11 @@ BLS and USDA are both pointing to the same broader reality in mid-2026: price pr
 
 If electricity, fuel, and summer household costs are the categories drifting, the more durable fix is to reprice the month and update the plan. [How to Budget for Utilities in 2026](/blog/how-to-budget-for-utilities/), [How to Budget for Higher Gas Prices in 2026](/blog/how-to-budget-for-higher-gas-prices/), and [How to Do a Spending Audit in 2026](/blog/how-to-do-a-spending-audit/) are more useful than another panic run for paper goods.
 
-## Where Expense Budget Tracker helps
+## Where Nentaf helps
 
 This kind of decision is easier when the budget shows timing and cash clearly instead of just category totals.
 
-[Expense Budget Tracker](/) is useful here for a few practical reasons:
+[Nentaf](/) is useful here for a few practical reasons:
 
 - you can keep a separate category for bulk household purchases instead of letting them distort groceries
 - the budget grid shows planned versus actual spending, which makes it easier to see whether a stock-up really saved money or just pulled spending forward

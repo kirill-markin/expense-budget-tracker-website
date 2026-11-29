@@ -68,7 +68,7 @@ keywords:
 
 אם שורת המצרכים צריכה לסחוב חצי מהבית, הרבה יותר קשה לסמוך עליה. המדריך המשלים הזה יעזור אם מבנה הקטגוריות עדיין מרגיש מעורפל:
 
-- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://expense-budget-tracker.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://nentaf.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 אחרי שהקטגוריה ברורה, עושים את החישוב הכי פשוט שיש.
 
@@ -276,9 +276,9 @@ keywords:
 
 אלא "התוכנית החודשית צריכה לכבד את הקצב השבועי".
 
-## מה Expense Budget Tracker עושה טוב בתקצוב מצרכים
+## מה Nentaf עושה טוב בתקצוב מצרכים
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד לשיטת העבודה הזאת, כי המוצר כבר כולל את החלקים שתקצוב מצרכים באמת צריך:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד לשיטת העבודה הזאת, כי המוצר כבר כולל את החלקים שתקצוב מצרכים באמת צריך:
 
 - טבלת תקציב חודשית עם קטגוריות הוצאה
 - השוואה בין מתוכנן לבפועל לפי קטגוריה

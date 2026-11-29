@@ -171,11 +171,11 @@ keywords:
 
 如果你想把银行卡或银行流水也一起整理进预算，这篇文章可以接着看：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 如果你的重点其实是隐私，不想做银行直连，那这篇也相关：
 
-- [2026 年不连银行的预算应用](https://expense-budget-tracker.com/zh/blog/budget-app-without-bank-linking/)
+- [2026 年不连银行的预算应用](https://nentaf.com/zh/blog/budget-app-without-bank-linking/)
 
 ## 每周核对一次，才能防止现金变成一笔糊涂账
 
@@ -213,11 +213,11 @@ keywords:
 
 如果你还在处理旅行分摊或共同支出，这篇文章也值得一起看：
 
-- [2026 年如何追踪共享旅行开销](https://expense-budget-tracker.com/zh/blog/how-to-track-shared-travel-expenses/)
+- [2026 年如何追踪共享旅行开销](https://nentaf.com/zh/blog/how-to-track-shared-travel-expenses/)
 
-## 为什么 Expense Budget Tracker 比多数预算工具更适合处理现金
+## 为什么 Nentaf 比多数预算工具更适合处理现金
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合用来处理**如何记录现金支出**这个问题，因为这套流程真正需要的几个部件，它本来就已经具备：
+[Nentaf](https://nentaf.com/zh/) 很适合用来处理**如何记录现金支出**这个问题，因为这套流程真正需要的几个部件，它本来就已经具备：
 
 - 独立的账户和余额
 - 账户之间的转账
@@ -247,10 +247,10 @@ keywords:
 
 如果你想找一种更干净的现金记录流程，又不想把自己的财务拆成几套互不相连的系统，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [打开应用](https://app.expense-budget-tracker.com/)
-- [阅读自托管指南](https://expense-budget-tracker.com/zh/docs/self-hosting/)
-- [阅读 API 文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [打开应用](https://app.nentaf.com/)
+- [阅读自托管指南](https://nentaf.com/zh/docs/self-hosting/)
+- [阅读 API 文档](https://nentaf.com/zh/docs/api/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)
 
 现金难记，从来不是因为数学难。

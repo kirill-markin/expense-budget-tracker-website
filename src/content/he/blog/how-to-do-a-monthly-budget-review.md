@@ -38,7 +38,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 זה כל הסיפור.
 
-אם היסטוריית התנועות שלכם עדיין מבולגנת, עדיף לעשות קודם ניקוי עמוק יותר. המדריך הזה מניח שהמערכת שלכם ברובה עובדת, ועכשיו צריכה שגרת סגירה חודשית יציבה. אם אתם צריכים קודם את שלב האבחון, התחילו עם [איך לעשות ביקורת הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-do-a-spending-audit/).
+אם היסטוריית התנועות שלכם עדיין מבולגנת, עדיף לעשות קודם ניקוי עמוק יותר. המדריך הזה מניח שהמערכת שלכם ברובה עובדת, ועכשיו צריכה שגרת סגירה חודשית יציבה. אם אתם צריכים קודם את שלב האבחון, התחילו עם [איך לעשות ביקורת הוצאות ב-2026](https://nentaf.com/he/blog/how-to-do-a-spending-audit/).
 
 ## מה לפתוח לפני שמתחילים
 
@@ -65,7 +65,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 אם הנתונים שלכם מפוזרים בין אפליקציות בנק, קובצי PDF וקובצי CSV, רכזו אותם קודם. זה נעשה הרבה יותר פשוט כשמשתמשים בתהליך ייבוא דפי חשבון במקום לנסות להרכיב את החודש מהזיכרון:
 
-- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## צ'קליסט לסקירת תקציב חודשית
 
@@ -92,9 +92,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 אם תזמון המשכורת ממשיך לעוות לכם את החודש, השתמשו במדריך שמתאים לקצב התשלום שלכם:
 
-- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-biweekly-paychecks/)
-- [איך לנהל תקציב עם משכורות שבועיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-weekly-paychecks/)
-- [איך לנהל תקציב עם משכורת חודשית ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-monthly-paychecks/)
+- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://nentaf.com/he/blog/how-to-budget-biweekly-paychecks/)
+- [איך לנהל תקציב עם משכורות שבועיות ב-2026](https://nentaf.com/he/blog/how-to-budget-weekly-paychecks/)
+- [איך לנהל תקציב עם משכורת חודשית ב-2026](https://nentaf.com/he/blog/how-to-budget-monthly-paychecks/)
 
 ### 3. יישבו את היתרות לפני שסומכים על סיכומי הקטגוריות
 
@@ -112,7 +112,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 אם חוסר ההתאמה עצמו הוא הבעיה, השתמשו במדריך המלא כאן:
 
-- [איך ליישב בין התקציב ליתרת הבנק שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [איך ליישב בין התקציב ליתרת הבנק שלכם ב-2026](https://nentaf.com/he/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 ### 4. הוציאו מהתמונה הוצאות שלא באמת שייכות לכאן
 
@@ -131,8 +131,8 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 מדריכים קשורים:
 
-- [איך לעקוב אחר החזרים בתקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-refunds-in-your-budget/)
-- [איך לעקוב אחרי הוצאות שמוחזרות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-reimbursable-expenses/)
+- [איך לעקוב אחר החזרים בתקציב ב-2026](https://nentaf.com/he/blog/how-to-track-refunds-in-your-budget/)
+- [איך לעקוב אחרי הוצאות שמוחזרות ב-2026](https://nentaf.com/he/blog/how-to-track-reimbursable-expenses/)
 
 ### 5. השוו בין המתוכנן לבפועל לפי קטגוריה
 
@@ -158,7 +158,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 אם הקטגוריות שלכם מעורפלות מדי בשביל להסביר התנהגות, תקנו את מערכת הקטגוריות לפני שאתם מתחילים לרדוף אחרי הרגלים:
 
-- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://expense-budget-tracker.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://nentaf.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ### 6. הפרידו בין פספוסים חד-פעמיים לדפוסים שחוזרים
 
@@ -196,9 +196,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 המשך מומלץ:
 
-- [איך לעקוב אחרי מנויים ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-subscriptions/)
-- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
-- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך לעקוב אחרי מנויים ב-2026](https://nentaf.com/he/blog/how-to-track-subscriptions/)
+- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
+- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ### 8. קבעו את המספרים של החודש הבא לפני שאתם סוגרים את הלשונית
 
@@ -215,7 +215,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 אם החודש הלך כל כך רע שאתם צריכים איפוס, המשיכו מכאן:
 
-- [איך לאפס את התקציב אחרי שהוצאתם יותר מדי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-reset-your-budget-after-overspending/)
+- [איך לאפס את התקציב אחרי שהוצאתם יותר מדי ב-2026](https://nentaf.com/he/blog/how-to-reset-your-budget-after-overspending/)
 
 ### 9. כתבו שלוש החלטות ותעצרו שם
 
@@ -280,9 +280,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 אם אחד מאלה נשמע מוכר, מצוין. זה רגיל. התיקון בדרך כלל קטן.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) שימושי במיוחד לסוג הזה של **סקירת תקציב חודשית**, כי כל עבודת סגירת החודש מרוכזת במקום אחד במקום בארבעה:
+[Nentaf](https://nentaf.com/he/) שימושי במיוחד לסוג הזה של **סקירת תקציב חודשית**, כי כל עבודת סגירת החודש מרוכזת במקום אחד במקום בארבעה:
 
 - קטגוריות והוצאה בפועל
 - יתרות חשבון
@@ -292,7 +292,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 השילוב הזה חשוב כי סקירות חודשיות מתחילות להסתבך כשההוצאות, היתרות והתכנון קדימה חיים בכלים נפרדים.
 
-זו גם התאמה טובה אם אתם לא רוצים למסור את נתוני הבנק שלכם למוצר סגור שלא באמת מסביר מה הוא עושה. Expense Budget Tracker הוא קוד פתוח, מאפשר אירוח עצמי, ומתאים לאנשים שמעדיפים ייבוא ויישוב מפורש על פני קישור בנק אוטומטי שמנסה לנחש מה קרה.
+זו גם התאמה טובה אם אתם לא רוצים למסור את נתוני הבנק שלכם למוצר סגור שלא באמת מסביר מה הוא עושה. Nentaf הוא קוד פתוח, מאפשר אירוח עצמי, ומתאים לאנשים שמעדיפים ייבוא ויישוב מפורש על פני קישור בנק אוטומטי שמנסה לנחש מה קרה.
 
 בפועל, זה אומר שאפשר לעבור על החודש, לנקות רעש, ולהגדיר את החודש הבא בלי לקפוץ בין אפליקציית בנק, גיליון וקובץ הערות רק כדי להבין למה המזומן נראה לא נכון.
 

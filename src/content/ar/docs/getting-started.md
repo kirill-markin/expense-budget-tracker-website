@@ -7,11 +7,11 @@ description: سجّل في النسخة السحابية أو هيّئ مثيل�
 
 أسرع طريقة للبدء هي استخدام النسخة السحابية المُدارة:
 
-1. افتح [app.expense-budget-tracker.com](https://app.expense-budget-tracker.com)
+1. افتح [app.nentaf.com](https://app.nentaf.com)
 2. سجّل باستخدام بريدك الإلكتروني عبر رمز تحقق يُرسَل إلى بريدك، من دون كلمة مرور
 3. ابدأ تتبّع مصروفاتك من داخل تطبيق الويب
-4. للعميل الذي يدعم MCP، أضف `https://mcp.expense-budget-tracker.com/mcp` وصرّح بالوصول في المتصفح
-5. لوكيل طرفية أو عميل HTTP مباشر، ابدأ من `GET https://api.expense-budget-tracker.com/v1/`
+4. للعميل الذي يدعم MCP، أضف `https://mcp.nentaf.com/mcp` وصرّح بالوصول في المتصفح
+5. لوكيل طرفية أو عميل HTTP مباشر، ابدأ من `GET https://api.nentaf.com/v1/`
 
 لا تحتاج إلى تثبيت أي شيء أو إعداد خادم. وتبقى بياناتك معزولة داخل Postgres بفضل سياسات الأمان على مستوى الصفوف الخاصة بكل مساحة عمل.
 
@@ -19,9 +19,9 @@ description: سجّل في النسخة السحابية أو هيّئ مثيل�
 
 يمكن استخدام الحساب المستضاف نفسه مع:
 
-- واجهة الويب على `https://app.expense-budget-tracker.com`
-- [موصّل MCP](/ar/docs/mcp-connector/) المستضاف على `https://mcp.expense-budget-tracker.com/mcp` مع التصريح عبر OAuth في المتصفح
-- [إعداد Agent API](/docs/agent-setup/) بدءًا من `GET https://api.expense-budget-tracker.com/v1/`، ثم طلبات HTTP مباشرة باستخدام `Authorization: ApiKey <key>`
+- واجهة الويب على `https://app.nentaf.com`
+- [موصّل MCP](/ar/docs/mcp-connector/) المستضاف على `https://mcp.nentaf.com/mcp` مع التصريح عبر OAuth في المتصفح
+- [إعداد Agent API](/docs/agent-setup/) بدءًا من `GET https://api.nentaf.com/v1/`، ثم طلبات HTTP مباشرة باستخدام `Authorization: ApiKey <key>`
 
 ## الاستضافة الذاتية
 

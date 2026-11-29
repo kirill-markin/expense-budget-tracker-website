@@ -190,9 +190,9 @@ If you want the bonus to reduce ongoing monthly stress, a good use is often gett
 
 That is also why [How to Get a Month Ahead in 2026](/blog/how-to-get-a-month-ahead/) is a strong follow-up if the real issue is paycheck timing rather than the size of the bonus itself.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) fits this workflow because bonus money is not just an "extra income" question. It is a planning and visibility question.
+[Nentaf](/features/) fits this workflow because bonus money is not just an "extra income" question. It is a planning and visibility question.
 
 The useful workflow inside the product is straightforward:
 
@@ -210,7 +210,7 @@ That matters because a bonus often touches several parts of the system at once:
 - debt payments may increase
 - future categories may need less pressure later
 
-Expense Budget Tracker is useful in that kind of month because the budget grid, account balances, transfers, and dashboards all live in the same model. You do not have to guess whether the bonus improved the month. You can see it.
+Nentaf is useful in that kind of month because the budget grid, account balances, transfers, and dashboards all live in the same model. You do not have to guess whether the bonus improved the month. You can see it.
 
 If you want the cleanup pass after the bonus month is over, [How to Do a Monthly Budget Review in 2026](/blog/how-to-do-a-monthly-budget-review/) is the right next read.
 

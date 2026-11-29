@@ -171,11 +171,11 @@ keywords:
 
 Для імпорту транзакцій також стане в пригоді цей матеріал:
 
-- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://nentaf.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Якщо ж основна проблема у приватності й ви не хочете взагалі під'єднувати банк, тоді варто прочитати і цей текст:
 
-- [Застосунок для бюджету без підключення банку у 2026 році](https://expense-budget-tracker.com/uk/blog/budget-app-without-bank-linking/)
+- [Застосунок для бюджету без підключення банку у 2026 році](https://nentaf.com/uk/blog/budget-app-without-bank-linking/)
 
 ## Щотижнева звірка не дає готівці перетворитися на фінансовий фольклор
 
@@ -213,11 +213,11 @@ keywords:
 
 А якщо ви ділите витрати в подорожі або інші спільні платежі, ось цей матеріал допоможе із суміжною проблемою:
 
-- [Як відстежувати спільні витрати в подорожі у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-shared-travel-expenses/)
+- [Як відстежувати спільні витрати в подорожі у 2026 році](https://nentaf.com/uk/blog/how-to-track-shared-travel-expenses/)
 
-## Чому Expense Budget Tracker підходить для цього краще за багато інших бюджетних застосунків
+## Чому Nentaf підходить для цього краще за багато інших бюджетних застосунків
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для сценарію **як відстежувати готівкові витрати**, тому що сам підхід до цього завдання вже потребує тих частин, навколо яких побудований продукт:
+[Nentaf](https://nentaf.com/uk/) добре підходить для сценарію **як відстежувати готівкові витрати**, тому що сам підхід до цього завдання вже потребує тих частин, навколо яких побудований продукт:
 
 - окремих рахунків і балансів
 - переказів між рахунками
@@ -249,10 +249,10 @@ keywords:
 
 Якщо вам потрібен практичний **застосунок для конвертного бюджету** без поділу всього фінансового життя на окремі системи, почніть тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Відкрити застосунок](https://app.expense-budget-tracker.com/)
-- [Прочитати гайд із self-hosting](https://expense-budget-tracker.com/uk/docs/self-hosting/)
-- [Прочитати довідник API](https://expense-budget-tracker.com/uk/docs/api/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Відкрити застосунок](https://app.nentaf.com/)
+- [Прочитати гайд із self-hosting](https://nentaf.com/uk/docs/self-hosting/)
+- [Прочитати довідник API](https://nentaf.com/uk/docs/api/)
 - [Переглянути код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 З готівкою складно не тому, що тут складна математика.

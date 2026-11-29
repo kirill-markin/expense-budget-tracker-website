@@ -234,9 +234,9 @@ keywords:
 
 如果系统只能展示过去已经发生的交易，很多操作压力就会比它本该出现的时间更晚地冒出来。
 
-## Expense Budget Tracker 能在哪些地方帮上忙
+## Nentaf 能在哪些地方帮上忙
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合用来处理**如何用多个银行账户做预算**这个问题，因为它已经覆盖了这类场景里最容易先失控的部分：
+[Nentaf](https://nentaf.com/zh/) 很适合用来处理**如何用多个银行账户做预算**这个问题，因为它已经覆盖了这类场景里最容易先失控的部分：
 
 - 跨账户查看真实余额
 - 将转账与消费分开处理
@@ -252,15 +252,15 @@ keywords:
 
 如果你家里更难处理的是时间安排，这篇配套文章也很适合一起看：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 如果真正的问题是分类预算和较大但可预期的计划性支出总是混在一起，这篇会更有帮助：
 
-- [2026 年如何追踪专项储备金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项储备金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 如果你的系统紧绷到每次发薪日都还是让人喘不过气，那就先从这里开始：
 
-- [2026 年如何在月光状态下做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年如何在月光状态下做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## 真正有用的原则
 
@@ -278,7 +278,7 @@ keywords:
 
 如果这正是你想要的系统，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能](https://expense-budget-tracker.com/zh/features/)
-- [打开应用](https://app.expense-budget-tracker.com/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能](https://nentaf.com/zh/features/)
+- [打开应用](https://app.nentaf.com/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

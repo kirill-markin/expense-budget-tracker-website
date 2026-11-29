@@ -155,7 +155,7 @@ keywords:
 
 如果收入来自其他币种，系统就应该保留原始交易本身的真实信息，只在报表层面做换算。如果你现在正是被这一点搞得预算越来越难看清，可以继续看这篇配套文章：
 
-- [2026 年外籍人士如何做多币种预算](https://expense-budget-tracker.com/zh/blog/multi-currency-budgeting-for-expats/)
+- [2026 年外籍人士如何做多币种预算](https://nentaf.com/zh/blog/multi-currency-budgeting-for-expats/)
 
 ## 只有自动化真的能减少杂务时，我才会在意它
 
@@ -177,7 +177,7 @@ keywords:
 
 如果你目前最大的痛点正是导入数据，也可以继续看这篇：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 如果是给不固定收入的人选预算工具，我会看什么
 
@@ -192,9 +192,9 @@ keywords:
 
 比起那些默认用户每个月都稳定领工资的理财应用，我更信任这种产品形态。
 
-## 为什么 Expense Budget Tracker 更适合这种场景
+## 为什么 Nentaf 更适合这种场景
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 之所以比很多消费级预算工具更适合**不固定收入预算**，是因为它本身的结构就更对路：
+[Nentaf](https://nentaf.com/zh/) 之所以比很多消费级预算工具更适合**不固定收入预算**，是因为它本身的结构就更对路：
 
 - 月度预算规划
 - 按账户追踪余额
@@ -204,7 +204,7 @@ keywords:
 
 这很重要，因为收入波动带来的往往不只是一个问题。它通常会同时带来三个问题：规划、时点和记账。如果这三件事分散在不同工具里，整套系统会很快变得脆弱。
 
-Expense Budget Tracker 则把这些事情放在同一个地方。
+Nentaf 则把这些事情放在同一个地方。
 
 ## 我最终总会回到这条规则
 

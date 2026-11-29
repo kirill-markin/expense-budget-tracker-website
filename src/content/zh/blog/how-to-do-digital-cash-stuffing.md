@@ -208,7 +208,7 @@ keywords:
 
 如果你想更深入理解这一层，这篇配套文章很适合一起看：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 数字信封预算不连接银行也能成立
 
@@ -227,7 +227,7 @@ keywords:
 
 如果你之所以关注这个方向，主要是因为隐私，这篇文章也值得一起看：
 
-- [2026 年不连接银行账户的预算应用](https://expense-budget-tracker.com/zh/blog/budget-app-without-bank-linking/)
+- [2026 年不连接银行账户的预算应用](https://nentaf.com/zh/blog/budget-app-without-bank-linking/)
 
 ## 实体信封法和数字信封预算有什么区别
 
@@ -239,9 +239,9 @@ keywords:
 
 这也是为什么，像“信封预算法应用”这样的搜索会越来越多。人们真正想要的是信封法带来的边界感，而不是像 2004 年那样把所有钱都重新拖回现金时代。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合用来做**无现金信封预算**，因为这套方法真正需要的几个关键能力，它本来就支持：
+[Nentaf](https://nentaf.com/zh/) 很适合用来做**无现金信封预算**，因为这套方法真正需要的几个关键能力，它本来就支持：
 
 - 按分类做月度预算
 - 跨账户查看真实余额
@@ -254,7 +254,7 @@ keywords:
 
 如果你现在最在意的是把交易重新导回预算系统，这篇文章会更深入：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 更合适的理解方式
 
@@ -278,7 +278,7 @@ keywords:
 
 如果这正是你想要的，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [阅读自托管指南](https://expense-budget-tracker.com/zh/docs/self-hosting/)
-- [阅读 API 文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [阅读自托管指南](https://nentaf.com/zh/docs/self-hosting/)
+- [阅读 API 文档](https://nentaf.com/zh/docs/api/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

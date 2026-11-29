@@ -213,9 +213,9 @@ The $310 supply line follows a [sinking-fund workflow](/blog/how-to-track-sinkin
 - Treating a credit limit, expected claim, or possible disaster assistance as cash already available.
 - Spending the reserve on pre-season supplies, then continuing to report the old reserve balance.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can record the financial plan and the transactions that follow from it.
+[Nentaf](/features/) can record the financial plan and the transactions that follow from it.
 
 Use it to:
 

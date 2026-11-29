@@ -11,14 +11,14 @@ keywords:
   - "零基预算应用"
   - "EveryDollar 导出 CSV"
   - "无需银行同步的预算应用"
-  - "EveryDollar 与 Expense Budget Tracker 对比"
+  - "EveryDollar 与 Nentaf 对比"
 ---
 
 在 EveryDollar 中打开一个已经结束的月份并下载 CSV，你会拿到已记录交易的六个字段：`Group`、`Item`、`Type`、`Date`、`Merchant` 和 `Amount`。你无法一次导出全年数据，未追踪的交易也不会出现；官方说明的格式中同样没有账户字段（[EveryDollar 导出说明](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/360040571391-Export-Tracked-Transactions)）。
 
 这份文件能保留分类用途，却不足以证明某个活期账户或信用卡账户的记录完整无缺。
 
-这正是选择 **2026 年 EveryDollar 替代方案**时要面对的实际问题。EveryDollar 把零基预算和方法指导整合在一起，Premium 还会自动导入交易。Expense Budget Tracker 提供的则是开源账本、自托管、明确的转账记录、原币种数据和编程接口。相应地，你要自己负责录入或审核数据，并完成对账。
+这正是选择 **2026 年 EveryDollar 替代方案**时要面对的实际问题。EveryDollar 把零基预算和方法指导整合在一起，Premium 还会自动导入交易。Nentaf 提供的则是开源账本、自托管、明确的转账记录、原币种数据和编程接口。相应地，你要自己负责录入或审核数据，并完成对账。
 
 ![石匠把六块石头中的一块嵌入精确丈量的试砌墙段](/blog/everydollar-alternative.png)
 
@@ -26,13 +26,13 @@ keywords:
 
 如果 EveryDollar 的引导式零基预算流程已经适合你的家庭，或者 Bank Connect 能替你完成那些很难长期坚持的手动工作，就继续使用 EveryDollar。免费版包括月度预算、不限数量的分类和预算行、手动记账、预留金、拆分交易和账单到期日。截至 2026 年 8 月 29 日，Premium 提供 14 天试用，之后每年收费 $79.99，或每月收费 $17.99。它还增加了银行连接、工资规划、报表、CSV 导出、长期目标、辅导、预计净资产和家庭共享功能（[EveryDollar 套餐与价格](https://www.ramseysolutions.com/money/everydollar/primary)）。
 
-如果你真正缺少的是对数据的掌控，可以试用 [Expense Budget Tracker](/features/)：它提供可查验的账本、多币种原始记录、共享工作区、托管 MCP、直连 HTTP Agent API 和自托管能力。它有月度计划与实际对比表，但不会教授或强制执行 Ramsey 方法，也不提供 EveryDollar 的辅导或面向普通用户的指导内容。
+如果你真正缺少的是对数据的掌控，可以试用 [Nentaf](/features/)：它提供可查验的账本、多币种原始记录、共享工作区、托管 MCP、直连 HTTP Agent API 和自托管能力。它有月度计划与实际对比表，但不会教授或强制执行 Ramsey 方法，也不提供 EveryDollar 的辅导或面向普通用户的指导内容。
 
-最大的损失，是交易不会再自动进入系统。Expense Budget Tracker 没有银行流水自动同步，也没有一键式 EveryDollar 导入器。你可以在网页应用中录入交易，也可以让兼容的终端智能体映射文件，再通过 Agent API 提交经过审核的写入操作。无论采用哪种方式，最终结果都要与原始对账单核对。
+最大的损失，是交易不会再自动进入系统。Nentaf 没有银行流水自动同步，也没有一键式 EveryDollar 导入器。你可以在网页应用中录入交易，也可以让兼容的终端智能体映射文件，再通过 Agent API 提交经过审核的写入操作。无论采用哪种方式，最终结果都要与原始对账单核对。
 
-## EveryDollar 与 Expense Budget Tracker 对比
+## EveryDollar 与 Nentaf 对比
 
-| 对比项 | EveryDollar | Expense Budget Tracker |
+| 对比项 | EveryDollar | Nentaf |
 | --- | --- | --- |
 | 预算方式 | 引导式零基预算：消费前先分配收入，并查看各分类还剩多少 | 月度计划与实际对比表，实际金额由账本记录计算得出 |
 | 交易录入 | 免费版手动录入；Premium 通过 Bank Connect 自动导入 | 在网页端手动录入，或由兼容的终端智能体执行经过审核的文件导入流程；不提供银行连接 |
@@ -46,13 +46,13 @@ keywords:
 
 EveryDollar 对零基预算的定义是：在花钱之前规划好每一块钱的去向，让收入减去支出等于零。它的[功能概览](https://www.ramseysolutions.com/money/everydollar/features)还围绕这一习惯提供进度追踪、课程、工作坊和专家支持。这些功能本身就是产品价值的一部分，尤其适合希望应用指导方法，而不是暴露底层机制的人。
 
-Expense Budget Tracker 可以支持零基预算，但不会手把手教你怎么做。你需要设置计划收入和支出，将它们与账本算出的实际金额比较，再自行决定如何调整。如果需要先了解这套方法，请从[如何做零基预算](/blog/how-to-do-zero-based-budgeting/)开始。
+Nentaf 可以支持零基预算，但不会手把手教你怎么做。你需要设置计划收入和支出，将它们与账本算出的实际金额比较，再自行决定如何调整。如果需要先了解这套方法，请从[如何做零基预算](/blog/how-to-do-zero-based-budgeting/)开始。
 
 ## 银行连接与经审核导入，需要不同的使用习惯
 
 EveryDollar Bank Connect 是 Premium 专属功能。连接后，交易会自动导入预算；免费版用户则要手动录入（[EveryDollar 银行连接指南](https://everydollar.help.ramseysolutions.com/hc/en-us/articles/47421247285261-Getting-Started-with-Bank-Connection)）。你仍要把导入的项目记录到预算中，但不必每月下载源文件，数据也会自动进入系统。
 
-Expense Budget Tracker 走的是另一条路线。它没有持续的银行连接，也没有浏览器上传流程。网页应用支持手动录入。需要借助文件时，兼容的终端智能体可以读取你明确提供的 CSV，检查目标工作区和 schema，给出映射方案，再通过 Agent API 发送经过审核的写入操作。[智能体设置指南](/docs/agent-setup/)说明了如何连接。
+Nentaf 走的是另一条路线。它没有持续的银行连接，也没有浏览器上传流程。网页应用支持手动录入。需要借助文件时，兼容的终端智能体可以读取你明确提供的 CSV，检查目标工作区和 schema，给出映射方案，再通过 Agent API 发送经过审核的写入操作。[智能体设置指南](/docs/agent-setup/)说明了如何连接。
 
 这样做会给你一个明确的批准环节，但它并不是换个名字的自动银行同步。终端客户端或其 AI 服务提供商可能会处理文件，智能体也可能创建出看似合理、实际却在正负号、账户或转账处理上出错的记录。[无需关联银行账户的预算应用指南](/blog/budget-app-without-bank-linking/)解释了数据流向与审核取舍。
 
@@ -76,7 +76,7 @@ EveryDollar Premium 会导出当前正在查看的月份。官方记录的 CSV �
 
 两款产品可能用不同方式描述同一个月。导入任何内容之前，先写清楚映射关系。
 
-| 财务事件 | Expense Budget Tracker 中的记录 | 迁移陷阱 |
+| 财务事件 | Nentaf 中的记录 | 迁移陷阱 |
 | --- | --- | --- |
 | 使用已追踪的信用卡购买杂货 | 在信用卡账户中记录一笔 `spend`，分类为 Groceries | 导入购物交易后，又把信用卡还款记成第二笔支出 |
 | 工资入账 | 在实际收到工资的账户中记录一笔 `income` | 把自有账户之间转入的资金当成收入 |
@@ -90,7 +90,7 @@ EveryDollar Premium 会导出当前正在查看的月份。官方记录的 CSV �
 
 同时还要定义账户边界。只有当信用卡和还款账户都在账本中时，信用卡还款才属于内部转账。如果一端留在系统外，就不要为了凑成一对记录而虚构第二个自有账户。记清楚哪些账户在范围内，再按照这条边界审核单边资金变动。
 
-预留金也要作同样的区分。现金属于实际持有它的账户，未来用途则属于预算计划。EveryDollar 的预留金机制不会自动在 Expense Budget Tracker 中重现。如果你的日常管理依赖长期保留的分类级预留金余额，请在切换前专门测试这项行为。
+预留金也要作同样的区分。现金属于实际持有它的账户，未来用途则属于预算计划。EveryDollar 的预留金机制不会自动在 Nentaf 中重现。如果你的日常管理依赖长期保留的分类级预留金余额，请在切换前专门测试这项行为。
 
 ## 安全迁移一个月
 
@@ -118,7 +118,7 @@ EveryDollar Premium 会导出当前正在查看的月份。官方记录的 CSV �
 
 ### 3. 写入前先定好期初余额的处理方式
 
-Expense Budget Tracker 根据账本记录计算余额。当前 schema 没有单独的期初余额字段，也没有 `opening` 类型，因此迁移时不能假定系统支持一条不计入收支的期初记录。
+Nentaf 根据账本记录计算余额。当前 schema 没有单独的期初余额字段，也没有 `opening` 类型，因此迁移时不能假定系统支持一条不计入收支的期初记录。
 
 试迁移时可以不创建这条记录，改为核对当月净变动：导入账户资金变动的总和，必须等于对账单期末余额减去期初余额。此时，新应用里的账户总额暂时不会等于现实余额，但这次测试仍能证明该月份是否映射正确。
 
@@ -172,7 +172,7 @@ Expense Budget Tracker 根据账本记录计算余额。当前 schema 没有单�
 
 ## 开源与自托管会改变什么
 
-**自托管预算应用**改变的是由谁来运行应用和数据库。Expense Budget Tracker 可以通过 Docker Compose 和 Postgres 部署在你控制的基础设施上。托管版采用相同的产品模型，但不需要你自己运维服务器。
+**自托管预算应用**改变的是由谁来运行应用和数据库。Nentaf 可以通过 Docker Compose 和 Postgres 部署在你控制的基础设施上。托管版采用相同的产品模型，但不需要你自己运维服务器。
 
 自托管不会自动让迁移变得正确。你仍要负责备份、升级、访问控制和恢复。重复交易即使保存在自己的数据库里，也仍然是重复交易。如果外部 AI 客户端读取了对账单，那么即使目标应用由你自托管，该客户端也仍然是数据路径的一部分。
 
@@ -187,7 +187,7 @@ Expense Budget Tracker 根据账本记录计算余额。当前 schema 没有单�
 - 工资规划、报表、目标、建议、培训或辅导
 - 一款几乎不需要家庭成员承担技术操作的托管式消费级产品
 
-如果你需要以下能力，试用 Expense Budget Tracker：
+如果你需要以下能力，试用 Nentaf：
 
 - 可以使用托管版或自托管的开源账本
 - 由可查验记录计算出的账户余额
@@ -196,4 +196,4 @@ Expense Budget Tracker 根据账本记录计算余额。当前 schema 没有单�
 - 共享工作区、托管 MCP 或直连 HTTP Agent API
 - 以手动录入或经审核导入替代持续的银行连接
 
-只有当额外掌控力值得你为它改变日常流程时，**EveryDollar 替代方案**才真正有用。在使用 EveryDollar 的同时，[打开 Expense Budget Tracker](https://app.expense-budget-tracker.com/)，测试一个已经结束的月份。在购物、收入、信用卡还款、转账、预留金用途以及各账户的资金变动全部对上之前，保持旧预算和源文件不变。
+只有当额外掌控力值得你为它改变日常流程时，**EveryDollar 替代方案**才真正有用。在使用 EveryDollar 的同时，[打开 Nentaf](https://app.nentaf.com/)，测试一个已经结束的月份。在购物、收入、信用卡还款、转账、预留金用途以及各账户的资金变动全部对上之前，保持旧预算和源文件不变。

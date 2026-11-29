@@ -1,6 +1,6 @@
 ---
 title: 자체 호스팅 가이드
-description: Docker Compose와 Postgres로 자체 서버에서 Expense Budget Tracker를 실행하세요.
+description: Docker Compose와 Postgres로 자체 서버에서 Nentaf를 실행하세요.
 ---
 
 ## 요구 사항

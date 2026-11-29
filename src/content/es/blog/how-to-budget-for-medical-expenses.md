@@ -66,7 +66,7 @@ Esa distinción importa. Una receta recurrente o una visita previsible a un espe
 
 Si sigues mezclando ambas cosas, toda la imagen del efectivo se vuelve borrosa. Este artículo complementario profundiza más en la parte del fondo de emergencia:
 
-- [Cómo llevar el control de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [Cómo llevar el control de tu fondo de emergencia en 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## Los copagos, el coseguro y las recetas merecen líneas separadas
 
@@ -186,7 +186,7 @@ Ahora el mes refleja la realidad antes, en vez de esperar a que un martes cualqu
 
 Si este estilo de planificación ya te funciona para facturas anuales dentro de tu presupuesto, aquí se aplica la misma lógica:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## El calendario del flujo de caja suele ser el problema real
 
@@ -238,11 +238,11 @@ Por eso yo importaría las transacciones reales y las conciliaría en vez de int
 
 Si esa es la parte desordenada de tu flujo de trabajo actual, empieza aquí:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) encaja bien en este problema de **cómo presupuestar los gastos médicos** porque el producto ya maneja las piezas de las que depende este flujo de trabajo:
+[Nentaf](https://nentaf.com/) encaja bien en este problema de **cómo presupuestar los gastos médicos** porque el producto ya maneja las piezas de las que depende este flujo de trabajo:
 
 - planificación mensual por categorías para primas, copagos, recetas y reservas
 - visibilidad de meses futuros, para que las reservas médicas no tengan que vivir solo en el mes actual

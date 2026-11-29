@@ -1,6 +1,6 @@
 ---
 title: "AI 扫描小票记账：Claude 与 Codex 工作流"
-description: "用 Claude 或 Codex 识别小票并写入 Expense Budget Tracker：提取总额、预览具体写入、明确批准，再读回核对账本记录。"
+description: "用 Claude 或 Codex 识别小票并写入 Nentaf：提取总额、预览具体写入、明确批准，再读回核对账本记录。"
 date: "2026-09-01"
 image: "/blog/ai-receipt-scanner-expense-tracker.png"
 keywords:
@@ -16,7 +16,7 @@ keywords:
 
 趁小票还在手边，Claude 或 Codex 就能把照片变成一份待审核的记账草稿。智能体读取照片中能看清的内容，对照账本里的账户、分类和近期记录，再逐字展示准备执行的写入内容。只有你明确批准这一次写入后，账本才会发生变化。
 
-这里要先讲清楚产品边界。**Expense Budget Tracker 没有内置摄像头或小票扫描器，也不存储小票图片。**你所使用的 Claude、Codex 或模型提供商负责识别你提供的图片，Expense Budget Tracker 只保存经过批准的结构化账本数据。
+这里要先讲清楚产品边界。**Nentaf 没有内置摄像头或小票扫描器，也不存储小票图片。**你所使用的 Claude、Codex 或模型提供商负责识别你提供的图片，Nentaf 只保存经过批准的结构化账本数据。
 
 能不能识别图片，取决于你使用的 AI 客户端和模型配置。[Anthropic 文档说明 Claude 可以处理和分析视觉输入](https://platform.claude.com/docs/en/intro)，而 [OpenAI Responses API 接受文本、图片或文件输入](https://developers.openai.com/api/reference/cli/resources/responses/methods/create)。这并不表示每个 Claude 或 Codex 客户端都能自动打开本地照片：客户端还必须支持附件或能够访问相应的文件路径，并获得你的许可。图片识别很有用，但金额仍需要人工审核。
 
@@ -26,13 +26,13 @@ keywords:
 
 这是一套由 AI 辅助的小票记账工作流，不是应用内置的摄像头功能。
 
-可以把它理解为一次分工：模型处理你提供的小票图片，Expense Budget Tracker 接收经过批准的账本数据。
+可以把它理解为一次分工：模型处理你提供的小票图片，Nentaf 接收经过批准的账本数据。
 
 | 阶段 | 发生什么 |
 |---|---|
 | 拍摄 | 你给小票拍照，或把扫描文件保存在 Claude 或 Codex 可以访问的位置。 |
 | 解读 | 模型读取商户、日期、小计、折扣、税费、小费、总额、币种和付款线索等可见字段，并标出任何不确定之处。 |
-| 检查账本 | 智能体读取选定的 Expense Budget Tracker 工作区、实时 schema、账户、分类和疑似重复的记录。 |
+| 检查账本 | 智能体读取选定的 Nentaf 工作区、实时 schema、账户、分类和疑似重复的记录。 |
 | 预览 | 智能体展示提取出的事实、不确定项、分类选择和准备执行的具体写入内容。 |
 | 批准 | 你明确批准这一次写入，或纠正内容并要求生成新的预览。 |
 | 写入并核对 | 智能体写入一笔结构化交易，再从账本中读回核对。 |
@@ -40,18 +40,18 @@ keywords:
 
 最后的对账步骤，才会让这套 **AI 扫描小票记账**流程留下可审计的账本。正确读出 `$27.82` 只是开始。这笔记录还必须使用正确的工作区、账户、正负号、币种和分类，也不能误判重复记录。
 
-如果你需要的是一款内置拍照入口、还能保存小票附件的应用，这款产品并不适合。Expense Budget Tracker 负责接收和保存结构化财务数据；需要长期保留的小票图片，仍应放在你平时使用的文件系统、文档归档工具或其他服务中。
+如果你需要的是一款内置拍照入口、还能保存小票附件的应用，这款产品并不适合。Nentaf 负责接收和保存结构化财务数据；需要长期保留的小票图片，仍应放在你平时使用的文件系统、文档归档工具或其他服务中。
 
 ## 直连 Agent API 与远程 MCP 连接器，二选一
 
-Expense Budget Tracker 支持两种连接路径。它们访问的是同一类财务数据，但认证凭据和客户端的工作方式不同。
+Nentaf 支持两种连接路径。它们访问的是同一类财务数据，但认证凭据和客户端的工作方式不同。
 
 ### 供 Claude Code、Codex 和支持 HTTP 的智能体使用的直连 Agent API
 
 直连 API 的入口是：
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 智能体先调用 `GET /v1/`，按照发现响应中的说明继续，通过电子邮件验证码完成接入，并将返回的长期有效 `ApiKey` 存放在聊天记忆之外。随后，它调用 `/v1/me`，列出并选择工作区，检查 `/v1/schema`，通过 `/v1/sql/query` 读取数据，再通过 `/v1/sql/execute` 提交一次经过批准的变更。
@@ -63,7 +63,7 @@ https://api.expense-budget-tracker.com/v1/
 支持 MCP 的客户端也可以连接到：
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 这条路径通过浏览器 OAuth 授权，使用 MCP 访问令牌和刷新令牌，而不是 Agent API 的 `ApiKey`。读取时使用 `list_workspaces`、`get_schema` 和 `sql_query` 等工具；写入则需要单独的 `expenses:write` 权限，并通过 `sql_execute` 执行。
@@ -106,7 +106,7 @@ https://mcp.expense-budget-tracker.com/mcp
 智能体应该调用：
 
 ```text
-GET https://api.expense-budget-tracker.com/v1/schema
+GET https://api.nentaf.com/v1/schema
 ```
 
 `/v1/schema` 返回的内容，才是当前可用数据库关系、字段、约束和写入规则的准确信息。文章中的示例可能过时；生成 SQL 之前，智能体应以实时 schema 为准。按照当前账本 schema，执行 `INSERT` 时必须明确包含已经确认的 `workspace_id`。为 API 密钥选择并保存工作区，只会设置请求上下文，写入行时仍不能省略这一列。
@@ -227,7 +227,7 @@ VALUES (
 获得批准后，直连 Agent API 会把准确语句发送到：
 
 ```text
-POST https://api.expense-budget-tracker.com/v1/sql/execute
+POST https://api.nentaf.com/v1/sql/execute
 ```
 
 随后，智能体通过 `/v1/sql/query` 进行核对：
@@ -272,8 +272,8 @@ LIMIT 100
 智能体连接好以后，粘贴下面这段提示词，再替换方括号中的值。刚上手时，最好每次只处理一张小票。
 
 ```text
-处理 [准确文件路径或附件] 中的小票图片，并使用 Expense Budget Tracker。
-如果使用直连 API，请从 https://api.expense-budget-tracker.com/v1/ 开始，
+处理 [准确文件路径或附件] 中的小票图片，并使用 Nentaf。
+如果使用直连 API，请从 https://api.nentaf.com/v1/ 开始，
 按照发现响应中的说明继续。使用保存在聊天记忆之外的 ApiKey。如果当前连接使用 MCP，
 则调用 MCP 的工作区/schema/查询工具，并遵守下方相同的批准边界。
 
@@ -311,12 +311,12 @@ LIMIT 100
 | 边界 | 涉及的数据 |
 |---|---|
 | 你的设备或客户端 | 小票最初是一张照片或一个文件。客户端只能获得你授予的文件访问权限。 |
-| Claude、Codex 和所选模型提供商 | 小票内容和你的指令会按照该提供商与客户端的条款和设置处理。请根据自己的配置核对这些条款；Expense Budget Tracker 无法代替 Anthropic 或 OpenAI 提供额外的隐私保证。 |
-| 直连 Agent API 或 MCP 连接器 | 智能体会发送任务所需的具体工作区/schema 读取、账本查询和经过批准的结构化写入。Expense Budget Tracker 的这两种连接方式都不需要接收小票图片。 |
-| Expense Budget Tracker 存储 | 在这套工作流中，Expense Budget Tracker 只保存金额、币种、账户、分类、交易对方和备注等经过批准的结构化财务数据，不保存小票图片。 |
+| Claude、Codex 和所选模型提供商 | 小票内容和你的指令会按照该提供商与客户端的条款和设置处理。请根据自己的配置核对这些条款；Nentaf 无法代替 Anthropic 或 OpenAI 提供额外的隐私保证。 |
+| 直连 Agent API 或 MCP 连接器 | 智能体会发送任务所需的具体工作区/schema 读取、账本查询和经过批准的结构化写入。Nentaf 的这两种连接方式都不需要接收小票图片。 |
+| Nentaf 存储 | 在这套工作流中，Nentaf 只保存金额、币种、账户、分类、交易对方和备注等经过批准的结构化财务数据，不保存小票图片。 |
 | 你的小票归档 | 如果退货、保修、报销或留档需要原始图片，应由你另选位置保存。 |
 
-如果你想使用一款[无需关联银行账户的预算应用](/zh/blog/budget-app-without-bank-linking/)，这套方案可能很合适：小票工作流不需要长期连接银行数据，每一项准备写入账本的变更也都会先展示给你。你仍然需要选择 AI 提供商、授予文件访问权限，并通过 Expense Budget Tracker 的连接方式发送必要的财务读取和写入。
+如果你想使用一款[无需关联银行账户的预算应用](/zh/blog/budget-app-without-bank-linking/)，这套方案可能很合适：小票工作流不需要长期连接银行数据，每一项准备写入账本的变更也都会先展示给你。你仍然需要选择 AI 提供商、授予文件访问权限，并通过 Nentaf 的连接方式发送必要的财务读取和写入。
 
 ## 这种小票扫描方式适合你吗？
 
@@ -331,6 +331,6 @@ LIMIT 100
 - 把可能重复的记录列为候选项，不擅自替你判断
 - 得到经过核对、日后还能对账的结构化账本记录
 
-Expense Budget Tracker 也不打算取代支持搜索的小票归档工具。
+Nentaf 也不打算取代支持搜索的小票归档工具。
 
 先拿一张清晰的小票、一个已确认的账户和一个熟悉的分类试一遍。核对金额计算，批准一笔具体记录，写入后读回，再等扣款正式入账时完成匹配。这个简短闭环会留下一条日后依然看得懂的审计轨迹。

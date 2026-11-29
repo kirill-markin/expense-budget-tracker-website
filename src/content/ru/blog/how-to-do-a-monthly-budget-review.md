@@ -38,7 +38,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Вот и все.
 
-Если история операций у вас все еще в беспорядке, сначала сделайте более глубокую уборку. Этот материал исходит из того, что система в целом уже работает и ей теперь нужен стабильный ритуал закрытия месяца. Если сначала нужен диагностический этап, начните с материала [Как провести аудит расходов в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-do-a-spending-audit/).
+Если история операций у вас все еще в беспорядке, сначала сделайте более глубокую уборку. Этот материал исходит из того, что система в целом уже работает и ей теперь нужен стабильный ритуал закрытия месяца. Если сначала нужен диагностический этап, начните с материала [Как провести аудит расходов в 2026 году](https://nentaf.com/ru/blog/how-to-do-a-spending-audit/).
 
 ## Что открыть перед началом
 
@@ -65,7 +65,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Если ваши данные разбросаны по банковским приложениям, PDF и CSV, сначала соберите их в одном месте. Этот этап становится заметно проще, если вы импортируете выписки, а не пытаетесь восстановить месяц по памяти:
 
-- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://nentaf.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Чеклист ежемесячной проверки бюджета
 
@@ -92,9 +92,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Если график зарплаты постоянно искажает картину месяца, используйте руководство под ваш ритм выплат:
 
-- [Как вести бюджет при зарплате раз в две недели в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-biweekly-paychecks/)
-- [Как вести бюджет при еженедельной зарплате в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-weekly-paychecks/)
-- [Как вести бюджет при зарплате раз в месяц в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-monthly-paychecks/)
+- [Как вести бюджет при зарплате раз в две недели в 2026 году](https://nentaf.com/ru/blog/how-to-budget-biweekly-paychecks/)
+- [Как вести бюджет при еженедельной зарплате в 2026 году](https://nentaf.com/ru/blog/how-to-budget-weekly-paychecks/)
+- [Как вести бюджет при зарплате раз в месяц в 2026 году](https://nentaf.com/ru/blog/how-to-budget-monthly-paychecks/)
 
 ### 3. Сверьте остатки, прежде чем доверять итогам по категориям
 
@@ -112,7 +112,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Если главная проблема как раз в расхождении, используйте подробный разбор:
 
-- [Как сверить бюджет с остатком на счете в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [Как сверить бюджет с остатком на счете в 2026 году](https://nentaf.com/ru/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 ### 4. Уберите из обзора псевдорасходы
 
@@ -131,8 +131,8 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Полезные материалы по теме:
 
-- [Как учитывать возвраты в бюджете в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-refunds-in-your-budget/)
-- [Как учитывать расходы с возмещением в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-reimbursable-expenses/)
+- [Как учитывать возвраты в бюджете в 2026 году](https://nentaf.com/ru/blog/how-to-track-refunds-in-your-budget/)
+- [Как учитывать расходы с возмещением в 2026 году](https://nentaf.com/ru/blog/how-to-track-reimbursable-expenses/)
 
 ### 5. Сравните план и факт по категориям
 
@@ -158,7 +158,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Если ваши категории слишком расплывчаты и по ним невозможно понять поведение, сначала исправьте систему категорий, а уже потом пытайтесь менять привычки:
 
-- [Как управлять личным бюджетом с категориями расходов в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Как управлять личным бюджетом с категориями расходов в 2026 году](https://nentaf.com/ru/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ### 6. Отделите разовые промахи от повторяющихся сценариев
 
@@ -196,9 +196,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Полезные продолжения:
 
-- [Как отслеживать подписки в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-subscriptions/)
-- [Как отслеживать накопительные фонды в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-sinking-funds/)
-- [Как использовать календарь счетов для бюджета в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Как отслеживать подписки в 2026 году](https://nentaf.com/ru/blog/how-to-track-subscriptions/)
+- [Как отслеживать накопительные фонды в 2026 году](https://nentaf.com/ru/blog/how-to-track-sinking-funds/)
+- [Как использовать календарь счетов для бюджета в 2026 году](https://nentaf.com/ru/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ### 8. Установите цифры на следующий месяц до того, как закроете вкладку
 
@@ -215,7 +215,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Если месяц вышел настолько тяжелым, что нужен настоящий перезапуск, дальше пригодится вот это:
 
-- [Как перезапустить бюджет после перерасхода в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-reset-your-budget-after-overspending/)
+- [Как перезапустить бюджет после перерасхода в 2026 году](https://nentaf.com/ru/blog/how-to-reset-your-budget-after-overspending/)
 
 ### 9. Запишите три решения и на этом остановитесь
 
@@ -280,9 +280,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Если что-то из этого звучит знакомо, это нормально. Обычно исправление тут небольшое.
 
-## Где здесь подходит Expense Budget Tracker
+## Где здесь подходит Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/) особенно полезен для такой **ежемесячной проверки бюджета**, потому что вся работа по закрытию месяца находится в одном месте, а не в четырех:
+[Nentaf](https://nentaf.com/ru/) особенно полезен для такой **ежемесячной проверки бюджета**, потому что вся работа по закрытию месяца находится в одном месте, а не в четырех:
 
 - категории и фактические расходы
 - остатки по счетам
@@ -292,7 +292,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 Это важно, потому что ежемесячные проверки быстро становятся хаотичными, когда расходы, остатки и планы на будущее живут в разных инструментах.
 
-Еще это хороший вариант, если вы не хотите отдавать банковские данные закрытому черному ящику. Expense Budget Tracker имеет открытый исходный код, его можно развернуть у себя, и он хорошо подходит людям, которые предпочитают импорт выписок и явную сверку автоматическим банковским интеграциям, пытающимся догадаться, что произошло.
+Еще это хороший вариант, если вы не хотите отдавать банковские данные закрытому черному ящику. Nentaf имеет открытый исходный код, его можно развернуть у себя, и он хорошо подходит людям, которые предпочитают импорт выписок и явную сверку автоматическим банковским интеграциям, пытающимся догадаться, что произошло.
 
 На практике это означает, что вы можете проверить месяц, убрать шум и подготовить следующий месяц без постоянных переключений между банковским приложением, таблицей и заметками только для того, чтобы понять, почему остаток наличных выглядит странно.
 

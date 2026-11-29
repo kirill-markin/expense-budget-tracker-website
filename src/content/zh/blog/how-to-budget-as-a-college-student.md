@@ -239,9 +239,9 @@ image: "/blog/how-to-budget-as-a-college-student.png"
 
 如果你在海外留学，就按实际消费货币设定日常分类目标。每笔交易保留原始货币，只在报表中换算；换算后的总额并不会改变当地买菜的价格。
 
-## Expense Budget Tracker 如何配合这套流程
+## Nentaf 如何配合这套流程
 
-[Expense Budget Tracker 的功能](/zh/features/)可以支持这套流程，但不会替学生决定应该花多少钱。
+[Nentaf 的功能](/zh/features/)可以支持这套流程，但不会替学生决定应该花多少钱。
 
 - 月度预算网格会把计划收入与实际收入、计划支出与实际支出分开显示
 - 转账始终和收入、支出保持区分

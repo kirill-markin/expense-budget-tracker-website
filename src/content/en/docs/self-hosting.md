@@ -1,6 +1,6 @@
 ---
 title: Self-Hosting Guide
-description: Run Expense Budget Tracker on your own server with Docker Compose and Postgres.
+description: Run Nentaf on your own server with Docker Compose and Postgres.
 ---
 
 ## Requirements

@@ -231,9 +231,9 @@ Sin eso, cada mes de ingresos altos parece más holgado de lo que realmente es y
 
 [Cómo hacer un presupuesto con ingresos irregulares en 2026](/es/blog/how-to-budget-with-irregular-income/) profundiza más en el lado de los ingresos. Este artículo es el lado de los costes del mismo problema.
 
-## Expense Budget Tracker resulta útil aquí porque la base sale de datos reales
+## Nentaf resulta útil aquí porque la base sale de datos reales
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien en este flujo de trabajo porque mantiene todas las piezas en un solo sitio:
+[Nentaf](https://nentaf.com/es/) encaja bien en este flujo de trabajo porque mantiene todas las piezas en un solo sitio:
 
 - transacciones importadas desde extractos y archivos
 - categorías consistentes a lo largo del tiempo
@@ -289,4 +289,4 @@ Cuando esa cifra ya es correcta, el resto del presupuesto se vuelve más fácil.
 
 Y la próxima vez que el mes parezca más caro de lo que "debería" ser, tendrás muchas más posibilidades de saber si el problema es gastar de más, la presión de los precios o simplemente una cifra de presupuesto que nunca estuvo diciendo la verdad.
 
-Si quieres construir esa base a partir de transacciones importadas en vez de memoria, [Expense Budget Tracker](https://expense-budget-tracker.com/es/) es un punto de partida práctico.
+Si quieres construir esa base a partir de transacciones importadas en vez de memoria, [Nentaf](https://nentaf.com/es/) es un punto de partida práctico.

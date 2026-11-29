@@ -1,6 +1,6 @@
 ---
 title: Ketentuan Layanan
-description: Ketentuan layanan Expense Budget Tracker.
+description: Ketentuan layanan Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## Layanan
 
-Expense Budget Tracker adalah alat keuangan pribadi sumber terbuka. Situs web, aplikasi, API, dan layanan MCP yang kami kelola disediakan sebagaimana adanya dan tanpa biaya selama masa beta.
+Nentaf adalah alat keuangan pribadi sumber terbuka. Situs web, aplikasi, API, dan layanan MCP yang kami kelola disediakan sebagaimana adanya dan tanpa biaya selama masa beta.
 
 ## Penyedia Layanan
 
-Layanan cloud Expense Budget Tracker disediakan oleh SAMO DANNI EOOD (VAT: BG207395566). Kirill Markin membuat Expense Budget Tracker. Situs pribadinya, [kirill-markin.com](https://kirill-markin.com/), juga terkait dengan ekosistem produk ini.
+Layanan cloud Nentaf disediakan oleh SAMO DANNI EOOD (VAT: BG207395566). Kirill Markin membuat Nentaf. Situs pribadinya, [kirill-markin.com](https://kirill-markin.com/), juga terkait dengan ekosistem produk ini.
 
 ## Data Anda
 

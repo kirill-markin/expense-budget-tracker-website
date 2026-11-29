@@ -1,13 +1,13 @@
 ---
 title: MCP-конектор
-description: Підключіть MCP-клієнт до Expense Budget Tracker через OAuth для безпечного читання та зміни фінансових даних.
+description: Підключіть MCP-клієнт до Nentaf через OAuth для безпечного читання та зміни фінансових даних.
 ---
 
 ## Огляд
 
-Expense Budget Tracker надає розміщений конектор Model Context Protocol (MCP) за адресою:
+Nentaf надає розміщений конектор Model Context Protocol (MCP) за адресою:
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 Точка підключення працює через Streamable HTTP і використовує OAuth. Укажіть цю URL-адресу в MCP-клієнті, який підтримує віддалені Streamable HTTP-сервери й виявлення OAuth. Під час авторизації відкриється браузер, де можна ввійти в обліковий запис і підтвердити доступ.
 
@@ -17,15 +17,15 @@ Expense Budget Tracker надає розміщений конектор Model Co
 
 Розміщений конектор публікує метадані захищеного ресурсу за адресою:
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 Ці метадані спрямовують клієнт до сервера авторизації. Його метадані доступні за адресою:
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 Сумісний клієнт виконує такий процес:
 
-1. Підключається до `https://mcp.expense-budget-tracker.com/mcp` і виявляє метадані захищеного ресурсу.
+1. Підключається до `https://mcp.nentaf.com/mcp` і виявляє метадані захищеного ресурсу.
 2. Динамічно реєструється як публічний OAuth-клієнт. Секрет клієнта не використовується.
 3. Запускає потік Authorization Code і відкриває URL-адресу авторизації в браузері користувача.
 4. Використовує PKCE для кожного запиту авторизації. Підтримується лише метод перевірки коду `S256`.
@@ -84,4 +84,4 @@ MCP-сервер загалом не є сервером лише для чит�
 
 Авторизований MCP-клієнт може читати фінансові дані, а з областю `expenses:write` — змінювати їх. Перед підключенням ознайомтеся з [Політикою конфіденційності](/uk/privacy/) і правилами обробки даних самого клієнта.
 
-Наведені вище розміщені URL-адреси стосуються лише керованого сервісу Expense Budget Tracker. Для власного розгортання почніть із [посібника із самостійного розгортання](/uk/docs/self-hosting/) і налаштуйте точку підключення MCP та метадані OAuth для своїх доменів. Реалізація доступна в [репозиторії вихідного коду](https://github.com/kirill-markin/expense-budget-tracker).
+Наведені вище розміщені URL-адреси стосуються лише керованого сервісу Nentaf. Для власного розгортання почніть із [посібника із самостійного розгортання](/uk/docs/self-hosting/) і налаштуйте точку підключення MCP та метадані OAuth для своїх доменів. Реалізація доступна в [репозиторії вихідного коду](https://github.com/kirill-markin/expense-budget-tracker).

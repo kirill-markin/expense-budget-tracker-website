@@ -136,7 +136,7 @@ Some future expenses are obvious enough that they are worth tracking separately 
 
 This is one reason the topic pairs well with subscription tracking. A lot of yearly renewals look small right until several of them land together. If that is part of your problem, this article helps too:
 
-- [How to Track Subscriptions in 2026](https://expense-budget-tracker.com/blog/how-to-track-subscriptions/)
+- [How to Track Subscriptions in 2026](https://nentaf.com/blog/how-to-track-subscriptions/)
 
 ## Separate the expense from the storage account
 
@@ -178,9 +178,9 @@ You can add more later if the system still feels calm.
 
 A good **how to track sinking funds** setup should reduce anxiety, not turn your budget into a museum of future admin.
 
-## What Expense Budget Tracker does well here
+## What Nentaf does well here
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **budget annual expenses** because the product already has the pieces this workflow needs in one place:
+[Nentaf](https://nentaf.com/) is a strong fit for **budget annual expenses** because the product already has the pieces this workflow needs in one place:
 
 - category-based monthly planning
 - balances across real accounts
@@ -194,7 +194,7 @@ Some products are decent savings dashboards but weak budgeting systems. Some are
 
 If your spending is more variable month to month, this one pairs well with the same idea:
 
-- [How to Budget With Irregular Income in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
+- [How to Budget With Irregular Income in 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
 
 ## A practical example
 
@@ -233,7 +233,7 @@ This is especially helpful when:
 
 That last one matters more than it used to. Plenty of people now have annual costs in one currency, daily life in another, and savings in a third. If that is your situation, this companion piece goes deeper:
 
-- [Multi-Currency Budgeting for Expats in 2026](https://expense-budget-tracker.com/blog/multi-currency-budgeting-for-expats/)
+- [Multi-Currency Budgeting for Expats in 2026](https://nentaf.com/blog/multi-currency-budgeting-for-expats/)
 
 ## The better rule
 
@@ -251,9 +251,9 @@ That is a much calmer system than pretending the same predictable costs are some
 
 If you are looking for a better **sinking fund budget app**, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [Read the features page](https://expense-budget-tracker.com/features/)
-- [Read the self-hosting guide](https://expense-budget-tracker.com/docs/self-hosting/)
+- [Open Nentaf](https://nentaf.com/)
+- [Read the features page](https://nentaf.com/features/)
+- [Read the self-hosting guide](https://nentaf.com/docs/self-hosting/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 The useful version of sinking funds is not about making your finances more elaborate.

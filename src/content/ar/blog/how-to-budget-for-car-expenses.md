@@ -61,7 +61,7 @@ keywords:
 
 إذا كان السجل موزعًا بين بطاقات وحسابات متعددة، فاستورده أولًا بدل أن تحاول إعادة بنائه من الذاكرة:
 
-- [كيف تستورد كشوف الحسابات البنكية إلى متتبع المصروفات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد كشوف الحسابات البنكية إلى متتبع المصروفات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 أنت تبحث عن النمط، لا عن إعادة بناء مثالية تصلح كدليل أمام المحكمة.
 
@@ -82,7 +82,7 @@ keywords:
 
 إذا كنت تدفع التأمين كل ستة أشهر أو كل اثني عشر شهرًا بدلًا من شهريًا، فلا تصفه بأنه "غير متوقع". أعطه وظيفة شهرية على أي حال. وهنا بالضبط يفيدك أسلوب شبيه بصناديق الادخار:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## الوقود والشحن والرسوم والمواقف تكاليف قيادة وليست مفاجآت
 
@@ -100,7 +100,7 @@ keywords:
 
 إذا كانت الفئات المتغيرة تسبب لك مشكلات في أماكن أخرى من الميزانية أيضًا، فهذه المقالة المرافقة مناسبة هنا:
 
-- [كيف تضع ميزانية للمصاريف المتغيرة في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-variable-expenses/)
+- [كيف تضع ميزانية للمصاريف المتغيرة في 2026](https://nentaf.com/ar/blog/how-to-budget-variable-expenses/)
 
 ## الإصلاحات والصيانة تحتاج إلى احتياطي خاص بها
 
@@ -151,7 +151,7 @@ keywords:
 
 ولهذا السبب يكون التوقيت مهمًا تقريبًا بقدر أهمية حساب الفئة نفسها. وإذا كانت مواعيد الاستحقاق تفاجئك باستمرار، فغالبًا تحتاج الميزانية إلى طبقة تقويم أيضًا:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## المواقف والرسوم تحتاج إلى قرار، لا إلى إضافتها بعد فوات الأوان
 
@@ -185,7 +185,7 @@ keywords:
 
 وهذه المقالة تدخل أعمق في هذا الفرق:
 
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
 
 ## مثال بسيط على ميزانية شهرية للسيارة
 
@@ -227,17 +227,17 @@ keywords:
 
 إذا كان إعدادك يستخدم عدة حسابات، فهذه النقطة مهمة جدًا:
 
-- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://nentaf.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### نسيان أن بطاقات الائتمان تغيّر التوقيت، لا منطق الفئة
 
 شراء الوقود بالبطاقة يبقى وقودًا لحظة الشراء. أما دفعة البطاقة لاحقًا فهي طريقة السداد، وليست مصروف نقل مستقلًا ثانيًا:
 
-- [كيف تضع ميزانية باستخدام بطاقات الائتمان في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-credit-cards/)
+- [كيف تضع ميزانية باستخدام بطاقات الائتمان في 2026](https://nentaf.com/ar/blog/how-to-budget-with-credit-cards/)
 
-## أين يناسب Expense Budget Tracker هذا الأسلوب
+## أين يناسب Nentaf هذا الأسلوب
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/features/) يناسب هذا الأسلوب لأن الجزء المفيد هنا ليس وحدة خاصة بالسيارات. بل هو هيكل الميزانية الأساسي:
+[Nentaf](https://nentaf.com/ar/features/) يناسب هذا الأسلوب لأن الجزء المفيد هنا ليس وحدة خاصة بالسيارات. بل هو هيكل الميزانية الأساسي:
 
 - فئات ميزانية شهرية فيها إنفاق مخطط مقابل فعلي
 - تتبّع الأرصدة عبر حساباتك الحقيقية

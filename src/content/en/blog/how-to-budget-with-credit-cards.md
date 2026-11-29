@@ -33,7 +33,7 @@ Start by putting both the checking account and the credit card inside the same b
 
 If the card is outside the system, a checking withdrawal alone cannot preserve its grocery, transport, and household detail. You can still enter the underlying card purchases manually, but you need a consistent boundary before classifying the later payment. The broader rule is covered in [Do Bank Transfers Count as Expenses?](/blog/do-bank-transfers-count-as-expenses/).
 
-For Expense Budget Tracker, the ledger convention is exact:
+For Nentaf, the ledger convention is exact:
 
 - a ledger row stores one signed amount on one account; a split event uses several rows that sum exactly to the posted account movement
 - `amount` is negative when value leaves an account and positive when value enters it
@@ -42,7 +42,7 @@ For Expense Budget Tracker, the ledger convention is exact:
 - a payment between tracked checking and card accounts has two `transfer` rows with one shared `event_id`; both categories are `NULL`
 - the budget grid derives category actuals from `spend` rows, not `transfer` rows
 
-This sign convention is specific to Expense Budget Tracker. In another app or spreadsheet, confirm how liabilities and refunds are represented before copying the numbers.
+This sign convention is specific to Nentaf. In another app or spreadsheet, confirm how liabilities and refunds are represented before copying the numbers.
 
 ## One statement-to-autopay example
 
@@ -99,7 +99,7 @@ The remaining `-$32` card balance is the dinner from the new statement cycle. Pa
 
 ### The budget actual is charged once
 
-Expense Budget Tracker negates signed `spend` amounts when calculating actual spending. The September category results are:
+Nentaf negates signed `spend` amounts when calculating actual spending. The September category results are:
 
 | Category | Calculation | September actual |
 | --- | --- | ---: |
@@ -155,7 +155,7 @@ Use this routine:
 
 Do not add a balancing row to force a match. Find the missing purchase, duplicate, refund, fee, or transfer. [How to Reconcile Your Budget With Your Bank Balance](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) gives the account-by-account process.
 
-If the source is a CSV, PDF, or screenshot, Expense Budget Tracker has no native file importer. The [statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) describes a user-directed agent workflow with a review table, duplicate checks, exact write preview, approval, read-back, and reconciliation.
+If the source is a CSV, PDF, or screenshot, Nentaf has no native file importer. The [statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) describes a user-directed agent workflow with a review table, duplicate checks, exact write preview, approval, read-back, and reconciliation.
 
 ## Handle the rows that do create real costs
 
@@ -195,9 +195,9 @@ This guide is for normal card spending when current cash can cover the statement
 
 If the next paycheck must arrive before you can cover purchases already made, you may be on the [credit card float](/blog/how-to-get-off-the-credit-card-float/). If you carry a balance, keep recording new purchases, refunds, interest, and fees accurately, but add a separate debt-reduction plan. Principal paid between tracked checking and card accounts is still a transfer; the cash commitment and interest expense are very real.
 
-## Use Expense Budget Tracker with a review-first workflow
+## Use Nentaf with a review-first workflow
 
-[Expense Budget Tracker's features](/features/) support this workflow with manual web entry, a web AI chat, a monthly budget grid, dashboards and balances, shared workspaces, multi-currency reporting, a hosted MCP connector, an Agent API, and self-hosting.
+[Nentaf's features](/features/) support this workflow with manual web entry, a web AI chat, a monthly budget grid, dashboards and balances, shared workspaces, multi-currency reporting, a hosted MCP connector, an Agent API, and self-hosting.
 
 It does not passively sync bank accounts, provide a native statement-file import, or categorize transactions automatically. Agent-assisted entry is user-directed. Review the target workspace, account, signed amounts, categories, duplicate candidates, transfer pairs, and exact proposed changes before approving them; then read the rows back and reconcile both accounts.
 

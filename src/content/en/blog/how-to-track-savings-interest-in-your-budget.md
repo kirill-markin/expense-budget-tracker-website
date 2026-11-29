@@ -87,9 +87,9 @@ You can include expected interest in a monthly forecast while keeping it separat
 
 If you deliberately transfer the interest to checking, the same rules apply. A $24 credit in savings followed by a $24 transfer produces $24 of income total. Moving it doesn't automatically release it from savings: change its purpose only if you intend to spend it. If the bank pays interest directly into checking, record the income there and assign its purpose from there.
 
-## Using Expense Budget Tracker for this workflow
+## Using Nentaf for this workflow
 
-[Expense Budget Tracker's features](/features/) include account balances derived from ledger entries, transfers between your own accounts, and monthly income and spending plans compared with actuals. Use those records for the bank activity, with a separate manual register for the savings purposes in the example.
+[Nentaf's features](/features/) include account balances derived from ledger entries, transfers between your own accounts, and monthly income and spending plans compared with actuals. Use those records for the bank activity, with a separate manual register for the savings purposes in the example.
 
 1. Record the posted interest as income in the account that received it, under a consistent category such as “Savings interest.”
 2. Record a separately posted bank fee as spending under “Bank fees.” Preserve both amounts rather than entering only their net difference.

@@ -193,7 +193,7 @@ That combination works better than pretending the expense came out of nowhere.
 
 If you want the sinking-fund side in more detail, start here:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## The budget calendar should help you make earlier transfers, not last-minute rescues
 
@@ -251,9 +251,9 @@ That is enough.
 
 A lot of **bill calendar budgeting** gets overcomplicated because people try to design a personal-finance operating system when what they actually need is better timing visibility.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for a **budget calendar** workflow even without turning the product into a reminder app, because the parts that matter are already there:
+[Nentaf](https://nentaf.com/) is a strong fit for a **budget calendar** workflow even without turning the product into a reminder app, because the parts that matter are already there:
 
 - monthly budget planning with future months
 - projected balances in the budget view instead of only backward-looking totals
@@ -269,9 +269,9 @@ The hard part is keeping the dates connected to the actual balances and account 
 
 If your month is tighter than you want, these companion articles fit well too:
 
-- [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/)
-- [How to Budget Biweekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-biweekly-paychecks/)
-- [How to Track Subscriptions in 2026](https://expense-budget-tracker.com/blog/how-to-track-subscriptions/)
+- [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/)
+- [How to Budget Biweekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-biweekly-paychecks/)
+- [How to Track Subscriptions in 2026](https://nentaf.com/blog/how-to-track-subscriptions/)
 
 ## The useful rule
 
@@ -287,7 +287,7 @@ Just see the next obligations, the next paychecks, and the real balances in the 
 
 If that is the problem you are trying to solve, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [See the features](https://expense-budget-tracker.com/features/)
-- [Open the app](https://app.expense-budget-tracker.com/)
+- [Open Nentaf](https://nentaf.com/)
+- [See the features](https://nentaf.com/features/)
+- [Open the app](https://app.nentaf.com/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

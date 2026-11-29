@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_UK: PageContent = {
   locale: "uk",
-  title: "Expense Budget Tracker - особисті фінанси з відкритим кодом",
+  title: "Nentaf - особисті фінанси з відкритим кодом",
   description:
     "Трекер витрат і бюджету з відкритим кодом, підтримкою кількох валют, фінансовими дашбордами, розміщеним MCP-сервером і Agent API.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_UK: PageContent = {
         "Трекер особистих фінансів з відкритим кодом, підтримкою кількох валют, плануванням бюджету, фінансовими дашбордами та зручним стартом для агентів. Передайте Claude Code, Codex або OpenClaw URL для підключення до API, підтвердьте код із електронного листа, і далі агент сам виконає решту.",
       primaryLink: {
         label: "Почати",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "Переглянути на GitHub",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_UK: PageContent = {
       },
       hintText: "Підключіть віддалений MCP-клієнт із підтримкою OAuth:",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_UK: PageContent = {
         {
           title: "MCP та Agent API",
           description:
-            "Підключіть віддалений MCP-клієнт із підтримкою OAuth, щоб запитувати фінансові дані з обов’язковим дозволом expenses:read. Клієнт також може запитати необов’язковий дозвіл expenses:write: він відображається на екрані згоди OAuth і потрібен для зміни даних. Для агентів командного рядка та прямих HTTP-запитів почніть із GET https://api.expense-budget-tracker.com/v1/ і використовуйте Agent API з ApiKey.",
+            "Підключіть віддалений MCP-клієнт із підтримкою OAuth, щоб запитувати фінансові дані з обов’язковим дозволом expenses:read. Клієнт також може запитати необов’язковий дозвіл expenses:write: він відображається на екрані згоди OAuth і потрібен для зміни даних. Для агентів командного рядка та прямих HTTP-запитів почніть із GET https://api.nentaf.com/v1/ і використовуйте Agent API з ApiKey.",
         },
         {
           title: "Ізоляція робочих просторів",

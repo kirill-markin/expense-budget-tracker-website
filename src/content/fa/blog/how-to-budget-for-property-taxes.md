@@ -106,8 +106,8 @@ keywords:
 
 این چیدمان مخصوصاً کنار این مقاله‌ها خوب جواب می‌دهد:
 
-- [چطور در سال ۲۰۲۶ پس‌اندازهای هدف‌دار را پیگیری کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
-- [چطور در سال ۲۰۲۶ از تقویم قبض برای بودجه‌بندی استفاده کنیم](https://expense-budget-tracker.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [چطور در سال ۲۰۲۶ پس‌اندازهای هدف‌دار را پیگیری کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در سال ۲۰۲۶ از تقویم قبض برای بودجه‌بندی استفاده کنیم](https://nentaf.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 یکی منطقِ پس‌انداز را پوشش می‌دهد. دیگری مطمئن می‌شود تاریخ سررسید یواشکی سراغ حساب اشتباه نرود.
 
@@ -135,8 +135,8 @@ keywords:
 
 برای سمت گسترده‌ترِ هزینه‌های صاحب‌خانه هم این دو مقاله خوب جفت می‌شوند:
 
-- [چطور در ۲۰۲۶ برای بیمهٔ خانه بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-for-homeowners-insurance/)
-- [چطور در سال ۲۰۲۶ برای نگهداری خانه بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-for-home-maintenance/)
+- [چطور در ۲۰۲۶ برای بیمهٔ خانه بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-for-homeowners-insurance/)
+- [چطور در سال ۲۰۲۶ برای نگهداری خانه بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-for-home-maintenance/)
 
 ## قبل از تغییر پرداخت، خودِ اعلامیه را بخوانید
 
@@ -165,7 +165,7 @@ keywords:
 
 آن مشکلِ زمان‌بندی حساب‌ها هم مهم است، مخصوصاً اگر قبض‌های سالانه را بین حساب جاری و پس‌انداز پخش می‌کنید. اگر زمان‌بندی این جابه‌جایی‌ها به‌هم ریخته، این راهنما کمک می‌کند:
 
-- [چطور در سال ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-multiple-bank-accounts/)
+- [چطور در سال ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## مالیات ملک را با صندوق اضطراری قاطی نکنید
 
@@ -185,11 +185,11 @@ keywords:
 
 اگر این مرز از قبل برایتان کدر شده، این مقاله به کارتان می‌آید:
 
-- [چطور در سال ۲۰۲۶ صندوق اضطراری‌تان را پیگیری کنید](https://expense-budget-tracker.com/fa/blog/how-to-track-your-emergency-fund/)
+- [چطور در سال ۲۰۲۶ صندوق اضطراری‌تان را پیگیری کنید](https://nentaf.com/fa/blog/how-to-track-your-emergency-fund/)
 
-## Expense Budget Tracker کجای این ماجرا قرار می‌گیرد
+## Nentaf کجای این ماجرا قرار می‌گیرد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/features/) برای این روال مناسب است، چون مالیات ملک فقط یک پرداخت نیست. هم یک هدف بودجه‌ای در دسته‌بندی‌ها است، هم یک مسئلهٔ مانده‌حساب، و گاهی هم مسئله‌ای برای هماهنگی بین چند نفر در یک خانه.
+[Nentaf](https://nentaf.com/fa/features/) برای این روال مناسب است، چون مالیات ملک فقط یک پرداخت نیست. هم یک هدف بودجه‌ای در دسته‌بندی‌ها است، هم یک مسئلهٔ مانده‌حساب، و گاهی هم مسئله‌ای برای هماهنگی بین چند نفر در یک خانه.
 
 چیزهایی که اینجا واقعاً کمک می‌کنند:
 
@@ -203,7 +203,7 @@ keywords:
 
 اگر دارید بودجهٔ کل سال را می‌چینید، نه فقط یک دسته را، این مقاله هم مرتبط است:
 
-- [چطور در سال ۲۰۲۶ یک بودجهٔ سالانه بسازیم](https://expense-budget-tracker.com/fa/blog/how-to-make-an-annual-budget/)
+- [چطور در سال ۲۰۲۶ یک بودجهٔ سالانه بسازیم](https://nentaf.com/fa/blog/how-to-make-an-annual-budget/)
 
 ## چیدمانی که خودم واقعاً استفاده می‌کنم
 

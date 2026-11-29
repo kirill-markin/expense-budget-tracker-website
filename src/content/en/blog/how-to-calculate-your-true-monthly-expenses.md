@@ -231,9 +231,9 @@ Without that, every high-income month looks richer than it is and every low-inco
 
 [How to Budget With Irregular Income in 2026](/blog/how-to-budget-with-irregular-income/) goes deeper on the income side. This article is the cost side of the same problem.
 
-## Expense Budget Tracker is useful here because the baseline comes from real data
+## Nentaf is useful here because the baseline comes from real data
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits this workflow well because it keeps the pieces in one place:
+[Nentaf](https://nentaf.com/) fits this workflow well because it keeps the pieces in one place:
 
 - imported transactions from statements and files
 - categories that stay consistent over time
@@ -289,4 +289,4 @@ Once that number is right, the rest of budgeting gets easier. Emergency-fund tar
 
 And the next time the month feels more expensive than it "should," you have a much better chance of knowing whether the problem is overspending, price pressure, or just a budget number that was never telling the truth in the first place.
 
-If you want to build that baseline from imported transactions instead of memory, [Expense Budget Tracker](https://expense-budget-tracker.com/) is a practical place to start.
+If you want to build that baseline from imported transactions instead of memory, [Nentaf](https://nentaf.com/) is a practical place to start.

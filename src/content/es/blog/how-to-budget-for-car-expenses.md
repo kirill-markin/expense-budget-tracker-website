@@ -61,7 +61,7 @@ Yo miraría atrás para localizar:
 
 Si el historial está repartido entre varias tarjetas y cuentas bancarias, mejor impórtalo primero en lugar de reconstruirlo de memoria:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Lo que buscas es el patrón, no una reconstrucción digna de un juicio.
 
@@ -82,7 +82,7 @@ Yo no los enterraría dentro de una categoría amplia de transporte si de verdad
 
 Si el seguro se paga cada seis o doce meses en lugar de mensualmente, no lo etiquetes como "imprevisto". Dale igualmente una tarea mensual. Ahí es exactamente donde ayuda una estructura de fondo para gastos previstos:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## Combustible, recarga, peajes y aparcamiento son costes de conducción, no sorpresas
 
@@ -100,7 +100,7 @@ Para tu propio presupuesto, yo usaría uno de estos enfoques:
 
 Si las categorías variables ya te están complicando otras partes del presupuesto, este artículo complementario encaja muy bien:
 
-- [Cómo presupuestar los gastos variables en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-variable-expenses/)
+- [Cómo presupuestar los gastos variables en 2026](https://nentaf.com/es/blog/how-to-budget-variable-expenses/)
 
 ## Las reparaciones y el mantenimiento necesitan su propia reserva
 
@@ -151,7 +151,7 @@ Si la matriculación anual cuesta 240 $ y la inspección cuesta 60 $, eso ya es 
 
 Por eso el calendario importa casi tanto como las matemáticas de las categorías. Si las fechas límite siguen pillándote por sorpresa, probablemente tu presupuesto también necesita una capa de calendario:
 
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Aparcamiento y peajes merecen una decisión, no una ocurrencia tardía
 
@@ -185,7 +185,7 @@ Si cada reparación grande sale automáticamente del fondo de emergencia, el pre
 
 Este artículo profundiza más en esa diferencia:
 
-- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
 
 ## Un ejemplo sencillo de presupuesto mensual del coche
 
@@ -227,17 +227,17 @@ Si mueves dinero al ahorro para futuras reparaciones o para la matriculación, e
 
 Si tu sistema usa varias cuentas, esto importa muchísimo:
 
-- [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### Olvidar que las tarjetas cambian el momento, no la lógica de la categoría
 
 Un repostaje pagado con tarjeta sigue siendo combustible cuando lo compras. El pago posterior de la tarjeta es la forma de liquidarlo, no un segundo gasto de transporte:
 
-- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-credit-cards/)
+- [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-budget-with-credit-cards/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/features/) encaja en este flujo porque lo útil aquí no es un módulo especial para coches. Es la estructura básica del presupuesto:
+[Nentaf](https://nentaf.com/es/features/) encaja en este flujo porque lo útil aquí no es un módulo especial para coches. Es la estructura básica del presupuesto:
 
 - categorías mensuales con gasto previsto frente a gasto real
 - seguimiento de saldos entre tus cuentas reales

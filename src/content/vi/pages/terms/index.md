@@ -1,6 +1,6 @@
 ---
 title: Điều khoản dịch vụ
-description: Điều khoản dịch vụ của Expense Budget Tracker.
+description: Điều khoản dịch vụ của Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## Dịch vụ
 
-Expense Budget Tracker là công cụ quản lý tài chính cá nhân mã nguồn mở. Trong giai đoạn beta, trang web, ứng dụng, API và dịch vụ MCP do chúng tôi vận hành được cung cấp miễn phí theo nguyên trạng.
+Nentaf là công cụ quản lý tài chính cá nhân mã nguồn mở. Trong giai đoạn beta, trang web, ứng dụng, API và dịch vụ MCP do chúng tôi vận hành được cung cấp miễn phí theo nguyên trạng.
 
 ## Nhà cung cấp dịch vụ
 
-SAMO DANNI EOOD (VAT: BG207395566) cung cấp dịch vụ Expense Budget Tracker trên đám mây. Kirill Markin phát triển Expense Budget Tracker. [kirill-markin.com](https://kirill-markin.com/) là trang web cá nhân của Kirill Markin, gắn với hệ sinh thái sản phẩm này.
+SAMO DANNI EOOD (VAT: BG207395566) cung cấp dịch vụ Nentaf trên đám mây. Kirill Markin phát triển Nentaf. [kirill-markin.com](https://kirill-markin.com/) là trang web cá nhân của Kirill Markin, gắn với hệ sinh thái sản phẩm này.
 
 ## Dữ liệu của bạn
 

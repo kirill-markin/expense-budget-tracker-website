@@ -96,11 +96,11 @@ Esa es precisamente la razón por la que el **coste anual del seguro de hogar** 
 
 Este sistema se solapa bastante con la lógica de los fondos para gastos previstos, sobre todo si pagas la prima completa una o dos veces al año:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 Y si además estás intentando ordenar varios costes irregulares de la vivienda al mismo tiempo, la versión más amplia del año también ayuda:
 
-- [Cómo hacer un presupuesto anual en 2026](https://expense-budget-tracker.com/es/blog/how-to-make-an-annual-budget/)
+- [Cómo hacer un presupuesto anual en 2026](https://nentaf.com/es/blog/how-to-make-an-annual-budget/)
 
 ## Las primas al alza y la franquicia son dos problemas distintos
 
@@ -127,7 +127,7 @@ Ese propietario no está planificando de verdad solo 220 $ al mes para el riesgo
 
 Aquí también conviene mantener separados el seguro y el mantenimiento. Una franquicia por tejado, por viento o por daños de agua no es lo mismo que el mantenimiento normal de la casa. Los costes rutinarios de la vivienda pertenecen a tu plan de mantenimiento, no a las cuentas del seguro:
 
-- [Cómo presupuestar el mantenimiento del hogar en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-home-maintenance/)
+- [Cómo presupuestar el mantenimiento del hogar en 2026](https://nentaf.com/es/blog/how-to-budget-for-home-maintenance/)
 
 ## La temporada de renovación es el momento de rehacer el presupuesto, no solo de renovar la póliza
 
@@ -163,9 +163,9 @@ Luego dale margen a la categoría para estar equivocada.
 
 No porque la estimación no sirva. Sino porque las cifras del primer año como propietario suelen ser más optimistas que las del segundo. La [guía de compra de vivienda de la CFPB](https://www.consumerfinance.gov/owning-a-home/prepare/figure-out-how-much-you-want-to-spend/) advierte de que algunos gastos, como los impuestos y el seguro, pueden subir con el tiempo. En la práctica, eso significa que un propietario reciente debería esperar al menos un ajuste del presupuesto después de la primera renovación o de la primera revisión de escrow.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/features/) encaja en esta categoría porque el seguro de hogar no es solo una factura. Es una mezcla de planificación mensual, visibilidad de cuentas y objetivos de ahorro separados.
+[Nentaf](https://nentaf.com/es/features/) encaja en esta categoría porque el seguro de hogar no es solo una factura. Es una mezcla de planificación mensual, visibilidad de cuentas y objetivos de ahorro separados.
 
 Lo que realmente ayuda aquí:
 

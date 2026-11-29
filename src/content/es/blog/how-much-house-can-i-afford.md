@@ -259,9 +259,9 @@ Después comprueba si la realidad de ser propietario sigue encajando con el plan
 
 Esto es especialmente útil si el efectivo está repartido entre cuenta corriente y ahorro. [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](/es/blog/how-to-budget-with-multiple-bank-accounts/) ayuda a evitar que el dinero de la reserva, el dinero para facturas y el gasto normal se mezclen después de mudarte.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja en este flujo porque decidir qué casa comprar no va realmente de una sola calculadora hipotecaria. Va de ver el presupuesto completo antes de comprometerte.
+[Nentaf](/es/features/) encaja en este flujo porque decidir qué casa comprar no va realmente de una sola calculadora hipotecaria. Va de ver el presupuesto completo antes de comprometerte.
 
 Lo que de verdad ayuda:
 

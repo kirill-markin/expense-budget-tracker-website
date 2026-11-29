@@ -45,7 +45,7 @@ keywords:
 
 اگر مبلغ درآمدتان واقعاً ناپایدار است، این راهنمای همراه مناسب‌تر است:
 
-- [چطور در ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
+- [چطور در ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
 
 ## اشتباه بزرگ این است که یک ماه را به چهار بودجهٔ ریز تبدیل کنید
 
@@ -135,7 +135,7 @@ keywords:
 
 اگر می‌خواهید سمت دسته‌بندی را با جزئیات بیشتری ببینید، این مقاله کنار بودجه‌بندی حقوق هفتگی خوب می‌نشیند:
 
-- [چطور با دسته‌بندی هزینه‌ها بودجهٔ شخصی را مدیریت کنیم](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [چطور با دسته‌بندی هزینه‌ها بودجهٔ شخصی را مدیریت کنیم](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## بازبینی هفتگی باید کوتاه و کمی خسته‌کننده باشد
 
@@ -183,9 +183,9 @@ keywords:
 
 اگر می‌خواهید برای ماه‌های حقوقِ اضافه جای بهتری پیدا کنید، این‌ها مقاله‌های همراه مفیدی هستند:
 
-- [چطور در ۲۰۲۶ پس‌اندازهای هدف‌دار را دنبال کنیم](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [چطور در ۲۰۲۶ صندوق اضطراری‌تان را پیگیری کنید](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
-- [چطور در ۲۰۲۶ بازپرداخت بدهی کارت اعتباری را دنبال کنیم](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [چطور در ۲۰۲۶ پس‌اندازهای هدف‌دار را دنبال کنیم](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [چطور در ۲۰۲۶ صندوق اضطراری‌تان را پیگیری کنید](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
+- [چطور در ۲۰۲۶ بازپرداخت بدهی کارت اعتباری را دنبال کنیم](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
 ## بودجه باید فرق بین خرج و انتقال را بداند
 
@@ -214,7 +214,7 @@ keywords:
 
 اگر چند حساب بانکی همان بخشی است که الان بیشترین استرس را ایجاد می‌کند، این مقالهٔ جانبی انتخاب بهتری است:
 
-- [چطور در ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [چطور در ۲۰۲۶ با چند حساب بانکی بودجه‌بندی کنیم](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## ریسک اصلی این است که طوری خرج کنید انگار هر جمعه ماه را از نو شروع می‌کند
 
@@ -234,8 +234,8 @@ keywords:
 
 اگر کارت اعتباری بخشی از چیزی است که ماه را برایتان کج‌ومعوج می‌کند، از اینجا هم شروع کنید:
 
-- [چطور در ۲۰۲۶ با کارت‌های اعتباری بودجه‌بندی کنیم](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
-- [چطور در ۲۰۲۶ از شناوریِ بدهی کارت اعتباری خارج شویم](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/)
+- [چطور در ۲۰۲۶ با کارت‌های اعتباری بودجه‌بندی کنیم](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
+- [چطور در ۲۰۲۶ از شناوریِ بدهی کارت اعتباری خارج شویم](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/)
 
 ## حقوق هفتگی می‌تواند کمک کند یک ماه جلو بیفتید، اما فقط اگر سیستم همچنان ماهانه بماند
 
@@ -255,11 +255,11 @@ keywords:
 
 اگر ساختن همین حاشیهٔ امن هدف اصلی شماست، این مقالهٔ همراه عمیق‌تر وارد موضوع می‌شود:
 
-- [چطور در ۲۰۲۶ یک ماه جلوتر برویم](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [چطور در ۲۰۲۶ یک ماه جلوتر برویم](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
-## Expense Budget Tracker کجای کار کمک می‌کند
+## Nentaf کجای کار کمک می‌کند
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) برای **بودجه‌بندی وقتی هر هفته حقوق می‌گیرید** مناسب است، چون دقیقاً همان بخش‌هایی را پوشش می‌دهد که معمولاً این مدل را از هم می‌پاشند.
+[Nentaf](https://nentaf.com/) برای **بودجه‌بندی وقتی هر هفته حقوق می‌گیرید** مناسب است، چون دقیقاً همان بخش‌هایی را پوشش می‌دهد که معمولاً این مدل را از هم می‌پاشند.
 
 بودجه‌بندی حقوق هفتگی فقط این نیست که به پول جمعه یک کار بدهید. مسئله این است که یک برنامهٔ ماهانه را به مانده‌حساب‌های واقعی و جابه‌جایی‌های واقعی وصل نگه دارید.
 
@@ -292,4 +292,4 @@ keywords:
 
 این همان نسخه‌ای از **مدیریت بودجه با حقوق هفتگی** است که خودم واقعاً می‌توانم با آن زندگی کنم. آن‌قدر ساده هست که در یک ماه عادی بتوانید ادامه‌اش بدهید و آن‌قدر صادق هست که وقتی سررسیدها روی هم جمع می‌شوند و جمعه ناگهان از سه‌شنبه دورتر به نظر می‌رسد هم هنوز جواب بدهد.
 
-اگر می‌خواهید این مدل را در عمل ببینید، از [Expense Budget Tracker](https://expense-budget-tracker.com/) شروع کنید، نگاهی به [صفحهٔ امکانات](https://expense-budget-tracker.com/features/) بیندازید، یا [سورس را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker).
+اگر می‌خواهید این مدل را در عمل ببینید، از [Nentaf](https://nentaf.com/) شروع کنید، نگاهی به [صفحهٔ امکانات](https://nentaf.com/features/) بیندازید، یا [سورس را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker).

@@ -155,7 +155,7 @@ keywords:
 
 إذا أردت هذا الجزء بمزيد من التفصيل، فهذه المقالة المرافقة تتوسع فيه:
 
-- [كيف تطبّق ميزانية الترحيل في 2026](https://expense-budget-tracker.com/blog/how-to-do-rollover-budgeting/)
+- [كيف تطبّق ميزانية الترحيل في 2026](https://nentaf.com/blog/how-to-do-rollover-budgeting/)
 
 ### 3. استخدم صناديق الادخار للتكاليف المتوقعة التي لا تتكرر شهريًا
 
@@ -180,7 +180,7 @@ keywords:
 
 ولهذا الجانب، ابدأ من هنا:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## أصعب جزء ليس الحسابات. بل الصراحة.
 
@@ -238,9 +238,9 @@ keywords:
 
 بل هذه هي الفكرة أصلًا.
 
-## أين يأتي دور Expense Budget Tracker
+## أين يأتي دور Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) مناسب جدًا إذا كنت تريد **تنظيم المصاريف المتغيرة في الميزانية** لأن المنتج يمنحك أصلًا الأجزاء التي تهم:
+[Nentaf](https://nentaf.com/) مناسب جدًا إذا كنت تريد **تنظيم المصاريف المتغيرة في الميزانية** لأن المنتج يمنحك أصلًا الأجزاء التي تهم:
 
 - شبكة ميزانية شهرية تُظهر المخطط مقابل الفعلي على مستوى الفئات
 - عروضًا للأشهر المقبلة، حتى لا تبقى التكاليف غير المنتظمة محبوسة في الشهر الحالي
@@ -259,11 +259,11 @@ keywords:
 
 إذا كان توقيت الفواتير جزءًا من الفوضى، فهذه المقالة مناسبة بعدها:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية في 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 وإذا كان الشهر كله يبدو ضيقًا أكثر مما ينبغي أصلًا، فابدأ من هنا بدلًا من ذلك:
 
-- [كيف تسبق ميزانيتك بشهر في 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [كيف تسبق ميزانيتك بشهر في 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 ## القاعدة المفيدة
 

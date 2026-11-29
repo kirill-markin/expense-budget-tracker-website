@@ -174,9 +174,9 @@ Por eso merece la pena tener un flujo específico para reembolsos.
 
 No porque sea elegante. Porque evita errores tontos en los informes.
 
-## Por qué Expense Budget Tracker encaja bien aquí
+## Por qué Nentaf encaja bien aquí
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien en un flujo de **seguimiento de reembolsos de gastos** porque el producto ya resuelve las piezas financieras de las que depende este problema:
+[Nentaf](https://nentaf.com/es/) encaja muy bien en un flujo de **seguimiento de reembolsos de gastos** porque el producto ya resuelve las piezas financieras de las que depende este problema:
 
 - categorías reales en lugar de cajones de gasto difusos
 - saldos de cuenta que siguen anclados al registro contable
@@ -216,11 +216,11 @@ Por eso yo nunca dejaría que esos movimientos desaparecieran dentro de la categ
 
 Si esta es tu versión principal del problema, este artículo complementario entra más a fondo:
 
-- [Cómo llevar el control de los gastos de viaje compartidos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-shared-travel-expenses/)
+- [Cómo llevar el control de los gastos de viaje compartidos en 2026](https://nentaf.com/es/blog/how-to-track-shared-travel-expenses/)
 
 Si el problema grande son las divisas mezcladas, este también te puede ayudar:
 
-- [Presupuesto multidivisa para expatriados en 2026](https://expense-budget-tracker.com/es/blog/multi-currency-budgeting-for-expats/)
+- [Presupuesto multidivisa para expatriados en 2026](https://nentaf.com/es/blog/multi-currency-budgeting-for-expats/)
 
 ## Entonces, ¿cuál es la mejor manera de controlar los gastos reembolsables en 2026?
 
@@ -236,4 +236,4 @@ Esta es la versión de **cómo registrar reembolsos en un presupuesto** en la qu
 - nada de reescribir el histórico
 - una revisión rápida semanal para que nada se quede pendiente eternamente
 
-Si ese es el flujo que buscas, [Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien. Te da las piezas poco glamourosas que de verdad importan aquí: categorías, saldos, transferencias, espacios de trabajo compartidos y una estructura de presupuesto que sigue diciendo la verdad cuando estás pagando temporalmente por cuenta de otra persona.
+Si ese es el flujo que buscas, [Nentaf](https://nentaf.com/es/) encaja muy bien. Te da las piezas poco glamourosas que de verdad importan aquí: categorías, saldos, transferencias, espacios de trabajo compartidos y una estructura de presupuesto que sigue diciendo la verdad cuando estás pagando temporalmente por cuenta de otra persona.

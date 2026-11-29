@@ -83,7 +83,7 @@ Cuando el mes está frágil, yo mantendría el plan simple:
 
 Este orden es menos dramático que lanzar toda la devolución a la deuda. También es la forma de evitar que la siguiente reparación, copago o problema de fechas con una factura deshaga todo el avance.
 
-Si estás decidiendo entre amortizar deuda o proteger tu liquidez, [Pagar deudas o crear primero un fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/pay-off-debt-or-build-emergency-fund-first/) profundiza más en ese equilibrio.
+Si estás decidiendo entre amortizar deuda o proteger tu liquidez, [Pagar deudas o crear primero un fondo de emergencia en 2026](https://nentaf.com/es/blog/pay-off-debt-or-build-emergency-fund-first/) profundiza más en ese equilibrio.
 
 ## Si la devolución es dinero para avanzar, dale menos funciones y más peso
 
@@ -132,7 +132,7 @@ No como ahorro aleatorio.
 
 Como dinero de emergencia de verdad.
 
-Si necesitas separar mejor el efectivo de emergencia de otros objetivos de ahorro, [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/) es el artículo complementario adecuado.
+Si necesitas separar mejor el efectivo de emergencia de otros objetivos de ahorro, [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/) es el artículo complementario adecuado.
 
 ### 3. Pago de deuda con intereses altos
 
@@ -140,7 +140,7 @@ La temporada de devoluciones es uno de los pocos momentos en los que una suma gr
 
 Solo asegúrate primero de que el mes es lo bastante estable. Si el saldo de la cuenta corriente sigue frágil, ese saldo de deuda puede reaparecer muy rápido.
 
-Si el gasto habitual sigue apoyándose en tarjetas entre sueldos, lee [Cómo salir del float de la tarjeta de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-off-the-credit-card-float/) antes de usar la devolución para un plan agresivo de amortización.
+Si el gasto habitual sigue apoyándose en tarjetas entre sueldos, lee [Cómo salir del float de la tarjeta de crédito en 2026](https://nentaf.com/es/blog/how-to-get-off-the-credit-card-float/) antes de usar la devolución para un plan agresivo de amortización.
 
 ### 4. Próximos gastos ya conocidos
 
@@ -155,7 +155,7 @@ Piensa en cosas como:
 - gastos médicos que ya esperas
 - mantenimiento de casa o del coche que ya ves venir
 
-Por eso las devoluciones combinan tan bien con [Cómo hacer seguimiento de los fondos para gastos futuros en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/). Una devolución puede dar el impulso inicial a las categorías que luego suelen convertirse en "sorpresas".
+Por eso las devoluciones combinan tan bien con [Cómo hacer seguimiento de los fondos para gastos futuros en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/). Una devolución puede dar el impulso inicial a las categorías que luego suelen convertirse en "sorpresas".
 
 ### 5. Una pequeña cantidad para calidad de vida
 
@@ -217,11 +217,11 @@ Si cada mes nuevo sigue sintiéndose como una carrera entre vencimientos y próx
 
 Y también es distinto de dejar el dinero en la cuenta corriente y esperar que sobreviva lo suficiente como para producir el mismo resultado por accidente.
 
-Si ese es el verdadero punto de dolor, [Cómo ir un mes por delante en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/) es el siguiente artículo que deberías leer.
+Si ese es el verdadero punto de dolor, [Cómo ir un mes por delante en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/) es el siguiente artículo que deberías leer.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) resulta útil aquí porque una devolución suele tocar varias partes del sistema a la vez:
+[Nentaf](https://nentaf.com/es/) resulta útil aquí porque una devolución suele tocar varias partes del sistema a la vez:
 
 - entra un nuevo ingreso
 - una parte se queda en la cuenta corriente

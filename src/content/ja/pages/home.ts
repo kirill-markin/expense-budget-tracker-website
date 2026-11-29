@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_JA = {
   locale: "ja",
-  title: "Expense Budget Tracker｜オープンソースの家計管理ツール",
+  title: "Nentaf｜オープンソースの家計管理ツール",
   description:
     "複数の通貨で支出や予算を管理できるオープンソースの家計管理ツールです。ダッシュボード、ホスト型 MCP サーバー、Agent API を備えています。",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_JA = {
         "複数の通貨で口座と予算を管理し、ダッシュボードで家計を見渡せるオープンソースのツールです。初期設定も AI エージェントに任せられます。Claude Code、Codex、OpenClaw のいずれかに API の案内 URL をひとつ渡し、メールで届く確認コードを伝えれば、残りの接続手順はエージェントが進めます。",
       primaryLink: {
         label: "使い始める",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "GitHub で見る",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_JA = {
       },
       hintText: "OAuth 対応のリモート MCP クライアントの接続先",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -58,7 +58,7 @@ export const HOME_PAGE_CONTENT_JA = {
         {
           title: "MCP と Agent API",
           description:
-            "OAuth 対応のリモート MCP クライアントを接続すると、必須の expenses:read スコープで家計データを照会できます。データの作成・変更・削除には、クライアントが要求できる任意の expenses:write スコープが必要です。この権限は OAuth の同意画面に表示されます。CLI や HTTP を直接使うエージェントは、GET https://api.expense-budget-tracker.com/v1/ から始め、ApiKey で Agent API を利用できます。",
+            "OAuth 対応のリモート MCP クライアントを接続すると、必須の expenses:read スコープで家計データを照会できます。データの作成・変更・削除には、クライアントが要求できる任意の expenses:write スコープが必要です。この権限は OAuth の同意画面に表示されます。CLI や HTTP を直接使うエージェントは、GET https://api.nentaf.com/v1/ から始め、ApiKey で Agent API を利用できます。",
         },
         {
           title: "ワークスペースの分離",

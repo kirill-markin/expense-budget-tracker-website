@@ -138,7 +138,7 @@ keywords:
 
 إذا كانت معاملاتك موزعة بين عدة حسابات أو بطاقات، فقد يوفر عليك استيراد الكشوف أولًا بعض الوقت:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 الهدف ليس إنشاء جدول مثالي. الهدف هو الوصول إلى رقم يمكن تصديقه.
 
@@ -205,7 +205,7 @@ keywords:
 
 إذا كانت بنية صندوق الطوارئ نفسها جزءًا من المشكلة أصلًا، فهذه المقالة المرافقة ذات صلة:
 
-- [كيف تتابع صندوق الطوارئ الخاص بك في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صندوق الطوارئ الخاص بك في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
 
 الفكرة ليست إنشاء عشرة حسابات ادخار مختلفة. الفكرة هي التوقف عن التظاهر بأن كل المصاريف غير المتوقعة تنتمي إلى البند نفسه.
 
@@ -226,7 +226,7 @@ keywords:
 
 إذا كانت المشكلة الأوسع هي وضوح المال المشترك، فهذه المقالة تساعد:
 
-- [أفضل تطبيق ميزانية للأزواج في 2026](https://expense-budget-tracker.com/ar/blog/best-budget-app-for-couples/)
+- [أفضل تطبيق ميزانية للأزواج في 2026](https://nentaf.com/ar/blog/best-budget-app-for-couples/)
 
 ## توقّف عن إخفاء مصاريف الحيوان الأليف داخل "متفرقات"
 
@@ -244,7 +244,7 @@ keywords:
 
 وهذه هي الفكرة نفسها وراء إبقاء بقية الميزانية قابلة للقراءة:
 
-- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات في 2026](https://nentaf.com/ar/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## سير عمل بسيط لميزانية الحيوان الأليف شهريًا
 
@@ -274,9 +274,9 @@ keywords:
 
 وحين تخطط لهذا التحول، تصبح الميزانية أكثر هدوءًا.
 
-## لماذا يناسب Expense Budget Tracker هذا الأسلوب
+## لماذا يناسب Nentaf هذا الأسلوب
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب لسؤال **كيف تضع ميزانية لمصاريف الحيوانات الأليفة** لأنه يدعم الأجزاء المملة التي تهم هنا:
+[Nentaf](https://nentaf.com/ar/) مناسب لسؤال **كيف تضع ميزانية لمصاريف الحيوانات الأليفة** لأنه يدعم الأجزاء المملة التي تهم هنا:
 
 - استيراد المعاملات الفعلية من الكشوف البنكية
 - تصنيف إنفاق الحيوان الأليف بشكل متسق بدل إعادة بناء القائمة كل شهر

@@ -132,7 +132,7 @@ keywords:
 
 إذا كانت خطوة الاستيراد هي الجزء المزعج لديك الآن، فابدأ من هنا أيضًا:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## يصبح هذا النوع من الدفع أخطر عندما تكون الأرصدة أصلًا ضيقة
 
@@ -168,9 +168,9 @@ keywords:
 
 لكنه يتوقف عن التظاهر بأنه أبسط مما هو عليه.
 
-## لماذا يناسب Expense Budget Tracker هذا الاستخدام أفضل من معظم أدوات الميزانية
+## لماذا يناسب Nentaf هذا الاستخدام أفضل من معظم أدوات الميزانية
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لـ **ميزانية الشراء الآن والدفع لاحقًا** لأن المنتج يوفّر أصلًا العناصر التي تحتاجها هذه الطريقة:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لـ **ميزانية الشراء الآن والدفع لاحقًا** لأن المنتج يوفّر أصلًا العناصر التي تحتاجها هذه الطريقة:
 
 - معاملات مستوردة من CSV ولقطات الشاشة وكشوف الحسابات البنكية بصيغة PDF
 - عرض ميزانية قائم على الفئات للشهر الحالي والأشهر القادمة
@@ -194,9 +194,9 @@ keywords:
 
 إذا كان هذا ما تريده، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اقرأ دليل الاستضافة الذاتية](https://expense-budget-tracker.com/ar/docs/self-hosting/)
-- [اقرأ توثيق API](https://expense-budget-tracker.com/ar/docs/api/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اقرأ دليل الاستضافة الذاتية](https://nentaf.com/ar/docs/self-hosting/)
+- [اقرأ توثيق API](https://nentaf.com/ar/docs/api/)
 - [اعرض الشيفرة المصدرية على GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 الشراء الآن والدفع لاحقًا ليس صعبًا لأن الحسابات معقدة.

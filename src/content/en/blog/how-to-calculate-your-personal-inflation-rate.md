@@ -84,7 +84,7 @@ Example:
 - groceries: $650 out of $4,000 = 16.25%
 - utilities: $250 out of $4,000 = 6.25%
 
-This is one reason [expense categories](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/) matter so much. If half the month is hiding inside `shopping` or `miscellaneous`, your weights will not tell you anything useful.
+This is one reason [expense categories](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/) matter so much. If half the month is hiding inside `shopping` or `miscellaneous`, your weights will not tell you anything useful.
 
 ## Step 3: Price the same basket today
 
@@ -105,7 +105,7 @@ Some are messier:
 
 For those, aim for consistency, not perfection. A clean approach is to use a recent 4- to 8-week average for normal spending categories, or price a short repeat list from your own receipts.
 
-If you are collecting the numbers manually, this is also a good moment to run a quick [spending audit](https://expense-budget-tracker.com/blog/how-to-do-a-spending-audit/) first. You need clean categories before you try to measure inflation inside them.
+If you are collecting the numbers manually, this is also a good moment to run a quick [spending audit](https://nentaf.com/blog/how-to-do-a-spending-audit/) first. You need clean categories before you try to measure inflation inside them.
 
 ## Step 4: Separate price increases from behavior changes
 
@@ -176,7 +176,7 @@ Sometimes the right response is a budgeting response, not a macroeconomics respo
 - groceries need a more realistic baseline
 - insurance needs to become a visible sinking-fund category instead of an occasional surprise
 
-If variable categories are carrying the increase, this is where [budgeting variable expenses](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/) and [budgeting for utilities](https://expense-budget-tracker.com/blog/how-to-budget-for-utilities/) become more relevant than another news headline about inflation.
+If variable categories are carrying the increase, this is where [budgeting variable expenses](https://nentaf.com/blog/how-to-budget-variable-expenses/) and [budgeting for utilities](https://nentaf.com/blog/how-to-budget-for-utilities/) become more relevant than another news headline about inflation.
 
 ## How to calculate it without building another spreadsheet project
 
@@ -191,7 +191,7 @@ The annoying part is gathering the inputs:
 - current-period comparison
 - transfers removed from spending
 
-That is where [Expense Budget Tracker](https://expense-budget-tracker.com/features/) helps in a practical way. The job is not the formula. The job is keeping the category history clean enough that the formula means something.
+That is where [Nentaf](https://nentaf.com/features/) helps in a practical way. The job is not the formula. The job is keeping the category history clean enough that the formula means something.
 
 The useful workflow looks like this:
 
@@ -201,7 +201,7 @@ The useful workflow looks like this:
 4. review category reports for the current period versus the prior period
 5. note which increases came from price changes and which came from behavior changes
 
-If your data is still stuck in PDFs and CSV exports, start with [importing bank statements into an expense tracker](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/). Personal inflation math gets much easier once the transaction history is already categorized.
+If your data is still stuck in PDFs and CSV exports, start with [importing bank statements into an expense tracker](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/). Personal inflation math gets much easier once the transaction history is already categorized.
 
 ## A few limits worth keeping in mind
 

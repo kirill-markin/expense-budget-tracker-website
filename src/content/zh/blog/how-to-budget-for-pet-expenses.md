@@ -138,7 +138,7 @@ keywords:
 
 如果你的交易分散在多张卡或多个账户里，先把账单导进来通常会省很多时间：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 目标不是做出一张完美表格。
 
@@ -209,7 +209,7 @@ keywords:
 
 如果你的核心问题本来就和紧急备用金结构有关，这篇配套文章很适合一起看：
 
-- [2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪紧急备用金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
 
 重点不是为了造出十个不同的储蓄账户。
 
@@ -232,7 +232,7 @@ keywords:
 
 如果更大的问题本来就是共同用钱时缺乏可见性，这篇会很有帮助：
 
-- [2026 年最适合情侣的预算工具](https://expense-budget-tracker.com/zh/blog/best-budget-app-for-couples/)
+- [2026 年最适合情侣的预算工具](https://nentaf.com/zh/blog/best-budget-app-for-couples/)
 
 ## 别再把宠物开销藏进“杂项”
 
@@ -252,7 +252,7 @@ keywords:
 
 这和保持整份预算可读，是同一个思路：
 
-- [如何用支出分类管理个人预算](https://expense-budget-tracker.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [如何用支出分类管理个人预算](https://nentaf.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## 一个简单的每月宠物预算工作流
 
@@ -284,9 +284,9 @@ keywords:
 
 一旦你提前为这个变化留出空间，预算就会平静很多。
 
-## 为什么 Expense Budget Tracker 适合这套流程
+## 为什么 Nentaf 适合这套流程
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合用来处理**如何为宠物支出做预算**这个问题，因为它支持这里真正重要的那些枯燥工作：
+[Nentaf](https://nentaf.com/zh/) 很适合用来处理**如何为宠物支出做预算**这个问题，因为它支持这里真正重要的那些枯燥工作：
 
 - 从银行账单导入真实交易
 - 持续一致地给宠物支出分类，而不是每个月都重建一遍分类表

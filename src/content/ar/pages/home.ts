@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_AR: PageContent = {
   locale: "ar",
-  title: "Expense Budget Tracker - تتبّع النفقات والميزانية مفتوح المصدر",
+  title: "Nentaf - تتبّع النفقات والميزانية مفتوح المصدر",
   description:
     "متتبع مفتوح المصدر للنفقات والميزانية الشخصية يدعم العملات المتعددة، ويوفّر لوحات معلومات مالية وخادم MCP مستضافًا وAgent API.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_AR: PageContent = {
         "أداة مفتوحة المصدر لإدارة المال الشخصي تدعم العملات المتعددة، وتخطيط الميزانية، ولوحات المعلومات المالية، مع إعداد مهيأ للعمل مع الوكلاء. يكفي أن تمنح Claude Code أو Codex أو OpenClaw رابط اكتشاف واحدًا، ثم تؤكد رمز التحقق المرسل إلى بريدك الإلكتروني، ليتولى الوكيل بقية الإعداد.",
       primaryLink: {
         label: "ابدأ الآن",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "شاهده على GitHub",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_AR: PageContent = {
       },
       hintText: "صِل عميل MCP بعيدًا يدعم OAuth:",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_AR: PageContent = {
         {
           title: "MCP وAgent API",
           description:
-            "صِل عميل MCP بعيدًا يدعم OAuth للاستعلام عن بياناتك المالية باستخدام النطاق الإلزامي expenses:read. ويمكن للعميل أيضًا طلب النطاق الاختياري expenses:write؛ ويظهر في شاشة موافقة OAuth ويلزم لإجراء التعديلات. للوكلاء عبر سطر الأوامر أو HTTP المباشر، ابدأ بطلب GET إلى https://api.expense-budget-tracker.com/v1/ واستخدم Agent API مع ApiKey.",
+            "صِل عميل MCP بعيدًا يدعم OAuth للاستعلام عن بياناتك المالية باستخدام النطاق الإلزامي expenses:read. ويمكن للعميل أيضًا طلب النطاق الاختياري expenses:write؛ ويظهر في شاشة موافقة OAuth ويلزم لإجراء التعديلات. للوكلاء عبر سطر الأوامر أو HTTP المباشر، ابدأ بطلب GET إلى https://api.nentaf.com/v1/ واستخدم Agent API مع ApiKey.",
         },
         {
           title: "عزل مساحات العمل",

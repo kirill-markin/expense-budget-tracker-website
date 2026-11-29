@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_VI: Omit<PageContent, "locale"> & { readonly locale: "vi" } = {
   locale: "vi",
-  title: "Expense Budget Tracker - Công cụ quản lý tài chính cá nhân mã nguồn mở",
+  title: "Nentaf - Công cụ quản lý tài chính cá nhân mã nguồn mở",
   description:
     "Công cụ mã nguồn mở để theo dõi chi tiêu và lập ngân sách, hỗ trợ nhiều loại tiền tệ, bảng tổng quan tài chính, máy chủ MCP trên đám mây và Agent API.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_VI: Omit<PageContent, "locale"> & { readonly loca
         "Theo dõi tài chính cá nhân bằng công cụ mã nguồn mở hỗ trợ nhiều loại tiền tệ, lập ngân sách và xem bảng tổng quan. Để kết nối Claude Code, Codex hoặc OpenClaw, bạn chỉ cần gửi URL khám phá API và cung cấp mã xác minh nhận qua email. Tác nhân xử lý các bước còn lại.",
       primaryLink: {
         label: "Bắt đầu",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "Xem trên GitHub",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_VI: Omit<PageContent, "locale"> & { readonly loca
       },
       hintText: "Kết nối ứng dụng khách hỗ trợ MCP từ xa và OAuth",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_VI: Omit<PageContent, "locale"> & { readonly loca
         {
           title: "MCP và Agent API",
           description:
-            "Kết nối ứng dụng khách hỗ trợ MCP từ xa và OAuth để truy vấn dữ liệu tài chính. Quyền expenses:read là bắt buộc. Ứng dụng khách cũng có thể yêu cầu quyền expenses:write để thêm, sửa hoặc xóa dữ liệu. Quyền này sẽ hiện trên màn hình cấp quyền OAuth. Với tác nhân dùng CLI hoặc gọi HTTP trực tiếp, hãy bắt đầu với GET https://api.expense-budget-tracker.com/v1/ rồi xác thực với Agent API bằng ApiKey.",
+            "Kết nối ứng dụng khách hỗ trợ MCP từ xa và OAuth để truy vấn dữ liệu tài chính. Quyền expenses:read là bắt buộc. Ứng dụng khách cũng có thể yêu cầu quyền expenses:write để thêm, sửa hoặc xóa dữ liệu. Quyền này sẽ hiện trên màn hình cấp quyền OAuth. Với tác nhân dùng CLI hoặc gọi HTTP trực tiếp, hãy bắt đầu với GET https://api.nentaf.com/v1/ rồi xác thực với Agent API bằng ApiKey.",
         },
         {
           title: "Tách biệt không gian làm việc",

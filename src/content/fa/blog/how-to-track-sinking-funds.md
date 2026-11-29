@@ -136,7 +136,7 @@ keywords:
 
 به همین دلیل این موضوع با پیگیری اشتراک‌ها خیلی خوب جفت می‌شود. خیلی از تمدیدهای سالانه تا وقتی چندتای آن‌ها با هم نرسند کوچک به نظر می‌رسند. اگر این هم بخشی از مشکل شماست، این مقاله کمک می‌کند:
 
-- [چطور در سال ۲۰۲۶ اشتراک‌ها را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-subscriptions/)
+- [چطور در سال ۲۰۲۶ اشتراک‌ها را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-subscriptions/)
 
 ## هزینه را از حساب نگهدارندهٔ پول جدا کنید
 
@@ -178,9 +178,9 @@ keywords:
 
 یک روش خوب برای **چطور پس‌اندازهای هدف‌دار را پیگیری کنیم** باید اضطراب را کم کند، نه اینکه بودجه را تبدیل کند به موزهٔ مدیریتِ دردسرهای آینده.
 
-## Expense Budget Tracker اینجا چه کاری را خوب انجام می‌دهد
+## Nentaf اینجا چه کاری را خوب انجام می‌دهد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای **بودجه‌بندی هزینه‌های سالانه** انتخاب قدرتمندی است، چون محصول از قبل همان اجزایی را در یک جا دارد که این روال لازم دارد:
+[Nentaf](https://nentaf.com/fa/) برای **بودجه‌بندی هزینه‌های سالانه** انتخاب قدرتمندی است، چون محصول از قبل همان اجزایی را در یک جا دارد که این روال لازم دارد:
 
 - برنامه‌ریزی ماهانه بر پایهٔ دسته‌بندی
 - مانده‌حساب در چند حساب واقعی
@@ -194,7 +194,7 @@ keywords:
 
 اگر خرج شما ماه‌به‌ماه نوسان بیشتری دارد، این مقاله هم خیلی خوب با همین ایده جفت می‌شود:
 
-- [چطور در سال ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-irregular-income/)
+- [چطور در سال ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-irregular-income/)
 
 ## یک مثال عملی
 
@@ -233,7 +233,7 @@ keywords:
 
 همین بخش آخر حالا مهم‌تر از قبل شده است. خیلی‌ها امروز هزینه‌های سالانه‌ای در یک ارز، زندگی روزمره‌ای در ارز دیگر و پس‌اندازی در ارز سوم دارند. اگر وضعیت شما این است، این مقالهٔ مکمل عمیق‌تر وارد موضوع می‌شود:
 
-- [بودجه‌بندی چندارزی برای مهاجران در سال ۲۰۲۶](https://expense-budget-tracker.com/fa/blog/multi-currency-budgeting-for-expats/)
+- [بودجه‌بندی چندارزی برای مهاجران در سال ۲۰۲۶](https://nentaf.com/fa/blog/multi-currency-budgeting-for-expats/)
 
 ## قانون بهتر
 
@@ -251,9 +251,9 @@ keywords:
 
 اگر دنبال یک **اپ بودجهٔ پس‌انداز هدف‌دار** بهتر هستید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [صفحهٔ ویژگی‌ها را بخوانید](https://expense-budget-tracker.com/fa/features/)
-- [راهنمای میزبانی شخصی را بخوانید](https://expense-budget-tracker.com/fa/docs/self-hosting/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [صفحهٔ ویژگی‌ها را بخوانید](https://nentaf.com/fa/features/)
+- [راهنمای میزبانی شخصی را بخوانید](https://nentaf.com/fa/docs/self-hosting/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)
 
 نسخهٔ مفید این ایده قرار نیست امور مالی شما را پیچیده‌تر کند.

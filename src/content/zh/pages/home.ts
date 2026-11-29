@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_ZH: PageContent = {
   locale: "zh",
-  title: "Expense Budget Tracker - 开源个人财务与预算工具",
+  title: "Nentaf - 开源个人财务与预算工具",
   description:
     "开源的个人财务与预算工具，支持多币种、预算规划、财务看板、托管 MCP 服务器和 Agent API。",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_ZH: PageContent = {
         "这是一款开源的个人财务与预算工具，支持多币种、预算规划、财务看板，以及面向 Claude Code、Codex 和 OpenClaw 的智能体接入。把同一个 API 发现入口交给 Claude Code、Codex 或 OpenClaw，确认邮件里的验证码后，后续流程就可以交给智能体继续完成。",
       primaryLink: {
         label: "立即开始",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "查看 GitHub",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_ZH: PageContent = {
       },
       hintText: "连接支持 OAuth 的远程 MCP 客户端：",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -58,7 +58,7 @@ export const HOME_PAGE_CONTENT_ZH: PageContent = {
         {
           title: "MCP 与 Agent API",
           description:
-            "连接支持 OAuth 的远程 MCP 客户端，即可使用必需的 expenses:read 权限查询财务数据。客户端还可请求可选的 expenses:write 权限；该权限会显示在 OAuth 同意屏幕上，修改数据时必须具备。对于命令行或直接使用 HTTP 的智能体，请先 GET https://api.expense-budget-tracker.com/v1/，再通过 ApiKey 使用 Agent API。",
+            "连接支持 OAuth 的远程 MCP 客户端，即可使用必需的 expenses:read 权限查询财务数据。客户端还可请求可选的 expenses:write 权限；该权限会显示在 OAuth 同意屏幕上，修改数据时必须具备。对于命令行或直接使用 HTTP 的智能体，请先 GET https://api.nentaf.com/v1/，再通过 ApiKey 使用 Agent API。",
         },
         {
           title: "工作区隔离",

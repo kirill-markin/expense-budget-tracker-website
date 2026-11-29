@@ -61,7 +61,7 @@ keywords:
 
 如果这些记录分散在多张卡和多个银行账户里，先导入账单通常比靠记忆重建更省事：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 你要找的是模式，不是做一份法庭级别的还原报告。
 
@@ -82,7 +82,7 @@ keywords:
 
 如果保险不是按月扣，而是每半年或每年缴一次，也不要把它标成“意外支出”。它同样需要一个月度职责。这正是**专项预留金**最适合发挥作用的地方：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 油费、充电、通行和停车，是驾驶成本，不是意外
 
@@ -100,7 +100,7 @@ AAA 的 2025 年研究也把这部分拆得很清楚。它的加权平均值显�
 
 如果你在别的分类里也总被可变支出绊住，这篇配套文章会很适合：
 
-- [2026 年如何为可变支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-variable-expenses/)
+- [2026 年如何为可变支出做预算](https://nentaf.com/zh/blog/how-to-budget-variable-expenses/)
 
 ## 维修和保养需要单独的预留金
 
@@ -151,7 +151,7 @@ AAA 的 2025 年研究也把这部分拆得很清楚。它的加权平均值显�
 
 这也是为什么时点管理几乎和分类本身一样重要。如果截止日期总是在最后一刻吓到你，预算多半还需要加上一层日历管理：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## 停车费和通行费，应该被认真决定，而不是顺手忽略
 
@@ -185,7 +185,7 @@ AAA 的 2025 年研究也把这部分拆得很清楚。它的加权平均值显�
 
 这篇文章对这个区别讲得更深入：
 
-- [2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪紧急备用金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
 
 ## 一个简单的每月汽车预算示例
 
@@ -227,17 +227,17 @@ AAA 的 2025 年研究也把这部分拆得很清楚。它的加权平均值显�
 
 如果你的安排涉及多个账户，这一点尤其重要：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### 忘了信用卡改变的是付款时点，不是分类逻辑
 
 用信用卡加油，在刷卡那一刻它就是油费。之后的信用卡还款，只是你如何结清这笔消费，并不是第二次交通支出：
 
-- [2026 年如何用信用卡做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-credit-cards/)
+- [2026 年如何用信用卡做预算](https://nentaf.com/zh/blog/how-to-budget-with-credit-cards/)
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 适合这个流程，不是因为它有一个专门的汽车模块，而是因为它把预算的基础结构处理得足够清楚：
+[Nentaf](https://nentaf.com/zh/features/) 适合这个流程，不是因为它有一个专门的汽车模块，而是因为它把预算的基础结构处理得足够清楚：
 
 - 月度预算分类，能对照计划支出和实际支出
 - 能跨你的真实账户追踪余额

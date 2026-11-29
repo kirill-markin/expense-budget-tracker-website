@@ -114,7 +114,7 @@ keywords:
 
 ولهذا تحديدًا تنتمي صناديق الادخار والميزانية الصفرية إلى بعضهما. وإذا أردت هذا الجزء بتفصيل أكبر، فهذه المقالة تتوسع فيه:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## أسرع طريقة لكسر الميزانية الصفرية هي معاملة التحويلات كأن المال اختفى
 
@@ -170,7 +170,7 @@ keywords:
 
 إذا كانت النسخة المعتمدة على الأظرف تلائم عقلك أكثر، فهذه المقالة المكملة أقرب:
 
-- [كيف تطبق الحشو النقدي الرقمي في 2026](https://expense-budget-tracker.com/ar/blog/how-to-do-digital-cash-stuffing/)
+- [كيف تطبق الحشو النقدي الرقمي في 2026](https://nentaf.com/ar/blog/how-to-do-digital-cash-stuffing/)
 
 ## تصبح الميزانية الصفرية أسهل عندما يبقى الشهر مرئيًا
 
@@ -187,7 +187,7 @@ keywords:
 
 إذا أردت جانب الفئات بمزيد من التفصيل، فابدأ من هنا:
 
-- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات](https://expense-budget-tracker.com/ar/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [كيف تدير ميزانية شخصية باستخدام فئات المصروفات](https://nentaf.com/ar/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## هذه الطريقة ما زالت تعمل حتى إذا لم يكن دخلك مرتبًا
 
@@ -206,12 +206,12 @@ keywords:
 
 إذا كان إيقاع راتبك هو المشكلة الحقيقية، فهاتان المقالتان المكملتان أنسب:
 
-- [كيف تضع ميزانية لرواتب كل أسبوعين في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-biweekly-paychecks/)
-- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-irregular-income/)
+- [كيف تضع ميزانية لرواتب كل أسبوعين في 2026](https://nentaf.com/ar/blog/how-to-budget-biweekly-paychecks/)
+- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://nentaf.com/ar/blog/how-to-budget-with-irregular-income/)
 
-## أين يناسب Expense Budget Tracker هذا الاحتياج
+## أين يناسب Nentaf هذا الاحتياج
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لـ **الميزانية الصفرية** لأن المنتج يدعم بالفعل الأجزاء التي تجعل هذه الطريقة تصمد في الحياة الفعلية:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لـ **الميزانية الصفرية** لأن المنتج يدعم بالفعل الأجزاء التي تجعل هذه الطريقة تصمد في الحياة الفعلية:
 
 - ميزانية فئات شهرية مع رؤية المخطط مقابل الفعلي
 - أرصدة حقيقية عبر الحسابات والعملات
@@ -224,7 +224,7 @@ keywords:
 
 إذا كانت الخصوصية أهم لك من المزامنة البنكية التلقائية، فهذه المقالة تقع مباشرة بجانب هذا الموضوع:
 
-- [تطبيق ميزانية من دون ربط بنكي في 2026](https://expense-budget-tracker.com/ar/blog/budget-app-without-bank-linking/)
+- [تطبيق ميزانية من دون ربط بنكي في 2026](https://nentaf.com/ar/blog/budget-app-without-bank-linking/)
 
 ## القاعدة المفيدة
 
@@ -244,7 +244,7 @@ keywords:
 
 إذا كان هذا ما تريده، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اقرأ دليل الاستضافة الذاتية](https://expense-budget-tracker.com/ar/docs/self-hosting/)
-- [اقرأ توثيق API](https://expense-budget-tracker.com/ar/docs/api/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اقرأ دليل الاستضافة الذاتية](https://nentaf.com/ar/docs/self-hosting/)
+- [اقرأ توثيق API](https://nentaf.com/ar/docs/api/)
 - [شاهد الشيفرة على GitHub](https://github.com/kirill-markin/expense-budget-tracker)

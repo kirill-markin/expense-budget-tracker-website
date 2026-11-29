@@ -115,8 +115,8 @@ MyMoney.gov досі радить спочатку платити собі. У �
 
 Якщо справжня проблема саме тут, далі варто прочитати:
 
-- [Як користуватися календарем платежів для бюджету у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [Як планувати бюджет при зарплаті кожні два тижні у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-biweekly-paychecks/)
+- [Як користуватися календарем платежів для бюджету у 2026 році](https://nentaf.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Як планувати бюджет при зарплаті кожні два тижні у 2026 році](https://nentaf.com/uk/blog/how-to-budget-biweekly-paychecks/)
 
 ## Категорії можуть виглядати нормально, поки рахунок уже починає просідати
 
@@ -164,9 +164,9 @@ MyMoney.gov досі радить спочатку платити собі. У �
 
 Ось ці матеріали добре розкривають саме цей поділ:
 
-- [Як відстежувати фінансову подушку у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-your-emergency-fund/)
-- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
-- [Як вийти на місяць уперед у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-get-a-month-ahead/)
+- [Як відстежувати фінансову подушку у 2026 році](https://nentaf.com/uk/blog/how-to-track-your-emergency-fund/)
+- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
+- [Як вийти на місяць уперед у 2026 році](https://nentaf.com/uk/blog/how-to-get-a-month-ahead/)
 
 ## Кілька рахунків роблять бюджет pay yourself first вразливішим
 
@@ -185,7 +185,7 @@ MyMoney.gov досі радить спочатку платити собі. У �
 
 Якщо головний стрес іде від структури рахунків, ось точніше влучання:
 
-- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Практичний спосіб налаштувати метод pay yourself first у 2026 році
 
@@ -275,8 +275,8 @@ MyMoney.gov досі радить спочатку платити собі. У �
 
 Якщо вам насправді потрібен щільніший контроль по категоріях, ось кращі стартові точки:
 
-- [Як застосовувати правило бюджету 50/30/20 у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-use-the-50-30-20-budget-rule/)
-- [Як вести бюджет із нульовим залишком у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-do-zero-based-budgeting/)
+- [Як застосовувати правило бюджету 50/30/20 у 2026 році](https://nentaf.com/uk/blog/how-to-use-the-50-30-20-budget-rule/)
+- [Як вести бюджет із нульовим залишком у 2026 році](https://nentaf.com/uk/blog/how-to-do-zero-based-budgeting/)
 
 ## Бюджет pay yourself first найкраще працює, коли більшість із цих умов уже більш-менш виконуються
 
@@ -299,9 +299,9 @@ MyMoney.gov досі радить спочатку платити собі. У �
 
 Це означає, що навколо методу потрібно більше структури, ніж інтернет зазвичай готовий визнати.
 
-## Де тут стає в пригоді Expense Budget Tracker
+## Де тут стає в пригоді Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для **бюджету pay yourself first**, бо закриває саме ті частини, які зазвичай і вирішують, чи залишиться цей простий метод справді простим:
+[Nentaf](https://nentaf.com/uk/) добре підходить для **бюджету pay yourself first**, бо закриває саме ті частини, які зазвичай і вирішують, чи залишиться цей простий метод справді простим:
 
 - категорійне бюджетування, коли потрібні легкі обмежувачі навколо витрат, що розповзаються
 - реальні залишки по рахунках, щоб план "спочатку відкласти" лишався прив’язаним до фактичних грошей
@@ -330,7 +330,7 @@ MyMoney.gov досі радить спочатку платити собі. У �
 
 Якщо вам потрібне саме таке налаштування, почніть звідси:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Прочитати посібник зі старту](https://expense-budget-tracker.com/uk/docs/getting-started/)
-- [Прочитати документацію API](https://expense-budget-tracker.com/uk/docs/api/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Прочитати посібник зі старту](https://nentaf.com/uk/docs/getting-started/)
+- [Прочитати документацію API](https://nentaf.com/uk/docs/api/)
 - [Переглянути код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

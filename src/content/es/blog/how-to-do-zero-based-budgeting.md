@@ -114,7 +114,7 @@ Si esos gastos futuros no consiguen empleo también, el presupuesto sólo parece
 
 Ésa es exactamente la razón por la que los fondos de amortización y el presupuesto de base cero van de la mano. Si quieres esa parte con más detalle, este artículo va más allá:
 
-- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## La forma más rápida de romper con el presupuesto de base cero es tratar las transferencias de cuentas como si fueran dinero que desaparece
 
@@ -170,7 +170,7 @@ Por eso creo que **dar cada dólar en trabajo** sigue resonando. La gente quiere
 
 Si la versión estilo sobre se adapta mejor a su cerebro, este artículo complementario es la mejor opción:
 
-- [Cómo hacer relleno de efectivo digital en 2026](https://expense-budget-tracker.com/es/blog/how-to-do-digital-cash-stuffing/)
+- [Cómo hacer relleno de efectivo digital en 2026](https://nentaf.com/es/blog/how-to-do-digital-cash-stuffing/)
 
 ## El presupuesto de base cero se vuelve más fácil cuando el mes permanece visible
 
@@ -187,7 +187,7 @@ Por eso el presupuesto por categorías es tan importante aquí. La categoría no
 
 Si desea ver la categoría con más detalle, comience aquí:
 
-- [Cómo administrar un presupuesto personal con categorías de gastos](https://expense-budget-tracker.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Cómo administrar un presupuesto personal con categorías de gastos](https://nentaf.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## Este método todavía funciona si tus ingresos no son claros
 
@@ -206,12 +206,12 @@ Lo que cambia es el nivel de precaución sobre qué dinero está realmente dispo
 
 Si el verdadero problema es el ritmo de su sueldo, estos son los mejores artículos complementarios:
 
-- [Cómo presupuestar los cheques de pago quincenales en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-biweekly-paychecks/)
-- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-irregular-income/)
+- [Cómo presupuestar los cheques de pago quincenales en 2026](https://nentaf.com/es/blog/how-to-budget-biweekly-paychecks/)
+- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/es/blog/how-to-budget-with-irregular-income/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) es una buena opción para el **presupuesto de base cero** porque el producto ya admite las partes que normalmente hacen que el método se mantenga en la vida real:
+[Nentaf](https://nentaf.com/es/) es una buena opción para el **presupuesto de base cero** porque el producto ya admite las partes que normalmente hacen que el método se mantenga en la vida real:
 
 - presupuesto mensual por categoría con visibilidad planificada versus real
 - saldos de cuentas reales entre cuentas y monedas
@@ -224,7 +224,7 @@ Esa combinación es importante porque una **aplicación de presupuesto de base c
 
 Si el ángulo de la privacidad es más importante que la sincronización bancaria automática, este artículo encaja justo al lado de este:
 
-- [Aplicación de presupuesto sin vinculación bancaria en 2026](https://expense-budget-tracker.com/es/blog/budget-app-without-bank-linking/)
+- [Aplicación de presupuesto sin vinculación bancaria en 2026](https://nentaf.com/es/blog/budget-app-without-bank-linking/)
 
 ## La regla útil
 
@@ -244,7 +244,7 @@ Esa es la versión de **cómo hacer un presupuesto de base cero** en la que real
 
 Si eso es lo que quieres, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Lea la guía de autoalojamiento](https://expense-budget-tracker.com/es/docs/self-hosting/)
-- [Lea los documentos de la API](https://expense-budget-tracker.com/es/docs/api/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Lea la guía de autoalojamiento](https://nentaf.com/es/docs/self-hosting/)
+- [Lea los documentos de la API](https://nentaf.com/es/docs/api/)
 - [Ver la fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

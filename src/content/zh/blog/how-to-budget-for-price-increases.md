@@ -255,9 +255,9 @@ keywords:
 
 这时，一个短一点的复盘回路，往往比再刷一轮理财内容更有帮助。如果你的月末预算流程还比较松，这篇可以接上：[2026 年如何做月度预算复盘](/zh/blog/how-to-do-a-monthly-budget-review/)。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](/zh/features/) 适合处理这个问题，因为价格上涨这种事，只有当分类、余额和未来月份都放在同一个地方时，才最容易管住。
+[Nentaf](/zh/features/) 适合处理这个问题，因为价格上涨这种事，只有当分类、余额和未来月份都放在同一个地方时，才最容易管住。
 
 它真正有用的地方，不是神奇地把价格降下来。
 

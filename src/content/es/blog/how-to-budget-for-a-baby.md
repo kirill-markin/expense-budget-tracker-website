@@ -57,7 +57,7 @@ Por ejemplo:
 
 Si en tu casa el problema suele ser precisamente el calendario, esta guía complementaria ayuda:
 
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Calcula el parto según tu seguro real
 
@@ -78,7 +78,7 @@ Hay un plazo que aquí se pasa por alto con facilidad. [HealthCare.gov dice](htt
 
 Si la parte médica necesita un sistema de categorías más detallado, este artículo entra más a fondo:
 
-- [Cómo presupuestar los gastos médicos en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-medical-expenses/)
+- [Cómo presupuestar los gastos médicos en 2026](https://nentaf.com/es/blog/how-to-budget-for-medical-expenses/)
 
 ## El permiso suele ser la línea que de verdad rompe el plan
 
@@ -103,7 +103,7 @@ Es una parte poco vistosa, pero es lo que hace que el plan sea honesto.
 
 Si durante la recuperación o el permiso una persona va a asumir una parte mayor de los gastos del hogar, también ayuda dejarlo hablado en lugar de improvisarlo más tarde:
 
-- [Cómo dividir los gastos con tu pareja en 2026](https://expense-budget-tracker.com/es/blog/how-to-split-expenses-with-your-partner/)
+- [Cómo dividir los gastos con tu pareja en 2026](https://nentaf.com/es/blog/how-to-split-expenses-with-your-partner/)
 
 ## Compra las cosas del bebé por etapas
 
@@ -139,7 +139,7 @@ Esa última línea importa más de lo que suele reconocerse. Un hogar con un rec
 
 Si quieres que esos costes irregulares dejen de golpear un mes suelto cada vez, trátalos como cualquier otro fondo para gastos previstos:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## La guardería debería calcularse antes de que termine el permiso
 
@@ -164,7 +164,7 @@ El error no está solo en infravalorar la cuota mensual. Está en olvidarse del 
 
 Este artículo es deliberadamente más amplio que la guardería. Si el cuidado infantil va a ser el principal coste recurrente después del permiso, esta es la guía más específica:
 
-- [Cómo presupuestar los gastos de cuidado infantil en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-childcare-expenses/)
+- [Cómo presupuestar los gastos de cuidado infantil en 2026](https://nentaf.com/es/blog/how-to-budget-for-childcare-expenses/)
 
 ## Un ejemplo sencillo de planificador de presupuesto para bebé
 
@@ -196,9 +196,9 @@ Muchas veces no se parece. Construye el **presupuesto para permiso por maternida
 
 Tu yo del futuro seguirá necesitando el depósito, la matrícula y la primera mensualidad. Ponles precio mientras todavía haya margen para ahorrar antes de que venzan.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/features/) encaja en este flujo de trabajo porque la parte difícil no es encontrar una calculadora específica para bebés. La parte difícil es mantener visibles al mismo tiempo varias capas de finanzas domésticas:
+[Nentaf](https://nentaf.com/es/features/) encaja en este flujo de trabajo porque la parte difícil no es encontrar una calculadora específica para bebés. La parte difícil es mantener visibles al mismo tiempo varias capas de finanzas domésticas:
 
 - categorías mensuales para parto, hueco de ingresos durante el permiso, pañales, guardería y gasto de apoyo al hogar
 - seguimiento del presupuesto planificado frente al gasto real para comparar con honestidad la reserva y las facturas reales
@@ -211,7 +211,7 @@ Eso importa porque el presupuesto para un bebé no es un solo acontecimiento. Es
 
 Si lo que falta es el historial importado, empieza aquí:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## La estructura que yo usaría de verdad
 

@@ -241,9 +241,9 @@ But the feeling usually comes from structure:
 
 Without that, "living on last month's income" becomes one of those phrases that sounds great in a notebook and falls apart on the 6th.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **how to get a month ahead** because the product already covers the parts that usually decide whether the buffer is real:
+[Nentaf](https://nentaf.com/) is a strong fit for **how to get a month ahead** because the product already covers the parts that usually decide whether the buffer is real:
 
 - monthly budget planning with future months
 - projected balances in the budget view
@@ -259,15 +259,15 @@ It is about seeing whether next month's funding, this month's due dates, and the
 
 If the harder problem is that every month still starts with too little room, read this next:
 
-- [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/)
+- [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/)
 
 If the real pressure is card timing rather than the whole month structure, this one fits too:
 
-- [How to Get Off the Credit Card Float in 2026](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/)
+- [How to Get Off the Credit Card Float in 2026](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/)
 
 And if irregular expenses keep breaking your progress, start here:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## The useful rule
 
@@ -285,7 +285,7 @@ More normal months.
 
 If that is the setup you want, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [See the features](https://expense-budget-tracker.com/features/)
-- [Open the app](https://app.expense-budget-tracker.com/)
+- [Open Nentaf](https://nentaf.com/)
+- [See the features](https://nentaf.com/features/)
+- [Open the app](https://app.nentaf.com/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

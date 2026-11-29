@@ -187,9 +187,9 @@ Ese es un mejor plan de emergencia que anunciar una prohibición total de gasto 
 
 Si el mes ya se pasó del punto de prevención, [Cómo reajustar tu presupuesto después de gastar de más en 2026](/es/blog/how-to-reset-your-budget-after-overspending/) es la guía de reparación. Este artículo trata de frenar la caída antes.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja en este flujo porque frenar el doom spending consiste sobre todo en ver la presión antes de que se convierta en limpieza posterior.
+[Nentaf](/es/features/) encaja en este flujo porque frenar el doom spending consiste sobre todo en ver la presión antes de que se convierta en limpieza posterior.
 
 Ayuda con eso porque facilita:
 

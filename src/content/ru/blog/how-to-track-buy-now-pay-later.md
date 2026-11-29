@@ -132,7 +132,7 @@ keywords:
 
 Если сейчас раздражает именно шаг импорта, начните отсюда:
 
-- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://nentaf.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Оплата частями становится опаснее, когда балансы по счетам уже напряжены
 
@@ -168,9 +168,9 @@ keywords:
 
 Просто схема перестает притворяться проще, чем она есть на самом деле.
 
-## Почему Expense Budget Tracker подходит для этого лучше большинства бюджетных инструментов
+## Почему Nentaf подходит для этого лучше большинства бюджетных инструментов
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/) хорошо подходит для **бюджета для покупок по схеме «купи сейчас, плати потом»**, потому что в продукте уже есть все ключевые части этого процесса:
+[Nentaf](https://nentaf.com/ru/) хорошо подходит для **бюджета для покупок по схеме «купи сейчас, плати потом»**, потому что в продукте уже есть все ключевые части этого процесса:
 
 - импорт транзакций из CSV, скриншотов и PDF-выписок
 - бюджет по категориям для текущего и будущих месяцев
@@ -194,9 +194,9 @@ keywords:
 
 Если именно этого вы и хотите, начните отсюда:
 
-- [Открыть Expense Budget Tracker](https://expense-budget-tracker.com/ru/)
-- [Прочитать руководство по самостоятельному развертыванию](https://expense-budget-tracker.com/ru/docs/self-hosting/)
-- [Прочитать API-документацию](https://expense-budget-tracker.com/ru/docs/api/)
+- [Открыть Nentaf](https://nentaf.com/ru/)
+- [Прочитать руководство по самостоятельному развертыванию](https://nentaf.com/ru/docs/self-hosting/)
+- [Прочитать API-документацию](https://nentaf.com/ru/docs/api/)
 - [Посмотреть исходный код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 Оплата частями сложна не потому, что там трудная математика.

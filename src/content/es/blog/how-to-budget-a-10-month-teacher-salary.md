@@ -244,9 +244,9 @@ No gastes una asignación verbal de trabajo en la escuela de verano, un horario 
 
 Si los ingresos de verano cambian cada mes, [Cómo hacer un presupuesto con ingresos irregulares en 2026](/es/blog/how-to-budget-with-irregular-income/) ofrece un flujo de trabajo específico.
 
-## Una configuración práctica en Expense Budget Tracker
+## Una configuración práctica en Nentaf
 
-[Expense Budget Tracker](/es/features/) permite mantener el plan ligado al libro mayor real sin intentar funcionar como un sistema de nóminas.
+[Nentaf](/es/features/) permite mantener el plan ligado al libro mayor real sin intentar funcionar como un sistema de nóminas.
 
 1. Crea una categoría de ingresos salariales y fija la cantidad mensual planificada en el sueldo docente neto anual previsto dividido entre 12.
 2. Fija las cantidades planificadas de las categorías de gastos habituales. Usa una cuenta de ahorro con un nombre claro para la reserva del verano y sigue su saldo derivado del libro mayor.

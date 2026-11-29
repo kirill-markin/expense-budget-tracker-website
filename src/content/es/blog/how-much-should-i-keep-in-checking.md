@@ -54,7 +54,7 @@ La cuenta de ahorros es reserva.
 
 Si intentas que una sola cuenta haga ambos trabajos, resulta más difícil responder a una pregunta muy sencilla: ¿qué dinero de aquí está de verdad disponible para gastar?
 
-Si esa distinción ya está borrosa en tu sistema, [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/) es el artículo complementario más útil.
+Si esa distinción ya está borrosa en tu sistema, [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/) es el artículo complementario más útil.
 
 ## Empieza por los próximos 7 a 14 días, no por una cifra redonda
 
@@ -86,7 +86,7 @@ Sirve para cosas como:
 - un recibo de suministros que se cobra un día antes de lo habitual
 - una compra de supermercado o gasolina que se contabiliza más tarde de lo esperado
 
-Si lo que te crea tensión es el calendario de facturas, [Cómo hacer un presupuesto cuando las facturas vencen antes del día de cobro en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-when-bills-are-due-before-payday/) y [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/) son las dos lecturas siguientes que yo haría.
+Si lo que te crea tensión es el calendario de facturas, [Cómo hacer un presupuesto cuando las facturas vencen antes del día de cobro en 2026](https://nentaf.com/es/blog/how-to-budget-when-bills-are-due-before-payday/) y [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/) son las dos lecturas siguientes que yo haría.
 
 ## Un ejemplo práctico de colchón para la cuenta corriente
 
@@ -177,7 +177,7 @@ Eso no es efectivo desperdiciado.
 
 Es margen temporal para respirar.
 
-Si el problema grande es una inestabilidad más amplia y no solo la mecánica de la cuenta corriente, [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-irregular-income/) y [Cómo adelantar un mes tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/) son las lecturas más relevantes.
+Si el problema grande es una inestabilidad más amplia y no solo la mecánica de la cuenta corriente, [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/es/blog/how-to-budget-with-irregular-income/) y [Cómo adelantar un mes tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/) son las lecturas más relevantes.
 
 ## El mejor colchón se basa en el riesgo, no en el optimismo
 
@@ -223,7 +223,7 @@ Yo normalmente repartiría los trabajos así:
 
 Si todavía estás construyendo tu fondo de emergencia, la idea no es vaciar la cuenta corriente para perseguir una división perfecta entre corriente y ahorro. La idea es no confundir el dinero de reserva a largo plazo con el dinero para facturas de corto plazo.
 
-[Cuánto fondo de emergencia debería tener en 2026](https://expense-budget-tracker.com/es/blog/how-much-emergency-fund-should-i-have/) entra más a fondo en el tamaño de la reserva en sí. Este artículo va sobre qué parte necesita quedarse en la cuenta activa.
+[Cuánto fondo de emergencia debería tener en 2026](https://nentaf.com/es/blog/how-much-emergency-fund-should-i-have/) entra más a fondo en el tamaño de la reserva en sí. Este artículo va sobre qué parte necesita quedarse en la cuenta activa.
 
 ## Los pagos automáticos cambian el saldo correcto en la cuenta corriente
 
@@ -250,7 +250,7 @@ Los pagos automáticos variables son donde se ve si el colchón de la cuenta cor
 
 Y si estás intentando que esto no termine saliendo caro, la escala sigue importando. La [CFPB dijo](https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-overdraft-nsf-revenue-in-2023-down-more-than-50-versus-pre-pandemic-levels-saving-consumers-over-6-billion-annually/) que los bancos con más de 1.000 millones de dólares en activos todavía declararon 5.830 millones de dólares en ingresos combinados por comisiones de descubierto y fondos insuficientes en 2023, incluso después de reducciones importantes frente al periodo previo a la pandemia. Las comisiones bajaron en conjunto. El riesgo no desapareció.
 
-Si quieres el sistema más directo para prevenir comisiones, lee [Cómo evitar las comisiones por descubierto en 2026](https://expense-budget-tracker.com/es/blog/how-to-avoid-overdraft-fees/).
+Si quieres el sistema más directo para prevenir comisiones, lee [Cómo evitar las comisiones por descubierto en 2026](https://nentaf.com/es/blog/how-to-avoid-overdraft-fees/).
 
 ## La cuenta corriente debería guardar dinero para facturas, no mezclar categorías
 
@@ -274,7 +274,7 @@ Por eso quiero que la cuenta corriente responda bien a una pregunta concreta:
 
 ¿Puede esta cuenta liquidar la siguiente tanda de obligaciones normales sin ayuda?
 
-Si la respuesta no es obvia, el problema puede estar en la estructura de cuentas, en la estructura de categorías o en ambas. [Cómo conciliar tu presupuesto con tu saldo bancario en 2026](https://expense-budget-tracker.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/) es la guía de limpieza para eso.
+Si la respuesta no es obvia, el problema puede estar en la estructura de cuentas, en la estructura de categorías o en ambas. [Cómo conciliar tu presupuesto con tu saldo bancario en 2026](https://nentaf.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/) es la guía de limpieza para eso.
 
 ## Cuándo conviene dejar menos dinero en la cuenta corriente
 
@@ -298,9 +298,9 @@ La clave es mover dinero fuera solo después de que el saldo operativo sea hones
 
 Vaciar la cuenta hasta dejarla casi a cero porque "en otro sitio el dinero rinde más" suena eficiente hasta que coinciden un pago de tarjeta de crédito y dos cargos pendientes.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja en esta pregunta porque **cuánto debería tener en la cuenta corriente** no es realmente un problema de una sola cifra. Está en la intersección entre categorías, saldos por cuenta, transferencias y las próximas semanas del calendario.
+[Nentaf](https://nentaf.com/es/) encaja en esta pregunta porque **cuánto debería tener en la cuenta corriente** no es realmente un problema de una sola cifra. Está en la intersección entre categorías, saldos por cuenta, transferencias y las próximas semanas del calendario.
 
 El producto ya encaja bien con ese flujo de trabajo:
 
@@ -312,7 +312,7 @@ El producto ya encaja bien con ese flujo de trabajo:
 
 Esa combinación hace más fácil ver si el saldo de la cuenta corriente está de verdad disponible o si ese dinero ya está comprometido en otra parte.
 
-Si estás valorando la configuración, la [página de funcionalidades](https://expense-budget-tracker.com/es/features/) y la [guía de introducción](https://expense-budget-tracker.com/es/docs/getting-started/) son los siguientes enlaces útiles.
+Si estás valorando la configuración, la [página de funcionalidades](https://nentaf.com/es/features/) y la [guía de introducción](https://nentaf.com/es/docs/getting-started/) son los siguientes enlaces útiles.
 
 ## La cifra práctica que conviene dejar en la cuenta corriente
 

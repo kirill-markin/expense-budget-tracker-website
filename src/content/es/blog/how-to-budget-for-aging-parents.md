@@ -62,7 +62,7 @@ Esa última pregunta importa más de lo que parece. Una familia puede parecer qu
 
 Aquí la importación del historial real de transacciones ayuda mucho más que la memoria. Si los gastos están repartidos entre tu tarjeta de débito, una tarjeta de crédito, reembolsos por Venmo de un hermano y la cuenta corriente de tu padre o tu madre, reconstruye la foto a partir de movimientos reales:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Revisa los últimos tres a seis meses y luego marca en el calendario los siguientes eventos de cuidado que ya se ven venir: visitas a especialistas, ciclos de reposición, semanas de respiro, cambios de transporte o la fecha en la que una solución temporal probablemente dejará de ser temporal.
 
@@ -83,7 +83,7 @@ Esa separación importa porque un reembolso no es un ingreso, y mover dinero ent
 
 Si adelantar gastos ya os está generando lío, este es el artículo práctico sobre la mecánica:
 
-- [Cómo llevar el control de los gastos reembolsables en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-reimbursable-expenses/)
+- [Cómo llevar el control de los gastos reembolsables en 2026](https://nentaf.com/es/blog/how-to-track-reimbursable-expenses/)
 
 ## Cuando aparece el cuidado de pago, las cuentas cambian rápido
 
@@ -156,11 +156,11 @@ Nada de eso parece dramático por sí solo. Sumado, puede convertir un supuesto 
 
 Si tu familia también está intentando ordenar mejor copagos, deducibles y planificación de recetas, este artículo entra más a fondo en la parte médica:
 
-- [Cómo presupuestar los gastos médicos en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-for-medical-expenses/)
+- [Cómo presupuestar los gastos médicos en 2026](https://nentaf.com/es/blog/how-to-budget-for-medical-expenses/)
 
 Y si los artículos puntuales de seguridad siguen apareciendo, no los dejes para siempre en gastos varios:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## Usa una cifra mensual para el cuidado y una reserva aparte
 
@@ -199,9 +199,9 @@ Antes de que la familia empiece a absorber todos los costes pagando precio compl
 
 La idea práctica es simple: no montes todo el presupuesto sobre suposiciones. Confirma las dudas sobre coberturas y autoridad mientras el plan de cuidado todavía es manejable. Las normas varían demasiado según el estado, el programa y la situación familiar como para tratar esto como asesoramiento legal o financiero.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien en este flujo de trabajo porque presupuestar el cuidado de mayores suele ser un problema de estructura, no de motivación.
+[Nentaf](https://nentaf.com/es/) encaja bien en este flujo de trabajo porque presupuestar el cuidado de mayores suele ser un problema de estructura, no de motivación.
 
 El producto ya maneja las partes en las que las familias suelen tropezar:
 

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { AppLocale } from "@/lib/i18n/config";
 import { getLocalizedPath } from "@/lib/i18n/routing";
+import { SITE_NAME } from "@/lib/site";
 import { AuthButton } from "./AuthButton";
 import { HeaderMobileMenu } from "./HeaderMobileMenu";
 import { getHeaderLinks } from "./headerLinks";
@@ -17,7 +18,7 @@ export const Header = ({ locale }: HeaderProps): React.JSX.Element => {
     <header className={styles.header}>
       <div className={styles.inner}>
         <Link href={getLocalizedPath(locale, "/")} className={styles.logo}>
-          Expense Budget Tracker
+          {SITE_NAME}
         </Link>
 
         <nav className={styles.desktopNav}>

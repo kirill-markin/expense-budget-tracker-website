@@ -227,9 +227,9 @@ Si el objetivo para el colchón de otoño es 1.100 $ y tienes cinco meses para a
 
 Eso es exactamente para lo que sirven los [fondos para gastos previstos](/es/blog/how-to-track-sinking-funds/). Convierten costes semestrales previsibles en una tarea mensual manejable.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja en este flujo porque el dinero universitario se comporta como un proyecto real de flujo de caja, no como una cifra anual que miras una vez y olvidas.
+[Nentaf](/es/features/) encaja en este flujo porque el dinero universitario se comporta como un proyecto real de flujo de caja, no como una cifra anual que miras una vez y olvidas.
 
 La configuración útil es directa:
 

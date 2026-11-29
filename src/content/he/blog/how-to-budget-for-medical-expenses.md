@@ -66,7 +66,7 @@ keywords:
 
 אם כל הזמן מערבבים ביניהם, כל תמונת המזומן נעשית מטושטשת. המאמר המשלים הזה נכנס עמוק יותר לצד של קרן החירום:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## קופייז, coinsurance ותרופות מרשם צריכים שורות נפרדות
 
@@ -186,7 +186,7 @@ FSA מתנהג יותר כמו כסף מתוזמן שצריך להשתמש בו 
 
 אם סגנון התכנון הזה כבר עובד אצלכם עבור חשבונות שנתיים אחרים, אותה לוגיקה חלה גם כאן:
 
-- [איך לעקוב אחרי קרנות ייעודיות ב-2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות ייעודיות ב-2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## תזמון תזרים המזומנים הוא לעיתים קרובות הבעיה האמיתית
 
@@ -238,11 +238,11 @@ FSA מתנהג יותר כמו כסף מתוזמן שצריך להשתמש בו 
 
 אם זה החלק המבולגן כרגע בתהליך שלכם, תתחילו כאן:
 
-- [איך לייבא דפי חשבון בנקאיים למנהל הוצאות ב-2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנקאיים למנהל הוצאות ב-2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) מתאים ל-**איך לבנות תקציב להוצאות רפואיות** כי המוצר כבר מטפל בחלקים שתהליך העבודה הזה נשען עליהם:
+[Nentaf](https://nentaf.com/) מתאים ל-**איך לבנות תקציב להוצאות רפואיות** כי המוצר כבר מטפל בחלקים שתהליך העבודה הזה נשען עליהם:
 
 - תכנון קטגוריות חודשי עבור פרמיות, קופייז, מרשמים ורזרבות
 - נראות של חודשים עתידיים, כך שרזרבות רפואיות לא חייבות לחיות רק בחודש הנוכחי

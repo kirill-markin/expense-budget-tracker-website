@@ -72,7 +72,7 @@ keywords:
 
 如果一个杂货分类得替半个家背锅，它就很难再值得信任。要是你现在连分类边界都还有点模糊，这篇配套文章会有帮助：
 
-- [如何用支出分类管理个人预算](https://expense-budget-tracker.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [如何用支出分类管理个人预算](https://nentaf.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 分类先理清以后，就做最朴素的计算。
 
@@ -280,9 +280,9 @@ keywords:
 
 而是“月度计划必须尊重每周的实际节奏”。
 
-## Expense Budget Tracker 为什么适合做杂货预算
+## Nentaf 为什么适合做杂货预算
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合这个流程，因为它本身就把杂货预算真正需要的几块拼图放在一起了：
+[Nentaf](https://nentaf.com/zh/) 很适合这个流程，因为它本身就把杂货预算真正需要的几块拼图放在一起了：
 
 - 按支出分类组织的月度预算网格
 - 杂货分类的计划值与实际值对比

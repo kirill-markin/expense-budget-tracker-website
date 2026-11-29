@@ -5,10 +5,10 @@ date: "2026-03-10"
 keywords:
   - "rastreador de gastos con IA"
   - "configurar Claude Code para finanzas personales"
-  - "configurar Codex con Expense Budget Tracker"
+  - "configurar Codex con Nentaf"
   - "OpenClaw rastreador de gastos"
   - "agente de IA para seguimiento de gastos"
-  - "Expense Budget Tracker API"
+  - "Nentaf API"
   - "configuración de agente con ApiKey"
   - "endpoint de descubrimiento para agentes"
 ---
@@ -26,9 +26,9 @@ El flujo habitual suele ser este:
 
 Eso funciona, pero no está pensado de forma nativa para agentes.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) ahora expone un endpoint público de descubrimiento para agentes de terminal como [Claude Code](https://docs.anthropic.com/en/docs/claude-code), OpenAI Codex u OpenClaw:
+[Nentaf](https://nentaf.com/es/) ahora expone un endpoint público de descubrimiento para agentes de terminal como [Claude Code](https://docs.anthropic.com/en/docs/claude-code), OpenAI Codex u OpenClaw:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 El usuario le da al agente ese único enlace y luego responde dos preguntas:
 
@@ -49,7 +49,7 @@ El proyecto es de código abierto y está en GitHub:
 Esta es la URL exacta:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 Ese endpoint devuelve un documento de descubrimiento legible por máquinas. El agente puede leer:
@@ -64,7 +64,7 @@ Esa es la idea central: en lugar de meter las instrucciones de conexión dentro 
 ## Prompt de ejemplo para Claude Code
 
 ```text
-Conéctate a Expense Budget Tracker usando https://api.expense-budget-tracker.com/v1/.
+Conéctate a Nentaf usando https://api.nentaf.com/v1/.
 Pídeme el correo de la cuenta, espera el código de 8 dígitos que llegará a mi bandeja de entrada, termina la configuración,
 guarda el ApiKey devuelto fuera de la memoria del chat y luego importa las transacciones desde ~/Downloads/chase-march-2026.csv y verifica el saldo final.
 ```
@@ -72,7 +72,7 @@ guarda el ApiKey devuelto fuera de la memoria del chat y luego importa las trans
 ## Prompt de ejemplo para Codex
 
 ```text
-Usa https://api.expense-budget-tracker.com/v1/ para conectarte a mi cuenta de Expense Budget Tracker.
+Usa https://api.nentaf.com/v1/ para conectarte a mi cuenta de Nentaf.
 Cuando necesites los datos de acceso, pídeme primero el correo y después el código de 8 dígitos.
 Después de la configuración, guarda la clave, revisa /schema y muéstrame mis últimas 20 transacciones y el gasto total en supermercado de este mes.
 ```
@@ -80,7 +80,7 @@ Después de la configuración, guarda la clave, revisa /schema y muéstrame mis 
 ## Prompt de ejemplo para OpenClaw
 
 ```text
-Conéctate a Expense Budget Tracker mediante https://api.expense-budget-tracker.com/v1/.
+Conéctate a Nentaf mediante https://api.nentaf.com/v1/.
 Después de iniciar sesión, guarda mi workspace personal como predeterminado para esta clave e importa el archivo CSV que he subido.
 Usa las categorías existentes siempre que sea posible y avísame si algún saldo no coincide.
 ```
@@ -94,7 +94,7 @@ Este es el flujo HTTP completo que hay detrás de esa configuración.
 El agente empieza aquí:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 La respuesta le indica que debe empezar con `send_code`, incluye la URL de arranque en el dominio de autenticación y apunta al esquema en tiempo de ejecución y a los enlaces del código fuente de la implementación.
@@ -104,7 +104,7 @@ La respuesta le indica que debe empezar con `send_code`, incluye la URL de arran
 El agente envía la dirección de correo al servicio de autenticación:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
+curl -X POST https://auth.nentaf.com/api/agent/send-code \
   -H "Content-Type: application/json" \
   -d '{"email":"user@example.com"}'
 ```
@@ -120,7 +120,7 @@ El usuario revisa la bandeja de entrada y le devuelve el código al agente.
 Después el agente llama a:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
+curl -X POST https://auth.nentaf.com/api/agent/verify-code \
   -H "Content-Type: application/json" \
   -d '{
     "code":"12345678",
@@ -138,21 +138,21 @@ Esa es la mejora principal frente al flujo manual anterior: el usuario no tiene 
 Después de la verificación, el agente usa `Authorization: ApiKey <key>` y carga la cuenta:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/me \
+curl https://api.nentaf.com/v1/me \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 Luego lista los workspaces:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/workspaces \
+curl https://api.nentaf.com/v1/workspaces \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 Si hace falta, puede crear un workspace nuevo o guardar explícitamente uno existente con `POST /v1/workspaces/{workspaceId}/select`.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/select \
+curl -X POST https://api.nentaf.com/v1/workspaces/workspace_123/select \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
@@ -161,7 +161,7 @@ curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/
 Después de eso, el trabajo normal con los datos sucede a través del dominio de la aplicación:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql \
+curl -X POST https://api.nentaf.com/v1/sql \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ" \
   -H "X-Workspace-Id: workspace_123" \
   -H "Content-Type: application/json" \
@@ -216,13 +216,13 @@ Si está montando un flujo de seguimiento de gastos con IA, eso importa. Elimina
 
 ## Rastreador de gastos de código abierto con configuración para agentes
 
-Expense Budget Tracker tiene licencia MIT y es completamente de código abierto:
+Nentaf tiene licencia MIT y es completamente de código abierto:
 
-- [Sitio web del proyecto](https://expense-budget-tracker.com/es/)
+- [Sitio web del proyecto](https://nentaf.com/es/)
 - [Repositorio de GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 - [README en GitHub](https://github.com/kirill-markin/expense-budget-tracker/blob/main/README.md)
-- [Documentación de configuración para agentes de IA](https://expense-budget-tracker.com/es/docs/agent-setup/)
-- [Referencia de la API](https://expense-budget-tracker.com/es/docs/api/)
+- [Documentación de configuración para agentes de IA](https://nentaf.com/es/docs/agent-setup/)
+- [Referencia de la API](https://nentaf.com/es/docs/api/)
 
 Si quiere autoalojarlo, empiece por aquí:
 
@@ -235,7 +235,7 @@ make up
 Si quiere usar la versión alojada, dele a su agente esta URL:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 Eso basta para que Claude Code, Codex u OpenClaw inicien por su cuenta el flujo de inicio de sesión.

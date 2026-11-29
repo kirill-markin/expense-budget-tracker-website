@@ -37,7 +37,7 @@ Un registro continuo debería responder a otro tipo de preguntas:
 
 Conserva el plan de episodios, pero asigna también a cada transacción financiera la fecha en que el dinero entró o salió de una cuenta. La referencia al episodio o a la temporada explica para qué sirvió ese movimiento. Ambas fechas suelen ser distintas; obligarlas a compartir un único campo resta utilidad tanto a la planificación de la producción como a la previsión de caja.
 
-Expense Budget Tracker no tiene etiquetas para episodios. Guarda la referencia en una hoja de producción independiente, una factura, el nombre del archivo del recibo o el concepto del pago. Usa el registro financiero para anotar el movimiento de dinero con su fecha y categoría.
+Nentaf no tiene etiquetas para episodios. Guarda la referencia en una hoja de producción independiente, una factura, el nombre del archivo del recibo o el concepto del pago. Usa el registro financiero para anotar el movimiento de dinero con su fecha y categoría.
 
 ### Cuatro registros bastan para la mayoría de los pódcast
 
@@ -122,7 +122,7 @@ En un registro que solo incluya las cuentas gestionadas por el pódcast, anota l
 
 Así queda un único coste de producción y un único rastro de la liquidación. Si registraras como gastos tanto la compra del copresentador como el reembolso del pódcast dentro del mismo total, contarías el billete dos veces.
 
-Expense Budget Tracker no tiene campos de cuentas por pagar ni para indicar el estado de un reembolso, así que el importe pendiente debe permanecer en la lista de liquidaciones independiente. [Cómo llevar el control de los gastos reembolsables](/es/blog/how-to-track-reimbursable-expenses/) explica con más detalle este mismo problema de fechas.
+Nentaf no tiene campos de cuentas por pagar ni para indicar el estado de un reembolso, así que el importe pendiente debe permanecer en la lista de liquidaciones independiente. [Cómo llevar el control de los gastos reembolsables](/es/blog/how-to-track-reimbursable-expenses/) explica con más detalle este mismo problema de fechas.
 
 ### Un copresentador aporta dinero al fondo común de producción
 
@@ -147,7 +147,7 @@ Un micrófono puede formar parte exclusivamente del equipo del pódcast. Un port
 - ubicación de la factura o del recibo
 - una nota objetiva sobre el uso del artículo
 
-No uses el registro para calcular un porcentaje de uso profesional, la depreciación ni una deducción fiscal. Expense Budget Tracker no está diseñado para esas tareas. La página del IRS sobre conservación de registros indica que la documentación de los activos puede necesitar el coste de adquisición, el uso, las mejoras, los datos de enajenación y otra información. Guarda esos justificantes fuera del registro y deja que un profesional cualificado aplique las normas que correspondan a tu situación.
+No uses el registro para calcular un porcentaje de uso profesional, la depreciación ni una deducción fiscal. Nentaf no está diseñado para esas tareas. La página del IRS sobre conservación de registros indica que la documentación de los activos puede necesitar el coste de adquisición, el uso, las mejoras, los datos de enajenación y otra información. Guarda esos justificantes fuera del registro y deja que un profesional cualificado aplique las normas que correspondan a tu situación.
 
 Separar las cuentas de pago del pódcast de los gastos del hogar facilita este trabajo. Si en la misma tarjeta aparecen ahora mismo micrófonos, compras del supermercado y suscripciones de streaming, empieza por [Cómo separar los gastos personales y del negocio](/es/blog/how-to-separate-business-and-personal-expenses/).
 
@@ -220,7 +220,7 @@ La contabilidad de un pódcast se vuelve desagradable cuando aparecen de golpe s
 
 La misma [guía del IRS sobre conservación de registros](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep) indica que los justificantes de gastos deberían identificar a quién se pagó, el importe, la prueba del pago, la fecha y lo que se compró o el servicio que se prestó. Las normas de EE. UU. no se aplican a todos los lectores, pero esos datos forman una buena lista de comprobación para los justificantes.
 
-Expense Budget Tracker no sincroniza automáticamente las cuentas bancarias. Su proceso de importación de extractos usa un agente de IA: tú aportas el archivo original y sigues siendo responsable de revisar el resultado. [Cómo importar extractos bancarios a un rastreador de gastos](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) explica el proceso paso a paso.
+Nentaf no sincroniza automáticamente las cuentas bancarias. Su proceso de importación de extractos usa un agente de IA: tú aportas el archivo original y sigues siendo responsable de revisar el resultado. [Cómo importar extractos bancarios a un rastreador de gastos](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) explica el proceso paso a paso.
 
 ## Una etiqueta no determina la situación fiscal del pódcast
 
@@ -230,9 +230,9 @@ Por ejemplo, las [instrucciones del Schedule C de EE. UU.](https://www.irs.gov/i
 
 Mantén registros claros desde el principio y pregunta después a un asesor cualificado qué normas se aplican a los ingresos, las pérdidas, el equipo, la estructura de propiedad y las declaraciones del pódcast. Un buen sistema de control de gastos aporta pruebas a esa conversación. No la sustituye.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-Expense Budget Tracker es un producto de finanzas personales que puede ofrecer la vista mensual de gestión de un pódcast:
+Nentaf es un producto de finanzas personales que puede ofrecer la vista mensual de gestión de un pódcast:
 
 - categorías de ingresos y gastos con comparación entre lo previsto y lo real
 - saldos de cuentas calculados a partir de los movimientos registrados

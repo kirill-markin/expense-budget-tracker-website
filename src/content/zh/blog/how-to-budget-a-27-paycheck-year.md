@@ -186,9 +186,9 @@ image: "/blog/how-to-budget-a-27-paycheck-year.png"
 
 一种情况给了你更多余地，另一种情况要求你把这个月收紧一点。把这两种版本混在一起，就是很多人到了 4 月开始困惑、到 10 月又重新烦一次的原因。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](/zh/features/)在这里有用，是因为 27 次发薪年度本质上是一个可见性问题：
+[Nentaf](/zh/features/)在这里有用，是因为 27 次发薪年度本质上是一个可见性问题：
 
 - 一个年薪数字讲的是一回事
 - 真实工资单可能讲的是另一回事

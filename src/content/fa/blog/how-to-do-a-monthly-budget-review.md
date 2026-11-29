@@ -38,7 +38,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 همین.
 
-اگر تاریخچهٔ تراکنش‌هایتان هنوز به‌هم‌ریخته است، اول یک تمیزکاری عمیق‌تر انجام بدهید. این راهنما فرض می‌کند سیستم شما در کل کار می‌کند و حالا فقط به یک روال منظم برای بستن ماه نیاز دارد. اگر اول باید بفهمید مشکل دقیقاً کجاست، از [چطور در سال ۲۰۲۶ ممیزی هزینه‌ها را انجام دهیم](https://expense-budget-tracker.com/fa/blog/how-to-do-a-spending-audit/) شروع کنید.
+اگر تاریخچهٔ تراکنش‌هایتان هنوز به‌هم‌ریخته است، اول یک تمیزکاری عمیق‌تر انجام بدهید. این راهنما فرض می‌کند سیستم شما در کل کار می‌کند و حالا فقط به یک روال منظم برای بستن ماه نیاز دارد. اگر اول باید بفهمید مشکل دقیقاً کجاست، از [چطور در سال ۲۰۲۶ ممیزی هزینه‌ها را انجام دهیم](https://nentaf.com/fa/blog/how-to-do-a-spending-audit/) شروع کنید.
 
 ## قبل از شروع چه چیزهایی را باز کنید
 
@@ -65,7 +65,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 اگر داده‌هایتان بین اپ‌های بانکی، PDFها و CSVها پخش شده‌اند، اول آن‌ها را یک‌جا جمع کنید. این بخش وقتی خیلی راحت‌تر می‌شود که به‌جای بازسازی ماه از روی حافظه، از یک فرایند واردکردن صورت‌حساب استفاده کنید:
 
-- [چطور در ۲۰۲۶ صورت‌حساب‌های بانکی را در یک ابزار پیگیری هزینه وارد کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [چطور در ۲۰۲۶ صورت‌حساب‌های بانکی را در یک ابزار پیگیری هزینه وارد کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## چک‌لیست مرور ماهانه بودجه
 
@@ -92,9 +92,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 اگر زمان‌بندی حقوق مدام تصویر ماه را کج می‌کند، راهنمای متناسب با ریتم پرداخت‌تان را باز کنید:
 
-- [چطور در ۲۰۲۶ برای حقوق‌های دو‌هفته‌یک‌بار بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-biweekly-paychecks/)
-- [چطور در ۲۰۲۶ برای حقوق‌های هفتگی بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-weekly-paychecks/)
-- [چطور در ۲۰۲۶ برای حقوق‌های ماهانه بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-monthly-paychecks/)
+- [چطور در ۲۰۲۶ برای حقوق‌های دو‌هفته‌یک‌بار بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-biweekly-paychecks/)
+- [چطور در ۲۰۲۶ برای حقوق‌های هفتگی بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-weekly-paychecks/)
+- [چطور در ۲۰۲۶ برای حقوق‌های ماهانه بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-monthly-paychecks/)
 
 ### 3. قبل از اینکه به جمع دسته‌بندی‌ها اعتماد کنید، مانده‌ها را تطبیق بدهید
 
@@ -112,7 +112,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 اگر خودِ ناهماهنگی مسئلهٔ اصلی است، راهنمای کامل را اینجا دارید:
 
-- [چطور در ۲۰۲۶ بودجه‌تان را با ماندهٔ بانکی‌تان تطبیق دهید](https://expense-budget-tracker.com/fa/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [چطور در ۲۰۲۶ بودجه‌تان را با ماندهٔ بانکی‌تان تطبیق دهید](https://nentaf.com/fa/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 ### 4. خرج‌های ظاهری را کنار بگذارید
 
@@ -131,8 +131,8 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 راهنماهای مرتبط:
 
-- [چطور در ۲۰۲۶ برگشت وجه‌ها را در بودجه دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-refunds-in-your-budget/)
-- [چطور در ۲۰۲۶ هزینه‌های قابل‌بازپرداخت را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-reimbursable-expenses/)
+- [چطور در ۲۰۲۶ برگشت وجه‌ها را در بودجه دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-refunds-in-your-budget/)
+- [چطور در ۲۰۲۶ هزینه‌های قابل‌بازپرداخت را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-reimbursable-expenses/)
 
 ### 5. برنامه را با واقعیت، دسته‌بندی به دسته‌بندی، مقایسه کنید
 
@@ -158,7 +158,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 اگر دسته‌بندی‌ها آن‌قدر مبهم‌اند که رفتار را توضیح نمی‌دهند، قبل از اینکه دنبال تغییر عادت‌ها بروید خودِ سیستم دسته‌بندی را اصلاح کنید:
 
-- [چطور بودجهٔ شخصی را با دسته‌بندی هزینه‌ها مدیریت کنیم](https://expense-budget-tracker.com/fa/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [چطور بودجهٔ شخصی را با دسته‌بندی هزینه‌ها مدیریت کنیم](https://nentaf.com/fa/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ### 6. خطاهای یک‌باره را از الگوهای تکراری جدا کنید
 
@@ -196,9 +196,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 پیگیری‌های مفید:
 
-- [چطور در ۲۰۲۶ اشتراک‌ها را پیگیری کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-subscriptions/)
-- [چطور در ۲۰۲۶ پس‌اندازهای هدف‌دار را پیگیری کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
-- [چطور در ۲۰۲۶ از تقویم قبض‌ها برای بودجه‌بندی استفاده کنیم](https://expense-budget-tracker.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [چطور در ۲۰۲۶ اشتراک‌ها را پیگیری کنیم](https://nentaf.com/fa/blog/how-to-track-subscriptions/)
+- [چطور در ۲۰۲۶ پس‌اندازهای هدف‌دار را پیگیری کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در ۲۰۲۶ از تقویم قبض‌ها برای بودجه‌بندی استفاده کنیم](https://nentaf.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ### 8. قبل از اینکه تب را ببندید، عددهای ماه بعد را تنظیم کنید
 
@@ -215,7 +215,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 اگر ماه آن‌قدر بد پیش رفته که به یک بازتنظیم کامل نیاز دارید، بعد از این سراغ این راهنما بروید:
 
-- [چطور در ۲۰۲۶ بودجه‌تان را بعد از بیش‌خرجی بازتنظیم کنید](https://expense-budget-tracker.com/fa/blog/how-to-reset-your-budget-after-overspending/)
+- [چطور در ۲۰۲۶ بودجه‌تان را بعد از بیش‌خرجی بازتنظیم کنید](https://nentaf.com/fa/blog/how-to-reset-your-budget-after-overspending/)
 
 ### 9. سه تصمیم را بنویسید و همان‌جا متوقف شوید
 
@@ -280,9 +280,9 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 اگر یکی از این‌ها برایتان آشناست، خوب است. طبیعی است. راه‌حلش معمولاً کوچک است.
 
-## Expense Budget Tracker کجای این روند قرار می‌گیرد
+## Nentaf کجای این روند قرار می‌گیرد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای این نوع **مرور ماهانه بودجه** خیلی خوب جواب می‌دهد، چون کار بستن ماه را به‌جای چهار ابزار در یک جا نگه می‌دارد:
+[Nentaf](https://nentaf.com/fa/) برای این نوع **مرور ماهانه بودجه** خیلی خوب جواب می‌دهد، چون کار بستن ماه را به‌جای چهار ابزار در یک جا نگه می‌دارد:
 
 - دسته‌بندی‌ها و خرج واقعی
 - ماندهٔ حساب‌ها
@@ -292,7 +292,7 @@ image: "/blog/how-to-do-a-monthly-budget-review.png"
 
 این ترکیب مهم است، چون مرورهای ماهانه وقتی به‌هم می‌ریزند که خرج‌ها، مانده‌ها و برنامه‌ریزی ماه بعد در ابزارهای جدا از هم زندگی کنند.
 
-برای کسانی هم که نمی‌خواهند داده‌های بانکی‌شان را دست یک جعبه‌سیاه بسته بدهند، گزینهٔ خوبی است. Expense Budget Tracker متن‌باز است، از میزبانی شخصی پشتیبانی می‌کند، و برای کسانی که واردسازی و تطبیق صریح را به اتصال خودکار بانکی‌ای که فقط حدس می‌زند چه شده ترجیح می‌دهند، انتخاب مناسبی است.
+برای کسانی هم که نمی‌خواهند داده‌های بانکی‌شان را دست یک جعبه‌سیاه بسته بدهند، گزینهٔ خوبی است. Nentaf متن‌باز است، از میزبانی شخصی پشتیبانی می‌کند، و برای کسانی که واردسازی و تطبیق صریح را به اتصال خودکار بانکی‌ای که فقط حدس می‌زند چه شده ترجیح می‌دهند، انتخاب مناسبی است.
 
 در عمل یعنی می‌توانید ماه را مرور کنید، شلوغی‌ها را تمیز کنید، و ماه بعد را آماده کنید، بدون اینکه بین اپ بانکی، صفحه‌گسترده و فایل یادداشت مدام جابه‌جا شوید تا توضیح بدهید چرا عدد نقدینگی‌تان عجیب به نظر می‌رسد.
 

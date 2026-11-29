@@ -59,7 +59,7 @@ Yo las ordenaría así.
 
 Esta clasificación va de daño operativo. Si una sola factura impagada puede provocar un corte, una cancelación o un problema mucho mayor esta semana, tiene que estar arriba del todo.
 
-Si el mes ya se ha quedado solo en lo esencial, empieza también por [Cómo hacer un presupuesto de mínimos en 2026](https://expense-budget-tracker.com/es/blog/how-to-make-a-bare-bones-budget/). Ese artículo va de recortar el mes rápido hasta lo imprescindible. Este va de ponerse al día cuando ya vas tarde.
+Si el mes ya se ha quedado solo en lo esencial, empieza también por [Cómo hacer un presupuesto de mínimos en 2026](https://nentaf.com/es/blog/how-to-make-a-bare-bones-budget/). Ese artículo va de recortar el mes rápido hasta lo imprescindible. Este va de ponerse al día cuando ya vas tarde.
 
 ## Separa el problema antes de presupuestarlo
 
@@ -137,7 +137,7 @@ Cuando alguien va con retraso en las facturas, un presupuesto mensual completo p
 - mandar una cantidad planificada al saldo vencido de mayor riesgo
 - mantener un pequeño colchón en la cuenta corriente para que el siguiente pago automático o cambio de precio no vuelva a encender el caos
 
-Los problemas de flujo de caja suelen romperse por el calendario, no por unos totales preciosos al final de mes. Si el problema de fondo es que los vencimientos caen antes que los ingresos, lee [Cómo hacer presupuesto cuando las facturas vencen antes de cobrar en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-when-bills-are-due-before-payday/).
+Los problemas de flujo de caja suelen romperse por el calendario, no por unos totales preciosos al final de mes. Si el problema de fondo es que los vencimientos caen antes que los ingresos, lee [Cómo hacer presupuesto cuando las facturas vencen antes de cobrar en 2026](https://nentaf.com/es/blog/how-to-budget-when-bills-are-due-before-payday/).
 
 ## Elige un saldo vencido como objetivo principal
 
@@ -185,7 +185,7 @@ Si estás usando tarjetas para gastos esenciales actuales mientras a la vez inte
 - el mes actual parece estable durante un rato
 - el mes siguiente llega cargando el nuevo saldo de la tarjeta
 
-Si los plazos de la tarjeta ya forman parte del problema, [Cómo salir del desfase de caja con la tarjeta de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-off-the-credit-card-float/) y [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-credit-cards/) son las guías complementarias adecuadas.
+Si los plazos de la tarjeta ya forman parte del problema, [Cómo salir del desfase de caja con la tarjeta de crédito en 2026](https://nentaf.com/es/blog/how-to-get-off-the-credit-card-float/) y [Cómo hacer un presupuesto con tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-budget-with-credit-cards/) son las guías complementarias adecuadas.
 
 ## Haz una revisión semanal corta hasta que termine la fase de crisis
 
@@ -199,9 +199,9 @@ Yo no haría ahora una revisión mensual enorme. Haría una revisión corta cada
 
 Diez minutos bastan. La idea es evitar que las sorpresas corran más rápido que el plan.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja en este flujo porque ir con retraso en las facturas golpea a la vez las categorías, el calendario, los saldos de las cuentas y la visibilidad.
+[Nentaf](https://nentaf.com/es/) encaja en este flujo porque ir con retraso en las facturas golpea a la vez las categorías, el calendario, los saldos de las cuentas y la visibilidad.
 
 La configuración práctica es simple:
 
@@ -211,9 +211,9 @@ La configuración práctica es simple:
 - usar importaciones o entrada manual para que el registro de movimientos diga la verdad
 - comparar lo planificado con lo real para que "pensaba que eso ya lo había pagado" deje de formar parte del proceso
 
-Este tipo de mes suele deshacerse cuando el plan vive en un sitio, el saldo de la cuenta en otro y las facturas atrasadas dentro del correo y de la memoria. Expense Budget Tracker ayuda porque categorías, saldos, transacciones y planificación mensual viven en un solo sistema en lugar de en cuatro.
+Este tipo de mes suele deshacerse cuando el plan vive en un sitio, el saldo de la cuenta en otro y las facturas atrasadas dentro del correo y de la memoria. Nentaf ayuda porque categorías, saldos, transacciones y planificación mensual viven en un solo sistema en lugar de en cuatro.
 
-Si empiezas desde cero, los puntos de entrada más útiles son la [página de funciones](https://expense-budget-tracker.com/es/features/) y la [guía de primeros pasos](https://expense-budget-tracker.com/es/docs/getting-started/).
+Si empiezas desde cero, los puntos de entrada más útiles son la [página de funciones](https://nentaf.com/es/features/) y la [guía de primeros pasos](https://nentaf.com/es/docs/getting-started/).
 
 ## Un ejemplo de puesta al día que sí puedes usar
 
@@ -262,6 +262,6 @@ Hasta entonces, mantén el plan estrecho: protege el mes actual, frena el daño 
 
 Si el problema más amplio es que todo el mes funciona casi sin margen, lee después estos artículos:
 
-- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
-- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [Cómo evitar comisiones por descubierto en 2026](https://expense-budget-tracker.com/es/blog/how-to-avoid-overdraft-fees/)
+- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo evitar comisiones por descubierto en 2026](https://nentaf.com/es/blog/how-to-avoid-overdraft-fees/)

@@ -67,8 +67,8 @@ keywords:
 
 如果你现在卡在这里，先读这两篇会更有帮助：
 
-- [2026 年月光族怎么做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
-- [2026 年如何做极简生存预算](https://expense-budget-tracker.com/zh/blog/how-to-make-a-bare-bones-budget/)
+- [2026 年月光族怎么做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年如何做极简生存预算](https://nentaf.com/zh/blog/how-to-make-a-bare-bones-budget/)
 
 ## 在激进还债之前，通常应该先有一笔基础紧急备用金
 
@@ -88,7 +88,7 @@ keywords:
 
 很多人会在这里把还债这件事做得过于英勇。把所有钱都拿去压余额，感觉自己终于上道了两周，然后一次烦人的开销打过来，卡债又涨回去。那不叫进展。那只是循环。
 
-如果你想先把这笔现金缓冲追踪清楚，可以读[2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)。
+如果你想先把这笔现金缓冲追踪清楚，可以读[2026 年如何追踪紧急备用金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)。
 
 ## 真正的取舍是先处理脆弱性，再处理利息
 
@@ -127,8 +127,8 @@ keywords:
 
 这里有两篇很实用的配套文章：
 
-- [2026 年如何把预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何把预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 什么情况下我会更明显地把重心转向还债
 
@@ -151,7 +151,7 @@ keywords:
 - 如果你想追求更快的数学结果，用雪崩法
 - 如果你更需要行为反馈和推进感，用滚雪球法
 
-如果真正的瓶颈在于你还没把债务追踪清楚，可以读[2026 年如何追踪信用卡还债进度](https://expense-budget-tracker.com/zh/blog/how-to-track-credit-card-debt-payoff/)。
+如果真正的瓶颈在于你还没把债务追踪清楚，可以读[2026 年如何追踪信用卡还债进度](https://nentaf.com/zh/blog/how-to-track-credit-card-debt-payoff/)。
 
 ## 把答案硬切成 100/0，通常太极端了
 
@@ -200,8 +200,8 @@ keywords:
 
 如果真正的问题在这里，就先处理这套现金流运转上的压力：
 
-- [2026 年如何用信用卡做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-credit-cards/)
-- [2026 年如何为按月发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-monthly-paychecks/)
+- [2026 年如何用信用卡做预算](https://nentaf.com/zh/blog/how-to-budget-with-credit-cards/)
+- [2026 年如何为按月发薪做预算](https://nentaf.com/zh/blog/how-to-budget-monthly-paychecks/)
 
 ## 一个实际例子
 
@@ -228,9 +228,9 @@ keywords:
 
 从纸面上看，这可能会显得更慢。但在现实里，它往往反而更快，因为这套计划不再每次遇到一点烦人的月度意外就塌掉。
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 在这里之所以有用，是因为 **先还债还是先建立紧急备用金** 在变成行为问题之前，通常先是一个可见性问题。
+[Nentaf](https://nentaf.com/zh/) 在这里之所以有用，是因为 **先还债还是先建立紧急备用金** 在变成行为问题之前，通常先是一个可见性问题。
 
 你需要同时从几个角度看同一个月份：
 
@@ -240,9 +240,9 @@ keywords:
 - 债务还款和普通消费放在同一个操作视图里
 - 能看见余额和支出随时间变化的仪表盘
 
-这也是为什么[功能页面](https://expense-budget-tracker.com/zh/features/)很重要。这个产品最强的地方，就是当你要判断下一块额外现金到底该先保护这个月，还是先攻击债务时，你不必把答案拆散在三个应用和两个银行标签页之间。
+这也是为什么[功能页面](https://nentaf.com/zh/features/)很重要。这个产品最强的地方，就是当你要判断下一块额外现金到底该先保护这个月，还是先攻击债务时，你不必把答案拆散在三个应用和两个银行标签页之间。
 
-如果你想用它，可以先打开[网页应用](https://app.expense-budget-tracker.com/)。如果你想先看代码，源码在 [GitHub](https://github.com/kirill-markin/expense-budget-tracker)。
+如果你想用它，可以先打开[网页应用](https://app.nentaf.com/)。如果你想先看代码，源码在 [GitHub](https://github.com/kirill-markin/expense-budget-tracker)。
 
 ## 我会保留的一条规则
 

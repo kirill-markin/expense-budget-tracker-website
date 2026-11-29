@@ -1,6 +1,7 @@
 import type { BlogPostRecord } from "@/lib/blog";
 import { type AppLocale, getLanguageTag } from "@/lib/i18n/config";
 import { getAbsoluteUrl } from "@/lib/i18n/routing";
+import { SITE_NAME } from "@/lib/site";
 
 const AUTHOR_NAME = "Kirill Markin";
 const AUTHOR_URL = "https://kirill-markin.com/";
@@ -55,7 +56,7 @@ const ARTICLE_AUTHOR: PersonStructuredData = {
 
 const ARTICLE_PUBLISHER: OrganizationStructuredData = {
   "@type": "Organization",
-  name: "Expense Budget Tracker",
+  name: SITE_NAME,
   url: getAbsoluteUrl("/"),
 };
 

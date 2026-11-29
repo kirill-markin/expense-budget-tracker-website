@@ -1,6 +1,6 @@
 ---
 title: 개인정보 처리방침
-description: Expense Budget Tracker의 개인정보 처리방침입니다.
+description: Nentaf의 개인정보 처리방침입니다.
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ sections:
 
 ## 운영자
 
-호스팅형 Expense Budget Tracker 서비스는 SAMO DANNI EOOD(VAT: BG207395566)가 운영합니다. Expense Budget Tracker는 Kirill Markin이 만들었습니다. [kirill-markin.com](https://kirill-markin.com/)은 제작자 본인의 웹사이트이며 이 제품 및 관련 프로젝트와 연결되어 있습니다.
+호스팅형 Nentaf 서비스는 SAMO DANNI EOOD(VAT: BG207395566)가 운영합니다. Nentaf는 Kirill Markin이 만들었습니다. [kirill-markin.com](https://kirill-markin.com/)은 제작자 본인의 웹사이트이며 이 제품 및 관련 프로젝트와 연결되어 있습니다.
 
 이 방침은 당사가 운영하는 호스팅형 웹사이트, 앱, API 및 원격 MCP 서비스에 적용됩니다. 직접 호스팅하는 서비스는 해당 운영자가 관리합니다.
 
@@ -22,7 +22,7 @@ sections:
 
 ## MCP 및 제3자 AI 클라이언트
 
-AI 클라이언트를 호스팅형 MCP 서비스에 연결하면 Expense Budget Tracker는 OAuth 인가 요청, 호출된 도구와 해당 인수, 선택한 워크스페이스, 조회 요청을 수행하거나 승인된 쓰기 작업을 반영하는 데 필요한 재무 기록을 처리합니다. MCP를 통해 변경한 내용은 웹 앱에서 변경한 내용과 마찬가지로 호스팅 서비스의 재무 데이터에 반영됩니다.
+AI 클라이언트를 호스팅형 MCP 서비스에 연결하면 Nentaf는 OAuth 인가 요청, 호출된 도구와 해당 인수, 선택한 워크스페이스, 조회 요청을 수행하거나 승인된 쓰기 작업을 반영하는 데 필요한 재무 기록을 처리합니다. MCP를 통해 변경한 내용은 웹 앱에서 변경한 내용과 마찬가지로 호스팅 서비스의 재무 데이터에 반영됩니다.
 
 서비스는 등록된 클라이언트의 이름과 리디렉션 URL, 연결 및 권한 범위의 메타데이터, 생성·활동·철회 시각을 저장합니다. OAuth 인가 코드와 액세스 토큰 및 갱신 토큰은 단방향 해시로 저장합니다. OAuth 토큰 원문은 저장하지 않습니다. MCP 서비스는 각 도구 요청을 받아 요청한 결과를 반환하지만, AI 클라이언트의 대화를 제품 내 대화 기록으로 저장하지 않습니다.
 

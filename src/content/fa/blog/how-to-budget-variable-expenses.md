@@ -155,7 +155,7 @@ keywords:
 
 اگر آن بخش را با جزئیات بیشتری می‌خواهید، این مقالهٔ همراه عمیق‌تر وارد موضوع می‌شود:
 
-- [How to Do Rollover Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-do-rollover-budgeting/)
+- [How to Do Rollover Budgeting in 2026](https://nentaf.com/blog/how-to-do-rollover-budgeting/)
 
 ### 3. برای هزینه‌های غیرماهانه اما قابل‌پیش‌بینی از پس‌اندازهای هدف‌دار استفاده کنید
 
@@ -180,7 +180,7 @@ keywords:
 
 برای این بخش، از اینجا شروع کنید:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## سخت‌ترین بخش ریاضی نیست؛ صداقت است
 
@@ -238,9 +238,9 @@ keywords:
 
 اصلاً تمام هدف همین است.
 
-## Expense Budget Tracker اینجا کجا به کار می‌آید
+## Nentaf اینجا کجا به کار می‌آید
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) برای جریان‌های کاری **بودجه‌بندی هزینه‌های متغیر** انتخاب خوبی است، چون محصول از قبل همان اجزای مهم را در اختیارتان می‌گذارد:
+[Nentaf](https://nentaf.com/) برای جریان‌های کاری **بودجه‌بندی هزینه‌های متغیر** انتخاب خوبی است، چون محصول از قبل همان اجزای مهم را در اختیارتان می‌گذارد:
 
 - جدول بودجهٔ ماهانه با دید روشنِ برنامه‌ریزی‌شده در برابر هزینهٔ واقعی برای هر دسته
 - نمایش ماه‌های آینده، تا هزینه‌های نامنظم مجبور نباشند داخل ماه جاری زندانی بمانند
@@ -259,11 +259,11 @@ keywords:
 
 اگر زمان‌بندی قبض‌ها بخشی از آشفتگی است، این مقاله بعدی انتخاب خوبی است:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 اگر حس می‌کنید کل ماه همین حالا هم بیش از حد تنگ است، به‌جای آن از اینجا شروع کنید:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 ## قانون مفید
 

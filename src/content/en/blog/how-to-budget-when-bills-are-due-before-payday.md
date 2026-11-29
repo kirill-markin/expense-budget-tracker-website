@@ -37,7 +37,7 @@ You can be doing a decent job overall and still end up squeezed when:
 
 That is why this topic is narrower than general paycheck-to-paycheck budgeting. The entire month may not be broken. One short gap between income and obligations is where the stress is concentrated.
 
-If the broader version is true too, read [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/). This article is about the smaller problem: how to stop a badly placed due-date cluster from turning the last few days before payday into guesswork.
+If the broader version is true too, read [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/). This article is about the smaller problem: how to stop a badly placed due-date cluster from turning the last few days before payday into guesswork.
 
 ## Build a budget between paychecks before you touch the rest of the month
 
@@ -64,7 +64,7 @@ That leaves $5.
 
 It is not a pleasant number. It is still a useful number. It tells the truth early, which is the whole point.
 
-If your due dates are hard to see clearly, [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/) is the better companion for the calendar side of this.
+If your due dates are hard to see clearly, [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/) is the better companion for the calendar side of this.
 
 ## How much can you spend before payday?
 
@@ -126,7 +126,7 @@ Money that has to survive the next five days has a more urgent job than money me
 
 This also makes the month feel calmer. Pre-payday stress gets worse when later categories are sitting there looking funded while the next due dates are still fragile.
 
-If this pressure keeps repeating every month, the long-term fix may be a small buffer that gets you closer to being a month ahead. That is a separate project, and [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/) covers it better.
+If this pressure keeps repeating every month, the long-term fix may be a small buffer that gets you closer to being a month ahead. That is a separate project, and [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/) covers it better.
 
 ## The account balance matters more than category confidence
 
@@ -143,7 +143,7 @@ This is where people get tripped up. The total cash may be technically enough, b
 
 The useful question is not only "Do I have enough?" It is also "Is the money in the account that has to survive the due date?"
 
-If your setup uses multiple accounts, [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) goes deeper on that side of the problem.
+If your setup uses multiple accounts, [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) goes deeper on that side of the problem.
 
 ## Transfers should make the month clearer
 
@@ -158,7 +158,7 @@ I want those separated because otherwise the month gets noisy fast:
 - the same dollars start doing two jobs
 - the real problem gets buried in bookkeeping clutter
 
-This matters even more if you are using a credit card to bridge the last few days before payday. The pressure may not be gone. It may have just moved to the next payment date. If that sounds familiar, [How to Get Off the Credit Card Float in 2026](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/) is the more relevant follow-up.
+This matters even more if you are using a credit card to bridge the last few days before payday. The pressure may not be gone. It may have just moved to the next payment date. If that sounds familiar, [How to Get Off the Credit Card Float in 2026](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/) is the more relevant follow-up.
 
 ## Shared households need one honest pre-payday number
 
@@ -186,11 +186,11 @@ The budget does most of the work here, but a few operating changes can make the 
 
 That last point matters more than it sounds. When the month is tense, memory gets optimistic. Statement data is better.
 
-If your process still starts with files or exported statements, [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/) is the practical next read.
+If your process still starts with files or exported statements, [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/) is the practical next read.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is useful here because bills due before payday are not only a category problem. They are also a timing problem, an account-balance problem, and sometimes a coordination problem.
+[Nentaf](https://nentaf.com/) is useful here because bills due before payday are not only a category problem. They are also a timing problem, an account-balance problem, and sometimes a coordination problem.
 
 The product supports the practical parts directly:
 
@@ -202,7 +202,7 @@ The product supports the practical parts directly:
 
 That is enough to make the pre-payday stretch easier to read without pretending the tool fixes income timing by itself.
 
-If you are evaluating the setup, the [features page](https://expense-budget-tracker.com/features/) and the [getting started guide](https://expense-budget-tracker.com/docs/getting-started/) are the useful next links.
+If you are evaluating the setup, the [features page](https://nentaf.com/features/) and the [getting started guide](https://nentaf.com/docs/getting-started/) are the useful next links.
 
 ## The rule worth keeping
 

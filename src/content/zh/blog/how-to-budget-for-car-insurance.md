@@ -16,7 +16,7 @@ keywords:
 
 保险公司总能把一笔四位数的续保扣款，安排在房租前两天发生，还让这一切看起来像再正常不过。很多人也正是在这个时候，才开始认真搜索**如何为车险做预算**。
 
-这篇文章只聚焦保险本身：月缴、半年缴或年缴保费，续保涨价，免赔额预留，付款时间安排，以及怎样避免“钱其实存到了，但放错了账户”，结果还是让保单断保。如果你想看更完整的用车支出版本，可以读[2026 年如何为汽车支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-car-expenses/)，那篇会把油费、维修、注册和其他车辆成本一起讲清楚。
+这篇文章只聚焦保险本身：月缴、半年缴或年缴保费，续保涨价，免赔额预留，付款时间安排，以及怎样避免“钱其实存到了，但放错了账户”，结果还是让保单断保。如果你想看更完整的用车支出版本，可以读[2026 年如何为汽车支出做预算](https://nentaf.com/zh/blog/how-to-budget-for-car-expenses/)，那篇会把油费、维修、注册和其他车辆成本一起讲清楚。
 
 到了 2026 年，这已经不是一个可以随手带过的小分类了。Bankrate 的[2026 年 5 月平均成本分析](https://www.bankrate.com/insurance/car/average-cost-of-car-insurance/)显示，全险平均保费为每年 2,697 美元，约合每月 225 美元。Bankrate 的[2025 年真实成本报告](https://www.bankrate.com/insurance/car/the-true-cost-of-auto-insurance/)则给出每年 2,638 美元的平均水平，并指出全险保费较 2024 年上涨了 12%。这些数据不会直接告诉你下一次续保会涨多少，但足够说明一件事：车险是一项金额不小、波动不低，而且只要付款节奏没盯住就很容易出问题的支出。
 
@@ -46,7 +46,7 @@ keywords:
 
 如果保费是每 6 个月一缴，或者一年一缴，它同样也属于月度预算。不同之处只在于，你需要在账单到来之前把钱慢慢攒够。这不是“突然冒出来的支出”，而是专项预留金问题：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 直接按最朴素的方式理解就行：
 
@@ -68,7 +68,7 @@ keywords:
 
 这和抽象意义上的“省不省钱”关系没那么大，重点是别让保费变成一次时间安排上的伏击。如果到期日已经很挤，最好配合日历视图一起看：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## 在扣款发生前，就先把续保涨价算进预算
 
@@ -135,7 +135,7 @@ NAIC 的[车险说明](https://content.naic.org/insurance-topics/auto-insurance)
 
 如果资金分散在几个账户里，这篇配套文章更适合接着看：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## 每次续保后，都检查一遍导入交易
 
@@ -152,7 +152,7 @@ NAIC 的[车险说明](https://content.naic.org/insurance-topics/auto-insurance)
 
 如果现在保险数据还散落在账单和银行卡记录里，那就从这里开始：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 在共享家庭里，最好把保费责任说清楚
 
@@ -174,9 +174,9 @@ NAIC 的[车险说明](https://content.naic.org/insurance-topics/auto-insurance)
 - 会被扣款的账户
 - 单独的免赔额储备目标
 
-## Expense Budget Tracker 在这里能帮上什么忙
+## Nentaf 在这里能帮上什么忙
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 适合这个工作流，因为车险从来不只是一笔交易。它同时是一个预算分类、一个未来到期日、一次账户层面的现金流检查，有时还涉及共享家庭里的协作。
+[Nentaf](https://nentaf.com/zh/features/) 适合这个工作流，因为车险从来不只是一笔交易。它同时是一个预算分类、一个未来到期日、一次账户层面的现金流检查，有时还涉及共享家庭里的协作。
 
 这里真正重要的，不是什么花哨的保险逻辑，而是操作层面的可见性：
 

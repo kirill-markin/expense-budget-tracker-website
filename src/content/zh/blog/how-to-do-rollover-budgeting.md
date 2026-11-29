@@ -102,7 +102,7 @@ keywords:
 
 如果你想更详细地看专项预留金这一侧，可以先读这里：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 结转预算和专项预留金是近亲，不是双胞胎
 
@@ -161,8 +161,8 @@ keywords:
 
 如果你整个月的收入或支出本身也不稳定，这几篇文章也很适合一起看：
 
-- [2026 年如何为不规则收入做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-irregular-income/)
-- [2026 年如何做发薪日到发薪日的预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年如何为不规则收入做预算](https://nentaf.com/zh/blog/how-to-budget-with-irregular-income/)
+- [2026 年如何做发薪日到发薪日的预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## 我真正会采用的做法
 
@@ -197,9 +197,9 @@ keywords:
 
 结转应该用来吸收波动，而不是掩盖结构性缺口。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合支持**结转预算**，因为这个流程最需要的那些部件，它本来就放在一起：
+[Nentaf](https://nentaf.com/zh/) 很适合支持**结转预算**，因为这个流程最需要的那些部件，它本来就放在一起：
 
 - 预算网格里按月展示分类计划与实际
 - 真实账户余额，避免结转脱离现金现实
@@ -212,7 +212,7 @@ keywords:
 
 如果你比起银行同步更在意隐私，这篇文章也适合接着看：
 
-- [2026 年不连接银行账户的预算 App](https://expense-budget-tracker.com/zh/blog/budget-app-without-bank-linking/)
+- [2026 年不连接银行账户的预算 App](https://nentaf.com/zh/blog/budget-app-without-bank-linking/)
 
 ## 最实用的一条规则
 

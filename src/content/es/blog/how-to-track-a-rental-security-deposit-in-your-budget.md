@@ -101,9 +101,9 @@ Para los inquilinos de Estados Unidos, la [guía de USAGov sobre los derechos de
 
 Las normas de Nueva York no son universales. Consulta las reglas del lugar donde se encuentra la vivienda para conocer los plazos de devolución y las deducciones permitidas. El registro refleja tu situación presupuestaria; marcar un importe como pendiente o cerrado no establece un derecho legal ni resuelve una disputa.
 
-## Cómo hacerlo en Expense Budget Tracker
+## Cómo hacerlo en Nentaf
 
-Expense Budget Tracker permite planificar categorías por mes y registrar movimientos de gasto con importes positivos o negativos. Para el método de desembolsos, usa un importe negativo con `kind='spend'` para el pago del depósito y uno positivo con `kind='spend'` para el capital devuelto, ambos en Depósitos reembolsables. Usa la cuenta, la moneda y la fecha de contabilización reales. La [guía de reembolsos](/blog/how-to-track-refunds-in-your-budget/) explica esos signos en detalle.
+Nentaf permite planificar categorías por mes y registrar movimientos de gasto con importes positivos o negativos. Para el método de desembolsos, usa un importe negativo con `kind='spend'` para el pago del depósito y uno positivo con `kind='spend'` para el capital devuelto, ambos en Depósitos reembolsables. Usa la cuenta, la moneda y la fecha de contabilización reales. La [guía de reembolsos](/blog/how-to-track-refunds-in-your-budget/) explica esos signos en detalle.
 
 Lleva el registro de depósitos manualmente fuera de la aplicación. La aplicación no tiene una función específica para gestionar depósitos ni excluye automáticamente del dinero disponible los depósitos registrados como activos. Comprueba las fechas de pago junto con tu plan mensual cuando se solapen dos contratos de alquiler.
 

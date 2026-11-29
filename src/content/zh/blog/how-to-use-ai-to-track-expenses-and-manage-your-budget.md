@@ -7,7 +7,7 @@ keywords:
   - "AI 预算管理"
   - "AI 支出管理"
   - "个人财务管理"
-  - "Expense Budget Tracker"
+  - "Nentaf"
   - "SQL API"
 ---
 
@@ -21,7 +21,7 @@ keywords:
 
 ## 真正落地的“AI 记账”是什么样
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 的创建者 Kirill Markin，已经连续五年多为自己的每一笔个人交易做分类。最早他完全手动记账，后来为了提速，逐步把工具搭了起来。现在这套流程的核心，是一个能通过 SQL API 直接访问数据库的 AI 助手。
+[Nentaf](https://nentaf.com/zh/) 的创建者 Kirill Markin，已经连续五年多为自己的每一笔个人交易做分类。最早他完全手动记账，后来为了提速，逐步把工具搭了起来。现在这套流程的核心，是一个能通过 SQL API 直接访问数据库的 AI 助手。
 
 他每周的流程大致是这样：先下载银行账单（CSV 或 PDF），再把文件交给 AI，让它逐笔解析并写入系统。因为 AI 已经能从历史记录里看出他的分类习惯，所以大多数交易都能自动归类。Kirill 只需要快速检查一遍，修正少量错误就可以结束。整个过程大约 10 分钟，而过去手工录入通常要花一个小时。
 
@@ -29,15 +29,15 @@ keywords:
 
 ## 怎么把 AI 接到你的财务数据上
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 是一个基于 Postgres 的开源个人财务系统。它支持两种互补的连接方式：
+[Nentaf](https://nentaf.com/zh/) 是一个基于 Postgres 的开源个人财务系统。它支持两种互补的连接方式：
 
-1. **托管 MCP 连接器。** 在支持 MCP 的客户端中添加 `https://mcp.expense-budget-tracker.com/mcp`，并通过浏览器 OAuth 授权。随后，客户端使用带有权限范围的 OAuth 访问令牌调用读取工具和已批准的写入工具。服务器由 Expense Budget Tracker 托管，因此无需安装或持续运行本地 MCP 进程。请参阅 [MCP 连接器指南](/zh/docs/mcp-connector/)。
-2. **直接 Agent API。** 对于终端智能体、脚本和直接 HTTP 客户端，请从 `GET https://api.expense-budget-tracker.com/v1/` 开始。发现响应会引导智能体完成邮箱 OTP 接入，并返回长期有效的 `ApiKey`。该密钥以 `Authorization: ApiKey <key>` 形式发送。读取使用 `POST /v1/sql/query`，已批准的写入使用 `POST /v1/sql/execute`。兼容端点 `POST /v1/sql` 仅保留给需要原子执行的多语句脚本。请参阅 [API 参考](/docs/api/)。
+1. **托管 MCP 连接器。** 在支持 MCP 的客户端中添加 `https://mcp.nentaf.com/mcp`，并通过浏览器 OAuth 授权。随后，客户端使用带有权限范围的 OAuth 访问令牌调用读取工具和已批准的写入工具。服务器由 Nentaf 托管，因此无需安装或持续运行本地 MCP 进程。请参阅 [MCP 连接器指南](/zh/docs/mcp-connector/)。
+2. **直接 Agent API。** 对于终端智能体、脚本和直接 HTTP 客户端，请从 `GET https://api.nentaf.com/v1/` 开始。发现响应会引导智能体完成邮箱 OTP 接入，并返回长期有效的 `ApiKey`。该密钥以 `Authorization: ApiKey <key>` 形式发送。读取使用 `POST /v1/sql/query`，已批准的写入使用 `POST /v1/sql/execute`。兼容端点 `POST /v1/sql` 仅保留给需要原子执行的多语句脚本。请参阅 [API 参考](/docs/api/)。
 
 无论选择哪条路径，AI 都可以查询数据，并通过专用写入接口提交已批准的变更。直接 HTTP 读取请求如下：
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \
@@ -64,7 +64,7 @@ curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
 
 ## 内置 AI 聊天，适合处理快速小任务
 
-Expense Budget Tracker 的网页界面里也内置了 AI 助手。你在 Settings 中接入自己的 OpenAI 或 Anthropic API 密钥后，聊天窗口就会获得一个 `query_database` 工具，也就是应用内部使用的同一套 SQL 能力。
+Nentaf 的网页界面里也内置了 AI 助手。你在 Settings 中接入自己的 OpenAI 或 Anthropic API 密钥后，聊天窗口就会获得一个 `query_database` 工具，也就是应用内部使用的同一套 SQL 能力。
 
 这对小任务很方便。比如你上传一张收据截图，让 AI 帮你新增一笔支出，确认一下就完成了。内置 AI 会按固定流程工作：先检查现有分类，看看有没有重复交易，核对余额，然后在你确认后才写入数据库。
 
@@ -72,7 +72,7 @@ Expense Budget Tracker 的网页界面里也内置了 AI 助手。你在 Setting
 
 ## 为什么托管 MCP 与直接 SQL 是互补方案
 
-托管 MCP 服务器适合支持该协议的客户端。你只需添加一个 HTTPS 端点，通过浏览器 OAuth 授权，然后使用分开的读写工具。远程服务由 Expense Budget Tracker 运行，因此 MCP 不需要你在电脑上启动任何进程。
+托管 MCP 服务器适合支持该协议的客户端。你只需添加一个 HTTPS 端点，通过浏览器 OAuth 授权，然后使用分开的读写工具。远程服务由 Nentaf 运行，因此 MCP 不需要你在电脑上启动任何进程。
 
 直接 Agent API 则是面向终端智能体、脚本、定时任务、仪表盘和自定义应用的通用 HTTP 路径。它通过发现和 OTP 流程签发长期有效的 `ApiKey`，分开的 SQL 端点明确区分读取与写入。
 
@@ -80,7 +80,7 @@ Expense Budget Tracker 的网页界面里也内置了 AI 助手。你在 Setting
 
 ## 直接把数据库权限交给 AI，安全吗？
 
-在合适的约束下，答案是安全的。Expense Budget Tracker 的 SQL API 做了多层保护：
+在合适的约束下，答案是安全的。Nentaf 的 SQL API 做了多层保护：
 
 每一条查询都会经过 Postgres Row Level Security。API 密钥绑定的是你的用户和工作区，所以 AI 只能看到并修改你的数据，碰不到别人的内容。
 
@@ -106,9 +106,9 @@ API 密钥在数据库里只保存 SHA-256 哈希，明文不会落库。你也�
 
 ## 如何开始
 
-1. 在 [expense-budget-tracker.com](https://expense-budget-tracker.com/zh/) 注册使用（免费、开源），或者[自行部署](https://github.com/kirill-markin/expense-budget-tracker)
-2. 对于 MCP，在兼容客户端中添加 `https://mcp.expense-budget-tracker.com/mcp`，并通过浏览器 OAuth 授权
-3. 对于直接 HTTP，把 `GET https://api.expense-budget-tracker.com/v1/` 交给智能体，并在它询问时完成邮箱 OTP 流程
+1. 在 [nentaf.com](https://nentaf.com/zh/) 注册使用（免费、开源），或者[自行部署](https://github.com/kirill-markin/expense-budget-tracker)
+2. 对于 MCP，在兼容客户端中添加 `https://mcp.nentaf.com/mcp`，并通过浏览器 OAuth 授权
+3. 对于直接 HTTP，把 `GET https://api.nentaf.com/v1/` 交给智能体，并在它询问时完成邮箱 OTP 流程
 4. 把一份银行账单交给已连接的智能体，让它帮你解析并记录支出
 
 AI 会先识别你的数据库结构，匹配你已有的分类，然后开始写入交易。你只需要检查结果，修正少数不对的地方，很快就能跑起一套真正由 AI 协助维护的预算系统。

@@ -176,7 +176,7 @@ I would map four things:
 
 If you already know bill timing is where your budget gets slippery, this article pairs well with the move:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## A move fund works better than pretending this is "miscellaneous"
 
@@ -195,7 +195,7 @@ If the move is already happening, create the category anyway. Even a partially f
 
 If sinking-fund planning is the part you need first, start here:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Reimbursements and roommate splits should stay separate
 
@@ -220,11 +220,11 @@ Use a reimbursement workflow for the amounts that are expected back. Otherwise t
 
 This is the right companion piece if repayment timing is part of the mess:
 
-- [How to Track Reimbursable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-track-reimbursable-expenses/)
+- [How to Track Reimbursable Expenses in 2026](https://nentaf.com/blog/how-to-track-reimbursable-expenses/)
 
 If the move also involves two people managing several accounts, this one matters too:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Utility setup and first-week purchases add up fast
 
@@ -245,7 +245,7 @@ A move is not financially complete when the lease is signed. It is complete when
 
 If you want the utility side in more detail, this article goes deeper:
 
-- [How to Budget for Utilities in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-utilities/)
+- [How to Budget for Utilities in 2026](https://nentaf.com/blog/how-to-budget-for-utilities/)
 
 There is usually a second layer here too:
 
@@ -277,9 +277,9 @@ Sometimes the honest answer is that the move needs a smaller truck, fewer new-ho
 
 Not fun. Still useful.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a good fit for a **moving budget app** workflow because the move touches several layers at once:
+[Nentaf](https://nentaf.com/) is a good fit for a **moving budget app** workflow because the move touches several layers at once:
 
 - the monthly **Budget Grid** for planned versus actual category spending
 - **Balance Tracking** so you can see which account will absorb the next charge
@@ -289,7 +289,7 @@ Not fun. Still useful.
 
 That is exactly the kind of situation where a budget falls apart if categories live in one place, balances live in another, and the moving checklist lives in your notes app.
 
-Inside Expense Budget Tracker, I would keep the workflow plain:
+Inside Nentaf, I would keep the workflow plain:
 
 1. create a temporary moving category group or moving fund
 2. split move costs into search, exit, move-week, and setup items

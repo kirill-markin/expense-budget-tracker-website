@@ -268,9 +268,9 @@ La decisión presupuestaria se vuelve mucho más clara:
 
 Eso es mucho más útil que subir la categoría de gasolina a `$315` y no aprender nada de ello.
 
-## Cómo llevaría yo el control de esto en Expense Budget Tracker
+## Cómo llevaría yo el control de esto en Nentaf
 
-[Expense Budget Tracker](/es/features/) resulta útil aquí porque el problema del combustible rara vez es solo la cifra del combustible. Se trata de ver los cargos de gasolina, los saldos de las cuentas y el resto del mes en un mismo sitio.
+[Nentaf](/es/features/) resulta útil aquí porque el problema del combustible rara vez es solo la cifra del combustible. Se trata de ver los cargos de gasolina, los saldos de las cuentas y el resto del mes en un mismo sitio.
 
 La configuración práctica es simple:
 

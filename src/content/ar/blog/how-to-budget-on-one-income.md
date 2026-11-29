@@ -107,8 +107,8 @@ keywords:
 
 إذا كان إيقاع الدخل نفسه جزءًا من المشكلة أيضًا، فهاتان المقالتان المكملتان تتوسعان أكثر:
 
-- [كيف تضع ميزانية لرواتب كل أسبوعين في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-biweekly-paychecks/)
-- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
+- [كيف تضع ميزانية لرواتب كل أسبوعين في 2026](https://nentaf.com/ar/blog/how-to-budget-biweekly-paychecks/)
+- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://nentaf.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## الأسر ذات الدخل الواحد تحتاج إلى صناديق الادخار أكثر من الأسر ذات الدخلين
 
@@ -131,7 +131,7 @@ keywords:
 
 إذا أردت جانب صناديق الادخار من هذا النظام بالتفصيل، فابدأ هنا:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## دخل واحد لا يعني أن يحمل شخص واحد العبء الذهني كله
 
@@ -152,7 +152,7 @@ keywords:
 
 إذا كنت تفكر في إعدادات مشاركة المال داخل الأسرة، فهذه المقالة المرتبطة مناسبة أيضًا:
 
-- [أفضل تطبيق ميزانية للأزواج في 2026](https://expense-budget-tracker.com/ar/blog/best-budget-app-for-couples/)
+- [أفضل تطبيق ميزانية للأزواج في 2026](https://nentaf.com/ar/blog/best-budget-app-for-couples/)
 
 ## لا يحتاج أول هامش أمان إلى أن يكون مثيرًا للإعجاب
 
@@ -171,8 +171,8 @@ keywords:
 
 إذا كنت تقرر كيف يرتبط هذا الهامش بالدين وبصندوق الطوارئ الحقيقي، فهاتان المادتان تساعدان:
 
-- [كيف تتابع صندوق الطوارئ الخاص بك في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
-- [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-credit-card-debt-payoff/)
+- [كيف تتابع صندوق الطوارئ الخاص بك في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://nentaf.com/ar/blog/how-to-track-credit-card-debt-payoff/)
 
 ## سير العمل الذي سأستخدمه فعلًا
 
@@ -192,9 +192,9 @@ keywords:
 
 ولا حاجة إلى التظاهر بأن الدخل الواحد يصبح سهلًا إذا كانت ألوان الجدول أكثر هدوءًا.
 
-## أين يناسب Expense Budget Tracker هذا الاحتياج
+## أين يناسب Nentaf هذا الاحتياج
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا كـ **تطبيق ميزانية لدخل واحد** لأن المنتج يدعم بالفعل الأجزاء التي تجعل هذا الإعداد متماسكًا عادة:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا كـ **تطبيق ميزانية لدخل واحد** لأن المنتج يدعم بالفعل الأجزاء التي تجعل هذا الإعداد متماسكًا عادة:
 
 - ميزانية شهرية للفئات مع رؤية المخطط مقابل الفعلي
 - أرصدة حقيقية عبر الحسابات بدل تفاؤل الفئات وحده
@@ -207,7 +207,7 @@ keywords:
 
 إذا كان جانب الخصوصية يهمك أيضًا، فهذه المقالة المكملة تناسبها مباشرة:
 
-- [تطبيق ميزانية من دون ربط بنكي في 2026](https://expense-budget-tracker.com/ar/blog/budget-app-without-bank-linking/)
+- [تطبيق ميزانية من دون ربط بنكي في 2026](https://nentaf.com/ar/blog/budget-app-without-bank-linking/)
 
 ## القاعدة المفيدة
 

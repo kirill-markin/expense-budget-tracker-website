@@ -53,7 +53,7 @@ Utiliza en su lugar las transacciones registradas:
 3. Mantén las transferencias entre tus propias cuentas separadas de los gastos.
 4. Comprueba que los saldos resultantes coincidan con los de las cuentas reales.
 
-Puedes introducir las transacciones manualmente. Si la acumulación de movimientos pendientes hace que ese primer paso resulte abrumador, un agente de IA puede leer un extracto bancario o de tarjeta y preparar un borrador de las transacciones mediante la API de Expense Budget Tracker. Revisa el borrador antes de guardarlo: confirma la cuenta, la fecha, el importe, la categoría y las transferencias. [Esta guía para importar extractos bancarios](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) explica el proceso.
+Puedes introducir las transacciones manualmente. Si la acumulación de movimientos pendientes hace que ese primer paso resulte abrumador, un agente de IA puede leer un extracto bancario o de tarjeta y preparar un borrador de las transacciones mediante la API de Nentaf. Revisa el borrador antes de guardarlo: confirma la cuenta, la fecha, el importe, la categoría y las transferencias. [Esta guía para importar extractos bancarios](/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) explica el proceso.
 
 No empieces reconstruyendo seis meses, a menos que esos seis meses sean relevantes para una decisión que necesitas tomar ahora. Para iniciar un sistema semanal, pon al día el mes en curso, concilia los saldos y empieza desde ahí.
 
@@ -184,9 +184,9 @@ Esa última categoría debe ser pequeña y temporal. Si se convierte en el desti
 
 Si el estrés, el aburrimiento o las noticias preocupantes suelen influir en tus gastos, una regla de espera puede ayudarte a tomar distancia. [La guía para frenar las compras impulsivas ante las malas noticias](/es/blog/how-to-stop-doom-spending/) aborda ese patrón sin tratar cada compra placentera como un error.
 
-## Cómo encaja Expense Budget Tracker
+## Cómo encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) puede servir de base para este flujo sencillo sin cambiar su estructura.
+[Nentaf](/es/features/) puede servir de base para este flujo sencillo sin cambiar su estructura.
 
 Puedes registrar transacciones en la aplicación web o usar un agente de IA para importar datos de extractos mediante la API. Las categorías alimentan un presupuesto mensual con valores planificados frente a reales. Los saldos de las cuentas se calculan a partir del libro mayor, y las transferencias entre tus propias cuentas se mantienen separadas de los gastos. Un agente también puede consultar las transacciones registradas por periodo, categoría, comercio o cuenta.
 

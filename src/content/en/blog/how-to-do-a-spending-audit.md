@@ -60,7 +60,7 @@ Thirty days shows the current month. Ninety days shows patterns without becoming
 
 If your data is scattered, import statements first. This article goes deeper on the import side:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 For the audit itself, the rule is simple: do not estimate what you can import.
 
@@ -121,7 +121,7 @@ You do not need 60 categories. Too many categories make the review slow and frag
 
 If your category system is the main weak spot, this companion article covers that setup in more detail:
 
-- [How to Manage a Personal Budget with Expense Categories](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [How to Manage a Personal Budget with Expense Categories](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 For the audit, stay practical. The best category list is the one that makes your next decision obvious.
 
@@ -207,8 +207,8 @@ Cutting is one possible outcome. It is not the only one. Sometimes the audit say
 
 If reimbursements or shared money are a large part of the noise, these are useful follow-ups:
 
-- [How to Track Reimbursable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-track-reimbursable-expenses/)
-- [How to Split Expenses With Your Partner in 2026](https://expense-budget-tracker.com/blog/how-to-split-expenses-with-your-partner/)
+- [How to Track Reimbursable Expenses in 2026](https://nentaf.com/blog/how-to-track-reimbursable-expenses/)
+- [How to Split Expenses With Your Partner in 2026](https://nentaf.com/blog/how-to-split-expenses-with-your-partner/)
 
 The audit should tell you what kind of problem you have before you try to solve it.
 
@@ -277,13 +277,13 @@ That last sentence matters. During an audit, you want analysis first. Budget edi
 
 If you want to connect an agent to the tracker, start here:
 
-- [How to Use AI to Track Expenses and Manage Your Budget](https://expense-budget-tracker.com/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
-- [AI Agent Expense Tracker Setup for Claude Code, Codex, and OpenClaw](https://expense-budget-tracker.com/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
-- [AI agent setup docs](https://expense-budget-tracker.com/docs/agent-setup/)
+- [How to Use AI to Track Expenses and Manage Your Budget](https://nentaf.com/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
+- [AI Agent Expense Tracker Setup for Claude Code, Codex, and OpenClaw](https://nentaf.com/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
+- [AI agent setup docs](https://nentaf.com/docs/agent-setup/)
 
-## How Expense Budget Tracker fits a spending audit
+## How Nentaf fits a spending audit
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is useful here because the audit data does not live in a disconnected spreadsheet.
+[Nentaf](https://nentaf.com/) is useful here because the audit data does not live in a disconnected spreadsheet.
 
 The same system can hold:
 
@@ -308,7 +308,7 @@ A practical workflow looks like this:
 
 No spreadsheet cleanup loop. No separate audit file that becomes stale tomorrow. Just the same ledger, categories, balances, and budget plan staying connected.
 
-If you want to try that workflow, start with [Expense Budget Tracker](https://expense-budget-tracker.com/), read the [getting started guide](https://expense-budget-tracker.com/docs/getting-started/), or inspect the open-source project on [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+If you want to try that workflow, start with [Nentaf](https://nentaf.com/), read the [getting started guide](https://nentaf.com/docs/getting-started/), or inspect the open-source project on [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
 
 ## The audit is successful when the next month gets clearer
 

@@ -1,6 +1,6 @@
 ---
 title: "Come tenere traccia delle spese con Claude Code: collegamento, importazione e riconciliazione"
-description: "Collega Claude Code a Expense Budget Tracker con un link, controlla e approva l’importazione degli estratti conto, riconcilia i saldi e aggiorna il budget senza collegare il conto bancario."
+description: "Collega Claude Code a Nentaf con un link, controlla e approva l’importazione degli estratti conto, riconcilia i saldi e aggiorna il budget senza collegare il conto bancario."
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ Un estratto conto di quattro righe può quadrare al centesimo, con una differenz
 
 Per tenere traccia delle spese con Claude Code servono due controlli. I movimenti registrati devono giustificare il saldo bancario e le categorie devono corrispondere a quelle che hai verificato esaminando l’estratto conto. Claude Code può leggere il file, fare i calcoli e chiamare l’API. Tu scegli il conto e le categorie, controlli le registrazioni proposte e approvi esattamente cosa verrà scritto.
 
-Per questa procedura Expense Budget Tracker non si collega direttamente al conto bancario e non ha una funzione per caricare l’estratto conto. Esporta l’estratto, mettilo in una cartella a cui Claude Code può accedere e invia soltanto le registrazioni approvate tramite l’API per agenti gestita. Se la tua priorità è evitare un accesso permanente alla banca, la guida alle [app per il budget senza collegamento bancario (in inglese)](/blog/budget-app-without-bank-linking/) approfondisce vantaggi e limiti.
+Per questa procedura Nentaf non si collega direttamente al conto bancario e non ha una funzione per caricare l’estratto conto. Esporta l’estratto, mettilo in una cartella a cui Claude Code può accedere e invia soltanto le registrazioni approvate tramite l’API per agenti gestita. Se la tua priorità è evitare un accesso permanente alla banca, la guida alle [app per il budget senza collegamento bancario (in inglese)](/blog/budget-app-without-bank-linking/) approfondisce vantaggi e limiti.
 
 ![Un restauratore di mosaici solleva una tessera blu fuori posto da una fascia di terracotta. Accanto, una bilancia in ottone è in equilibrio.](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Installa Claude Code e accedi seguendo la [guida rapida ufficiale di Anthropic](
 Avvia `claude` nella directory che contiene l’estratto conto oppure autorizza l’accesso a quella directory con un metodo supportato dalla tua configurazione. Poi incolla questo prompt:
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-Il [link per agenti sul dominio dell’app](https://app.expense-budget-tracker.com/api/agent) restituisce il documento di discovery fornito dal servizio. Al momento indica `https://api.expense-budget-tracker.com/v1/` come base dell’API e fornisce gli URL per l’autenticazione e le operazioni SQL. Incolla il link che punta al dominio dell’app. Claude Code deve seguire gli URL restituiti dal servizio, senza dare per scontato l’ordine delle chiamate.
+Il [link per agenti sul dominio dell’app](https://app.nentaf.com/api/agent) restituisce il documento di discovery fornito dal servizio. Al momento indica `https://api.nentaf.com/v1/` come base dell’API e fornisce gli URL per l’autenticazione e le operazioni SQL. Incolla il link che punta al dominio dell’app. Claude Code deve seguire gli URL restituiti dal servizio, senza dare per scontato l’ordine delle chiamate.
 
 Lo stesso flusso via email vale per la registrazione e l’accesso. Quando comunichi il codice di verifica a 8 cifre, Claude Code riceve un’`ApiKey` di lunga durata. Approva un percorso preciso dove conservarla, per esempio un file di credenziali escluso dal controllo di versione. Non inserire mai la chiave in `CLAUDE.md` e non includerla in un commit. La [guida alla configurazione degli agenti di IA](/it/docs/agent-setup/) descrive i passaggi di autenticazione e selezione dello spazio di lavoro.
 
@@ -55,7 +55,7 @@ L’espressione «registro delle spese con Claude» può indicare due integrazio
 | | Claude Code con API per agenti | Claude o Claude Desktop con MCP |
 |---|---|---|
 | Quando usarlo | Lavoro da terminale con file locali accessibili e chiamate HTTP dirette | Conversazioni in un client Claude compatibile con MCP |
-| Punto di partenza | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| Punto di partenza | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | Autenticazione | Codice monouso via email, poi un’`ApiKey` di lunga durata | OAuth nel browser |
 | Interfaccia per i dati | URL di discovery che rimandano agli endpoint di lettura e scrittura | Strumento `sql_query` e, facoltativamente, `sql_execute` |
 | Accesso all’estratto conto | File e directory disponibili nella sessione di Claude Code | Il connettore remoto non accede ai file locali |
@@ -64,7 +64,7 @@ Ogni integrazione ha le proprie credenziali. Per l’app web o desktop di Claude
 
 Tieni presenti altri due aspetti:
 
-- Il fornitore del modello tratta i dati separatamente dall’API e dall’archiviazione di Expense Budget Tracker. Prima di condividere un estratto conto, consulta la [documentazione sull’uso dei dati in Claude Code](https://code.claude.com/docs/it/data-usage) e le condizioni del fornitore configurato nella tua installazione.
+- Il fornitore del modello tratta i dati separatamente dall’API e dall’archiviazione di Nentaf. Prima di condividere un estratto conto, consulta la [documentazione sull’uso dei dati in Claude Code](https://code.claude.com/docs/it/data-usage) e le condizioni del fornitore configurato nella tua installazione.
 - La configurazione Docker Compose locale descritta nella [guida al self-hosting](/it/docs/self-hosting/) avvia l’app web, il servizio di autenticazione, il database e il worker dei tassi di cambio. L’API per agenti gestita, usata qui, non è inclusa. Per l’API pubblica destinata ai client programmatici, il repository documenta una distribuzione separata su AWS.
 
 ## Definisci con precisione cosa importare
@@ -85,9 +85,9 @@ Lascia fuori i movimenti in sospeso finché non vengono contabilizzati. Conserva
 Puoi usare queste regole in un file locale `CLAUDE.md` nella directory delle finanze:
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ Una spesa elevata può essere un’eccezione. Una spesa che sembra fuori budget 
 
 Per ogni estratto, mantieni questo ordine:
 
-1. Parti da `https://app.expense-budget-tracker.com/api/agent` e segui le indicazioni di discovery.
+1. Parti da `https://app.nentaf.com/api/agent` e segui le indicazioni di discovery.
 2. Consulta i dati dell’account, conferma lo spazio di lavoro e verifica lo schema effettivo.
 3. Dai a Claude Code un solo estratto conto accessibile e indica i saldi di riferimento.
 4. Consulta le registrazioni che ricadono nello stesso periodo dell’estratto e prepara l’anteprima completa.

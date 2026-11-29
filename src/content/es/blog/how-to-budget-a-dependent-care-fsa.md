@@ -175,7 +175,7 @@ Proyecta la fórmula con las fechas reales de pago al proveedor y de nómina, ju
 
 La deducción de nómina, el pago al proveedor y el reembolso pertenecen al mismo proceso de prestaciones. En el libro de cuentas son tres movimientos distintos.
 
-Utiliza este modelo en Expense Budget Tracker:
+Utiliza este modelo en Nentaf:
 
 | Evento | Asiento en el libro de cuentas |
 | --- | --- |
@@ -208,7 +208,7 @@ Mantén un registro separado de las solicitudes con:
 - el importe aprobado pero pendiente de pago
 - la fecha límite de la solicitud y el estado de la documentación
 
-Expense Budget Tracker gestiona el libro de movimientos de efectivo. No decide la elegibilidad, no presenta solicitudes, no almacena documentos de las solicitudes ni concilia automáticamente el saldo de solicitudes de un administrador. [Cómo llevar el control de los gastos reembolsables en 2026](/es/blog/how-to-track-reimbursable-expenses/) explica el mismo patrón de registro para otros reembolsos.
+Nentaf gestiona el libro de movimientos de efectivo. No decide la elegibilidad, no presenta solicitudes, no almacena documentos de las solicitudes ni concilia automáticamente el saldo de solicitudes de un administrador. [Cómo llevar el control de los gastos reembolsables en 2026](/es/blog/how-to-track-reimbursable-expenses/) explica el mismo patrón de registro para otros reembolsos.
 
 ## Una sola hoja de coordinación para todo el hogar
 
@@ -262,9 +262,9 @@ Anota por separado en el calendario la última fecha de prestación del servicio
 
 Una [revisión mensual del presupuesto](/es/blog/how-to-do-a-monthly-budget-review/) puede cubrir los saldos y los totales por categoría. Mantén abierta esta conciliación de prestaciones hasta que estén resueltas todas las aportaciones, solicitudes, reembolsos y fechas límite.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) permite auditar los movimientos de efectivo:
+[Nentaf](/es/features/) permite auditar los movimientos de efectivo:
 
 - registrar el sueldo neto real, los pagos al proveedor y los reembolsos como entradas separadas
 - mantener el cuidado de dependientes siempre en la misma categoría

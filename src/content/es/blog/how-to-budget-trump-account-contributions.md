@@ -243,9 +243,9 @@ Usa esta breve lista:
 
 El IRS indicó en su [seminario web del 1 de julio de 2026 sobre las Trump Accounts](https://www.irs.gov/newsroom/understanding-trump-accounts-working-families-tax-cuts-youtube-video-text-script) que se esperaban más directrices, formularios, instrucciones, reglamentos y actualizaciones de procedimientos. Guarda en las notas la fecha y la fuente oficial de cada decisión sobre las reglas en lugar de dar por hecho que un artículo de 2026 responderá a una pregunta de años posteriores.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-Las [funciones de Expense Budget Tracker](/es/features/) ayudan con el registro contable del hogar relacionado con una aportación a una Trump Account:
+Las [funciones de Nentaf](/es/features/) ayudan con el registro contable del hogar relacionado con una aportación a una Trump Account:
 
 - establece un importe mensual previsto y compáralo en la tabla del presupuesto con la transferencia real financiada por el hogar
 - registra manualmente ingresos, gastos y transferencias sin tratar los depósitos externos como ingresos del hogar

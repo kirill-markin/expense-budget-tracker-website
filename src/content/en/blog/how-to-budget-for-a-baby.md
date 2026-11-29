@@ -57,7 +57,7 @@ For example:
 
 If timing is already the part that goes sideways in your household, this companion guide helps:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Price delivery against your actual insurance setup
 
@@ -78,7 +78,7 @@ One deadline here is easy to miss. [HealthCare.gov says](https://www.healthcare.
 
 If the medical side needs a deeper category system, this article goes further:
 
-- [How to Budget for Medical Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-medical-expenses/)
+- [How to Budget for Medical Expenses in 2026](https://nentaf.com/blog/how-to-budget-for-medical-expenses/)
 
 ## Leave is often the line that actually breaks the plan
 
@@ -103,7 +103,7 @@ That is boring work, but it is what makes the plan honest.
 
 If one parent is carrying more of the household costs during recovery or leave, it also helps to decide that out loud instead of improvising through it later:
 
-- [How to Split Expenses With Your Partner in 2026](https://expense-budget-tracker.com/blog/how-to-split-expenses-with-your-partner/)
+- [How to Split Expenses With Your Partner in 2026](https://nentaf.com/blog/how-to-split-expenses-with-your-partner/)
 
 ## Buy baby gear in stages
 
@@ -139,7 +139,7 @@ That last line matters more than people admit. A household with a newborn often 
 
 If you want these uneven costs to stop punching one random month at a time, treat them like normal sinking-fund work:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Childcare should be priced before leave ends
 
@@ -164,7 +164,7 @@ The planning mistake is not only underestimating tuition. It is forgetting the s
 
 This article is intentionally broader than childcare. If care will be the main ongoing cost after leave, this is the deeper category guide:
 
-- [How to Budget for Childcare Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-childcare-expenses/)
+- [How to Budget for Childcare Expenses in 2026](https://nentaf.com/blog/how-to-budget-for-childcare-expenses/)
 
 ## A simple baby budget planner example
 
@@ -196,9 +196,9 @@ It often does not. Build the **maternity leave budget** from actual expected net
 
 Future you will still need the deposit, the registration fee, and the first tuition payment. Price them while there is still time to save ahead of them.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because the hard part is not finding a baby-only calculator. It is keeping several kinds of household finance visible at the same time:
+[Nentaf](https://nentaf.com/features/) fits this workflow because the hard part is not finding a baby-only calculator. It is keeping several kinds of household finance visible at the same time:
 
 - monthly categories for delivery, leave gap, diapers, childcare, and household support spending
 - planned versus actual budget tracking, so the reserve and the real bills can be compared honestly
@@ -211,7 +211,7 @@ That combination matters because a baby budget is not one event. It is a period 
 
 If imported history is the missing piece, start here:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## The setup I would actually use
 

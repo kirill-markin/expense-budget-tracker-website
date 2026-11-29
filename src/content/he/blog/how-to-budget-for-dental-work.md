@@ -221,9 +221,9 @@ image: "/blog/how-to-budget-for-dental-work.png"
 
 אם החשבון כנראה ידחוף את החודש שלכם למצב שברירי, [איך לבנות מחדש את קרן החירום שלכם ב-2026](/he/blog/how-to-rebuild-your-emergency-fund/) ו-[איך לעקוב אחרי קרן החירום שלכם ב-2026](/he/blog/how-to-track-your-emergency-fund/) הם מאמרי המשך טובים אחרי שהטיפול המיידי כבר טופל.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](/he/features/) שימושי כאן כי תקצוב טיפולי שיניים הוא לא רק שאלת קטגוריה. זו גם שאלה של תזמון ויתרות.
+[Nentaf](/he/features/) שימושי כאן כי תקצוב טיפולי שיניים הוא לא רק שאלת קטגוריה. זו גם שאלה של תזמון ויתרות.
 
 תהליך העבודה המעשי פשוט:
 

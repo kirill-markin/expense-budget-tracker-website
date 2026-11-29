@@ -92,7 +92,7 @@ Esta es la parte que muchas herramientas de gastos de viaje aún subestiman.
 
 Si una persona posee la hoja de cálculo, todo el presupuesto del viaje depende en gran medida de que esa persona se mantenga organizada. Todos los demás leen principalmente capturas de pantalla y preguntan si los totales están actualizados.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) toma una mejor ruta para este tipo de planificación de viaje:
+[Nentaf](https://nentaf.com/es/) toma una mejor ruta para este tipo de planificación de viaje:
 
 - espacios de trabajo compartidos con invitaciones
 - saldos y transferencias en el mismo sistema
@@ -144,9 +144,9 @@ Ahí es donde un rastreador de presupuesto completo comienza a tener más sentid
 
 Si esto ya le suena familiar, estas lecturas complementarias son más profundas:
 
-- [Mejor aplicación de presupuesto para parejas en 2026](https://expense-budget-tracker.com/es/blog/best-budget-app-for-couples/)
-- [Presupuesto multidivisa para expatriados en 2026](https://expense-budget-tracker.com/es/blog/multi-currency-budgeting-for-expats/)
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Mejor aplicación de presupuesto para parejas en 2026](https://nentaf.com/es/blog/best-budget-app-for-couples/)
+- [Presupuesto multidivisa para expatriados en 2026](https://nentaf.com/es/blog/multi-currency-budgeting-for-expats/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## La parte útil de la IA aquí no es el chatbot
 
@@ -160,12 +160,12 @@ El presupuesto de viajes resulta molesto debido al trabajo repetitivo:
 
 Ahí es donde la IA realmente puede ayudar.
 
-Expense Budget Tracker ya tiene una API publicada y una incorporación lista para agentes para Claude Code, Codex y OpenClaw, lo cual es una forma mucho más práctica que colocar "IA" en un tablero y llamarlo innovación.
+Nentaf ya tiene una API publicada y una incorporación lista para agentes para Claude Code, Codex y OpenClaw, lo cual es una forma mucho más práctica que colocar "IA" en un tablero y llamarlo innovación.
 
 Si quieres el aspecto técnico, empieza aquí:
 
-- [Configuración del agente](https://expense-budget-tracker.com/es/docs/agent-setup/)
-- [referencia API](https://expense-budget-tracker.com/es/docs/api/)
+- [Configuración del agente](https://nentaf.com/es/docs/agent-setup/)
+- [referencia API](https://nentaf.com/es/docs/api/)
 
 No elegiría un **rastreador de gastos de viaje** porque tiene un cuadro de chat. Lo elegiría si reduce el trabajo de limpieza después de un día normal de reservas, comidas y reembolsos.
 
@@ -187,7 +187,7 @@ Si todo lo que necesita es una preparación rápida para un viaje de fin de sema
 
 Si desea que el viaje se realice dentro de un presupuesto real, con cuentas reales, con transferencias reales y múltiples monedas, entonces la mejor respuesta es un sistema financiero adecuado.
 
-Ahí es donde encaja [Expense Budget Tracker](https://expense-budget-tracker.com/es/).
+Ahí es donde encaja [Nentaf](https://nentaf.com/es/).
 
 Yo describiría la compensación de esta manera: las aplicaciones divididas son buenas para contar quién le debe a quién. Un rastreador de presupuesto compartido es mejor cuando también desea saber cuánto costó realmente el viaje, adónde se fue el dinero y cómo encaja en el resto de sus finanzas.
 
@@ -197,9 +197,9 @@ De todos modos, esa suele ser la verdadera pregunta que se esconde detrás de lo
 
 Si desea una manera más tranquila de manejar **dividir los gastos de viaje**, comience aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Ver las características](https://expense-budget-tracker.com/es/features/)
-- [Abre la aplicación](https://app.expense-budget-tracker.com/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Ver las características](https://nentaf.com/es/features/)
+- [Abre la aplicación](https://app.nentaf.com/)
 - [Ver la fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 Se supone que los viajes crean fotografías, historias y tal vez una cena un poco cara.

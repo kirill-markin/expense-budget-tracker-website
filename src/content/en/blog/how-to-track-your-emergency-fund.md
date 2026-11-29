@@ -66,7 +66,7 @@ Once those planned expenses sit inside the same cash pile as true emergencies, t
 
 If this is the part of your budget that keeps getting messy, this companion article goes deeper:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Credit card float makes the safety number lie
 
@@ -181,9 +181,9 @@ Then I would track how many months the genuinely free cash covers.
 
 That is a much better measure than staring at one abstract savings total and hoping it feels adult enough.
 
-## Why Expense Budget Tracker fits this better than a simple savings widget
+## Why Nentaf fits this better than a simple savings widget
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) works well for **how to track your emergency fund** because the product keeps the relevant pieces in one model:
+[Nentaf](https://nentaf.com/) works well for **how to track your emergency fund** because the product keeps the relevant pieces in one model:
 
 - real account balances
 - monthly budget planning
@@ -227,7 +227,7 @@ You do not need a perfect six-month reserve before cleaning up the structure. Yo
 
 If debt payoff is part of why the cash picture feels messy, this is the better companion piece:
 
-- [How to Track Credit Card Debt Payoff in 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [How to Track Credit Card Debt Payoff in 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
 ## The better rule
 
@@ -239,4 +239,4 @@ That is the version of an **emergency fund tracker** I trust.
 
 Less comfort theater. More honest cash.
 
-If that is what you want, [Expense Budget Tracker](https://expense-budget-tracker.com/) gives you the practical setup: import the transactions, separate planned expenses from real safety cash, keep transfers clean, and track the number against the budget you actually live with.
+If that is what you want, [Nentaf](https://nentaf.com/) gives you the practical setup: import the transactions, separate planned expenses from real safety cash, keep transfers clean, and track the number against the budget you actually live with.

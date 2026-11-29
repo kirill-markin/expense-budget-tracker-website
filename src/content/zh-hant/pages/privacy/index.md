@@ -1,6 +1,6 @@
 ---
 title: 隱私權政策
-description: Expense Budget Tracker 的隱私權政策。
+description: Nentaf 的隱私權政策。
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ sections:
 
 ## 營運商
 
-Expense Budget Tracker 的託管服務由 SAMO DANNI EOOD（VAT：BG207395566）營運。Expense Budget Tracker 由 Kirill Markin 開發，[kirill-markin.com](https://kirill-markin.com/) 是他的個人網站，與此產品相關。
+Nentaf 的託管服務由 SAMO DANNI EOOD（VAT：BG207395566）營運。Nentaf 由 Kirill Markin 開發，[kirill-markin.com](https://kirill-markin.com/) 是他的個人網站，與此產品相關。
 
 本政策適用於我們營運的託管網站、應用程式、API 和遠端 MCP 服務。自行架設的版本由各自的營運者管理。
 
@@ -22,7 +22,7 @@ Expense Budget Tracker 的託管服務由 SAMO DANNI EOOD（VAT：BG207395566）
 
 ## MCP 和第三方 AI 用戶端
 
-將 AI 用戶端連到託管 MCP 服務時，Expense Budget Tracker 會處理 OAuth 授權請求、呼叫的工具及其參數、選定的工作空間，以及完成讀取請求或套用已核准變更所需的財務資料。透過 MCP 和網頁版所做的變更會存入同一套託管財務資料。
+將 AI 用戶端連到託管 MCP 服務時，Nentaf 會處理 OAuth 授權請求、呼叫的工具及其參數、選定的工作空間，以及完成讀取請求或套用已核准變更所需的財務資料。透過 MCP 和網頁版所做的變更會存入同一套託管財務資料。
 
 本服務會儲存已註冊用戶端的名稱、重新導向網址、連線及授權範圍的中繼資料，以及建立連線、使用連線和撤銷連線的時間。OAuth 授權碼、存取權杖和更新權杖均只保留單向雜湊值，服務不會儲存原始 OAuth 權杖。MCP 服務會收到各項工具請求並傳回對應結果，但不會將 AI 用戶端的對話儲存為本產品的對話記錄。
 

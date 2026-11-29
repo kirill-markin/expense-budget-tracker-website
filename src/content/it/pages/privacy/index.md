@@ -1,6 +1,6 @@
 ---
 title: Informativa sulla privacy
-description: Informativa sulla privacy di Expense Budget Tracker.
+description: Informativa sulla privacy di Nentaf.
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ Quando usi la versione cloud, conserviamo i dati finanziari che inserisci, come 
 
 ## Gestore
 
-Il servizio ospitato di Expense Budget Tracker è gestito da SAMO DANNI EOOD (partita IVA BG207395566). Expense Budget Tracker è stato creato da Kirill Markin. [kirill-markin.com](https://kirill-markin.com/) è il suo sito personale, collegato al prodotto.
+Il servizio ospitato di Nentaf è gestito da SAMO DANNI EOOD (partita IVA BG207395566). Nentaf è stato creato da Kirill Markin. [kirill-markin.com](https://kirill-markin.com/) è il suo sito personale, collegato al prodotto.
 
 Questa informativa si applica al sito, all’app, all’API e al servizio MCP remoto che ospitiamo e gestiamo. Le istanze in self-hosting restano sotto il controllo di chi le gestisce.
 
@@ -22,7 +22,7 @@ Usiamo i tuoi dati finanziari esclusivamente per fornire il servizio. Non li ven
 
 ## MCP e client di IA di terze parti
 
-Quando colleghi un client di IA al servizio MCP ospitato, Expense Budget Tracker elabora la richiesta di autorizzazione OAuth, lo strumento richiesto e i suoi argomenti, lo spazio di lavoro selezionato e le registrazioni finanziarie necessarie per rispondere a una richiesta di lettura o applicare una modifica approvata. Le modifiche apportate tramite MCP vengono salvate negli stessi dati finanziari della versione cloud che modifichi dall’app web.
+Quando colleghi un client di IA al servizio MCP ospitato, Nentaf elabora la richiesta di autorizzazione OAuth, lo strumento richiesto e i suoi argomenti, lo spazio di lavoro selezionato e le registrazioni finanziarie necessarie per rispondere a una richiesta di lettura o applicare una modifica approvata. Le modifiche apportate tramite MCP vengono salvate negli stessi dati finanziari della versione cloud che modifichi dall’app web.
 
 Il servizio conserva il nome del client registrato e i suoi URL di reindirizzamento, i metadati della connessione e delle autorizzazioni e le date e gli orari di creazione, attività e revoca. Conserva gli hash unidirezionali dei codici di autorizzazione OAuth e dei token di accesso e di aggiornamento. I token OAuth in chiaro non vengono conservati. Il servizio MCP riceve ogni richiesta di esecuzione di uno strumento e restituisce il risultato richiesto. La conversazione del client di IA non viene salvata tra quelle dell’app.
 

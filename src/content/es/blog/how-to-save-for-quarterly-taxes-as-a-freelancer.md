@@ -49,7 +49,7 @@ Esas fechas son aburridas y fiables. Los ingresos de un autónomo, normalmente, 
 
 Si dependes de la memoria, el sistema se rompe de una forma bastante predecible. Un mes fuerte te hace sentir que vas sobrado. Un mes flojo llega justo antes de la fecha límite. Entonces el pago de impuestos parece una emergencia, aunque el vencimiento haya sido público todo el tiempo.
 
-Si los plazos son el dolor recurrente, [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/) encaja muy bien con este sistema.
+Si los plazos son el dolor recurrente, [Cómo usar un calendario de pagos para hacer tu presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/) encaja muy bien con este sistema.
 
 Un apunte pequeño: la ayuda federal por desastres y las normas estatales sobre pagos estimados pueden crear excepciones, así que conviene mantener eso separado de tu sistema habitual.
 
@@ -106,7 +106,7 @@ Esta distinción importa porque, si no, el mismo dinero se distorsiona dos veces
 - una vez cuando lo mueves a ahorro
 - otra vez cuando sale el pago
 
-Si ya trabajas con varias cuentas, [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/) profundiza más en esa parte.
+Si ya trabajas con varias cuentas, [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/) profundiza más en esa parte.
 
 ## Una reserva fiscal no es tu fondo de emergencia con mejor marketing
 
@@ -118,7 +118,7 @@ Los impuestos trimestrales no son una emergencia. Son gasto futuro planificado c
 
 Por eso yo mantendría la reserva fiscal separada del fondo de emergencia, tanto mental como operativamente. Si no, la cifra del fondo de emergencia parece más sana de lo que realmente es justo hasta que termina el trimestre.
 
-Si esas dos bolsas de dinero se te siguen mezclando, [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/) ayuda a separar ambas cosas. Si el problema más duro es que los ingresos de clientes ya son irregulares de por sí, [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-irregular-income/) es el mejor artículo complementario.
+Si esas dos bolsas de dinero se te siguen mezclando, [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/) ayuda a separar ambas cosas. Si el problema más duro es que los ingresos de clientes ya son irregulares de por sí, [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/es/blog/how-to-budget-with-irregular-income/) es el mejor artículo complementario.
 
 ## Un sistema para los impuestos trimestrales que de verdad aguanta
 
@@ -147,11 +147,11 @@ El pago en sí no es la parte difícil. La parte difícil es llegar a la fecha l
 
 Por eso importar extractos ayuda más de lo que la gente espera en un sistema de **presupuesto para impuestos trimestrales de autónomos**. Te permite cerrar el trimestre con transacciones reales en lugar de hacerlo con memoria y un optimismo moderado.
 
-Si ahora mismo el punto débil son las importaciones, [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) es el siguiente paso útil.
+Si ahora mismo el punto débil son las importaciones, [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/) es el siguiente paso útil.
 
-## Dónde encaja Expense Budget Tracker mejor que muchas apps de presupuesto
+## Dónde encaja Nentaf mejor que muchas apps de presupuesto
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien en este flujo de trabajo porque el producto ya admite las piezas de las que depende una reserva fiscal para autónomos:
+[Nentaf](https://nentaf.com/es/) encaja muy bien en este flujo de trabajo porque el producto ya admite las piezas de las que depende una reserva fiscal para autónomos:
 
 - una cuadrícula de presupuesto mensual para comparar categorías planificadas frente a reales
 - seguimiento de saldos entre cuentas reales para ver si el efectivo reservado sigue ahí

@@ -251,9 +251,9 @@ Las fechas de pago merecen una comprobación propia. Si Social Security llega un
 
 Haz la revisión con calma. Un mes con un gasto mayor en alimentación puede ser algo puntual. Tres excesos similares suelen indicar que la cantidad prevista necesita atención. [Cómo hacer una revisión mensual del presupuesto en 2026](/es/blog/how-to-do-a-monthly-budget-review/) ofrece una lista de comprobación más extensa para el cierre del mes, mientras que [Cómo conciliar tu presupuesto con tu saldo bancario en 2026](/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/) te ayudará cuando el registro y la cuenta no coincidan.
 
-## Cómo encaja Expense Budget Tracker
+## Cómo encaja Nentaf
 
-[Las funciones de Expense Budget Tracker](/es/features/) sirven de apoyo a la parte de registro de un **presupuesto para la jubilación**:
+[Las funciones de Nentaf](/es/features/) sirven de apoyo a la parte de registro de un **presupuesto para la jubilación**:
 
 - entradas manuales en el registro para ingresos, gastos y transferencias
 - una cuadrícula de presupuesto mensual con los valores previstos, reales y la diferencia por categoría

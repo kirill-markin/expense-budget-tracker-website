@@ -226,7 +226,7 @@ An employer-provided lunch that costs you nothing reduces the personal lunch pla
 
 A fixed cash meal allowance is different again. Budget from the amount that actually reaches your account after payroll treatment, and check the employer’s policy before assuming every meal, allowance, or reimbursement has the same tax result. In the United States, [IRS Publication 15-B for 2026](https://www.irs.gov/publications/p15b) describes conditions under which certain employer-furnished meals may be excluded from wages. It is employer guidance, not a personal ruling on every lunch arrangement. Use your employer or payroll documentation for your case; other countries use different rules.
 
-Expense Budget Tracker does not connect automatically to an employer expense system, cafeteria, or delivery service. Record the entries you want the budget to reflect.
+Nentaf does not connect automatically to an employer expense system, cafeteria, or delivery service. Record the entries you want the budget to reflect.
 
 ## Review the routine after four weeks
 
@@ -269,7 +269,7 @@ Raise the cap only when the wider cash flow can carry it and the pattern reflect
 
 ## Track the plan without making lunch a second job
 
-[Expense Budget Tracker](/features/) can hold a monthly lunch category with planned and actual amounts alongside the ledger entries and account balances that show what really happened. Transfers between your own tracked accounts remain transfers, and a shared workspace can keep the category visible when more than one person pays from the same household budget.
+[Nentaf](/features/) can hold a monthly lunch category with planned and actual amounts alongside the ledger entries and account balances that show what really happened. Transfers between your own tracked accounts remain transfers, and a shared workspace can keep the category visible when more than one person pays from the same household budget.
 
 A simple setup is enough:
 

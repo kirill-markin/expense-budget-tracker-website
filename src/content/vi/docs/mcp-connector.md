@@ -1,13 +1,13 @@
 ---
 title: Trình kết nối MCP
-description: Kết nối ứng dụng khách MCP với Expense Budget Tracker qua OAuth để truy vấn hoặc cập nhật dữ liệu tài chính một cách an toàn.
+description: Kết nối ứng dụng khách MCP với Nentaf qua OAuth để truy vấn hoặc cập nhật dữ liệu tài chính một cách an toàn.
 ---
 
 ## Tổng quan
 
-Trình kết nối Model Context Protocol (MCP) trên đám mây của Expense Budget Tracker có tại địa chỉ sau.
+Trình kết nối Model Context Protocol (MCP) trên đám mây của Nentaf có tại địa chỉ sau.
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 Điểm cuối này dùng Streamable HTTP và OAuth. Hãy gửi URL trên cho ứng dụng khách MCP có hỗ trợ máy chủ Streamable HTTP từ xa và cơ chế khám phá OAuth. Quy trình cấp quyền sẽ mở trình duyệt để bạn đăng nhập và chấp thuận quyền truy cập.
 
@@ -17,15 +17,15 @@ Trình kết nối Model Context Protocol (MCP) trên đám mây của Expense B
 
 Siêu dữ liệu về tài nguyên được bảo vệ của trình kết nối có tại địa chỉ sau.
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 Thông tin này cho ứng dụng khách biết cần liên hệ máy chủ cấp quyền nào. Siêu dữ liệu của máy chủ cấp quyền có tại địa chỉ sau.
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 Ứng dụng khách tương thích thực hiện các bước sau.
 
-1. Kết nối tới `https://mcp.expense-budget-tracker.com/mcp` và tìm siêu dữ liệu tài nguyên được bảo vệ.
+1. Kết nối tới `https://mcp.nentaf.com/mcp` và tìm siêu dữ liệu tài nguyên được bảo vệ.
 2. Đăng ký động dưới dạng ứng dụng khách OAuth công khai. Luồng này không dùng khóa bí mật của ứng dụng khách.
 3. Bắt đầu luồng mã cấp quyền và mở URL cấp quyền trong trình duyệt của người dùng.
 4. Dùng PKCE cho mọi yêu cầu cấp quyền. Phương thức duy nhất được hỗ trợ để tạo mã thử thách PKCE là `S256`.
@@ -84,4 +84,4 @@ Máy chủ giới hạn các câu lệnh SQL được chấp nhận và những 
 
 Ứng dụng khách MCP đã được cấp quyền có thể đọc dữ liệu tài chính. Với `expenses:write`, ứng dụng khách cũng có thể thay đổi dữ liệu đó. Hãy xem [chính sách quyền riêng tư](/vi/privacy/) và chính sách xử lý dữ liệu của ứng dụng khách trước khi kết nối.
 
-Các URL trên chỉ áp dụng cho dịch vụ đám mây của Expense Budget Tracker. Để tự triển khai, hãy bắt đầu với [hướng dẫn tự lưu trữ](/vi/docs/self-hosting/) rồi cấu hình điểm cuối MCP và siêu dữ liệu OAuth cho các tên miền của bạn. Bạn có thể xem phần triển khai trong [kho mã nguồn](https://github.com/kirill-markin/expense-budget-tracker).
+Các URL trên chỉ áp dụng cho dịch vụ đám mây của Nentaf. Để tự triển khai, hãy bắt đầu với [hướng dẫn tự lưu trữ](/vi/docs/self-hosting/) rồi cấu hình điểm cuối MCP và siêu dữ liệu OAuth cho các tên miền của bạn. Bạn có thể xem phần triển khai trong [kho mã nguồn](https://github.com/kirill-markin/expense-budget-tracker).

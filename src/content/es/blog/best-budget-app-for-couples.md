@@ -1,6 +1,6 @@
 ---
 title: "Mejor app de presupuesto para parejas en 2026: comparativa de 5 opciones"
-description: "Compara Expense Budget Tracker, YNAB, Monarch, Goodbudget y Honeydue según el acceso compartido, la vinculación bancaria, la privacidad y la compatibilidad con varias divisas."
+description: "Compara Nentaf, YNAB, Monarch, Goodbudget y Honeydue según el acceso compartido, la vinculación bancaria, la privacidad y la compatibilidad con varias divisas."
 date: "2026-03-15"
 updated: "2026-09-07"
 image: "/blog/best-budget-app-for-couples-v2.png"
@@ -23,7 +23,7 @@ Una situación tan habitual hace que elegir la **mejor app de presupuesto para p
 
 ## La respuesta breve
 
-- **Expense Budget Tracker** encaja con parejas que quieren un registro contable compartido, con introducción manual o asistida por agentes, transacciones en su moneda original, informes multidivisa y una opción de autoalojamiento, todo ello sin sincronización bancaria nativa.
+- **Nentaf** encaja con parejas que quieren un registro contable compartido, con introducción manual o asistida por agentes, transacciones en su moneda original, informes multidivisa y una opción de autoalojamiento, todo ello sin sincronización bancaria nativa.
 - **YNAB** encaja con parejas que quieren un método detallado para planificar gastos, inicios de sesión separados y la posibilidad de compartir planes concretos, con una excepción importante: la visibilidad que tiene el administrador del grupo.
 - **Monarch** encaja con hogares que quieren inicios de sesión separados, cuentas conectadas, un solo panel y un solo presupuesto compartido, y aceptan que todos sus miembros vean todas las cuentas y transacciones.
 - **Goodbudget** encaja con parejas que prefieren el presupuesto por sobres y aceptan compartir un único inicio de sesión del Household. La sincronización bancaria es opcional.
@@ -35,7 +35,7 @@ No hay un ganador universal que pueda recomendarse con honestidad. Si necesitas 
 
 | App | Colaboración e inicio de sesión | Cómo incorpora los datos bancarios | Límite de visibilidad | Modelo de presupuesto | Otras características relevantes |
 |---|---|---|---|---|---|
-| [Expense Budget Tracker](/es/features/) | Los miembros invitados trabajan en un espacio de trabajo compartido | No hay sincronización bancaria nativa; las transacciones se introducen a mano o un agente procesa datos revisados de extractos | El espacio de trabajo delimita los datos compartidos; la documentación del producto no describe vistas privadas por cuenta dentro de él | Presupuesto mensual planificado frente a real, junto con un registro contable de cuentas y transferencias tratadas como movimientos propios | Transacciones en su moneda original e informes multidivisa; MCP alojado; Agent API; autoalojamiento |
+| [Nentaf](/es/features/) | Los miembros invitados trabajan en un espacio de trabajo compartido | No hay sincronización bancaria nativa; las transacciones se introducen a mano o un agente procesa datos revisados de extractos | El espacio de trabajo delimita los datos compartidos; la documentación del producto no describe vistas privadas por cuenta dentro de él | Presupuesto mensual planificado frente a real, junto con un registro contable de cuentas y transferencias tratadas como movimientos propios | Transacciones en su moneda original e informes multidivisa; MCP alojado; Agent API; autoalojamiento |
 | [YNAB](https://support.ynab.com/en_us/ynab-together-B1nS78Cki) | YNAB Together ofrece inicios de sesión separados para un máximo de seis personas en total; quienes tienen acceso pueden editar un plan compartido | Direct Import es opcional para determinados bancos de Estados Unidos, Canadá, Reino Unido y la UE; en otros lugares se pueden importar archivos | Un plan compartido muestra sus cuentas y transacciones a sus miembros; el administrador del grupo puede acceder a los planes de todos los miembros | Planes de gastos basados en asignar un destino al dinero | Una moneda por plan de gastos |
 | [Monarch](https://help.monarch.com/hc/en-us/articles/20926382202004-Monarch-for-Couples) | Inicios de sesión separados dentro de una suscripción para el hogar; los miembros usan un solo panel y presupuesto | Los miembros del hogar pueden añadir cuentas conectadas y transacciones al espacio compartido | Todos los miembros del hogar pueden ver todas las cuentas y transacciones; las etiquetas y los filtros de titularidad sirven para organizar, no para controlar la privacidad | Un único presupuesto compartido para el hogar, con filtros de titularidad en cuentas, transacciones, informes y flujo de caja | Las páginas oficiales consultadas no permiten confirmar el soporte multidivisa, el autoalojamiento ni la compatibilidad con agentes |
 | [Goodbudget](https://goodbudget.com/help/mobile-apps/share-budget-w-partner/) | Ambas personas utilizan el mismo nombre de usuario o correo electrónico y la misma contraseña del Household; las dos pueden editar | Sincronización bancaria opcional en el plan Premium mediante Plaid; siguen disponibles el registro manual y la carga de archivos bancarios | El inicio de sesión del Household y su presupuesto son compartidos | Presupuesto por sobres | Las páginas oficiales consultadas no permiten confirmar el soporte multidivisa, el autoalojamiento ni la compatibilidad con agentes |
@@ -45,9 +45,9 @@ Que algo «no esté confirmado» no significa que la función no exista. Signifi
 
 ## En qué destaca realmente cada opción
 
-### Expense Budget Tracker: un registro contable compartido sin sincronización bancaria pasiva
+### Nentaf: un registro contable compartido sin sincronización bancaria pasiva
 
-Expense Budget Tracker es la opción menos habitual de esta lista. No tiene una conexión bancaria nativa que vaya importando nuevas transacciones en segundo plano. Las dos personas pueden trabajar en un espacio compartido, pero los datos se introducen manualmente desde la web o mediante un flujo de trabajo asistido por un agente.
+Nentaf es la opción menos habitual de esta lista. No tiene una conexión bancaria nativa que vaya importando nuevas transacciones en segundo plano. Las dos personas pueden trabajar en un espacio compartido, pero los datos se introducen manualmente desde la web o mediante un flujo de trabajo asistido por un agente.
 
 Su modelo combina un registro contable del hogar con la planificación del presupuesto, en lugar de centrarse en saldar cuentas entre personas:
 
@@ -111,7 +111,7 @@ Enumera lo que debería ver cada persona:
 - los detalles de las transacciones personales;
 - las categorías compartidas y personales del presupuesto.
 
-Después, compara la lista con las reglas reales de visibilidad de la app. Un filtro llamado «mío» no garantiza privacidad. Monarch lo dice directamente. En YNAB se comparte por plan, con visibilidad adicional para el administrador del grupo. Honeydue ofrece opciones por cuenta. Expense Budget Tracker y Goodbudget tratan como compartido el espacio de trabajo o Household elegido.
+Después, compara la lista con las reglas reales de visibilidad de la app. Un filtro llamado «mío» no garantiza privacidad. Monarch lo dice directamente. En YNAB se comparte por plan, con visibilidad adicional para el administrador del grupo. Honeydue ofrece opciones por cuenta. Nentaf y Goodbudget tratan como compartido el espacio de trabajo o Household elegido.
 
 ### 2. Registra un pago de alquiler
 
@@ -131,7 +131,7 @@ La persona A registra el alquiler. La persona B corrige la categoría, añade un
 
 Introduce una compra verosímil en EUR, GBP u otra moneda extranjera y responde a tres preguntas: ¿Se conserva el importe original? ¿Qué tipo de cambio y qué fecha se utilizan en el informe? ¿Puede la pareja ver tanto el saldo en la moneda original como el total del hogar que aparece en los informes?
 
-Expense Budget Tracker documenta el almacenamiento en la moneda original y la conversión al generar informes. YNAB documenta una moneda por plan de gastos. No des por hecho que los demás productos funcionan de una forma u otra sin comprobarlo. La [guía de presupuestos multidivisa](/es/blog/multi-currency-budgeting-for-expats/) ofrece una prueba más completa para hogares con finanzas en varios países.
+Nentaf documenta el almacenamiento en la moneda original y la conversión al generar informes. YNAB documenta una moneda por plan de gastos. No des por hecho que los demás productos funcionan de una forma u otra sin comprobarlo. La [guía de presupuestos multidivisa](/es/blog/multi-currency-budgeting-for-expats/) ofrece una prueba más completa para hogares con finanzas en varios países.
 
 ### 6. Prueba cómo salir antes de que termine la luna de miel
 
@@ -143,6 +143,6 @@ También es un buen momento para seguir el recorrido de los datos. «Sin vincula
 
 La mejor app de presupuesto para parejas es aquella cuyo modelo de uso compartido coincide con lo que la pareja haya acordado antes de conectar la primera cuenta.
 
-Elige Expense Budget Tracker si quieres un registro contable compartido con entrada manual o asistida por agentes, transferencias, informes multidivisa y autoalojamiento. Elige YNAB si quieres mantener activamente un plan de gastos compartido mediante inicios de sesión separados. Elige Monarch si quieres un panel doméstico conectado y totalmente visible. Elige Goodbudget si quieres sobres compartidos y un flujo manual opcional. Elige Honeydue cuando el requisito decisivo sea la visibilidad selectiva por cuenta.
+Elige Nentaf si quieres un registro contable compartido con entrada manual o asistida por agentes, transferencias, informes multidivisa y autoalojamiento. Elige YNAB si quieres mantener activamente un plan de gastos compartido mediante inicios de sesión separados. Elige Monarch si quieres un panel doméstico conectado y totalmente visible. Elige Goodbudget si quieres sobres compartidos y un flujo manual opcional. Elige Honeydue cuando el requisito decisivo sea la visibilidad selectiva por cuenta.
 
 Después, haz la prueba del alquiler y el reembolso. Un mes ficticio te dirá más que una larga página de funciones y dejará al descubierto el error exacto que hace que los presupuestos compartidos dejen de reflejar la vida real.

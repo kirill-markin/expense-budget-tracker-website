@@ -75,7 +75,7 @@ keywords:
 
 当你是每月发薪时，先把到期日画清楚，再开始花钱，系统会稳定很多。如果你现在最乱的正是这一层，这篇配套文章也很值得一起看：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## 就算一个月只发一次工资，也还是需要每周护栏
 
@@ -128,7 +128,7 @@ keywords:
 
 如果真正把这个月带偏的就是信用卡这一层，下一篇更适合接着看：
 
-- [2026 年如何用信用卡做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-credit-cards/)
+- [2026 年如何用信用卡做预算](https://nentaf.com/zh/blog/how-to-budget-with-credit-cards/)
 
 ## 专项预留金能避免一笔工资同时替三个月买单
 
@@ -150,7 +150,7 @@ keywords:
 
 如果让你焦虑的正是年度支出这一侧，这篇放在这里顺着读最合适：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 每月发薪，不等于你已经提前一个月
 
@@ -175,7 +175,7 @@ keywords:
 
 如果你真正的目标，是别再活得离发薪日这么近，这篇配套文章会讲得更深：
 
-- [2026 年如何把预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何把预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
 
 ## 多账户没问题，前提是转账必须诚实
 
@@ -194,7 +194,7 @@ keywords:
 
 如果现在让你压力最大的一半，其实是账户结构本身，那更适合先看这篇：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## 这个月应该越往后越轻松，而不是越收越紧
 
@@ -211,11 +211,11 @@ keywords:
 
 这个话题和月光预算确实有一点交叉，但不是同一个问题。区别在于，每月发薪的压力通常能藏得更久，等它露出来时才突然显眼。如果你明明拿到的是一整笔月薪，这个月却还是一直显得很脆弱，这篇也许也会有帮助：
 
-- [2026 年月光族怎么做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年月光族怎么做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
 
-## Expense Budget Tracker 在哪里派上用场
+## Nentaf 在哪里派上用场
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合处理**每月发薪怎么做预算**这个问题，因为难点从来不只是“先给工资分配任务”。真正难的是，在第一笔入账的新鲜感消退之后，整个月依然要保持诚实。
+[Nentaf](https://nentaf.com/zh/) 很适合处理**每月发薪怎么做预算**这个问题，因为难点从来不只是“先给工资分配任务”。真正难的是，在第一笔入账的新鲜感消退之后，整个月依然要保持诚实。
 
 这正是产品能帮上忙的地方：
 
@@ -240,4 +240,4 @@ keywords:
 
 它少一点发薪日当天的兴奋，多一点随着月份推进而变得更平静的把握。
 
-如果你要解决的正是这个问题，可以先看看 [Expense Budget Tracker](https://expense-budget-tracker.com/zh/)，再浏览一下 [功能页](https://expense-budget-tracker.com/zh/features/)，或者直接打开 [网页应用](https://app.expense-budget-tracker.com/)。
+如果你要解决的正是这个问题，可以先看看 [Nentaf](https://nentaf.com/zh/)，再浏览一下 [功能页](https://nentaf.com/zh/features/)，或者直接打开 [网页应用](https://app.nentaf.com/)。

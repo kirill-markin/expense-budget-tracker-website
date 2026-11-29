@@ -20,7 +20,7 @@ keywords:
 
 安全的客户端不能只有一个写入端点，还要遵循正确的操作顺序：获取最新接口契约、完成身份验证、选对工作区、检查数据库结构、读取现有数据、请用户批准具体变更、先做一次小规模的代表性试写，再按计划分批执行，最后核对结果。
 
-下面介绍如何使用 Expense Budget Tracker 的受限 SQL API 搭建这套工作流。
+下面介绍如何使用 Nentaf 的受限 SQL API 搭建这套工作流。
 
 ![铁路扳道员先让一节车厢通过道岔测试路线，再让后方的短列车依次通过。](/blog/expense-tracking-api.png)
 
@@ -44,17 +44,17 @@ keywords:
 - 预算条目记录你原本的打算或现在的计划。
 - 报表负责比较两者；导入时不能把它们混在一起。
 
-Expense Budget Tracker 的[预算网格和余额跟踪功能](/zh/features/)遵循这条边界，API 客户端也必须保留它。
+Nentaf 的[预算网格和余额跟踪功能](/zh/features/)遵循这条边界，API 客户端也必须保留它。
 
 ## 从实时接口契约开始
 
-公开入口是 [Expense Budget Tracker 发现文档](https://api.expense-budget-tracker.com/v1/)。它会说明当前的身份验证流程，引导客户端查看运行时数据库结构，链接到开源实现，并告诉脚本或智能体下一步该调用哪个接口。
+公开入口是 [Nentaf 发现文档](https://api.nentaf.com/v1/)。它会说明当前的身份验证流程，引导客户端查看运行时数据库结构，链接到开源实现，并告诉脚本或智能体下一步该调用哪个接口。
 
 请以这些实时响应为准。保存在本地的关系列表或旧代码示例可能早已过时，表面上却依然完全可信。
 
 当前接入顺序如下：
 
-1. 请求 `GET https://api.expense-budget-tracker.com/v1/`。
+1. 请求 `GET https://api.nentaf.com/v1/`。
 2. 将用户的邮箱发送到响应返回的 `bootstrapUrl`。
 3. 请用户提供邮件中的 8 位验证码，再按照响应返回的验证操作继续。
 4. 将长期有效的 ApiKey 保存在聊天记忆之外。
@@ -71,7 +71,7 @@ Expense Budget Tracker 的[预算网格和余额跟踪功能](/zh/features/)遵�
 
 ```bash
 curl --fail --silent --show-error \
-  https://api.expense-budget-tracker.com/v1/
+  https://api.nentaf.com/v1/
 ```
 
 验证完成后，将返回的密钥存入指定的密钥存储或本地环境变量。文档和脚本应使用一眼就能看出是占位符的内容，没有必要把示例密钥写得像真的一样。
@@ -85,7 +85,7 @@ export EXPENSE_BUDGET_TRACKER_API_KEY="<paste-returned-key-here>"
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/me
+  https://api.nentaf.com/v1/me
 ```
 
 ### 明确选择工作区
@@ -95,7 +95,7 @@ curl --fail --silent --show-error \
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/workspaces
+  https://api.nentaf.com/v1/workspaces
 ```
 
 ```bash
@@ -104,7 +104,7 @@ export EXPENSE_BUDGET_TRACKER_WORKSPACE_ID="<workspace-id-from-list>"
 curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  "https://api.expense-budget-tracker.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
+  "https://api.nentaf.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
 ```
 
 设置完成后，后续 `/v1/sql` 请求可以省略 `X-Workspace-Id`。这个请求头仍可用来显式覆盖单次请求的工作区。请把它当成一次有意识的切换，不要藏进辅助函数里图方便：工作区上下文一旦变得不可见，再正确的数据也很容易被写进错误的位置。
@@ -116,7 +116,7 @@ curl --fail --silent --show-error \
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/schema
+  https://api.nentaf.com/v1/schema
 ```
 
 生成 SQL 前，请完整读取响应，重点检查：
@@ -151,7 +151,7 @@ curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
   -H "Content-Type: application/json" \
-  https://api.expense-budget-tracker.com/v1/sql \
+  https://api.nentaf.com/v1/sql \
   -d '{"sql":"SELECT * FROM accounts LIMIT 10"}'
 ```
 
@@ -237,7 +237,7 @@ HTTP 请求成功，只能说明服务器接受了操作。完成对账，才能
 
 固定格式的 CSV 很适合交给确定性脚本处理。如果输入是 PDF、截图，或商户描述不一致、分类判断需要结合上下文，AI 智能体会更合适。无论选择哪一种，都要遵循同样的发现、批准和对账顺序。
 
-Expense Budget Tracker 不会自动连接银行账户。你需要提供对账单、导出文件、截图或其他源数据，脚本或智能体再根据这些输入工作。[银行对账单导入指南](/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)和[不连接银行账户做预算指南](/zh/blog/budget-app-without-bank-linking/)更详细地介绍了这套流程。
+Nentaf 不会自动连接银行账户。你需要提供对账单、导出文件、截图或其他源数据，脚本或智能体再根据这些输入工作。[银行对账单导入指南](/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)和[不连接银行账户做预算指南](/zh/blog/budget-app-without-bank-linking/)更详细地介绍了这套流程。
 
 发现机制对智能体尤其有用：Claude Code、Codex 或其他能发起 HTTP 请求的工具，只需从一个 URL 开始，再按照服务返回的操作继续。用户仍需提供邮箱验证码、批准写入，并将 ApiKey 保存在聊天记忆之外。
 

@@ -1,6 +1,6 @@
 ---
 title: Termos de serviço
-description: Termos de serviço do Expense Budget Tracker.
+description: Termos de serviço do Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## Serviço
 
-O Expense Budget Tracker é uma ferramenta de finanças pessoais de código aberto. Durante o período beta, disponibilizamos gratuitamente o site, o app, a API e o serviço MCP hospedados no estado em que se encontram.
+O Nentaf é uma ferramenta de finanças pessoais de código aberto. Durante o período beta, disponibilizamos gratuitamente o site, o app, a API e o serviço MCP hospedados no estado em que se encontram.
 
 ## Prestadora do serviço
 
-A SAMO DANNI EOOD (VAT: BG207395566) presta o serviço hospedado do Expense Budget Tracker. Kirill Markin criou o Expense Budget Tracker. O site pessoal do criador, [kirill-markin.com](https://kirill-markin.com/), também está ligado a esse conjunto de produtos.
+A SAMO DANNI EOOD (VAT: BG207395566) presta o serviço hospedado do Nentaf. Kirill Markin criou o Nentaf. O site pessoal do criador, [kirill-markin.com](https://kirill-markin.com/), também está ligado a esse conjunto de produtos.
 
 ## Seus dados
 

@@ -107,7 +107,7 @@ In a cash-basis household budget, record spending when the payment leaves your a
 
 When you pay the hypothetical $420 bill, record one $420 expense. If you split it for clarity, the $150 current-service portion and $270 settlement portion must still total $420.
 
-In Expense Budget Tracker, you can record spending and transfers separately and add notes to budget cells. Use a note for the settlement estimate and due date, then record the actual payment as spending. Check the balance against the utility's statement.
+In Nentaf, you can record spending and transfers separately and add notes to budget cells. Use a note for the settlement estimate and due date, then record the actual payment as spending. Check the balance against the utility's statement.
 
 Moving money between your own savings and checking accounts is a transfer. Only the payment to the utility is the expense; counting both would inflate your spending.
 

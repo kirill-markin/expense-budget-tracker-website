@@ -92,7 +92,7 @@ keywords:
 
 אם אדם אחד מחזיק את הגיליון, כל תקציב הטיול תלוי בשקט בזה שהאדם הזה יישאר מסודר. כולם האחרים בעיקר מסתכלים על צילומי מסך ושואלים אם הסכומים מעודכנים.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) לוקח מסלול טוב יותר לסוג כזה של תכנון טיול:
+[Nentaf](https://nentaf.com/he/) לוקח מסלול טוב יותר לסוג כזה של תכנון טיול:
 
 - סביבות עבודה משותפות עם הזמנות
 - יתרות והעברות באותה מערכת
@@ -144,9 +144,9 @@ keywords:
 
 אם זה כבר נשמע מוכר, הקריאות המשלימות האלה נכנסות עמוק יותר:
 
-- [אפליקציית התקציב הטובה ביותר לזוגות ב-2026](https://expense-budget-tracker.com/he/blog/best-budget-app-for-couples/)
-- [תקציב רב-מטבעי לרילוקיישן ולחיים בחו"ל ב-2026](https://expense-budget-tracker.com/he/blog/multi-currency-budgeting-for-expats/)
-- [איך לייבא דפי חיוב בנקאיים ל-Expense Tracker ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [אפליקציית התקציב הטובה ביותר לזוגות ב-2026](https://nentaf.com/he/blog/best-budget-app-for-couples/)
+- [תקציב רב-מטבעי לרילוקיישן ולחיים בחו"ל ב-2026](https://nentaf.com/he/blog/multi-currency-budgeting-for-expats/)
+- [איך לייבא דפי חיוב בנקאיים ל-Expense Tracker ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## החלק השימושי של AI כאן הוא לא הצ'אטבוט
 
@@ -160,12 +160,12 @@ keywords:
 
 כאן AI באמת יכול לעזור.
 
-ל-Expense Budget Tracker כבר יש API מפורסם ותהליך התחלה מותאם לסוכנים כמו Claude Code, Codex ו-OpenClaw, וזו צורה הרבה יותר מעשית מאשר להדביק "AI" על לוח מחוונים ולקרוא לזה חדשנות.
+ל-Nentaf כבר יש API מפורסם ותהליך התחלה מותאם לסוכנים כמו Claude Code, Codex ו-OpenClaw, וזו צורה הרבה יותר מעשית מאשר להדביק "AI" על לוח מחוונים ולקרוא לזה חדשנות.
 
 אם אתם רוצים את הצד הטכני, התחילו כאן:
 
-- [הגדרת סוכן](https://expense-budget-tracker.com/he/docs/agent-setup/)
-- [תיעוד API](https://expense-budget-tracker.com/he/docs/api/)
+- [הגדרת סוכן](https://nentaf.com/he/docs/agent-setup/)
+- [תיעוד API](https://nentaf.com/he/docs/api/)
 
 אני לא הייתי בוחר **מעקב אחרי הוצאות נסיעה** רק כי יש בו תיבת צ'אט. הייתי בוחר בו אם הוא מוריד את עבודת הניקוי שאחרי יום רגיל של הזמנות, ארוחות והחזרים.
 
@@ -187,7 +187,7 @@ keywords:
 
 אם אתם רוצים שהטיול ישב בתוך תקציב אמיתי, על פני חשבונות אמיתיים, עם העברות אמיתיות וכמה מטבעות, התשובה הטובה יותר היא מערכת פיננסית אמיתית.
 
-כאן [Expense Budget Tracker](https://expense-budget-tracker.com/he/) נכנס לתמונה.
+כאן [Nentaf](https://nentaf.com/he/) נכנס לתמונה.
 
 הייתי מתאר את הפשרה כך: אפליקציות פיצול טובות בלספור מי חייב למי. מעקב תקציב משותף טוב יותר כשאתם גם רוצים לדעת כמה הטיול באמת עלה, לאן הכסף הלך, ואיך זה משתלב בשאר החיים הפיננסיים שלכם.
 
@@ -197,9 +197,9 @@ keywords:
 
 אם אתם רוצים דרך רגועה יותר להתמודד עם **פיצול הוצאות טיול**, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [ראו את הפיצ'רים](https://expense-budget-tracker.com/he/features/)
-- [פתחו את האפליקציה](https://app.expense-budget-tracker.com/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [ראו את הפיצ'רים](https://nentaf.com/he/features/)
+- [פתחו את האפליקציה](https://app.nentaf.com/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 טיולים אמורים לייצר תמונות, סיפורים, ואולי ארוחת ערב אחת יקרה מדי.

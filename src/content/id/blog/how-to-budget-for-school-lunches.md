@@ -211,7 +211,7 @@ Bagi jumlahnya rata selama 10 bulan sekolah.
 
 `$461.50 ÷ 10 = $46.15 per bulan`
 
-Setoran tetap lebih mudah diingat, tetapi saldo awal harus cukup jika salah satu bulan pertama biayanya tinggi. [Dana yang disisihkan untuk pengeluaran terencana (bahasa Inggris)](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) bisa menampung selisihnya. Jika arus kas terbatas, gunakan jumlah berdasarkan kalender setiap bulan.
+Setoran tetap lebih mudah diingat, tetapi saldo awal harus cukup jika salah satu bulan pertama biayanya tinggi. [Dana yang disisihkan untuk pengeluaran terencana (bahasa Inggris)](https://nentaf.com/blog/how-to-track-sinking-funds/) bisa menampung selisihnya. Jika arus kas terbatas, gunakan jumlah berdasarkan kalender setiap bulan.
 
 ## Bandingkan biaya bekal dan makan siang di kantin
 
@@ -236,7 +236,7 @@ Dibandingkan makan siang di kantin seharga $3.25, bekal contoh ini menghemat $1.
 
 Harga bahan makanan, jumlah porsi dalam satu kemasan, ukuran porsi, sisa yang terbuang, dan harga di sekolah bisa membuat hasilnya berbeda. Gunakan struk terbaru dan bagi harga setiap kemasan dengan jumlah porsi yang benar-benar bisa digunakan keluarga. Dengan begitu, sisa yang biasa terbuang sudah masuk ke biaya per porsi bekal.
 
-Perbandingan ini hanya membahas biaya. Nilai gizinya perlu dipertimbangkan secara terpisah. [Cara menyusun anggaran belanja bahan makanan pada 2026 (bahasa Inggris)](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) menjelaskan cara praktis menghitung pengeluaran bulanan dari belanja makanan.
+Perbandingan ini hanya membahas biaya. Nilai gizinya perlu dipertimbangkan secara terpisah. [Cara menyusun anggaran belanja bahan makanan pada 2026 (bahasa Inggris)](https://nentaf.com/blog/how-to-budget-groceries/) menjelaskan cara praktis menghitung pengeluaran bulanan dari belanja makanan.
 
 ## Cek syarat makan siang gratis atau bersubsidi untuk 2026–27
 
@@ -264,7 +264,7 @@ Masukkan pengeluaran berikut ke dalam anggaran makan siang di sekolah.
 
 Bahan bekal biasanya lebih cocok masuk ke pos belanja bahan makanan karena dibeli bersama makanan untuk di rumah. Beri tag sementara jika ingin membandingkan biaya bekal dan kantin secara rinci. Masukkan kotak makan, botol, dan wadah pakai ulang ke anggaran perlengkapan sekolah karena pembeliannya tidak berulang seperti biaya makan.
 
-[Panduan anggaran kebutuhan kembali ke sekolah pada 2026 (bahasa Inggris)](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/) memisahkan belanja pada Agustus dari biaya yang berlanjut sepanjang tahun ajaran.
+[Panduan anggaran kebutuhan kembali ke sekolah pada 2026 (bahasa Inggris)](https://nentaf.com/blog/how-to-budget-for-back-to-school/) memisahkan belanja pada Agustus dari biaya yang berlanjut sepanjang tahun ajaran.
 
 ## Catat saldo kantin tanpa menghitung pengeluaran dua kali
 
@@ -296,7 +296,7 @@ Metode ini menunjukkan saldo awal, penambahan dana, biaya makanan yang dikonsums
 | Anak membeli makan siang seharga $3.25 | Lewati pencatatan karena sudah termasuk isi ulang | Pengeluaran makan sekolah $3.25 |
 | Saldo kantin pada akhir bulan | Cek portal | Hitung dari entri yang tercatat |
 
-Jika isi ulang $50 sudah dicatat sebagai pengeluaran, pembelian makanan dari dana itu tidak perlu dicatat lagi. Jika keduanya dicatat sebagai pengeluaran, uang yang sama terhitung dua kali. [Cara menyusun anggaran dengan beberapa rekening bank pada 2026 (bahasa Inggris)](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) menjelaskan prinsip transfer yang sama untuk keuangan rumah tangga secara lebih luas.
+Jika isi ulang $50 sudah dicatat sebagai pengeluaran, pembelian makanan dari dana itu tidak perlu dicatat lagi. Jika keduanya dicatat sebagai pengeluaran, uang yang sama terhitung dua kali. [Cara menyusun anggaran dengan beberapa rekening bank pada 2026 (bahasa Inggris)](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) menjelaskan prinsip transfer yang sama untuk keuangan rumah tangga secara lebih luas.
 
 ## Tinjau rencana sebulan sekali
 
@@ -310,11 +310,11 @@ Pada akhir bulan, bandingkan hal berikut.
 
 Cari tahu alasan setiap selisih sebelum mengubah anggaran berikutnya. Anak absen, membawa bekal selama satu minggu tambahan, atau mulai membeli camilan secara rutin adalah tiga hal berbeda. Satu bulan dengan 22 hari sekolah belum cukup untuk menyamakan anggaran semua bulan berikutnya.
 
-[Cara membuat anggaran bulanan pada 2026 (bahasa Inggris)](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) menjelaskan cara membandingkan rencana dan realisasi untuk pos rumah tangga lainnya.
+[Cara membuat anggaran bulanan pada 2026 (bahasa Inggris)](https://nentaf.com/blog/how-to-make-a-monthly-budget/) menjelaskan cara membandingkan rencana dan realisasi untuk pos rumah tangga lainnya.
 
-## Cara memakai Expense Budget Tracker
+## Cara memakai Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/id/features/) dapat mencatat rencana dan realisasi dalam kategori makan sekolah bulanan. Buku besarnya menghitung saldo rekening dari setiap entri. Perpindahan dana antarrekening milik Anda yang tercatat di aplikasi masuk sebagai transfer.
+[Nentaf](https://nentaf.com/id/features/) dapat mencatat rencana dan realisasi dalam kategori makan sekolah bulanan. Buku besarnya menghitung saldo rekening dari setiap entri. Perpindahan dana antarrekening milik Anda yang tercatat di aplikasi masuk sebagai transfer.
 
 Dengan metode kas sederhana, cukup catat setiap isi ulang kantin dan biaya portal sebagai pengeluaran. Dengan metode saldo terperinci, catat saldo kantin di rekening tersendiri, catat isi ulang sebagai transfer, catat biaya portal dari rekening giro, lalu catat makanan yang dikonsumsi sebagai pengeluaran. Aplikasi mencatat biaya yang Anda masukkan. Portal sekolah tetap menjadi sumber informasi untuk setiap pembelian makanan.
 

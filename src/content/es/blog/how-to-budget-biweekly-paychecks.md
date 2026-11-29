@@ -155,7 +155,7 @@ Las categorías mantienen el mes bajo control, y el calendario de cobros te dice
 
 Si quieres profundizar en la parte de categorías, esta guía complementaria entra más en detalle:
 
-- [Cómo administrar un presupuesto personal con categorías de gastos](https://expense-budget-tracker.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Cómo administrar un presupuesto personal con categorías de gastos](https://nentaf.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## Hacer un presupuesto cuando cobras cada dos semanas es más fácil si dejas de empezar de cero cada mes
 
@@ -188,7 +188,7 @@ Si tus ingresos cambian constantemente, el presupuesto necesita más prudencia a
 
 Si tu situación es realmente variable y no solo de cobro cada dos semanas, este artículo complementario te encajará mejor:
 
-- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-irregular-income/)
+- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/es/blog/how-to-budget-with-irregular-income/)
 
 ## Los fondos para gastos previstos y el pago de deudas ya deberían saber qué hacer con los meses de nómina extra
 
@@ -216,8 +216,8 @@ Es un uso mucho mejor para los meses con tres nóminas que dejar que desaparezca
 
 Si ahora mismo esos son tus frentes principales, también te pueden ayudar estas guías:
 
-- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
-- [Cómo realizar un seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-credit-card-debt-payoff/)
+- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo realizar un seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-track-credit-card-debt-payoff/)
 
 ## La verdadera fuente de verdad siguen siendo tus saldos
 
@@ -238,9 +238,9 @@ Sin eso, el plan puede parecer responsable aunque el momento en que entra y sale
 
 Esa es también la razón por la que presupuestar con cobros cada dos semanas se complica en hogares con más de una cuenta. A una persona le pagan un viernes, a la otra el viernes siguiente, el alquiler sale de una cuenta y el ahorro está en otra. Si la herramienta no mantiene claras esas relaciones, el presupuesto empieza a darte una imagen demasiado optimista.
 
-## Por qué Expense Budget Tracker encaja mejor aquí que las herramientas centradas solo en la nómina
+## Por qué Nentaf encaja mejor aquí que las herramientas centradas solo en la nómina
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien para **cómo hacer un presupuesto si cobras cada dos semanas** porque mantiene el problema del calendario conectado con el resto del sistema financiero:
+[Nentaf](https://nentaf.com/es/) encaja bien para **cómo hacer un presupuesto si cobras cada dos semanas** porque mantiene el problema del calendario conectado con el resto del sistema financiero:
 
 - presupuesto mensual por categorías, en lugar de limitarse al reparto por nómina
 - saldos reales de las cuentas calculados desde el registro financiero

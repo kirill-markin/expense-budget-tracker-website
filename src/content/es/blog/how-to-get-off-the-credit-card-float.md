@@ -271,9 +271,9 @@ No porque los paneles sean mágicos.
 
 Sino porque es mucho más fácil corregir una presión difusa cuando por fin tiene forma.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien con **cómo salir del desfase de caja con la tarjeta de crédito** porque el producto ya cubre las partes que suelen romperse primero:
+[Nentaf](https://nentaf.com/es/) encaja muy bien con **cómo salir del desfase de caja con la tarjeta de crédito** porque el producto ya cubre las partes que suelen romperse primero:
 
 - saldos reales en distintas cuentas
 - transferencias separadas del gasto
@@ -289,15 +289,15 @@ Trata de ver si el próximo pago de la tarjeta, la próxima oleada de facturas y
 
 Si la presión está sobre todo en las fechas de vencimiento y en el calendario de movimientos entre cuentas, este artículo encaja bien a continuación:
 
-- [Cómo usar un calendario de facturas para presupuestar en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de facturas para presupuestar en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Si la presión viene de varias cuentas moviendo dinero en distintas direcciones, empieza aquí:
 
-- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 Y si parte del problema es que tu dinero de reserva está menos disponible de lo que parece, este también ayuda:
 
-- [Cómo hacer un seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo hacer un seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
 
 ## La regla útil
 
@@ -315,7 +315,7 @@ Más margen dentro del mes.
 
 Si esa es la configuración que quieres, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Ver las funcionalidades](https://expense-budget-tracker.com/es/features/)
-- [Abrir la aplicación](https://app.expense-budget-tracker.com/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Ver las funcionalidades](https://nentaf.com/es/features/)
+- [Abrir la aplicación](https://app.nentaf.com/)
 - [Ver el código fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

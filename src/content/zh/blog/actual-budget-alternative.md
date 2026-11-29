@@ -1,6 +1,6 @@
 ---
 title: "2026 年 Actual Budget 替代方案：多币种账本、AI 与 SQL API 对比"
-description: "对比 Actual 的本地优先信封预算，与 Expense Budget Tracker 的多币种账本、共享工作区、MCP 和 HTTP SQL API，并用可核对的流程低风险试迁移。"
+description: "对比 Actual 的本地优先信封预算，与 Nentaf 的多币种账本、共享工作区、MCP 和 HTTP SQL API，并用可核对的流程低风险试迁移。"
 date: "2026-08-27"
 image: "/blog/actual-budget-alternative.jpg"
 keywords:
@@ -16,7 +16,7 @@ Actual Budget 可以把账户标记为 EUR、USD 或 GBP，但做预算时，仍
 
 这不代表 Actual 不是一款好用的预算应用。对于只使用一种货币、习惯信封预算法，同时看重离线使用、成熟导入功能和可选银行连接的家庭，Actual 反而可能更合适。
 
-只有当底层数据模型开始跟不上需求时，寻找 **2026 年 Actual Budget 替代方案**才有实际意义。比如，多种货币的账户需要分别对账；两个人需要以明确的工作区成员身份协作；或者远程智能体、非 Node 服务需要通过 HTTP 访问数据。[Expense Budget Tracker](/features/) 正是为这些场景设计的，但它也放弃了 Actual 的一些便利，例如内置的财务文件导入和银行账户同步。
+只有当底层数据模型开始跟不上需求时，寻找 **2026 年 Actual Budget 替代方案**才有实际意义。比如，多种货币的账户需要分别对账；两个人需要以明确的工作区成员身份协作；或者远程智能体、非 Node 服务需要通过 HTTP 访问数据。[Nentaf](/features/) 正是为这些场景设计的，但它也放弃了 Actual 的一些便利，例如内置的财务文件导入和银行账户同步。
 
 两款产品都无法不做取舍地直接替换另一款。
 
@@ -26,11 +26,11 @@ Actual Budget 可以把账户标记为 EUR、USD 或 GBP，但做预算时，仍
 
 如果信封预算法决定了你平时怎样分配资金，每台设备都必须保留一份本地副本，或者你依赖 Actual 的文件导入、银行连接、规则、计划交易、报表和可选端到端加密，就继续使用 Actual。
 
-如果你需要保留每笔交易的原币种、多人共享一套 SQL 账本、使用托管 MCP，或从远程脚本直接调用 HTTP API，可以试用 Expense Budget Tracker。但要先接受它最主要的限制：它没有银行连接。交易需要手动录入，或由你明确指示智能体处理指定的对账单或文件。智能体写入的数据、成对转账和最终余额，仍然必须由人核对。
+如果你需要保留每笔交易的原币种、多人共享一套 SQL 账本、使用托管 MCP，或从远程脚本直接调用 HTTP API，可以试用 Nentaf。但要先接受它最主要的限制：它没有银行连接。交易需要手动录入，或由你明确指示智能体处理指定的对账单或文件。智能体写入的数据、成对转账和最终余额，仍然必须由人核对。
 
-## Actual Budget 与 Expense Budget Tracker 对比
+## Actual Budget 与 Nentaf 对比
 
-| 对比项 | Actual Budget | Expense Budget Tracker |
+| 对比项 | Actual Budget | Nentaf |
 | --- | --- | --- |
 | 预算方式 | 默认采用本地优先的信封预算法，也可改用跟踪型预算 | 以账本为基础的月度计划与实际对比表，并保留预算变更审计记录 |
 | 数据架构 | 每台设备各有一份预算副本；选择部署 Actual 服务器后，可增加同步和依赖服务器的功能 | 托管服务或自托管 Web 应用，使用 Postgres 和工作区级 Row-Level Security |
@@ -67,7 +67,7 @@ Actual 的官方变通方案没有掩饰它的工作方式：你需要为每个�
 
 如果只是偶尔有几笔境外消费，这种方式或许够用。但一个家庭如果经常收到 EUR 收入、持有 USD 储蓄、用 GBP 卡消费，而且每个账户都要按自己的币种对账，维护起来就会很别扭。
 
-Expense Budget Tracker 会为每笔账本记录保留原始金额和币种。读取数据时，再用 ECB、CBR 和 NBS 的每日汇率换算成工作区的报表币种。系统不会把已保存的交易替换成预先换算后的金额。自有账户之间的转账也是正式的账本记录，包括跨币种转账。
+Nentaf 会为每笔账本记录保留原始金额和币种。读取数据时，再用 ECB、CBR 和 NBS 的每日汇率换算成工作区的报表币种。系统不会把已保存的交易替换成预先换算后的金额。自有账户之间的转账也是正式的账本记录，包括跨币种转账。
 
 这样可以分别完成三件事：
 
@@ -85,18 +85,18 @@ Actual 的官方 API 并不是 HTTP 或 REST 服务。[API 文档](https://actua
 
 如果你要用 Node 自动化一套现有的 Actual 环境，这两个接口都很有用，只是它们都不是通用 HTTP 端点。
 
-Expense Budget Tracker 提供两种远程接口：
+Nentaf 提供两种远程接口：
 
 - [托管 MCP 连接器](/docs/mcp-connector/)使用 Streamable HTTP 和浏览器 OAuth。`expenses:read` 允许发现工作区、查看数据库结构并执行只读查询；修改数据还需要单独授予 `expenses:write` scope。
 - [SQL Agent API](/docs/api/)使用长期有效的 ApiKey。脚本可以列出并选择工作区、查看允许访问的数据库结构、执行一条受限制的读取查询，或通过 HTTP 提交一条获准的 `INSERT`、`UPDATE` 或 `DELETE` 语句。所选工作区仍受 Row-Level Security 约束。
 
-目标是在 Node 中自动化 Actual，就选 Actual 的 API。需要远程 MCP，或希望任何语言编写的脚本和服务都能直接通过 HTTP 访问，就选 Expense Budget Tracker。
+目标是在 Node 中自动化 Actual，就选 Actual 的 API。需要远程 MCP，或希望任何语言编写的脚本和服务都能直接通过 HTTP 访问，就选 Nentaf。
 
 ## 银行连接与智能体导入，是两套不同的流程
 
 Actual 支持通过配置好的服务商导入已连接银行的数据。它并不是持续自动刷新的数据流：当前的[银行同步指南](https://actualbudget.org/docs/advanced/bank-sync/)说明，需要从单个账户或 All Accounts 视图手动触发同步。即便如此，有了银行连接，每次更新时就不必先下载对账单，再把文件交给系统处理。
 
-Expense Budget Tracker 没有银行连接。AI 聊天、MCP 连接器和 Agent API 可以协助整理对账单，但任务必须由你发起。你先提供 CSV、PDF、截图或对账单；智能体检查已有的数据库结构和数据；然后在你授权的范围内，起草账本记录或直接写入。
+Nentaf 没有银行连接。AI 聊天、MCP 连接器和 Agent API 可以协助整理对账单，但任务必须由你发起。你先提供 CSV、PDF、截图或对账单；智能体检查已有的数据库结构和数据；然后在你授权的范围内，起草账本记录或直接写入。
 
 这套流程让数据来源和日期范围始终由你控制，但对账责任也留在你手里。任何写入完成后，都要检查交易笔数、日期、正负号、币种、分类、转账两端和期末余额。对账单解析器完全可能生成看似合理、实际上却有误的数据。
 
@@ -106,15 +106,15 @@ Expense Budget Tracker 没有银行连接。AI 聊天、MCP 连接器和 Agent A
 
 Actual 在不同设备之间同步一份预算文件。当前的[多用户文档](https://actualbudget.org/docs/getting-started/sync/#multi-user-support)说明，两个人可以编辑同一个文件，但建议避免同时操作，因为冲突的修改可能带来问题。它可以共享，不过协作的基本单位仍然是预算文件。
 
-Expense Budget Tracker 则以工作区为边界。用户加入同一个共享工作区，Postgres Row-Level Security 再把该工作区的数据与其他工作区隔离开。当个人和家庭财务需要明确的成员关系，而不是简单共用一份文件时，这种设计更合适。
+Nentaf 则以工作区为边界。用户加入同一个共享工作区，Postgres Row-Level Security 再把该工作区的数据与其他工作区隔离开。当个人和家庭财务需要明确的成员关系，而不是简单共用一份文件时，这种设计更合适。
 
-是否自托管也不能替你做出选择。Actual 采用本地优先架构，服务器只是在这个模型上增加同步、浏览器和移动端访问、银行连接及编程接口。Expense Budget Tracker 则是围绕集中式 Postgres 数据库构建的 Web 应用；它的[自托管指南](/docs/self-hosting/)使用 Docker Compose 部署应用服务、汇率 worker 和数据库。
+是否自托管也不能替你做出选择。Actual 采用本地优先架构，服务器只是在这个模型上增加同步、浏览器和移动端访问、银行连接及编程接口。Nentaf 则是围绕集中式 Postgres 数据库构建的 Web 应用；它的[自托管指南](/docs/self-hosting/)使用 Docker Compose 部署应用服务、汇率 worker 和数据库。
 
-两套架构对应的运维责任不同。使用 Expense Budget Tracker 时，数据库备份、凭据、升级和恢复都由你负责。使用 Actual 时，如果启用了同步服务器，你同样要运维并备份服务器，不过每台设备上还各有一份本地预算副本。应该选择那套在出问题时你真正愿意恢复的架构，而不是产品页面上听起来更独立的那一套。
+两套架构对应的运维责任不同。使用 Nentaf 时，数据库备份、凭据、升级和恢复都由你负责。使用 Actual 时，如果启用了同步服务器，你同样要运维并备份服务器，不过每台设备上还各有一份本地预算副本。应该选择那套在出问题时你真正愿意恢复的架构，而不是产品页面上听起来更独立的那一套。
 
 ## 用一次低风险试迁移做决定
 
-Expense Budget Tracker 没有 Actual 的直接导入器。先继续把 Actual 当作事实来源，只选一小段数据并行测试。目标是在差异蔓延到多年历史记录之前，先把问题暴露出来。
+Nentaf 没有 Actual 的直接导入器。先继续把 Actual 当作事实来源，只选一小段数据并行测试。目标是在差异蔓延到多年历史记录之前，先把问题暴露出来。
 
 ### 1. 备份 Actual，并盘点无法带走的内容
 
@@ -128,7 +128,7 @@ Expense Budget Tracker 没有 Actual 的直接导入器。先继续把 Actual �
 
 在两套系统之外建立一张简单的映射表：
 
-| Actual 数据 | Expense Budget Tracker 中的目标 | 需要提前确定的规则 |
+| Actual 数据 | Nentaf 中的目标 | 需要提前确定的规则 |
 | --- | --- | --- |
 | 账户 | 账本账户 | 稳定 ID、原币种和期初边界 |
 | 分类 | 账本分类 | 沿用原名，或记录清楚唯一的替代名称 |
@@ -179,7 +179,7 @@ Expense Budget Tracker 没有 Actual 的直接导入器。先继续把 Actual �
 - 为同步预算数据提供的可选端到端加密
 - 围绕 Actual 服务器使用 Node 包或 CLI 做自动化
 
-如果你需要以下能力，选择 Expense Budget Tracker：
+如果你需要以下能力，选择 Nentaf：
 
 - 以交易发生时的币种保存账本记录，读取时再换算为报表币种
 - 正式记录账户间转账，并从账本计算账户余额
@@ -188,6 +188,6 @@ Expense Budget Tracker 没有 Actual 的直接导入器。先继续把 Actual �
 - 供智能体、脚本和服务调用的 HTTP SQL 接口
 - 直接使用托管版，或通过 Docker/Postgres 自托管
 
-第一组需求更适合 Actual。第二组需求更适合在 Actual 旁边[打开 Expense Budget Tracker](https://app.expense-budget-tracker.com/)，先测试一个已有最终对账单的月份。在数字和日常流程都经得起核对之前，不要动旧系统。
+第一组需求更适合 Actual。第二组需求更适合在 Actual 旁边[打开 Nentaf](https://app.nentaf.com/)，先测试一个已有最终对账单的月份。在数字和日常流程都经得起核对之前，不要动旧系统。
 
 如果你还在比较更长的候选清单，[YNAB 替代方案指南](/blog/ynab-alternative/)重点讨论引导式预算与系统控制之间的取舍；[Quicken 替代方案指南](/blog/quicken-alternative/)则适合需要保留更多桌面财务工作流的迁移场景。

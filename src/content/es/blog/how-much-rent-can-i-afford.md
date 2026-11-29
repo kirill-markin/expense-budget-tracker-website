@@ -186,9 +186,9 @@ Calcula también qué ocurriría si una persona se marchara. Revisa los plazos d
 
 Usa [este método para repartir el alquiler y los suministros entre compañeros de piso](/es/blog/how-to-split-rent-and-utilities-with-roommates/) para calcular la parte de cada uno. Si vives en pareja o compartes la vivienda a largo plazo, [crea un único presupuesto doméstico compartido](/es/blog/how-to-manage-a-shared-household-budget/) para que ambos vean el plan, los pagos y las previsiones del plan alternativo.
 
-## Añade el piso que estás valorando a Expense Budget Tracker
+## Añade el piso que estás valorando a Nentaf
 
-El cálculo es más útil cuando forma parte del resto de tu plan mensual. Antes de presentar la solicitud, configura en [Expense Budget Tracker](/es/) el contrato que estás valorando:
+El cálculo es más útil cuando forma parte del resto de tu plan mensual. Antes de presentar la solicitud, configura en [Nentaf](/es/) el contrato que estás valorando:
 
 1. Añade partidas mensuales separadas para el alquiler base, los suministros, internet, el seguro, el aparcamiento y cada cuota recurrente.
 2. Guarda el depósito, la mudanza, el alta de suministros y los muebles esenciales en categorías puntuales separadas, sin ocultarlos dentro del alquiler.

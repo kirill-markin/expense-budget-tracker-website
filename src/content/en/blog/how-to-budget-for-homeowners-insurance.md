@@ -96,11 +96,11 @@ That is the whole reason **annual home insurance cost** should be translated int
 
 This setup overlaps with sinking-fund thinking, especially if you self-pay the full premium once or twice a year:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 And if you are mapping several uneven homeowner costs at once, the broader yearly version helps:
 
-- [How to Make an Annual Budget in 2026](https://expense-budget-tracker.com/blog/how-to-make-an-annual-budget/)
+- [How to Make an Annual Budget in 2026](https://nentaf.com/blog/how-to-make-an-annual-budget/)
 
 ## Rising premiums and deductible choices are two different problems
 
@@ -127,7 +127,7 @@ That homeowner is not really planning only $220 per month for insurance-related 
 
 This is also where insurance and maintenance need to stay separate. A roof deductible, wind claim deductible, or water-loss deductible is not the same thing as normal upkeep. Routine house costs belong in your maintenance plan, not in your insurance math:
 
-- [How to Budget for Home Maintenance in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-home-maintenance/)
+- [How to Budget for Home Maintenance in 2026](https://nentaf.com/blog/how-to-budget-for-home-maintenance/)
 
 ## Renewal season is the moment to rebuild the budget, not just renew the policy
 
@@ -163,9 +163,9 @@ Then give the category room to be wrong.
 
 Not because the estimate is useless. Because first-year housing numbers are often more optimistic than second-year housing numbers. The [CFPB's homebuying guidance](https://www.consumerfinance.gov/owning-a-home/prepare/figure-out-how-much-you-want-to-spend/) warns that some expenses like taxes and insurance can go up over time. In practice, that means a new homeowner should expect at least one budget adjustment after the first renewal or escrow review.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this category because homeowners insurance is not only one bill. It is a mix of monthly planning, account visibility, and separate savings jobs.
+[Nentaf](https://nentaf.com/features/) fits this category because homeowners insurance is not only one bill. It is a mix of monthly planning, account visibility, and separate savings jobs.
 
 What actually helps here:
 

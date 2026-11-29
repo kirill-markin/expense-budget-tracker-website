@@ -239,9 +239,9 @@ Para los gastos que se repetirán el próximo semestre, usa una reserva específ
 
 Si estudias en el extranjero, fija límites por categoría para el día a día en la moneda en la que gastas. Conserva cada transacción en su moneda original y conviértela solo para los informes; un total convertido no cambia el precio local de lo que compras.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-Las [funciones de Expense Budget Tracker](/es/features/) permiten seguir este proceso sin decidir cuánto debería gastar un estudiante.
+Las [funciones de Nentaf](/es/features/) permiten seguir este proceso sin decidir cuánto debería gastar un estudiante.
 
 - la cuadrícula del presupuesto mensual mantiene separados los importes previstos y reales tanto de los ingresos como de los gastos
 - las transferencias permanecen separadas de los ingresos y los gastos

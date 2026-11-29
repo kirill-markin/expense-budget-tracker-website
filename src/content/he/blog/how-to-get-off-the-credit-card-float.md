@@ -270,9 +270,9 @@ keywords:
 
 אלא כי הרבה יותר קל לפתור לחץ ברגע שהוא מקבל צורה ברורה.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד למי שמנסה לצאת מגלגול הוצאות בכרטיס אשראי, כי הוא כבר מכסה את המקומות שבהם המערכת בדרך כלל נשברת קודם:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד למי שמנסה לצאת מגלגול הוצאות בכרטיס אשראי, כי הוא כבר מכסה את המקומות שבהם המערכת בדרך כלל נשברת קודם:
 
 - יתרות אמיתיות בכל החשבונות
 - הפרדה ברורה בין העברות לבין הוצאות
@@ -288,15 +288,15 @@ keywords:
 
 אם עיקר הלחץ אצלכם נובע ממועדי פירעון ומתזמון בין חשבונות, המשיכו למאמר הזה:
 
-- [איך להשתמש בלוח חשבונות לתקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח חשבונות לתקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 אם הבעיה קשורה לכך שכסף זז בין כמה חשבונות שונים, התחילו כאן:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ואם חלק מהבעיה הוא שכרית הביטחון שלכם נראית גדולה יותר ממה שהיא באמת, גם המאמר הזה יעזור:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
 
 ## הכלל שכדאי לזכור
 
@@ -314,7 +314,7 @@ keywords:
 
 אם זה המצב שאתם רוצים לבנות, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [ראו את הפיצ'רים](https://expense-budget-tracker.com/he/features/)
-- [פתחו את האפליקציה](https://app.expense-budget-tracker.com/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [ראו את הפיצ'רים](https://nentaf.com/he/features/)
+- [פתחו את האפליקציה](https://app.nentaf.com/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)

@@ -88,7 +88,7 @@ keywords:
 
 ## דוגמה מהעולם האמיתי
 
-Kirill Markin, המתחזק של Expense Budget Tracker, משתמש בדיוק במתודולוגיה הזו כבר יותר מחמש שנים, גם לחברות שלו וגם לפיננסים האישיים שלו. הוא כתב על זה מאמר מפורט: [How I Use AI to Handle My Expenses from Bank Accounts and Budget](https://kirill-markin.com/articles/ai-expense-tracking-bank-accounts-budget/).
+Kirill Markin, המתחזק של Nentaf, משתמש בדיוק במתודולוגיה הזו כבר יותר מחמש שנים, גם לחברות שלו וגם לפיננסים האישיים שלו. הוא כתב על זה מאמר מפורט: [How I Use AI to Handle My Expenses from Bank Accounts and Budget](https://kirill-markin.com/articles/ai-expense-tracking-bank-accounts-budget/).
 
 הגרסה הקצרה: פעם בשבוע הוא זורק דפי חשבון לתוך סוכן AI, הסוכן מקטלג הכול ובודק יתרות, והוא שומר תחזית מתגלגלת ל-12 חודשים שבה הוא משתמש כדי לקבל החלטות פיננסיות אמיתיות. השיטה התחילה כשייעוץ פיננסי הראה לו איך חברות מנהלות תקציב, והוא פשוט יישם את אותו רעיון על הכסף האישי שלו.
 
@@ -96,6 +96,6 @@ Kirill Markin, המתחזק של Expense Budget Tracker, משתמש בדיוק �
 
 אפשר להתחיל עם גיליון. יוצרים שורות לקטגוריות, עמודות לחודשים, ומתחילים למלא מספרים. גם זה לבדו ישנה את האופן שבו אתם חושבים על כסף.
 
-אם אתם רוצים אינטגרציה של AI ותמיכה בריבוי מטבעות מהקופסה, [Expense Budget Tracker](https://expense-budget-tracker.com/he/) הוא חינמי ובקוד פתוח. אפשר להשתמש בגרסה המתארחת או [לאחסן אותו בעצמכם](https://github.com/kirill-markin/expense-budget-tracker) על השרתים שלכם.
+אם אתם רוצים אינטגרציה של AI ותמיכה בריבוי מטבעות מהקופסה, [Nentaf](https://nentaf.com/he/) הוא חינמי ובקוד פתוח. אפשר להשתמש בגרסה המתארחת או [לאחסן אותו בעצמכם](https://github.com/kirill-markin/expense-budget-tracker) על השרתים שלכם.
 
 הכלי פחות חשוב מההרגל. בחרו משהו, קטלגו כל טרנזקציה, תחזקו תחזית ובדקו אותה פעם בחודש. זו כל המערכת.

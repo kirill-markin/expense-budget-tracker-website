@@ -286,9 +286,9 @@ Eso significa:
 
 Si más adelante la situación acaba en una pérdida total del empleo, pasa entonces al enfoque más defensivo de [Cómo hacer un presupuesto después de un despido en 2026](/es/blog/how-to-budget-after-a-layoff/). Pero mientras sigas trabajando, la primera tarea es conseguir que la versión del mes con menos ingresos funcione de forma limpia.
 
-## Dónde ayuda Expense Budget Tracker
+## Dónde ayuda Nentaf
 
-[Expense Budget Tracker](/es/) es útil aquí porque un recorte salarial no es solo un problema de matemáticas. También es un problema de calendario y de categorías al mismo tiempo.
+[Nentaf](/es/) es útil aquí porque un recorte salarial no es solo un problema de matemáticas. También es un problema de calendario y de categorías al mismo tiempo.
 
 El flujo práctico es sencillo:
 

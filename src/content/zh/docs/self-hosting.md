@@ -1,6 +1,6 @@
 ---
 title: 自托管指南
-description: 使用 Docker Compose 和 Postgres 在自有服务器上运行 Expense Budget Tracker。
+description: 使用 Docker Compose 和 Postgres 在自有服务器上运行 Nentaf。
 ---
 
 ## 要求

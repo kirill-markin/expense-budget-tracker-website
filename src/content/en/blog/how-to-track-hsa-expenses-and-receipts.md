@@ -234,9 +234,9 @@ That is enough to stay sane.
 
 You do not need a 14-tab spreadsheet. You need one place where delayed reimbursements stop being folklore.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) fits this workflow on the money side, not the document-storage side.
+[Nentaf](/features/) fits this workflow on the money side, not the document-storage side.
 
 That is an important distinction.
 
@@ -251,7 +251,7 @@ The app helps you keep these parts honest:
 
 That makes it a good home for the cash-flow view of HSA tracking.
 
-Your receipt files, EOB PDFs, and provider documentation can stay in your normal file system. Expense Budget Tracker does not need to pretend to be your tax document vault to be useful here.
+Your receipt files, EOB PDFs, and provider documentation can stay in your normal file system. Nentaf does not need to pretend to be your tax document vault to be useful here.
 
 If your medical spending is already scattered across cards and accounts, [How to Import Bank Statements Into an Expense Tracker in 2026](/blog/how-to-import-bank-statements-into-an-expense-tracker/) is the right companion guide. If you are setting the product up from scratch, start with the [getting started guide](/docs/getting-started/).
 

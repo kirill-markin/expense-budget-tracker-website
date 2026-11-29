@@ -21,7 +21,7 @@ AUTH_MODE=none make up
 
 That small detail says a lot about self-hosting personal finance software. Running the containers is easy. Deciding who can reach them, where backups live, and which optional services may receive financial data is the real job.
 
-[Expense Budget Tracker](https://github.com/kirill-markin/expense-budget-tracker) is an MIT-licensed, open source budget tracker built with Next.js and Postgres. This guide follows the repository as it works now: a local Docker path for one technical user, a documented AWS/CDK production path, and separate managed endpoints for the hosted UI, MCP, and Agent API.
+[Nentaf](https://github.com/kirill-markin/expense-budget-tracker) is an MIT-licensed, open source budget tracker built with Next.js and Postgres. This guide follows the repository as it works now: a local Docker path for one technical user, a documented AWS/CDK production path, and separate managed endpoints for the hosted UI, MCP, and Agent API.
 
 ![Person maintains a self-contained rainwater system beside a separate reserve tank and disconnected hose](/blog/self-hosted-open-source-budget-tracker-for-developers-v2.png)
 
@@ -33,11 +33,11 @@ That small detail says a lot about self-hosting personal finance software. Runni
 | --- | --- | --- | --- |
 | Local Docker Compose | Postgres in a Docker volume on your machine | Containers, updates, local access, backups | One technical user who mainly wants the web UI on one machine |
 | Your AWS account with the documented CDK stack | RDS and application services in your AWS account | AWS, Cloudflare, domains, certificates, email delivery, secrets, monitoring, backups | A public or multi-user deployment where you accept the infrastructure work |
-| Managed web app | Expense Budget Tracker's hosted environment | Your account and data-entry workflow | Someone who wants the UI without operating servers |
+| Managed web app | Nentaf's hosted environment | Your account and data-entry workflow | Someone who wants the UI without operating servers |
 | Hosted MCP connector | The hosted workspace, accessed through the MCP service | OAuth consent and the client connection | An MCP-capable agent that needs scoped read or write access |
 | Hosted Agent API | The hosted workspace, accessed through the API service | A long-lived ApiKey, workspace selection, and reviewed SQL | Scripts and terminal agents that can call HTTP directly |
 
-The local Compose command does **not** create `api.your-domain.com` or `mcp.your-domain.com`. Those machine-access surfaces belong to the AWS architecture and the managed service. Pointing a hosted client at `https://mcp.expense-budget-tracker.com/mcp` means using the hosted workspace, not reaching into the Postgres container on your laptop.
+The local Compose command does **not** create `api.your-domain.com` or `mcp.your-domain.com`. Those machine-access surfaces belong to the AWS architecture and the managed service. Pointing a hosted client at `https://mcp.nentaf.com/mcp` means using the hosted workspace, not reaching into the Postgres container on your laptop.
 
 This distinction is the first decision check for any self-hosted budget tracker: do you want local control of the web app and database, or remote integrations that require a larger deployment?
 
@@ -156,12 +156,12 @@ The CDK stack includes managed database backup infrastructure. You still decide 
 
 ### Managed UI, hosted MCP, and hosted Agent API
 
-The managed UI starts at [app.expense-budget-tracker.com](https://app.expense-budget-tracker.com). It is the lowest-operations path, but the service operator and hosting providers are part of the data boundary. Read the [privacy policy](/privacy/) before putting real financial data there.
+The managed UI starts at [app.nentaf.com](https://app.nentaf.com). It is the lowest-operations path, but the service operator and hosting providers are part of the data boundary. Read the [privacy policy](/privacy/) before putting real financial data there.
 
 An MCP-capable client can connect to:
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 The hosted MCP connector uses browser OAuth. The required `expenses:read` scope allows workspace discovery, schema inspection, and read queries. `expenses:write` is separate and is required for `sql_execute`. Start read-only unless the client genuinely needs to create, change, or delete financial records. The MCP client can also receive the data returned by tools, so its own privacy policy matters. See the [MCP connector guide](/docs/mcp-connector/) for the full flow.
@@ -170,7 +170,7 @@ The hosted Agent API is a different interface with a different credential. Begin
 
 ```bash
 curl --fail --silent --show-error \
-  https://api.expense-budget-tracker.com/v1/
+  https://api.nentaf.com/v1/
 ```
 
 After the email-code onboarding flow returns a long-lived key, direct requests use:

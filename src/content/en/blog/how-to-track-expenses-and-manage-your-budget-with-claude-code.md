@@ -1,6 +1,6 @@
 ---
 title: "Claude Code Expense Tracker: Connect, Import, and Reconcile"
-description: "Connect Claude Code to Expense Budget Tracker with one link, preview and approve statement imports, reconcile balances, and update a budget without bank linking."
+description: "Connect Claude Code to Nentaf with one link, preview and approve statement imports, reconcile balances, and update a budget without bank linking."
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ A four-row statement can reconcile to `€0.00` and still leave your budget wron
 
 A useful Claude Code expense tracker needs two checks, not one: the stored movements must explain the bank balance, and the stored categories must match the reviewed statement. Claude Code can do the file parsing, calculations, and API calls. You choose the account and categories, inspect the proposed records, and approve the exact writes.
 
-Expense Budget Tracker does not keep a native bank connection or offer a statement-upload flow for this setup. Export the statement yourself, place it somewhere Claude Code is allowed to read, and send only the approved records through the managed Agent API. If avoiding persistent bank access is your main requirement, [Budget App Without Bank Linking](/blog/budget-app-without-bank-linking/) covers the broader trade-offs.
+Nentaf does not keep a native bank connection or offer a statement-upload flow for this setup. Export the statement yourself, place it somewhere Claude Code is allowed to read, and send only the approved records through the managed Agent API. If avoiding persistent bank access is your main requirement, [Budget App Without Bank Linking](/blog/budget-app-without-bank-linking/) covers the broader trade-offs.
 
 ![A mosaic conservator lifts a misplaced blue tile from a terracotta band beside a level brass balance scale](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Install and sign in to Claude Code using Anthropic's [official quickstart](https
 Open `claude` in the directory that contains the statement, or grant access to its directory using a method supported by your setup. Then paste this prompt:
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-The [app-scoped agent link](https://app.expense-budget-tracker.com/api/agent) returns the live discovery document. It currently supplies `https://api.expense-budget-tracker.com/v1/` as the API base, along with the authentication and SQL action URLs. Paste the app-domain link; Claude Code should follow the URLs returned by the service rather than memorizing the internal sequence.
+The [app-scoped agent link](https://app.nentaf.com/api/agent) returns the live discovery document. It currently supplies `https://api.nentaf.com/v1/` as the API base, along with the authentication and SQL action URLs. Paste the app-domain link; Claude Code should follow the URLs returned by the service rather than memorizing the internal sequence.
 
 The same email flow handles signup and login. Once you provide the 8-digit code, Claude Code receives a long-lived `ApiKey`. Approve a specific storage location, such as a secrets file excluded from source control. Never put the key in `CLAUDE.md` or commit it to a repository. [AI Agent Setup](/docs/agent-setup/) documents the underlying authentication and workspace sequence.
 
@@ -55,7 +55,7 @@ The same email flow handles signup and login. Once you provide the 8-digit code,
 | | Claude Code with Agent API | Claude or Claude Desktop with MCP |
 |---|---|---|
 | Best fit | Terminal work with accessible local files and direct HTTP | Conversations in an MCP-capable Claude client |
-| Starting point | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| Starting point | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | Authentication | Email OTP, then a long-lived `ApiKey` | Browser OAuth |
 | Data interface | Discovery URLs leading to query and execute endpoints | `sql_query` and optional `sql_execute` tools |
 | Statement access | Files and directories available to that Claude Code session | The remote connector does not provide local file access |
@@ -64,7 +64,7 @@ The credentials are not interchangeable. For the Claude web or desktop app, foll
 
 There are two more boundaries worth making explicit:
 
-- Model-provider processing is separate from Expense Budget Tracker's API and storage. Review the [Claude Code data-usage documentation](https://code.claude.com/docs/en/data-usage) and the terms for the provider configured in your installation before sharing statement data.
+- Model-provider processing is separate from Nentaf's API and storage. Review the [Claude Code data-usage documentation](https://code.claude.com/docs/en/data-usage) and the terms for the provider configured in your installation before sharing statement data.
 - The local Docker Compose setup in the [self-hosting guide](/docs/self-hosting/) starts the web app, auth service, database, and FX worker. It does not provide the managed Agent API used here. The repository's AWS deployment is a separate setup that includes the public machine API.
 
 ## Give the import a precise boundary
@@ -85,9 +85,9 @@ Leave pending transactions out until they post. Keep the source file unchanged a
 This is a useful local `CLAUDE.md` rule set for the finance directory:
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ A large expense may be exceptional. Apparent overspending may turn out to be a m
 
 For each statement, keep the order fixed:
 
-1. Start from `https://app.expense-budget-tracker.com/api/agent` and follow discovery.
+1. Start from `https://app.nentaf.com/api/agent` and follow discovery.
 2. Load account context, confirm the workspace, and inspect the live schema.
 3. Give Claude Code one accessible statement file and explicit balance boundaries.
 4. Read the overlapping ledger data and prepare the complete import preview.

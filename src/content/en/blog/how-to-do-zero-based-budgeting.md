@@ -114,7 +114,7 @@ If those future expenses do not get jobs too, the budget only looks balanced bec
 
 That is exactly why sinking funds and zero-based budgeting belong together. If you want that part in more detail, this article goes deeper:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## The fastest way to break zero-based budgeting is treating account transfers like money disappearing
 
@@ -170,7 +170,7 @@ That is why I think **give every dollar a job** keeps resonating. People want mo
 
 If the envelope-style version fits your brain better, this companion article is the closer match:
 
-- [How to Do Digital Cash Stuffing in 2026](https://expense-budget-tracker.com/blog/how-to-do-digital-cash-stuffing/)
+- [How to Do Digital Cash Stuffing in 2026](https://nentaf.com/blog/how-to-do-digital-cash-stuffing/)
 
 ## Zero-based budgeting gets easier when the month stays visible
 
@@ -187,7 +187,7 @@ That is why category budgeting matters so much here. The category is not only a 
 
 If you want the category side in more detail, start here:
 
-- [How to Manage a Personal Budget with Expense Categories](https://expense-budget-tracker.com/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [How to Manage a Personal Budget with Expense Categories](https://nentaf.com/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## This method still works if your income is not neat
 
@@ -206,12 +206,12 @@ What changes is the level of caution around what money is actually available to 
 
 If your paycheck rhythm is the real problem, these are the better companion pieces:
 
-- [How to Budget Biweekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-biweekly-paychecks/)
-- [How to Budget With Irregular Income in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
+- [How to Budget Biweekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-biweekly-paychecks/)
+- [How to Budget With Irregular Income in 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **zero based budgeting** because the product already supports the parts that usually make the method hold up in real life:
+[Nentaf](https://nentaf.com/) is a strong fit for **zero based budgeting** because the product already supports the parts that usually make the method hold up in real life:
 
 - monthly category budgeting with planned versus actual visibility
 - real account balances across accounts and currencies
@@ -224,7 +224,7 @@ That combination matters because a **zero based budgeting app** should not only 
 
 If the privacy angle matters more than automatic bank syncing, this article fits right next to this one:
 
-- [Budget App Without Bank Linking in 2026](https://expense-budget-tracker.com/blog/budget-app-without-bank-linking/)
+- [Budget App Without Bank Linking in 2026](https://nentaf.com/blog/budget-app-without-bank-linking/)
 
 ## The useful rule
 
@@ -244,7 +244,7 @@ That is the version of **how to do zero based budgeting** I actually trust.
 
 If that is what you want, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [Read the self-hosting guide](https://expense-budget-tracker.com/docs/self-hosting/)
-- [Read the API docs](https://expense-budget-tracker.com/docs/api/)
+- [Open Nentaf](https://nentaf.com/)
+- [Read the self-hosting guide](https://nentaf.com/docs/self-hosting/)
+- [Read the API docs](https://nentaf.com/docs/api/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

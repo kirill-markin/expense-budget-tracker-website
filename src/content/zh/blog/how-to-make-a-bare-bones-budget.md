@@ -79,7 +79,7 @@ keywords:
 
 如果交易记录散落在多个银行账户和卡里，先把它们拉到一起。到了这种压力已经很大的月份，导入真实交易记录一定比靠记忆靠谱得多：
 
-- [2026 年如何把银行账单导入记账工具：用 AI 自动分类，不再手动整理表格](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具：用 AI 自动分类，不再手动整理表格](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 目标不是做出一份漂亮预算。
 
@@ -151,7 +151,7 @@ keywords:
 
 如果你现在还想把真正的安全现金，和那些其实早就已经被预定用途的钱分开看，这篇配套文章正好适合接着读：
 
-- [2026 年如何追踪紧急备用金：把真正的安全现金和专项预留金、信用卡浮账分开](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪紧急备用金：把真正的安全现金和专项预留金、信用卡浮账分开](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
 
 ## 转账不是支出
 
@@ -198,7 +198,7 @@ keywords:
 
 等收入稳定下来之后，下一步通常是这篇：
 
-- [2026 年如何把预算提前一个月：建立一个月缓冲，而不是把预算写成幻想小说](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何把预算提前一个月：建立一个月缓冲，而不是把预算写成幻想小说](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
 
 那篇文章讲的是怎么建立呼吸空间。
 
@@ -258,11 +258,11 @@ keywords:
 
 如果你现在的主要问题，其实更像是发薪时点太紧，而不完全是收入本身下降，那更适合看这篇：
 
-- [2026 年月光族怎么做预算：一套适用于账单、到期日和几乎零余地的实用方法](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年月光族怎么做预算：一套适用于账单、到期日和几乎零余地的实用方法](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合这种月份，因为极简生存预算最怕出错的那些部分，它正好都覆盖到了：
+[Nentaf](https://nentaf.com/zh/) 很适合这种月份，因为极简生存预算最怕出错的那些部分，它正好都覆盖到了：
 
 - 你可以快速砍掉非刚需分类，同时不丢掉整套计划的结构
 - 能看到跨账户的真实余额，不会把现金状况看丢

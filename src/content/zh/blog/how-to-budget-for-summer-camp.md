@@ -243,9 +243,9 @@ keywords:
 
 - [2026 年退税怎么做预算：一套用于储蓄、还债和账单的简单方案](/zh/blog/how-to-budget-your-tax-refund/)
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](/zh/features/) 适合用在这套流程里，是因为夏令营预算大多不是计算题，而是可见性问题：
+[Nentaf](/zh/features/) 适合用在这套流程里，是因为夏令营预算大多不是计算题，而是可见性问题：
 
 - 能对比计划值和实际值的月度预算网格
 - 可以把夏令营和普通儿童照护分开的分类结构

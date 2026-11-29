@@ -1,6 +1,6 @@
 ---
 title: Nutzungsbedingungen
-description: Nutzungsbedingungen für Expense Budget Tracker.
+description: Nutzungsbedingungen für Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## Dienst
 
-Expense Budget Tracker ist ein Open-Source-Tool für private Finanzen. Während der Beta stellen wir die gehostete Website, App, API und den MCP-Dienst kostenlos in ihrer jeweils vorliegenden Form bereit.
+Nentaf ist ein Open-Source-Tool für private Finanzen. Während der Beta stellen wir die gehostete Website, App, API und den MCP-Dienst kostenlos in ihrer jeweils vorliegenden Form bereit.
 
 ## Anbieter
 
-Anbieter des gehosteten Dienstes Expense Budget Tracker ist SAMO DANNI EOOD (USt-IdNr. BG207395566). Kirill Markin hat Expense Budget Tracker entwickelt. Seine persönliche Website [kirill-markin.com](https://kirill-markin.com/) gehört zum selben Produktumfeld.
+Anbieter des gehosteten Dienstes Nentaf ist SAMO DANNI EOOD (USt-IdNr. BG207395566). Kirill Markin hat Nentaf entwickelt. Seine persönliche Website [kirill-markin.com](https://kirill-markin.com/) gehört zum selben Produktumfeld.
 
 ## Deine Daten
 

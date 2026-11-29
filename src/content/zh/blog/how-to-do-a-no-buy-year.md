@@ -143,7 +143,7 @@ keywords:
 
 如果周期性扣费才是更大的问题，这篇也值得一起看：
 
-- [2026 年如何追踪订阅支出](https://expense-budget-tracker.com/zh/blog/how-to-track-subscriptions/)
+- [2026 年如何追踪订阅支出](https://nentaf.com/zh/blog/how-to-track-subscriptions/)
 
 ## 专项储备金会让整件事少一点荒诞
 
@@ -167,7 +167,7 @@ keywords:
 
 这一部分可以继续看这里：
 
-- [2026 年如何追踪专项储备金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项储备金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 在共享家庭里，写规则会更复杂
 
@@ -210,9 +210,9 @@ keywords:
 
 如果你看不见这些，这个挑战就会一直情绪上很强、财务上却很模糊。
 
-## Expense Budget Tracker 在这里的作用
+## Nentaf 在这里的作用
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合这类挑战，因为它能把全年不买计划的规则绑回真实财务行为：
+[Nentaf](https://nentaf.com/zh/) 很适合这类挑战，因为它能把全年不买计划的规则绑回真实财务行为：
 
 - 用分类把“禁止支出”和“允许支出”区分出来
 - 用账户余额看挑战是否真的在改善状况
@@ -224,7 +224,7 @@ keywords:
 
 如果你也想要更注重隐私的方式，这篇很适合放在一起看：
 
-- [2026 年不连接银行账户的预算应用](https://expense-budget-tracker.com/zh/blog/budget-app-without-bank-linking/)
+- [2026 年不连接银行账户的预算应用](https://nentaf.com/zh/blog/budget-app-without-bank-linking/)
 
 ## 做全年不买计划，更好的规则
 
@@ -234,4 +234,4 @@ keywords:
 
 这才是我觉得真正有帮助的**全年不买计划**版本：明确什么算数，追踪真实发生了什么，回顾漂移，并让整个过程始终锚定在真实余额之上，而不是互联网上的道德戏剧。
 
-如果你想要的是这个，[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 会给你足够实用的结构：分类、交易、余额，以及判断你的全年不买计划到底是在改变财务，还是只是给自己增加新的争论素材所需的可见性。
+如果你想要的是这个，[Nentaf](https://nentaf.com/zh/) 会给你足够实用的结构：分类、交易、余额，以及判断你的全年不买计划到底是在改变财务，还是只是给自己增加新的争论素材所需的可见性。

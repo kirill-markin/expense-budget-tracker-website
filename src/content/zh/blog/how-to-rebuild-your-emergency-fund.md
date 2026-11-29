@@ -69,9 +69,9 @@ keywords:
 
 如果你连这个月本身都还觉得不稳，这几篇配套文章会是更好的起点：
 
-- [2026 年如何制定极简生存预算](https://expense-budget-tracker.com/zh/blog/how-to-make-a-bare-bones-budget/)
-- [2026 年月光族怎么做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
-- [2026 年如何让预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何制定极简生存预算](https://nentaf.com/zh/blog/how-to-make-a-bare-bones-budget/)
+- [2026 年月光族怎么做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年如何让预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
 
 ## 分层重建，目标才会一直可用
 
@@ -87,7 +87,7 @@ keywords:
 
 第一个阶段的意义，在于它能用，不在于它看起来多厉害。如果你的备用金从 9,000 美元掉到 6,200 美元，下一条真正有用的线，可能是一笔免赔额、一个月的刚需支出，或者任何能让下一次意外没那么贵的数字。如果这笔钱已经快见底了，那第一层缓冲就更重要。
 
-如果你还没把长期目标定清楚，下一篇建议读：[2026 年我该准备多少紧急备用金](https://expense-budget-tracker.com/zh/blog/how-much-emergency-fund-should-i-have/)
+如果你还没把长期目标定清楚，下一篇建议读：[2026 年我该准备多少紧急备用金](https://nentaf.com/zh/blog/how-much-emergency-fund-should-i-have/)
 
 ## 把真正的紧急备用金重建，和可预见支出分开
 
@@ -112,8 +112,8 @@ keywords:
 
 如果这里正是主要问题，这两篇会更有帮助：
 
-- [2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪紧急备用金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 选一种你能重复执行的补回方法
 
@@ -162,7 +162,7 @@ keywords:
 
 这样就算遇到现金更薄的月份，重建也不会完全停住。
 
-如果问题的核心就是收入波动，这篇会讲得更深入：[2026 年如何为不固定收入做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-irregular-income/)
+如果问题的核心就是收入波动，这篇会讲得更深入：[2026 年如何为不固定收入做预算](https://nentaf.com/zh/blog/how-to-budget-with-irregular-income/)
 
 ## 这笔钱必须来自一个明确的地方
 
@@ -210,7 +210,7 @@ keywords:
 - 不要为了达成储蓄目标，把杂货、水电或交通压得不现实
 - 如果有必要，就把补回金额调小一点，但要确保它真的留得住
 
-如果你现在最大的拉扯，是还债还是补储蓄，这篇更适合作为配套阅读：[2026 年先还债还是先建立紧急备用金](https://expense-budget-tracker.com/zh/blog/pay-off-debt-or-build-emergency-fund-first/)
+如果你现在最大的拉扯，是还债还是补储蓄，这篇更适合作为配套阅读：[2026 年先还债还是先建立紧急备用金](https://nentaf.com/zh/blog/pay-off-debt-or-build-emergency-fund-first/)
 
 ## 如果这笔钱是拿去补普通账单，把它当成预算信号来处理
 
@@ -235,7 +235,7 @@ keywords:
 - 把年度支出移进专项预留金
 - 重新安排不同工资之间的账单时间
 
-如果这件事是从工作中断开始的，那更应该先看这篇：[2026 年失业后如何做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-after-a-layoff/)
+如果这件事是从工作中断开始的，那更应该先看这篇：[2026 年失业后如何做预算](https://nentaf.com/zh/blog/how-to-budget-after-a-layoff/)
 
 ## 给重建计划设一条明确的停止线
 
@@ -270,9 +270,9 @@ keywords:
 
 如果分类和余额本来就都在同一个地方，五分钟就够了。
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合处理**如何重建紧急备用金**这个问题，因为这不只是一个储蓄账户问题。它本质上是一个要把整套预算看清楚的问题。
+[Nentaf](https://nentaf.com/zh/) 很适合处理**如何重建紧急备用金**这个问题，因为这不只是一个储蓄账户问题。它本质上是一个要把整套预算看清楚的问题。
 
 真正有用的部分都很务实：
 
@@ -285,12 +285,12 @@ keywords:
 
 如果源数据本身就很乱，先从把账户导入干净开始：
 
-- [2026 年如何把银行流水导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行流水导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 如果你也想一起看更完整的产品入口，这里还有几个主页面：
 
-- [功能介绍](https://expense-budget-tracker.com/zh/features/)
-- [快速开始](https://expense-budget-tracker.com/zh/docs/getting-started/)
+- [功能介绍](https://nentaf.com/zh/features/)
+- [快速开始](https://nentaf.com/zh/docs/getting-started/)
 
 ## 更好的规则
 

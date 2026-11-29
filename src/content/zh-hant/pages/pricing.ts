@@ -43,7 +43,7 @@ export const PRICING_PAGE_CONTENT_ZH_HANT = {
           ],
           cta: {
             label: "開始使用",
-            href: "https://app.expense-budget-tracker.com",
+            href: "https://app.nentaf.com",
           },
         },
       ],

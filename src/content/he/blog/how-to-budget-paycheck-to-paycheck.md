@@ -97,8 +97,8 @@ keywords:
 
 אם גם תזמון ההכנסה עצמו מבולגן, המאמרים המשלים האלה מתאימים:
 
-- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-irregular-income/)
-- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-biweekly-paychecks/)
+- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://nentaf.com/he/blog/how-to-budget-with-irregular-income/)
+- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://nentaf.com/he/blog/how-to-budget-biweekly-paychecks/)
 
 ## היתרה היא האמת. תוכנית הקטגוריות היא הפרשנות.
 
@@ -155,8 +155,8 @@ keywords:
 
 אם אתם מנסים להבין איך כרית הביטחון הזאת משתלבת מול יעדים אחרים, המאמרים האלה יעזרו:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
-- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-credit-card-debt-payoff/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-track-credit-card-debt-payoff/)
 
 ## כלל שימושי הוא "קודם מכסים את הדבר הבא, ואז מחליטים"
 
@@ -196,9 +196,9 @@ keywords:
 
 המטרה היא לא שלמות. המטרה היא להוריד את האלתור הלחוץ שבדרך כלל הופך שבוע רע לשבוע יקר יותר.
 
-## למה Expense Budget Tracker מתאים לזה יותר מרוב אפליקציות התקציב
+## למה Nentaf מתאים לזה יותר מרוב אפליקציות התקציב
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד כ-**אפליקציית תקציב ממשכורת למשכורת** כי המוצר כבר מטפל בחלקים שהסוג הזה של חודש הופך לכואבים:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד כ-**אפליקציית תקציב ממשכורת למשכורת** כי המוצר כבר מטפל בחלקים שהסוג הזה של חודש הופך לכואבים:
 
 - תכנון תקציב חודשי עם חודשים עתידיים
 - יתרות אמיתיות על פני חשבונות
@@ -231,7 +231,7 @@ keywords:
 
 אם זו הבעיה שאתם מנסים לפתור, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [ראו את הפיצ'רים](https://expense-budget-tracker.com/he/features/)
-- [פתחו את האפליקציה](https://app.expense-budget-tracker.com/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [ראו את הפיצ'רים](https://nentaf.com/he/features/)
+- [פתחו את האפליקציה](https://app.nentaf.com/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)

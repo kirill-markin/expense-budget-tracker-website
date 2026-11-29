@@ -1,6 +1,6 @@
 ---
 title: Hizmet Koşulları
-description: Expense Budget Tracker hizmet koşulları.
+description: Nentaf hizmet koşulları.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## Hizmet
 
-Expense Budget Tracker açık kaynaklı bir kişisel finans aracıdır. Barındırılan web sitesi, uygulama, API ve MCP hizmeti, beta süresince mevcut hâliyle ve ücretsiz olarak sunulur.
+Nentaf açık kaynaklı bir kişisel finans aracıdır. Barındırılan web sitesi, uygulama, API ve MCP hizmeti, beta süresince mevcut hâliyle ve ücretsiz olarak sunulur.
 
 ## Hizmet sağlayıcısı
 
-Barındırılan Expense Budget Tracker hizmetini SAMO DANNI EOOD (KDV No BG207395566) sağlar. [kirill-markin.com](https://kirill-markin.com/), Expense Budget Tracker'ı geliştiren Kirill Markin'in ürünle bağlantılı kişisel sitesidir.
+Barındırılan Nentaf hizmetini SAMO DANNI EOOD (KDV No BG207395566) sağlar. [kirill-markin.com](https://kirill-markin.com/), Nentaf'ı geliştiren Kirill Markin'in ürünle bağlantılı kişisel sitesidir.
 
 ## Verileriniz
 

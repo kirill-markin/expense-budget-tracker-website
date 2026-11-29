@@ -208,7 +208,7 @@ keywords:
 
 اگر این بخش برایتان مهم است، این مقالهٔ همراه هم مفید خواهد بود:
 
-- [چطور در ۲۰۲۶ پس‌اندازهای هدف‌دار را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در ۲۰۲۶ پس‌اندازهای هدف‌دار را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
 
 ## برای این روش لازم نیست حساب بانکی را متصل کنید
 
@@ -227,7 +227,7 @@ keywords:
 
 اگر زاویهٔ حریم خصوصی دلیل اصلی شما برای جست‌وجوی این موضوع است، این مقاله هم شروع خوبی است:
 
-- [اپ بودجه‌بندی بدون اتصال بانکی در ۲۰۲۶](https://expense-budget-tracker.com/fa/blog/budget-app-without-bank-linking/)
+- [اپ بودجه‌بندی بدون اتصال بانکی در ۲۰۲۶](https://nentaf.com/fa/blog/budget-app-without-bank-linking/)
 
 ## مقایسهٔ روش پاکتی کاغذی و دیجیتال
 
@@ -239,9 +239,9 @@ keywords:
 
 برای همین فکر می‌کنم جست‌وجوی **اپ بودجه‌بندی پاکتی** همچنان رو به رشد است. مردم قدرت روانی روش پاکتی را می‌خواهند، بدون این‌که مجبور باشند همه‌جا پول نقد حمل کنند، انگار هنوز سال ۲۰۰۴ است.
 
-## Expense Budget Tracker در این روش چه کمکی می‌کند
+## Nentaf در این روش چه کمکی می‌کند
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای **بودجه‌بندی پاکتی بدون پول نقد** انتخاب محکمی است، چون محصول از قبل اجزای اصلی این روش را در اختیار شما می‌گذارد:
+[Nentaf](https://nentaf.com/fa/) برای **بودجه‌بندی پاکتی بدون پول نقد** انتخاب محکمی است، چون محصول از قبل اجزای اصلی این روش را در اختیار شما می‌گذارد:
 
 - بودجه‌بندی ماهانه بر پایهٔ دسته‌بندی
 - مانده‌های واقعی در چند حساب
@@ -254,7 +254,7 @@ keywords:
 
 اگر بیشتر دنبال راهی برای برگرداندن تراکنش‌ها به بودجه هستید، این مقاله عمیق‌تر به همان موضوع می‌پردازد:
 
-- [چطور صورت‌حساب بانکی را در ۲۰۲۶ وارد رهگیر هزینه کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [چطور صورت‌حساب بانکی را در ۲۰۲۶ وارد رهگیر هزینه کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## بهتر است چطور به این روش فکر کنیم
 
@@ -278,7 +278,7 @@ keywords:
 
 اگر دقیقاً همین را می‌خواهید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [راهنمای خودمیزبانی را بخوانید](https://expense-budget-tracker.com/fa/docs/self-hosting/)
-- [مستندات API را بخوانید](https://expense-budget-tracker.com/fa/docs/api/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [راهنمای خودمیزبانی را بخوانید](https://nentaf.com/fa/docs/self-hosting/)
+- [مستندات API را بخوانید](https://nentaf.com/fa/docs/api/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)

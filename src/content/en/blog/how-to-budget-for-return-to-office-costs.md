@@ -177,11 +177,11 @@ Maybe the problem is not lunch at all. Maybe it is the extra care coverage that 
 
 A budget helps because it shows what the schedule is costing, category by category, without turning every office day into a moral debate.
 
-## How I would track this in Expense Budget Tracker
+## How I would track this in Nentaf
 
 This kind of spending is hard to manage when categories, balances, and monthly planning all live in different places.
 
-[Expense Budget Tracker](/features/) fits the job because the product already gives you:
+[Nentaf](/features/) fits the job because the product already gives you:
 
 - a monthly budget grid for planned versus actual spending
 - account balance tracking so office-day costs stay connected to cash reality

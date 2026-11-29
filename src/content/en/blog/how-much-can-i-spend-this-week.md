@@ -40,8 +40,8 @@ Once you treat all of that as spendable, the week starts lying to you.
 
 That is why a useful **weekly spending limit** has to start with committed money and timing, not just the top line in checking. If your due dates already feel crowded, these two guides help with the calendar side of the problem:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [How to Budget When Bills Are Due Before Payday in 2026](https://expense-budget-tracker.com/blog/how-to-budget-when-bills-are-due-before-payday/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Budget When Bills Are Due Before Payday in 2026](https://nentaf.com/blog/how-to-budget-when-bills-are-due-before-payday/)
 
 ## How to calculate how much you can spend this week
 
@@ -65,7 +65,7 @@ Look at the balances that matter today:
 
 If the money is scattered across several places, the weekly number gets distorted fast. This is where one clean account view matters:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### 2. Reserve what already has a job before the week ends
 
@@ -95,7 +95,7 @@ The categories that usually distort a **budget by week** are:
 
 If groceries are where your week keeps drifting, start here:
 
-- [How to Budget Groceries in 2026](https://expense-budget-tracker.com/blog/how-to-budget-groceries/)
+- [How to Budget Groceries in 2026](https://nentaf.com/blog/how-to-budget-groceries/)
 
 ### 4. Give this week a number that matches this actual week
 
@@ -120,11 +120,11 @@ That is the part generic **weekly budget planner** advice usually skips.
 
 If the rhythm problem comes from weekly income rather than weekly spending, this guide goes deeper:
 
-- [How to Budget Weekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-weekly-paychecks/)
+- [How to Budget Weekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-weekly-paychecks/)
 
 If the pressure comes from categories that swing around, this one is closer to the real problem:
 
-- [How to Budget Variable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/)
+- [How to Budget Variable Expenses in 2026](https://nentaf.com/blog/how-to-budget-variable-expenses/)
 
 ### 5. Recheck the number in the middle of the week
 
@@ -183,16 +183,16 @@ When that happens, people say weekly budgeting does not work. Usually the proble
 
 These two guides are good cleanup tools for that:
 
-- [How to Track Subscriptions in 2026](https://expense-budget-tracker.com/blog/how-to-track-subscriptions/)
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Subscriptions in 2026](https://nentaf.com/blog/how-to-track-subscriptions/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 If card pressure is part of the story, this one helps separate float problems from regular weekly spending decisions:
 
-- [How to Track Credit Card Debt Payoff in 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [How to Track Credit Card Debt Payoff in 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits this workflow because the weekly number is not a standalone feature. It is the result of having the right pieces in one place:
+[Nentaf](https://nentaf.com/) fits this workflow because the weekly number is not a standalone feature. It is the result of having the right pieces in one place:
 
 - monthly category budgets with planned versus actual visibility
 - running balances across accounts

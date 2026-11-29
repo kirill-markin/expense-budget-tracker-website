@@ -215,9 +215,9 @@ Then reconcile the plan against what really posted:
 
 That first month tells you whether the purchase fits the budget you thought you had or the one that actually exists.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) fits this workflow because the useful part of a car decision is not the listing search. It is seeing the payment, insurance, future repairs, and irregular fees in the same budget before you commit.
+[Nentaf](/features/) fits this workflow because the useful part of a car decision is not the listing search. It is seeing the payment, insurance, future repairs, and irregular fees in the same budget before you commit.
 
 That is how you answer **how much car can I afford** in a way that survives real life instead of only surviving the dealership worksheet. The value is in keeping the payment, sinking funds, and actual cash balance visible in the same place.
 

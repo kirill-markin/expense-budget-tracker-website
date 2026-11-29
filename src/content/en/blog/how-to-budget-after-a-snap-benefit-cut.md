@@ -284,9 +284,9 @@ Then ask what caused each difference:
 
 One reduced-benefit month is enough to replace estimates with better numbers. It is not enough to declare every higher week a permanent pattern. [How to Do a Monthly Budget Review in 2026](/blog/how-to-do-a-monthly-budget-review/) gives a fuller month-close checklist.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can hold the bookkeeping side of this plan:
+[Nentaf](/features/) can hold the bookkeeping side of this plan:
 
 - record purchases in the ledger and place them in clear food and cash-only categories
 - set the household's own planned amounts and compare them with recorded actual spending
@@ -295,7 +295,7 @@ One reduced-benefit month is enough to replace estimates with better numbers. It
 
 If you want both funding sources visible, use manual categories or notes to distinguish EBT-funded food from cash-funded food. Record each purchase once. The ledger should let you reconcile eligible-food spending, cash-only spending, and the cash still needed for bills.
 
-Expense Budget Tracker does not connect to an EBT account, calculate SNAP eligibility, interpret a benefit notice, predict a state decision, or file a fair-hearing request. The state agency and official notices handle those jobs. The tracker helps you keep the household plan, recorded spending, category gaps, and balances visible.
+Nentaf does not connect to an EBT account, calculate SNAP eligibility, interpret a benefit notice, predict a state decision, or file a fair-hearing request. The state agency and official notices handle those jobs. The tracker helps you keep the household plan, recorded spending, category gaps, and balances visible.
 
 ## SNAP benefit cut FAQ
 

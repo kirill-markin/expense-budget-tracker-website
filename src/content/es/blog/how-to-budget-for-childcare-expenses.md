@@ -56,7 +56,7 @@ Yo prepararía el primer borrador a partir del calendario real de la familia:
 
 Si el gasto está repartido entre varias tarjetas o cuentas, importar el historial es mucho más rápido que reconstruirlo de memoria:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 No necesitas una reconstrucción perfecta. Necesitas una versión que deje de maquillar el mes.
 
@@ -116,7 +116,7 @@ Parece un detalle pequeño, pero corrige un problema presupuestario muy común. 
 
 Si en tu presupuesto las categorías variables ya tienden a desviarse, este artículo complementario entra justo en esa mecánica:
 
-- [Cómo presupuestar gastos variables en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-variable-expenses/)
+- [Cómo presupuestar gastos variables en 2026](https://nentaf.com/es/blog/how-to-budget-variable-expenses/)
 
 ## Las vacaciones escolares y el cuidado de verano deberían planificarse antes de que parezcan urgentes
 
@@ -138,11 +138,11 @@ Si el colegio cierra 10 semanas y tus opciones actuales solo cubren 6, el presup
 
 Si el problema es el calendario, pon esos vencimientos en algún sitio visible:
 
-- [Cómo usar un calendario de facturas para hacer presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de facturas para hacer presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Y si quieres que las cuotas de campamentos y los programas de vacaciones dejen de golpearte un mes cada vez, fináncialos poco a poco:
 
-- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## ¿Vas a empezar con guardería? Calcula la primera estimación a partir de toda la semana de cuidado
 
@@ -193,9 +193,9 @@ Si los días de enfermedad, las salidas tempranas o los días de cierre siguen o
 
 La factura mensual es solo una parte de la historia. La matrícula, los depósitos de campamentos y los programas de vacaciones escolares suelen ser lo que hace que el total anual se vaya elevando.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/features/) encaja en este flujo de trabajo porque lo útil aquí no es un módulo especial para cuidado infantil. Es la estructura del presupuesto:
+[Nentaf](https://nentaf.com/es/features/) encaja en este flujo de trabajo porque lo útil aquí no es un módulo especial para cuidado infantil. Es la estructura del presupuesto:
 
 - categorías separadas para guardería, canguros, campamentos y cuidado en vacaciones escolares
 - importes planificados frente a gasto real para que los picos estacionales sigan siendo visibles

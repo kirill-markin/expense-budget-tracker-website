@@ -97,8 +97,8 @@ keywords:
 
 如果连收入时间本身都不稳定，这两篇配套文章也值得一起看：
 
-- [2026 年如何为不规则收入做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-irregular-income/)
-- [2026 年如何为双周发薪做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-biweekly-paychecks/)
+- [2026 年如何为不规则收入做预算](https://nentaf.com/zh/blog/how-to-budget-with-irregular-income/)
+- [2026 年如何为双周发薪做预算](https://nentaf.com/zh/blog/how-to-budget-biweekly-paychecks/)
 
 ## 余额是真相，分类计划只是解释
 
@@ -157,8 +157,8 @@ keywords:
 
 如果你正在想这个缓冲该排在其他目标之前还是之后，这几篇也会有帮助：
 
-- [2026 年如何追踪紧急预备金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
-- [2026 年如何追踪信用卡还债进度](https://expense-budget-tracker.com/zh/blog/how-to-track-credit-card-debt-payoff/)
+- [2026 年如何追踪紧急预备金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪信用卡还债进度](https://nentaf.com/zh/blog/how-to-track-credit-card-debt-payoff/)
 
 ## 一个实用的规则是：先保住眼前，再决定剩下的钱怎么用
 
@@ -198,9 +198,9 @@ keywords:
 
 重点不是做到完美，而是先拿掉那种慌乱的临时应对，因为它往往只会让本来就糟的一周变得更贵。
 
-## 为什么 Expense Budget Tracker 更适合这个问题
+## 为什么 Nentaf 更适合这个问题
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合作为**月光预算 App**，因为这个产品正好覆盖了这类月份最让人头疼的部分：
+[Nentaf](https://nentaf.com/zh/) 很适合作为**月光预算 App**，因为这个产品正好覆盖了这类月份最让人头疼的部分：
 
 - 带未来月份视图的月度预算规划
 - 跨账户的真实余额
@@ -233,7 +233,7 @@ keywords:
 
 如果这正是你想解决的问题，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能](https://expense-budget-tracker.com/zh/features/)
-- [打开应用](https://app.expense-budget-tracker.com/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能](https://nentaf.com/zh/features/)
+- [打开应用](https://app.nentaf.com/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

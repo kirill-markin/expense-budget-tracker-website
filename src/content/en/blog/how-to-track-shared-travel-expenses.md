@@ -92,7 +92,7 @@ This is the part a lot of travel expense tools still underplay.
 
 If one person owns the spreadsheet, the whole trip budget quietly depends on that person staying organized. Everyone else is mostly reading screenshots and asking whether the totals are current.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) takes a better route for this kind of trip planning:
+[Nentaf](https://nentaf.com/) takes a better route for this kind of trip planning:
 
 - shared workspaces with invites
 - balances and transfers in the same system
@@ -144,9 +144,9 @@ That is where a full budget tracker starts making more sense than another trip-o
 
 If this is already sounding familiar, these companion reads go deeper:
 
-- [Best Budget App for Couples in 2026](https://expense-budget-tracker.com/blog/best-budget-app-for-couples/)
-- [Multi-Currency Budgeting for Expats in 2026](https://expense-budget-tracker.com/blog/multi-currency-budgeting-for-expats/)
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Best Budget App for Couples in 2026](https://nentaf.com/blog/best-budget-app-for-couples/)
+- [Multi-Currency Budgeting for Expats in 2026](https://nentaf.com/blog/multi-currency-budgeting-for-expats/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## The useful part of AI here is not the chatbot
 
@@ -160,12 +160,12 @@ Travel budgeting gets annoying because of the repetitive work:
 
 That is where AI can actually help.
 
-Expense Budget Tracker already has a published API and agent-ready onboarding for Claude Code, Codex, and OpenClaw, which is a much more practical shape than slapping "AI" on a dashboard and calling it innovation.
+Nentaf already has a published API and agent-ready onboarding for Claude Code, Codex, and OpenClaw, which is a much more practical shape than slapping "AI" on a dashboard and calling it innovation.
 
 If you want the technical side, start here:
 
-- [Agent setup](https://expense-budget-tracker.com/docs/agent-setup/)
-- [API reference](https://expense-budget-tracker.com/docs/api/)
+- [Agent setup](https://nentaf.com/docs/agent-setup/)
+- [API reference](https://nentaf.com/docs/api/)
 
 I would not choose a **travel expense tracker** because it has a chat box. I would choose it if it reduces the cleanup work after a normal day of bookings, meals, and reimbursements.
 
@@ -187,7 +187,7 @@ If all you need is a quick settle-up for a weekend trip, a simple split app is s
 
 If you want the trip to sit inside a real budget, across real accounts, with real transfers and multiple currencies, then the better answer is a proper finance system.
 
-That is where [Expense Budget Tracker](https://expense-budget-tracker.com/) fits.
+That is where [Nentaf](https://nentaf.com/) fits.
 
 I would describe the tradeoff like this: split apps are good at counting who owes whom. A shared budget tracker is better when you also want to know what the trip actually cost, where the money went, and how it fits into the rest of your finances.
 
@@ -197,9 +197,9 @@ That is usually the real question hiding behind **shared travel expenses** anywa
 
 If you want a calmer way to handle **split travel expenses**, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [See the features](https://expense-budget-tracker.com/features/)
-- [Open the app](https://app.expense-budget-tracker.com/)
+- [Open Nentaf](https://nentaf.com/)
+- [See the features](https://nentaf.com/features/)
+- [Open the app](https://app.nentaf.com/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 Trips are supposed to create photos, stories, and maybe one slightly overpriced dinner.

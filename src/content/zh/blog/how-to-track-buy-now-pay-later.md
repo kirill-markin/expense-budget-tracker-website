@@ -136,7 +136,7 @@ BNPL 本质上就是你已经承诺好的未来支出。
 
 如果现在最烦人的正是导入这一步，也可以从这里开始：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 当账户余额本来就紧张时，BNPL 会更危险
 
@@ -172,9 +172,9 @@ BNPL 本质上就是你已经承诺好的未来支出。
 
 只是它终于不再假装自己比实际更简单。
 
-## 为什么 Expense Budget Tracker 比大多数预算工具更适合这件事
+## 为什么 Nentaf 比大多数预算工具更适合这件事
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合作为**先买后付预算**工具，因为这个工作流需要的核心部件，它本来就已经具备：
+[Nentaf](https://nentaf.com/zh/) 很适合作为**先买后付预算**工具，因为这个工作流需要的核心部件，它本来就已经具备：
 
 - 支持从 CSV、截图和 PDF 银行账单导入交易
 - 可以查看本月和未来月份的分类预算
@@ -198,9 +198,9 @@ BNPL 本质上就是你已经承诺好的未来支出。
 
 如果你需要的正是这种系统，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [阅读自托管指南](https://expense-budget-tracker.com/zh/docs/self-hosting/)
-- [阅读 API 文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [阅读自托管指南](https://nentaf.com/zh/docs/self-hosting/)
+- [阅读 API 文档](https://nentaf.com/zh/docs/api/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)
 
 BNPL 难，不是因为数学复杂。

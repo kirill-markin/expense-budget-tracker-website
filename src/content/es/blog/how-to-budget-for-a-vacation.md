@@ -89,7 +89,7 @@ Si el objetivo del viaje es $2,750 y quieres tener el dinero listo dentro de cin
 
 No suena muy emocionante. Sí es útil.
 
-El dinero para vacaciones suele funcionar mejor como un fondo planificado que como un gasto discrecional normal del mes. Si quieres el sistema completo que hay detrás, [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/) entra más a fondo.
+El dinero para vacaciones suele funcionar mejor como un fondo planificado que como un gasto discrecional normal del mes. Si quieres el sistema completo que hay detrás, [Cómo llevar el control de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/) entra más a fondo.
 
 La configuración básica puede seguir siendo simple:
 
@@ -119,7 +119,7 @@ Yo mantendría el modelo así de claro:
 
 Eso es especialmente importante si guardas el dinero del viaje en una cuenta de ahorro aparte. El saldo del ahorro te dice si el viaje está financiado. El gasto por categoría te dice cuánto costó realmente el viaje.
 
-Si esto se complica porque tu dinero está repartido entre varias cuentas, [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/) es el artículo complementario más útil.
+Si esto se complica porque tu dinero está repartido entre varias cuentas, [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/) es el artículo complementario más útil.
 
 ## Lleva por separado lo que ya está comprometido y lo que aún está pendiente
 
@@ -166,7 +166,7 @@ Yo suelo añadir un colchón de alrededor del 5% al 10% del coste previsto del v
 
 La idea no es dar permiso para gastar sin cuidado. La idea es evitar que una comisión normal termine empujando el viaje a un saldo de tarjeta de crédito que no querías arrastrar.
 
-Si las tarjetas ya forman parte del problema, [Cómo salir del desfase de caja con la tarjeta de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-off-the-credit-card-float/) es el artículo que conviene leer antes de reservar el siguiente viaje.
+Si las tarjetas ya forman parte del problema, [Cómo salir del desfase de caja con la tarjeta de crédito en 2026](https://nentaf.com/es/blog/how-to-get-off-the-credit-card-float/) es el artículo que conviene leer antes de reservar el siguiente viaje.
 
 ## Los viajes internacionales necesitan una regla extra: conserva la moneda original
 
@@ -179,7 +179,7 @@ Si pagas una entrada de museo en EUR, una tasa del hotel en GBP y una cena en US
 
 De lo contrario, las vacaciones se convierten en un rompecabezas de conversiones donde la app de la tarjeta, el extracto y el presupuesto muestran versiones ligeramente distintas de la misma semana.
 
-Si el seguimiento multidivisa es el dolor principal, [Presupuesto en varias divisas para expatriados en 2026](https://expense-budget-tracker.com/es/blog/multi-currency-budgeting-for-expats/) entra más a fondo en ese flujo de trabajo.
+Si el seguimiento multidivisa es el dolor principal, [Presupuesto en varias divisas para expatriados en 2026](https://nentaf.com/es/blog/multi-currency-budgeting-for-expats/) entra más a fondo en ese flujo de trabajo.
 
 ## Los viajes compartidos necesitan claridad presupuestaria antes que cálculos para dividir la cuenta
 
@@ -194,11 +194,11 @@ Todavía necesitas saber:
 - qué partes siguen siendo personales
 - si las reservas compartidas caben en el mes que las adelanta
 
-Si el viaje es sobre todo un problema de gastos compartidos, [Cómo realizar un seguimiento de los gastos de viaje compartidos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-shared-travel-expenses/) es el mejor artículo. Este texto es para la pregunta que viene antes: ¿el viaje cabe en el presupuesto sin aplastar el resto del mes?
+Si el viaje es sobre todo un problema de gastos compartidos, [Cómo realizar un seguimiento de los gastos de viaje compartidos en 2026](https://nentaf.com/es/blog/how-to-track-shared-travel-expenses/) es el mejor artículo. Este texto es para la pregunta que viene antes: ¿el viaje cabe en el presupuesto sin aplastar el resto del mes?
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/features/) encaja bien en este flujo de trabajo porque las piezas útiles son directas:
+[Nentaf](https://nentaf.com/es/features/) encaja bien en este flujo de trabajo porque las piezas útiles son directas:
 
 - categorías de presupuesto mensuales con seguimiento de previsto frente a real
 - seguimiento de saldos en cuentas reales
@@ -230,8 +230,8 @@ Hay una diferencia real entre elegir un viaje que merece el dinero y hacer un vi
 
 Si quieres que el viaje viva dentro de un presupuesto real en vez de al lado, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Ver las funciones](https://expense-budget-tracker.com/es/features/)
-- [Abrir la app](https://app.expense-budget-tracker.com/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Ver las funciones](https://nentaf.com/es/features/)
+- [Abrir la app](https://app.nentaf.com/)
 
 Esa es la versión de un **presupuesto para un viaje** en la que más confío: una cifra para el viaje completo, una tarea mensual de ahorro antes de reservar, seguimiento honesto mientras el viaje avanza y sin resaca financiera esperándote en casa.

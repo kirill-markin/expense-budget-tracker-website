@@ -93,9 +93,9 @@ If an entire transfer was entered twice, review both accounts before changing ei
 
 If the bank actually posts two charges for one intended purchase, your budget should reflect both real account movements while you resolve the issue with the merchant or bank. A later reversal gets its own entry. Deleting the second charge from your budget won't change what left the account.
 
-## Review cleanup with an agent in Expense Budget Tracker
+## Review cleanup with an agent in Nentaf
 
-In Expense Budget Tracker, ask an agent for a **read-only candidate review first**, using the account, period, evidence, and table above. The product doesn't automatically deduplicate bank activity.
+In Nentaf, ask an agent for a **read-only candidate review first**, using the account, period, evidence, and table above. The product doesn't automatically deduplicate bank activity.
 
 The agent must confirm the workspace and current schema. For direct HTTP access, the [API reference](/docs/api/) documents separate read and write endpoints: 100 returned rows per request, and 100 affected rows per mutation statement and request. A full 100-row result may be only part of the period. Have the agent read the remaining records before declaring the review complete.
 

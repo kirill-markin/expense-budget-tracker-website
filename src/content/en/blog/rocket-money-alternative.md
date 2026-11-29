@@ -9,12 +9,12 @@ keywords:
   - "self hosted budget app"
   - "budget app without bank linking"
   - "Rocket Money bill negotiation alternative"
-  - "Rocket Money vs Expense Budget Tracker"
+  - "Rocket Money vs Nentaf"
 ---
 
 A Rocket Money export shows the transactions Rocket Money exported after you chose a period and filters. It does not certify that every posted bank or card transaction reached the app. To prove that, you need to compare a closed period with the final statements.
 
-That distinction matters more than a long feature checklist. Rocket Money combines connected accounts, recurring-charge detection, consumer budgeting, and services that can cancel subscriptions or negotiate bills. Expense Budget Tracker is an open-source ledger you can self-host, inspect, and access through agents or restricted SQL. It does not replace Rocket Money's service layer.
+That distinction matters more than a long feature checklist. Rocket Money combines connected accounts, recurring-charge detection, consumer budgeting, and services that can cancel subscriptions or negotiate bills. Nentaf is an open-source ledger you can self-host, inspect, and access through agents or restricted SQL. It does not replace Rocket Money's service layer.
 
 This **Rocket Money alternative in 2026** makes sense when control of the ledger and its infrastructure is worth a manual or reviewed transaction workflow. If the main job is finding subscriptions and getting help with them, Rocket Money is probably the better product.
 
@@ -24,13 +24,13 @@ This **Rocket Money alternative in 2026** makes sense when control of the ledger
 
 Keep Rocket Money when linked-account updates, recurring-charge detection, subscription cancellation, bill negotiation, credit tools, net worth tracking, or automated savings remove work your household would not reliably do itself. Its free plan includes core tools such as subscription tracking, budgeting, and bill reminders. Premium adds cancellation and broader customization and automation ([Rocket Money cost guide](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost)).
 
-Test [Expense Budget Tracker](/features/) when the requirement is an inspectable native-currency ledger, balances derived from entries, first-class transfers, a shared workspace, an OAuth-based MCP connector, a direct Agent API, or a Docker/Postgres deployment you operate. Self-hosting is free, and the managed cloud version is [free during beta](/pricing/).
+Test [Nentaf](/features/) when the requirement is an inspectable native-currency ledger, balances derived from entries, first-class transfers, a shared workspace, an OAuth-based MCP connector, a direct Agent API, or a Docker/Postgres deployment you operate. Self-hosting is free, and the managed cloud version is [free during beta](/pricing/).
 
-The trade is concrete. Expense Budget Tracker has no bank feed, automatic subscription detection, cancellation concierge, bill negotiation, credit monitoring, or automated savings. It also has no one-click Rocket Money importer. Transactions arrive through manual web entry or a file workflow you ask an external terminal agent to perform and then review.
+The trade is concrete. Nentaf has no bank feed, automatic subscription detection, cancellation concierge, bill negotiation, credit monitoring, or automated savings. It also has no one-click Rocket Money importer. Transactions arrive through manual web entry or a file workflow you ask an external terminal agent to perform and then review.
 
-## Rocket Money vs. Expense Budget Tracker
+## Rocket Money vs. Nentaf
 
-| Decision | Rocket Money | Expense Budget Tracker |
+| Decision | Rocket Money | Nentaf |
 | --- | --- | --- |
 | Main job | Connected personal-finance hub with spending, budgets, recurring charges, and optional human-assisted services | Ledger and monthly planned-versus-actual budget with explicit data and deployment control |
 | Transaction intake | Syncs linked U.S. financial accounts; Premium also supports mobile-only manual transactions | Manual web entry or a reviewed file workflow through an external terminal agent; no bank connection |
@@ -43,29 +43,29 @@ The trade is concrete. Expense Budget Tracker has no bank feed, automatic subscr
 | Currency and geography | Available to U.S. users with U.S.-based banks | Stores native-currency entries and converts them into the workspace reporting currency when read |
 | Hosting and access | Managed, cloud-hosted consumer product; Premium can export transaction data for selected periods | Managed cloud or open-source self-hosting, hosted OAuth MCP, and ApiKey-authenticated restricted SQL |
 
-Rocket Money is clearly ahead in the rows built around automation and services. Expense Budget Tracker is the better fit when the financial record itself must remain inspectable or available to custom software.
+Rocket Money is clearly ahead in the rows built around automation and services. Nentaf is the better fit when the financial record itself must remain inspectable or available to custom software.
 
 Calling one an **open source Rocket Money alternative** can therefore be misleading. It is an alternative to Rocket Money's transaction ledger and budgeting layer. It is not an open-source clone of the subscription, negotiation, credit, or savings operation around that layer.
 
-Rocket Money's current support boundary is also specific: it is available to users located in the United States with U.S.-based banks ([international bank support](https://help.rocketmoney.com/en/articles/79778-does-rocket-money-support-international-banks)). Expense Budget Tracker can store accounts in their native currencies, but that does not create an international bank feed. It has no bank connection at all.
+Rocket Money's current support boundary is also specific: it is available to users located in the United States with U.S.-based banks ([international bank support](https://help.rocketmoney.com/en/articles/79778-does-rocket-money-support-international-banks)). Nentaf can store accounts in their native currencies, but that does not create an international bank feed. It has no bank connection at all.
 
 ## These products organize different jobs
 
 Rocket Money begins with connected financial accounts. Its system finds transactions, categorizes spending, identifies recurring charges, and turns some findings into actions. Free users can view and track subscriptions. Premium members can request cancellation from Rocket Money, although some providers are unsupported and must be canceled directly ([subscription cancellation instructions](https://help.rocketmoney.com/en/articles/934402-how-do-i-cancel-a-subscription-on-rocket-money)).
 
-Expense Budget Tracker begins with ledger entries. Each posted movement belongs to an account, keeps its native currency, and contributes to a running balance. A monthly grid compares plans with ledger-derived actuals. A movement between two owned accounts is a transfer rather than new income or spending.
+Nentaf begins with ledger entries. Each posted movement belongs to an account, keeps its native currency, and contributes to a running balance. A monthly grid compares plans with ledger-derived actuals. A movement between two owned accounts is a transfer rather than new income or spending.
 
 That model is useful when you want to answer questions from the record, inspect the schema, or build a process around it. The hosted MCP connector uses browser OAuth. The direct Agent API uses a long-lived ApiKey, workspace selection, schema inspection, restricted read queries, and approved write statements. The [agent setup guide](/docs/agent-setup/) covers that route.
 
 It does not turn a ledger into a subscription service. A recurring Netflix charge can be a correctly categorized expense while the ledger still knows nothing about the account owner, renewal terms, cancellation status, or final service date. Keep those details in a separate renewal register; the [subscription tracking guide](/blog/how-to-track-subscriptions/) shows a practical structure.
 
-The same boundary applies to bill negotiation. Expense Budget Tracker is not a **Rocket Money bill negotiation alternative** in the service sense. Rocket Money charges 35–60% of first-year savings when a negotiation succeeds, with the user choosing a percentage in that range ([Rocket Money pricing and negotiation fees](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost)). A ledger can show what the provider charged before and after. It will not call the provider or negotiate the rate.
+The same boundary applies to bill negotiation. Nentaf is not a **Rocket Money bill negotiation alternative** in the service sense. Rocket Money charges 35–60% of first-year savings when a negotiation succeeds, with the user choosing a percentage in that range ([Rocket Money pricing and negotiation fees](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost)). A ledger can show what the provider charged before and after. It will not call the provider or negotiate the rate.
 
 ## Bank linking is a convenience and a data path
 
 Rocket Money uses Plaid for most account connections and Akoya for Fidelity. Rocket Money says it does not receive or store bank login credentials; connected data is cloud-hosted and encrypted in transit and at rest ([Rocket Money security](https://www.rocketmoney.com/security)). Choosing not to link a bank should not be framed as escaping an inherently insecure product.
 
-The real choice is operational. With Rocket Money, connected data arrives with much less routine work. With Expense Budget Tracker, you choose the source file and period, but someone still has to enter or import the rows and reconcile the result.
+The real choice is operational. With Rocket Money, connected data arrives with much less routine work. With Nentaf, you choose the source file and period, but someone still has to enter or import the rows and reconcile the result.
 
 Self-hosting changes the destination, not every system that touches the data. You become responsible for server access, Postgres backups, upgrades, credentials, and recovery. If an external terminal agent or AI provider processes a statement, it remains part of the data path even when the ledger runs on your server. The [budget app without bank linking guide](/blog/budget-app-without-bank-linking/) explains that trade without treating manual files as automatically private.
 
@@ -77,7 +77,7 @@ Rocket Money offers free and Premium plans. As of August 30, 2026, its help cent
 
 Bill negotiation has a separate success fee. That can be worthwhile when the negotiated savings exceed both the fee and the value of the time you would have spent doing it yourself. Check the live terms before submitting a bill.
 
-Expense Budget Tracker's self-hosted edition is free and includes the source code. Cloud hosting is free during beta with all features enabled. A fair cost comparison still includes the server, backups, maintenance, and the time spent reviewing files. “Free self-hosted” describes the software price, not a zero-effort financial routine.
+Nentaf's self-hosted edition is free and includes the source code. Cloud hosting is free during beta with all features enabled. A fair cost comparison still includes the server, backups, maintenance, and the time spent reviewing files. “Free self-hosted” describes the software price, not a zero-effort financial routine.
 
 ## The CSV is evidence, not a complete system backup
 
@@ -104,7 +104,7 @@ This distinction is the heart of a safe migration. A tidy CSV can still describe
 
 Rocket Money does not treat every deposit as income. Its current guidance separates internal transfers, purchase refunds, bill reimbursements, and business reimbursements from earnings ([income transaction guidance](https://help.rocketmoney.com/en/articles/3584528-fixing-your-income-transactions)). Preserve that intent instead of flattening every positive amount into income.
 
-| Rocket Money evidence | Expense Budget Tracker treatment | What to verify elsewhere |
+| Rocket Money evidence | Nentaf treatment | What to verify elsewhere |
 | --- | --- | --- |
 | Posted purchase | One spending entry in the account that paid, using the source currency | Statement date, amount, merchant, and duplicate status |
 | Paycheck or other external income | One income entry in the receiving account | Whether the deposit is truly income rather than a transfer or reimbursement |
@@ -122,7 +122,7 @@ For transfers, define which accounts are inside the system before mapping rows. 
 
 ## Run one closed-period test
 
-Expense Budget Tracker has no one-click Rocket Money importer, so keep Rocket Money running during the pilot. One final statement period is large enough to expose connection gaps, duplicates, refunds, transfers, and bad category mappings while staying small enough to inspect.
+Nentaf has no one-click Rocket Money importer, so keep Rocket Money running during the pilot. One final statement period is large enough to expose connection gaps, duplicates, refunds, transfers, and bad category mappings while staying small enough to inspect.
 
 ### 1. Preserve Rocket Money before changing it
 
@@ -201,7 +201,7 @@ Choose Rocket Money when you want:
 - net worth, credit, Financial Goals, automated savings, or shared-account features
 - a managed U.S. consumer product instead of operating financial software
 
-Choose Expense Budget Tracker when you need:
+Choose Nentaf when you need:
 
 - an open-source, **self hosted budget app** or the managed version of the same ledger model
 - a [budget app without bank linking](/blog/budget-app-without-bank-linking/)
@@ -214,4 +214,4 @@ Some households will reasonably keep both: Rocket Money for connected-account an
 
 This comparison is educational, not personalized financial advice. Verify current prices, service eligibility, security terms, tax treatment, and account-closing consequences for your own situation before moving money or deleting data.
 
-The safest decision is not a dramatic switch. [Open Expense Budget Tracker](https://app.expense-budget-tracker.com/) beside Rocket Money, move one closed period, and keep both the old workflows and the source evidence intact until the numbers agree.
+The safest decision is not a dramatic switch. [Open Nentaf](https://app.nentaf.com/) beside Rocket Money, move one closed period, and keep both the old workflows and the source evidence intact until the numbers agree.

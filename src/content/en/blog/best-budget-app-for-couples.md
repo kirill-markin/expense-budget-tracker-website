@@ -1,6 +1,6 @@
 ---
 title: "Best Budget App for Couples in 2026: 5 Options Compared"
-description: "Compare Expense Budget Tracker, YNAB, Monarch, Goodbudget, and Honeydue by shared access, bank linking, privacy, and multi-currency support."
+description: "Compare Nentaf, YNAB, Monarch, Goodbudget, and Honeydue by shared access, bank linking, privacy, and multi-currency support."
 date: "2026-03-15"
 updated: "2026-09-07"
 image: "/blog/best-budget-app-for-couples-v2.png"
@@ -23,7 +23,7 @@ That ordinary setup makes choosing the **best budget app for couples** surprisin
 
 ## The short answer
 
-- **Expense Budget Tracker** fits couples who want a manual or agent-assisted shared ledger, native multi-currency records, and a self-hosting option without native bank sync.
+- **Nentaf** fits couples who want a manual or agent-assisted shared ledger, native multi-currency records, and a self-hosting option without native bank sync.
 - **YNAB** fits couples who want a detailed spending-plan method, separate logins, and the option to share specific plans—with an important visibility exception for the group manager.
 - **Monarch** fits a household that wants separate logins, connected accounts, one shared dashboard, and one shared budget, and is comfortable with every household member seeing every account and transaction.
 - **Goodbudget** fits couples who prefer envelope budgeting and can accept one shared Household login. Bank sync is optional.
@@ -35,7 +35,7 @@ There is no honest universal winner. If you need a **budget app for couples with
 
 | App | Collaboration and login | Bank-data approach | Visibility boundary | Budgeting model | Other supported fit signals |
 |---|---|---|---|---|---|
-| [Expense Budget Tracker](/features/) | Invited members work in a shared workspace | No native bank sync; enter transactions manually or use an agent to process reviewed statement data | The workspace is the shared data boundary; the product docs do not describe per-account private views inside it | Monthly planned-versus-actual budget plus an account ledger and first-class transfers | Native-currency transactions and reporting; hosted MCP; Agent API; self-hosting |
+| [Nentaf](/features/) | Invited members work in a shared workspace | No native bank sync; enter transactions manually or use an agent to process reviewed statement data | The workspace is the shared data boundary; the product docs do not describe per-account private views inside it | Monthly planned-versus-actual budget plus an account ledger and first-class transfers | Native-currency transactions and reporting; hosted MCP; Agent API; self-hosting |
 | [YNAB](https://support.ynab.com/en_us/ynab-together-B1nS78Cki) | YNAB Together gives separate logins to as many as six people total; people with access can edit a shared plan | Direct Import is optional for select US, Canadian, UK, and EU banks; file import is available elsewhere | A shared plan exposes its accounts and transactions to its members; the group manager can access every member's plans | Spending plans built around assigning money jobs | One currency per spending plan |
 | [Monarch](https://help.monarch.com/hc/en-us/articles/20926382202004-Monarch-for-Couples) | Separate logins under one household subscription; members use one dashboard and budget | Household members can add connected accounts and transactions to the shared space | Every household member can see all accounts and transactions; ownership labels and filters are organizational, not privacy controls | One shared household budget, with ownership filters across accounts, transactions, reports, and cash flow | The official pages reviewed here do not establish multi-currency, self-hosting, or agent support |
 | [Goodbudget](https://goodbudget.com/help/mobile-apps/share-budget-w-partner/) | Both partners use the same Household username or email and password; both can edit | Optional Premium bank sync through Plaid; manual entry and bank-file upload remain available | The Household login and its budget are shared | Envelope budgeting | The official pages reviewed here do not establish multi-currency, self-hosting, or agent support |
@@ -45,9 +45,9 @@ There is no honest universal winner. If you need a **budget app for couples with
 
 ## What each option is actually best at
 
-### Expense Budget Tracker: a shared ledger without passive bank sync
+### Nentaf: a shared ledger without passive bank sync
 
-Expense Budget Tracker is the unusual option in this list. It has no native bank connection quietly pulling new transactions in the background. Both partners can work in a shared workspace, but data arrives through deliberate web entry or an agent-assisted workflow.
+Nentaf is the unusual option in this list. It has no native bank connection quietly pulling new transactions in the background. Both partners can work in a shared workspace, but data arrives through deliberate web entry or an agent-assisted workflow.
 
 Its model combines a household ledger with budget planning rather than focusing on bill settlement:
 
@@ -111,7 +111,7 @@ List what each partner should see:
 - personal transaction details;
 - shared and personal budget categories.
 
-Then compare the list with the app's real visibility rules. A filter called “mine” is not necessarily privacy. Monarch says this directly. YNAB sharing works at the plan level, with extra visibility for the group manager. Honeydue offers per-account choices. Expense Budget Tracker and Goodbudget treat the selected workspace or Household as shared.
+Then compare the list with the app's real visibility rules. A filter called “mine” is not necessarily privacy. Monarch says this directly. YNAB sharing works at the plan level, with extra visibility for the group manager. Honeydue offers per-account choices. Nentaf and Goodbudget treat the selected workspace or Household as shared.
 
 ### 2. Enter one rent payment
 
@@ -131,7 +131,7 @@ Partner A records the rent. Partner B corrects the category, adds a note, or upd
 
 Enter a real-looking EUR, GBP, or other foreign-currency purchase and answer three questions: Is the original amount preserved? Which exchange rate and date drive the report? Can the couple see both the native balance and the household reporting total?
 
-Expense Budget Tracker documents native-currency storage and conversion at report time. YNAB documents one currency per spending plan. Do not assume the other products behave either way without checking. The [multi-currency budgeting guide](/blog/multi-currency-budgeting-for-expats/) gives a longer test for cross-border households.
+Nentaf documents native-currency storage and conversion at report time. YNAB documents one currency per spending plan. Do not assume the other products behave either way without checking. The [multi-currency budgeting guide](/blog/multi-currency-budgeting-for-expats/) gives a longer test for cross-border households.
 
 ### 6. Test the exit before the honeymoon ends
 
@@ -143,6 +143,6 @@ This is also the right moment to trace where the data goes. “No bank linking�
 
 The best budget app for couples is the one whose sharing model matches your agreement before the first account is connected.
 
-Choose Expense Budget Tracker for a deliberate shared ledger, transfers, multi-currency reporting, agent workflows, and self-hosting. Choose YNAB for an active spending plan shared through separate logins. Choose Monarch for a connected, fully visible household dashboard. Choose Goodbudget for shared envelopes and an optional manual workflow. Choose Honeydue when selective account visibility is the deciding requirement.
+Choose Nentaf for a deliberate shared ledger, transfers, multi-currency reporting, agent workflows, and self-hosting. Choose YNAB for an active spending plan shared through separate logins. Choose Monarch for a connected, fully visible household dashboard. Choose Goodbudget for shared envelopes and an optional manual workflow. Choose Honeydue when selective account visibility is the deciding requirement.
 
 Then run the rent-and-reimbursement test. One fake month will tell you more than a long feature page—and expose the exact mistake that makes shared budgets stop matching real life.

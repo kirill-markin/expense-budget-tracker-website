@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_ID: Omit<PageContent, "locale"> & { readonly 
         {
           title: "API Agen",
           description:
-            "Jalur tersendiri untuk agen CLI dan klien HTTP langsung. Mulai dari GET https://api.expense-budget-tracker.com/v1/, lalu gunakan API Agen dengan autentikasi ApiKey untuk menjalankan SQL terbatas. Akses ini menerapkan RLS sepenuhnya, mendukung pemilihan ruang kerja, membatasi frekuensi permintaan, dan dapat diaudit.",
+            "Jalur tersendiri untuk agen CLI dan klien HTTP langsung. Mulai dari GET https://api.nentaf.com/v1/, lalu gunakan API Agen dengan autentikasi ApiKey untuk menjalankan SQL terbatas. Akses ini menerapkan RLS sepenuhnya, mendukung pemilihan ruang kerja, membatasi frekuensi permintaan, dan dapat diaudit.",
         },
         {
           title: "Server MCP Terkelola",
           description:
-            "Klien MCP jarak jauh yang mendukung OAuth dapat terhubung ke https://mcp.expense-budget-tracker.com/mcp dan membaca data keuangan Anda dengan cakupan akses wajib expenses:read. Untuk menambah, mengubah, atau menghapus data, klien perlu meminta cakupan opsional expenses:write, yang akan ditampilkan di layar persetujuan OAuth.",
+            "Klien MCP jarak jauh yang mendukung OAuth dapat terhubung ke https://mcp.nentaf.com/mcp dan membaca data keuangan Anda dengan cakupan akses wajib expenses:read. Untuk menambah, mengubah, atau menghapus data, klien perlu meminta cakupan opsional expenses:write, yang akan ditampilkan di layar persetujuan OAuth.",
         },
         {
           title: "Obrolan AI",

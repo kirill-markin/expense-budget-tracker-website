@@ -5,9 +5,9 @@ description: راهنمای راه‌اندازی عامل‌ها و مرجع SQ
 
 ## نمای کلی
 
-Expense Budget Tracker برای دسترسی ماشینی یک API عمومی در این نشانی ارائه می‌کند:
+Nentaf برای دسترسی ماشینی یک API عمومی در این نشانی ارائه می‌کند:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 از همین API می‌توان به دو روش استفاده کرد:
 
@@ -16,13 +16,13 @@ Expense Budget Tracker برای دسترسی ماشینی یک API عمومی د
 
 همهٔ درخواست‌ها زیر همان قواعد Row Level Security در Postgres اجرا می‌شوند که برنامهٔ وب هم از آن‌ها پیروی می‌کند.
 
-اگر کلاینت شما از MCP پشتیبانی می‌کند، از [اتصال‌دهندهٔ MCP](/fa/docs/mcp-connector/) میزبانی‌شده در `https://mcp.expense-budget-tracker.com/mcp` استفاده کنید و آن را با OAuth در مرورگر مجاز کنید. این صفحه اتصال جداگانه از طریق Agent API و قرارداد HTTP مستقیم با `ApiKey` بلندمدت را توضیح می‌دهد.
+اگر کلاینت شما از MCP پشتیبانی می‌کند، از [اتصال‌دهندهٔ MCP](/fa/docs/mcp-connector/) میزبانی‌شده در `https://mcp.nentaf.com/mcp` استفاده کنید و آن را با OAuth در مرورگر مجاز کنید. این صفحه اتصال جداگانه از طریق Agent API و قرارداد HTTP مستقیم با `ApiKey` بلندمدت را توضیح می‌دهد.
 
 ## کشف، کد منبع و شِمای زمان اجرا
 
 نقطه شروع اینجاست:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 پاسخ سند کشف API به عامل‌ها می‌گوید احراز هویت را چگونه آغاز کنند و بعد از آن کدام مسیرها را فراخوانی کنند. این پاسخ همچنین به README و کد منبع پیاده‌سازی پیوند می‌دهد. API این مسیرها را ارائه می‌کند:
 
@@ -37,20 +37,20 @@ Expense Budget Tracker برای دسترسی ماشینی یک API عمومی د
 
 ### فرایند احراز هویت
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. اقدام `send_code` و `bootstrapUrl` بازگردانده‌شده را بخوانید
-3. ایمیل کاربر را با `POST` به `https://auth.expense-budget-tracker.com/api/agent/send-code` بفرستید
+3. ایمیل کاربر را با `POST` به `https://auth.nentaf.com/api/agent/send-code` بفرستید
 4. `otpSessionToken` را دریافت کنید
 5. از کاربر بخواهید کد ۸ رقمیِ ارسال‌شده به ایمیل را وارد کند
-6. `code`، `otpSessionToken` و `label` را با `POST` به `https://auth.expense-budget-tracker.com/api/agent/verify-code` بفرستید
+6. `code`، `otpSessionToken` و `label` را با `POST` به `https://auth.nentaf.com/api/agent/verify-code` بفرستید
 7. یک `ApiKey` بلندمدت دریافت کنید
 8. این کلید را بیرون از حافظهٔ گفت‌وگو ذخیره کنید
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. در صورت نیاز با `POST https://api.expense-budget-tracker.com/v1/workspaces` یک فضای کاری بسازید
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. داده‌ها را با `POST https://api.expense-budget-tracker.com/v1/sql/query` بخوانید و نوشتن‌های تأییدشده را با `POST https://api.expense-budget-tracker.com/v1/sql/execute` ارسال کنید
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. در صورت نیاز با `POST https://api.nentaf.com/v1/workspaces` یک فضای کاری بسازید
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. داده‌ها را با `POST https://api.nentaf.com/v1/sql/query` بخوانید و نوشتن‌های تأییدشده را با `POST https://api.nentaf.com/v1/sql/execute` ارسال کنید
 
 ### هدر احراز هویت
 
@@ -74,7 +74,7 @@ Expense Budget Tracker برای دسترسی ماشینی یک API عمومی د
 کلید را در هدر احراز هویت `ApiKey` بفرستید:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

@@ -62,9 +62,9 @@ keywords:
 
 如果数据散在不同地方，先导入进来。这一步用真实交易记录来做，会比靠记忆去拼这个月轻松得多：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
-如果你想看更完整的诊断流程，可以接着读[2026 年如何做支出审计](https://expense-budget-tracker.com/zh/blog/how-to-do-a-spending-audit/)。那篇更偏复盘，这篇的区别在于：**预算重置**不只是问钱花到哪里了，还要决定下个月该怎么恢复。
+如果你想看更完整的诊断流程，可以接着读[2026 年如何做支出审计](https://nentaf.com/zh/blog/how-to-do-a-spending-audit/)。那篇更偏复盘，这篇的区别在于：**预算重置**不只是问钱花到哪里了，还要决定下个月该怎么恢复。
 
 ## 把一次性失误和持续漏钱点分开
 
@@ -115,7 +115,7 @@ keywords:
 
 如果你口中的“缓冲”其实是应急金，也要把这件事说清楚。为了处理普通超支去动用应急资金，有时确实没办法，但它应该被当成一次明确的取舍，而不是悄悄拿来收拾残局：
 
-- [2026 年如何追踪应急金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪应急金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
 
 我觉得这是一套**预算超支后如何重置**里最干净的一条规则：超支要么由真实现金覆盖，要么在计划里缩小别的地方，要么就老老实实承认它已经变成债务压力。
 
@@ -147,7 +147,7 @@ keywords:
 
 这种情况可以直接看这篇配套文章：
 
-- [2026 年如何为可变支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-variable-expenses/)
+- [2026 年如何为可变支出做预算](https://nentaf.com/zh/blog/how-to-budget-variable-expenses/)
 
 一次**月度预算重置**的重点，不是把每个分类都收得更紧，而是让这些分类说真话。
 
@@ -187,13 +187,13 @@ keywords:
 
 如果你接下来更想解决的是“怎么让糟糕月份不再一路连锁反应”，那下一篇最适合看这个：
 
-- [2026 年如何让预算领先一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何让预算领先一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
 
 那篇重点在建立缓冲。这一篇重点在挨了一下之后，怎么把下个月先稳住。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合用来跑一套**预算重置**流程，因为这个产品已经把那些真正会影响恢复判断的部件放在一起了：
+[Nentaf](https://nentaf.com/zh/) 很适合用来跑一套**预算重置**流程，因为这个产品已经把那些真正会影响恢复判断的部件放在一起了：
 
 - 月度预算网格，可以直接看到每个分类的计划值和实际值
 - 账户余额视图，让预算和真实现金位置保持连贯

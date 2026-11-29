@@ -97,8 +97,8 @@ keywords:
 
 اگر زمان‌بندی خود درآمد هم نامنظم است، این مقاله‌های همراه هم مناسب‌اند:
 
-- [چطور در ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-irregular-income/)
-- [چطور در ۲۰۲۶ برای حقوق‌های دو‌هفته‌یک‌بار بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-biweekly-paychecks/)
+- [چطور در ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-irregular-income/)
+- [چطور در ۲۰۲۶ برای حقوق‌های دو‌هفته‌یک‌بار بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-biweekly-paychecks/)
 
 ## مانده‌حساب حقیقت است؛ برنامهٔ دسته‌بندی فقط تفسیر آن است
 
@@ -155,8 +155,8 @@ keywords:
 
 اگر می‌خواهید بدانید این حاشیهٔ امن نسبت به هدف‌های دیگر کجا می‌نشیند، این مقاله‌ها کمک می‌کنند:
 
-- [چطور در ۲۰۲۶ صندوق اضطراری‌تان را دنبال کنید](https://expense-budget-tracker.com/fa/blog/how-to-track-your-emergency-fund/)
-- [چطور در ۲۰۲۶ بازپرداخت بدهی کارت اعتباری را دنبال کنید](https://expense-budget-tracker.com/fa/blog/how-to-track-credit-card-debt-payoff/)
+- [چطور در ۲۰۲۶ صندوق اضطراری‌تان را دنبال کنید](https://nentaf.com/fa/blog/how-to-track-your-emergency-fund/)
+- [چطور در ۲۰۲۶ بازپرداخت بدهی کارت اعتباری را دنبال کنید](https://nentaf.com/fa/blog/how-to-track-credit-card-debt-payoff/)
 
 ## یک قانون مفید این است: «اول بعدی را پوشش بده، بعد تصمیم بگیر»
 
@@ -196,9 +196,9 @@ keywords:
 
 هدف کمال نیست. هدف حذف بداهه‌پردازیِ وحشت‌زده‌ای است که معمولاً یک هفتهٔ بد را گران‌تر می‌کند.
 
-## چرا Expense Budget Tracker از بیشتر اپ‌های بودجه برای این سناریو مناسب‌تر است
+## چرا Nentaf از بیشتر اپ‌های بودجه برای این سناریو مناسب‌تر است
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای یک **اپ بودجهٔ حقوق‌به‌حقوق** انتخاب خوبی است، چون محصول از قبل همان چیزهایی را پوشش می‌دهد که این مدل زندگی دردناک می‌کند:
+[Nentaf](https://nentaf.com/fa/) برای یک **اپ بودجهٔ حقوق‌به‌حقوق** انتخاب خوبی است، چون محصول از قبل همان چیزهایی را پوشش می‌دهد که این مدل زندگی دردناک می‌کند:
 
 - برنامه‌ریزی بودجهٔ ماهانه با ماه‌های آینده
 - مانده‌حساب واقعی در چند حساب
@@ -231,7 +231,7 @@ keywords:
 
 اگر این همان مشکلی است که می‌خواهید حل کنید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [قابلیت‌ها را ببینید](https://expense-budget-tracker.com/fa/features/)
-- [اپ را باز کنید](https://app.expense-budget-tracker.com/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [قابلیت‌ها را ببینید](https://nentaf.com/fa/features/)
+- [اپ را باز کنید](https://app.nentaf.com/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)

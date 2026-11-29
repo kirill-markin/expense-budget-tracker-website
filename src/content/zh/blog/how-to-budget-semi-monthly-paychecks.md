@@ -174,7 +174,7 @@ keywords:
 
 如果你现在的核心难点主要是到期日压力，这篇配套文章会更贴切：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## 较长的那个发薪间隔，通常才是半月预算真正出问题的地方
 
@@ -219,7 +219,7 @@ keywords:
 
 如果多账户才是你眼下更头疼的问题，这篇更适合作为配套阅读：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## 一旦未来月份不再像“可有可无”，半月发薪就会容易很多
 
@@ -244,11 +244,11 @@ keywords:
 
 如果你真正想解决的是“提前一个月”的规划问题，也建议接着看这篇：
 
-- [2026 年如何让预算提前一个月](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)
+- [2026 年如何让预算提前一个月](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)
 
-## 为什么 Expense Budget Tracker 比只围绕工资日做设计的工具更适合半月预算
+## 为什么 Nentaf 比只围绕工资日做设计的工具更适合半月预算
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合处理**如何为半月发薪做预算**，因为这个产品本来就覆盖了这种场景最容易混乱的部分：
+[Nentaf](https://nentaf.com/zh/) 很适合处理**如何为半月发薪做预算**，因为这个产品本来就覆盖了这种场景最容易混乱的部分：
 
 - 按月分类，而不是只按工资分桶
 - 跨账户查看真实余额
@@ -278,7 +278,7 @@ keywords:
 
 如果这正是你想解决的问题，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能](https://expense-budget-tracker.com/zh/features/)
-- [打开应用](https://app.expense-budget-tracker.com/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能](https://nentaf.com/zh/features/)
+- [打开应用](https://app.nentaf.com/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

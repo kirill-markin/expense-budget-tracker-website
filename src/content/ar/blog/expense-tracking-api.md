@@ -20,7 +20,7 @@ keywords:
 
 لا يكفي أن يملك العميل البرمجي نقطة نهاية تتيح الكتابة. بل يحتاج إلى تسلسل عمل واضح: اكتشاف العقد الحالي، والمصادقة، واختيار مساحة العمل الصحيحة، وفحص المخطط، وقراءة البيانات الموجودة، وطلب موافقة المستخدم على تغيير محدد، وتجربة عملية كتابة صغيرة تمثّل البيانات الفعلية، ثم المتابعة في دفعات مدروسة، وتسوية النتيجة.
 
-فيما يلي طريقة بناء سير العمل هذا باستخدام واجهة SQL المقيّدة في Expense Budget Tracker.
+فيما يلي طريقة بناء سير العمل هذا باستخدام واجهة SQL المقيّدة في Nentaf.
 
 ![عامل تحويلة سكة حديد يختبر المسار بعربة واحدة قبل أن تتبعها دفعة قصيرة من العربات.](/blog/expense-tracking-api.png)
 
@@ -44,17 +44,17 @@ keywords:
 - تسجّل بنود الميزانية ما كنت تنوي فعله أو ما تخطط له الآن.
 - تقارن التقارير بينهما؛ لذلك يجب ألّا تدمجهما عملية الاستيراد.
 
-تعتمد [مزايا جدول الميزانية وتتبع الأرصدة](/ar/features/) في Expense Budget Tracker على هذا الفصل. ويجب على عميل API الحفاظ عليه أيضًا.
+تعتمد [مزايا جدول الميزانية وتتبع الأرصدة](/ar/features/) في Nentaf على هذا الفصل. ويجب على عميل API الحفاظ عليه أيضًا.
 
 ## ابدأ بالعقد المنشور حاليًا
 
-نقطة الدخول العامة هي [وثيقة اكتشاف Expense Budget Tracker](https://api.expense-budget-tracker.com/v1/). تصف الوثيقة مسار المصادقة الحالي، وتوجّه العملاء إلى مخطط قاعدة البيانات أثناء التشغيل، وتربط بالتنفيذ مفتوح المصدر، وتخبر البرنامج النصي أو الوكيل بما يجب استدعاؤه بعد ذلك.
+نقطة الدخول العامة هي [وثيقة اكتشاف Nentaf](https://api.nentaf.com/v1/). تصف الوثيقة مسار المصادقة الحالي، وتوجّه العملاء إلى مخطط قاعدة البيانات أثناء التشغيل، وتربط بالتنفيذ مفتوح المصدر، وتخبر البرنامج النصي أو الوكيل بما يجب استدعاؤه بعد ذلك.
 
 تعامل مع هذه الاستجابات المباشرة على أنها العقد المعتمد. فقد تصبح قائمة علاقات محفوظة أو مثال شيفرة قديم غير صالح، مع أنه ما يزال يبدو مقنعًا تمامًا.
 
 تسلسل الإعداد الحالي هو:
 
-1. حمّل `GET https://api.expense-budget-tracker.com/v1/`.
+1. حمّل `GET https://api.nentaf.com/v1/`.
 2. أرسل بريد المستخدم الإلكتروني إلى العنوان الذي تعرضه الاستجابة في `bootstrapUrl`.
 3. اطلب الرمز المكوّن من 8 أرقام والمرسل عبر البريد الإلكتروني، ثم اتبع إجراء التحقق الذي تعرضه الاستجابة.
 4. احفظ `ApiKey` طويل الأمد خارج ذاكرة الدردشة.
@@ -71,7 +71,7 @@ keywords:
 
 ```bash
 curl --fail --silent --show-error \
-  https://api.expense-budget-tracker.com/v1/
+  https://api.nentaf.com/v1/
 ```
 
 بعد التحقق، احتفظ بالمفتاح الذي تعيده الخدمة في مخزن أسرار معتمد أو في متغير بيئة محلي. استخدم قيمة نائبة واضحة في الوثائق والبرامج النصية؛ فلا فائدة من مفتاح وهمي يبدو حقيقيًا.
@@ -85,7 +85,7 @@ export EXPENSE_BUDGET_TRACKER_API_KEY="<paste-returned-key-here>"
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/me
+  https://api.nentaf.com/v1/me
 ```
 
 ### اجعل اختيار مساحة العمل صريحًا
@@ -95,7 +95,7 @@ curl --fail --silent --show-error \
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/workspaces
+  https://api.nentaf.com/v1/workspaces
 ```
 
 ```bash
@@ -104,7 +104,7 @@ export EXPENSE_BUDGET_TRACKER_WORKSPACE_ID="<workspace-id-from-list>"
 curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  "https://api.expense-budget-tracker.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
+  "https://api.nentaf.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
 ```
 
 بعد هذا الاختيار، يمكن لطلبات `/v1/sql` اللاحقة الاستغناء عن `X-Workspace-Id`. وتظل الترويسة متاحة لتجاوز الاختيار في طلب واحد. تعامل معها على أنها تبديل مقصود، لا وسيلة مريحة مخفية داخل دالة مساعدة: فأسهل طريقة لوضع بيانات صحيحة في المكان الخطأ هي إخفاء سياق مساحة العمل.
@@ -116,7 +116,7 @@ curl --fail --silent --show-error \
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/schema
+  https://api.nentaf.com/v1/schema
 ```
 
 اقرأ الاستجابة كاملة قبل توليد SQL. تحقّق من:
@@ -151,7 +151,7 @@ curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
   -H "Content-Type: application/json" \
-  https://api.expense-budget-tracker.com/v1/sql \
+  https://api.nentaf.com/v1/sql \
   -d '{"sql":"SELECT * FROM accounts LIMIT 10"}'
 ```
 
@@ -237,7 +237,7 @@ curl --fail --silent --show-error \
 
 يناسب البرنامج النصي الذي ينفّذ قواعد ثابتة تنسيق CSV واحدًا ومستقرًا. أما وكيل الذكاء الاصطناعي، فيفيد عندما تتطلب ملفات PDF أو لقطات الشاشة أو أوصاف التجار غير المتسقة أو قرارات التصنيف قدرًا من التفسير. وفي الحالتين، يجب اتباع تسلسل الاكتشاف والموافقة والتسوية نفسه.
 
-لا يوفر Expense Budget Tracker ربطًا تلقائيًا بالحسابات البنكية. أنت تقدم كشف حساب أو ملف تصدير أو لقطة شاشة أو أي بيانات مصدر أخرى، ثم يعمل البرنامج النصي أو الوكيل انطلاقًا من تلك المدخلات. يشرح [دليل استيراد الكشوف البنكية](/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/) ودليل [إعداد الميزانية من دون ربط الحساب البنكي](/ar/blog/budget-app-without-bank-linking/) سير العمل هذا بمزيد من التفصيل.
+لا يوفر Nentaf ربطًا تلقائيًا بالحسابات البنكية. أنت تقدم كشف حساب أو ملف تصدير أو لقطة شاشة أو أي بيانات مصدر أخرى، ثم يعمل البرنامج النصي أو الوكيل انطلاقًا من تلك المدخلات. يشرح [دليل استيراد الكشوف البنكية](/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/) ودليل [إعداد الميزانية من دون ربط الحساب البنكي](/ar/blog/budget-app-without-bank-linking/) سير العمل هذا بمزيد من التفصيل.
 
 تفيد وثيقة الاكتشاف الوكلاء بوجه خاص: إذ يستطيع Claude Code أو Codex أو أي أداة أخرى قادرة على استخدام HTTP أن تبدأ بعنوان URL واحد وتتبع الإجراءات التي تعيدها الخدمة. ويظل المستخدم مسؤولًا عن تقديم رمز البريد الإلكتروني، والموافقة على عمليات الكتابة، والاحتفاظ بـ `ApiKey` خارج ذاكرة الدردشة.
 

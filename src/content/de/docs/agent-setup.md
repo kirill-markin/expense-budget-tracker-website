@@ -7,17 +7,17 @@ description: Gib Claude Code, Codex oder OpenClaw eine Discovery-URL. Der Agent 
 
 Teile genau diese URL.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Dieser Endpunkt liefert das maßgebliche öffentliche Discovery-Dokument für KI-Agenten. Es beschreibt, wie der Agent die Anmeldung einleitet, welche Endpunkte er anschließend aufruft, welches Authentifizierungsverfahren er danach nutzt und wo er das aktuelle Schema und den offenen Quellcode findet.
 
-Diese Anleitung zeigt, wie Terminal-Agenten und HTTP-Clients direkten Zugang zur Agent-API einrichten. Wenn dein Client MCP unterstützt, nutze den gehosteten [MCP-Konnektor](/de/docs/mcp-connector/). Er verbindet sich mit `https://mcp.expense-budget-tracker.com/mcp` und holt deine Freigabe über OAuth im Browser ein. Dafür braucht er keinen ApiKey.
+Diese Anleitung zeigt, wie Terminal-Agenten und HTTP-Clients direkten Zugang zur Agent-API einrichten. Wenn dein Client MCP unterstützt, nutze den gehosteten [MCP-Konnektor](/de/docs/mcp-connector/). Er verbindet sich mit `https://mcp.nentaf.com/mcp` und holt deine Freigabe über OAuth im Browser ein. Dafür braucht er keinen ApiKey.
 
 ## Was du tust
 
 1. Öffne Claude Code, Codex, OpenClaw oder einen anderen Agenten, der HTTP-Anfragen stellen kann.
-2. Bitte den Agenten, sich über `https://api.expense-budget-tracker.com/v1/` mit Expense Budget Tracker zu verbinden.
-3. Wenn der Agent nach einer E-Mail-Adresse fragt, gib die Adresse an, die du bei Expense Budget Tracker verwendest.
+2. Bitte den Agenten, sich über `https://api.nentaf.com/v1/` mit Nentaf zu verbinden.
+3. Wenn der Agent nach einer E-Mail-Adresse fragt, gib die Adresse an, die du bei Nentaf verwendest.
 4. Schau im Posteingang nach dem 8-stelligen Bestätigungscode.
 5. Gib den Code an den Agenten weiter.
 6. Lass den Agenten den erhaltenen ApiKey außerhalb des Chats speichern. Fahre dann mit dem Import, der Abfrage oder deiner Budgetplanung fort.
@@ -28,20 +28,20 @@ Sobald der Bestätigungscode aus der E-Mail geprüft ist, richtet der Agent sein
 
 So läuft die Einrichtung ab.
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Die Discovery-Antwort lesen und den zurückgegebenen Aktionen folgen. Die nächsten Schritte nicht fest im Client hinterlegen.
 3. Die E-Mail-Adresse des Nutzers per `POST` an die zurückgegebene `bootstrapUrl` senden
 4. `otpSessionToken` und die Aktion `verify_code` entgegennehmen
 5. Den Nutzer nach dem 8-stelligen Bestätigungscode aus der E-Mail fragen
-6. `code`, `otpSessionToken` und eine Verbindungsbezeichnung als `label` per `POST` an `https://auth.expense-budget-tracker.com/api/agent/verify-code` senden
+6. `code`, `otpSessionToken` und eine Verbindungsbezeichnung als `label` per `POST` an `https://auth.nentaf.com/api/agent/verify-code` senden
 7. Einen neuen `ApiKey` entgegennehmen
 8. Den Schlüssel außerhalb des Chats speichern, vorzugsweise als `EXPENSE_BUDGET_TRACKER_API_KEY`
-9. `GET https://api.expense-budget-tracker.com/v1/me` mit `Authorization: ApiKey <key>` aufrufen
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
+9. `GET https://api.nentaf.com/v1/me` mit `Authorization: ApiKey <key>` aufrufen
+10. `GET https://api.nentaf.com/v1/workspaces`
 11. Bei Bedarf mit `POST /v1/workspaces` einen Arbeitsbereich anlegen
 12. Mit `POST /v1/workspaces/{workspaceId}/select` einen Standardarbeitsbereich speichern
-13. Die zulässigen Relationen mit `GET https://api.expense-budget-tracker.com/v1/schema` prüfen
-14. Mit `POST https://api.expense-budget-tracker.com/v1/sql/query` Daten abfragen und freigegebene Änderungen per `POST https://api.expense-budget-tracker.com/v1/sql/execute` senden
+13. Die zulässigen Relationen mit `GET https://api.nentaf.com/v1/schema` prüfen
+14. Mit `POST https://api.nentaf.com/v1/sql/query` Daten abfragen und freigegebene Änderungen per `POST https://api.nentaf.com/v1/sql/execute` senden
 
 Der Agent wählt den Arbeitsbereich explizit aus. Mit `POST /v1/workspaces/{workspaceId}/select` speichert der Server ihn für den jeweiligen API-Schlüssel. Danach können Aufrufe von `/v1/sql/query` und `/v1/sql/execute` den Header `X-Workspace-Id` weglassen. Gib `X-Workspace-Id` an, wenn du den gespeicherten Arbeitsbereich für eine einzelne Anfrage überschreiben willst. Der Kompatibilitätsendpunkt `POST /v1/sql` ist atomaren Skripten mit mehreren Anweisungen vorbehalten. Für gewöhnliche Lese- und Schreibvorgänge nutze die jeweiligen einzelnen Endpunkte.
 
@@ -64,7 +64,7 @@ Verwende bei authentifizierten Anfragen diese Header.
 Rufe zuerst den Discovery-Endpunkt auf.
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 Folge dann den Aktionen, die der Server zurückgibt. Wenn die Discovery-Antwort die nächsten Schritte vorgibt, verwende diese Angaben.
@@ -81,21 +81,21 @@ Speichere nach `verify-code` den zurückgegebenen `ApiKey` sicher. Lade dann die
 ### Claude Code
 
 ```text
-Connect to Expense Budget Tracker using https://api.expense-budget-tracker.com/v1/.
+Connect to Nentaf using https://api.nentaf.com/v1/.
 Use my account email when needed, ask me for the 8-digit code, save the returned ApiKey outside chat memory, then import my latest bank statement from ~/Downloads.
 ```
 
 ### Codex
 
 ```text
-Use https://api.expense-budget-tracker.com/v1/ to connect to my Expense Budget Tracker account.
+Use https://api.nentaf.com/v1/ to connect to my Nentaf account.
 Ask for my email, wait for the email code, save the key, inspect /schema, and then show my latest transactions.
 ```
 
 ### OpenClaw
 
 ```text
-Connect yourself to Expense Budget Tracker through https://api.expense-budget-tracker.com/v1/.
+Connect yourself to Nentaf through https://api.nentaf.com/v1/.
 After login, list my workspaces, save one as the default for this key, and import the new CSV I uploaded.
 ```
 

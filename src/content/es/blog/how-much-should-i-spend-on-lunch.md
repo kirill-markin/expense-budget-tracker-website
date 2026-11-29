@@ -226,7 +226,7 @@ Un almuerzo proporcionado por la empresa que no te cuesta nada reduce lo que deb
 
 Una asignación fija en efectivo para comidas es diferente de ambas. Presupuesta a partir del importe que llegue realmente a tu cuenta después de su tratamiento en nómina y consulta la política de la empresa antes de asumir que cada comida, asignación o reembolso tiene el mismo efecto fiscal. En Estados Unidos, la [Publicación 15-B del IRS para 2026](https://www.irs.gov/publications/p15b) describe las condiciones en las que determinadas comidas proporcionadas por la empresa pueden excluirse del salario. Es una guía para empresas, no una resolución aplicable a cualquier acuerdo para almuerzos. Consulta la documentación de tu empresa o de nóminas para conocer tu caso; otros países aplican reglas diferentes.
 
-Expense Budget Tracker no se conecta automáticamente al sistema de gestión de gastos de una empresa, una cafetería o un servicio de entrega. Registra los movimientos que quieras que refleje el presupuesto.
+Nentaf no se conecta automáticamente al sistema de gestión de gastos de una empresa, una cafetería o un servicio de entrega. Registra los movimientos que quieras que refleje el presupuesto.
 
 ## Revisa la rutina después de cuatro semanas
 
@@ -269,7 +269,7 @@ Sube el límite solo cuando el flujo de caja general pueda sostenerlo y el patr�
 
 ## Sigue el plan sin convertir el almuerzo en un segundo trabajo
 
-[Expense Budget Tracker](/es/features/) puede mantener una categoría mensual de almuerzos con importes previstos y reales junto a los apuntes del libro mayor y los saldos de las cuentas que muestran lo que ocurrió de verdad. Las transferencias entre tus propias cuentas registradas siguen siendo transferencias, y un espacio de trabajo compartido puede mantener visible la categoría cuando más de una persona paga con el mismo presupuesto del hogar.
+[Nentaf](/es/features/) puede mantener una categoría mensual de almuerzos con importes previstos y reales junto a los apuntes del libro mayor y los saldos de las cuentas que muestran lo que ocurrió de verdad. Las transferencias entre tus propias cuentas registradas siguen siendo transferencias, y un espacio de trabajo compartido puede mantener visible la categoría cuando más de una persona paga con el mismo presupuesto del hogar.
 
 Una configuración sencilla basta:
 

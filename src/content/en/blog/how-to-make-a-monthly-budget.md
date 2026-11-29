@@ -225,9 +225,9 @@ At month-end:
 
 If the calendar has already started, begin with today's balances and the obligations still ahead. You do not need to pretend the month is starting over. [How to Start a Budget in the Middle of the Month in 2026](/blog/how-to-start-a-budget-in-the-middle-of-the-month/) explains the full setup.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker's features](/features/) support this workflow without deciding the budget for you. The monthly grid keeps planned amounts, actual amounts, and gaps together by category. Running account balances come from the ledger, transfers between owned accounts are first-class records, and dashboards help you inspect spending and balance changes.
+[Nentaf's features](/features/) support this workflow without deciding the budget for you. The monthly grid keeps planned amounts, actual amounts, and gaps together by category. Running account balances come from the ledger, transfers between owned accounts are first-class records, and dashboards help you inspect spending and balance changes.
 
 You can enter and categorize transactions through the web app. The documented [agent setup workflow](/docs/agent-setup/) can import bank statement exports, categorize entries, and verify ledger balances against the bank. This explicit process does not rely on automatic bank sync.
 

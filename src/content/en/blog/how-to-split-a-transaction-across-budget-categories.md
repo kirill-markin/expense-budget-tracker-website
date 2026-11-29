@@ -82,7 +82,7 @@ Return to the original $84 example. A split must replace its category allocation
 
 Your budgeting tool may show one payment with category lines underneath, or several linked entries. Either way, account totals must count the payment once. Keeping a full $84 expense alongside three additional expenses totaling $84 records $168.
 
-Expense Budget Tracker represents a split as several ledger rows sharing one `event_id`. For this single-card purchase, all three use the same account and currency, each with its own category. Spending amounts are negative:
+Nentaf represents a split as several ledger rows sharing one `event_id`. For this single-card purchase, all three use the same account and currency, each with its own category. Spending amounts are negative:
 
 | Category | Ledger amount | Kind |
 | --- | ---: | --- |
@@ -95,13 +95,13 @@ These three rows account for the entire purchase. If a single −84.00 row alrea
 
 The preview should identify the workspace, account, currency, existing entry, category amounts, shared event reference, and final signed sum. After the changes, read the rows back and verify that this purchase still totals exactly −84.00 on the account.
 
-Expense Budget Tracker has no native receipt scanner and doesn't store receipt images. You can supply a receipt to a suitable AI client and review its interpretation through the [receipt-to-ledger workflow](/blog/ai-receipt-scanner-expense-tracker/). Keep the original separately if you'll need it for a return.
+Nentaf has no native receipt scanner and doesn't store receipt images. You can supply a receipt to a suitable AI client and review its interpretation through the [receipt-to-ledger workflow](/blog/ai-receipt-scanner-expense-tracker/). Keep the original separately if you'll need it for a return.
 
 ## A partial return goes back to its category
 
 Suppose you return the socks from the original receipt and the card receives $8.64: the $8 price plus its $0.64 tax. Keep the original purchase and record the posted refund separately in Clothing.
 
-In Expense Budget Tracker, that refund is a **positive 8.64 USD `spend` row** on the receiving account, dated when the credit posts. Give the refund its own event reference and keep a note linking it to the original purchase and returned socks.
+In Nentaf, that refund is a **positive 8.64 USD `spend` row** on the receiving account, dated when the credit posts. Give the refund its own event reference and keep a note linking it to the original purchase and returned socks.
 
 Clothing now nets to $25.92 of spending: $34.56 minus $8.64. Groceries and Household stay unchanged. Across the purchase and refund, the account movement is −$75.36. The original $84 payment remains available to match against its statement line.
 
@@ -113,7 +113,7 @@ The bank statement still contains one −$84 payment. None of the three category
 
 Compare the statement payment with the **sum of the linked purchase rows**, then check account, currency, date, merchant, and available source references. Keep the later refund separate from that purchase match. If the evidence confirms the same payment, mark it as already recorded in the import plan instead of inserting another expense.
 
-Ask for this comparison explicitly when an agent prepares an import; Expense Budget Tracker doesn't automatically match these payments for you. The [bank statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) explains the broader workflow.
+Ask for this comparison explicitly when an agent prepares an import; Nentaf doesn't automatically match these payments for you. The [bank statement import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) explains the broader workflow.
 
 ## If the receipt is missing
 

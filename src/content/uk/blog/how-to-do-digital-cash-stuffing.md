@@ -208,7 +208,7 @@ keywords:
 
 Якщо хочете глибше розібрати саме цей шар, допоможе ось цей текст:
 
-- [Як відстежувати накопичення на великі витрати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
+- [Як відстежувати накопичення на великі витрати у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
 
 ## Цифровий конвертний бюджет не вимагає підключення банку
 
@@ -227,7 +227,7 @@ keywords:
 
 Якщо головна причина вашого інтересу тут у приватності, почніть також із цього:
 
-- [Застосунок для бюджету без підключення банку у 2026 році](https://expense-budget-tracker.com/uk/blog/budget-app-without-bank-linking/)
+- [Застосунок для бюджету без підключення банку у 2026 році](https://nentaf.com/uk/blog/budget-app-without-bank-linking/)
 
 ## Фізичний і цифровий конвертний бюджет
 
@@ -239,9 +239,9 @@ keywords:
 
 Саме тому, на мою думку, інтерес до застосунків для конвертного бюджету не зникає. Люди хочуть психологічної сили конвертів без необхідності носити скрізь готівку, ніби надворі знову 2004 рік.
 
-## Де тут місце Expense Budget Tracker
+## Де тут місце Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для цифрового конвертного бюджету, бо вже підтримує ключові частини, на яких тримається ця система:
+[Nentaf](https://nentaf.com/uk/) добре підходить для цифрового конвертного бюджету, бо вже підтримує ключові частини, на яких тримається ця система:
 
 - щомісячний бюджет за категоріями
 - реальні залишки на всіх рахунках
@@ -254,7 +254,7 @@ keywords:
 
 Якщо вам насамперед потрібна допомога саме з поверненням транзакцій назад у бюджет, ось корисний матеріал:
 
-- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://nentaf.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## Як краще про це думати
 
@@ -278,7 +278,7 @@ keywords:
 
 Якщо саме цього ви й хочете, почніть тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Прочитати гайд із самостійного розгортання](https://expense-budget-tracker.com/uk/docs/self-hosting/)
-- [Прочитати документацію API](https://expense-budget-tracker.com/uk/docs/api/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Прочитати гайд із самостійного розгортання](https://nentaf.com/uk/docs/self-hosting/)
+- [Прочитати документацію API](https://nentaf.com/uk/docs/api/)
 - [Подивитися код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

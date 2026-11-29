@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_DE = {
   locale: "de",
-  title: "Expense Budget Tracker – Open Source für deine Finanzen",
+  title: "Nentaf – Open Source für deine Finanzen",
   description:
     "Open-Source-App für Ausgaben und Budgets mit mehreren Währungen, Finanz-Dashboards, einem gehosteten MCP-Server und einer Agent-API.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_DE = {
         "Verwalte deine Finanzen mit einer Open-Source-App für mehrere Währungen, Budgetplanung und Finanz-Dashboards. Gib Claude Code, Codex oder OpenClaw zur Einrichtung den Link zum Discovery-Endpunkt der API und bestätige den Code aus deiner E-Mail. Den Rest übernimmt der Agent.",
       primaryLink: {
         label: "Jetzt starten",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "Auf GitHub ansehen",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_DE = {
       },
       hintText: "Für die Verbindung zum gehosteten MCP-Server brauchst du einen MCP-Client mit OAuth-Unterstützung.",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_DE = {
         {
           title: "MCP und Agent-API",
           description:
-            "Verbinde einen OAuth-fähigen MCP-Client mit dem gehosteten MCP-Server. Für den Lesezugriff auf Finanzdaten braucht er expenses:read. Der Client kann zusätzlich expenses:write anfordern. Diese Berechtigung erscheint bei der OAuth-Freigabe und ist nötig, um Daten anzulegen, zu ändern oder zu löschen. Für CLI-Agenten oder direkten HTTP-Zugriff rufst du zuerst GET https://api.expense-budget-tracker.com/v1/ auf und nutzt dann die Agent-API mit einem ApiKey.",
+            "Verbinde einen OAuth-fähigen MCP-Client mit dem gehosteten MCP-Server. Für den Lesezugriff auf Finanzdaten braucht er expenses:read. Der Client kann zusätzlich expenses:write anfordern. Diese Berechtigung erscheint bei der OAuth-Freigabe und ist nötig, um Daten anzulegen, zu ändern oder zu löschen. Für CLI-Agenten oder direkten HTTP-Zugriff rufst du zuerst GET https://api.nentaf.com/v1/ auf und nutzt dann die Agent-API mit einem ApiKey.",
         },
         {
           title: "Getrennte Arbeitsbereiche",

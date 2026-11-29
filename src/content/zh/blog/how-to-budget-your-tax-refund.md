@@ -87,7 +87,7 @@ keywords:
 
 这个顺序看起来没有“把全部退税都砸向债务”那么痛快。但它更能防止下一次维修、自付额，或账单时间点错位，把整套安排重新打散。
 
-如果你正在犹豫该优先还债还是优先保留现金保护层，可以接着读[2026 年先还债还是先建立紧急备用金：额外现金怎么分，才不会把自己变得更脆弱](https://expense-budget-tracker.com/zh/blog/pay-off-debt-or-build-emergency-fund-first/)。
+如果你正在犹豫该优先还债还是优先保留现金保护层，可以接着读[2026 年先还债还是先建立紧急备用金：额外现金怎么分，才不会把自己变得更脆弱](https://nentaf.com/zh/blog/pay-off-debt-or-build-emergency-fund-first/)。
 
 ## 如果退税是推进资金，就让它承担更少但更大的任务
 
@@ -138,7 +138,7 @@ keywords:
 
 而是真正的紧急用现金。
 
-如果你想把紧急现金和其他储蓄目标分得更清楚，适合接着读的是[2026 年如何追踪紧急备用金：把真正的安全现金和专项预留金、信用卡浮账分开](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)。
+如果你想把紧急现金和其他储蓄目标分得更清楚，适合接着读的是[2026 年如何追踪紧急备用金：把真正的安全现金和专项预留金、信用卡浮账分开](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)。
 
 ### 3. 高利率债务偿还
 
@@ -146,7 +146,7 @@ keywords:
 
 但前提仍然是，这个月本身已经足够稳定。如果活期账户还很脆弱，一笔看起来很果断的还债操作，往往很快又会被重新刷回来。
 
-如果日常开销仍然在靠信用卡撑到下一次发薪，先读[2026 年如何摆脱信用卡账期周转：别再让下个月的钱替上个月的消费买单](https://expense-budget-tracker.com/zh/blog/how-to-get-off-the-credit-card-float/)，再决定是否要把退税拿去做激进还债。
+如果日常开销仍然在靠信用卡撑到下一次发薪，先读[2026 年如何摆脱信用卡账期周转：别再让下个月的钱替上个月的消费买单](https://nentaf.com/zh/blog/how-to-get-off-the-credit-card-float/)，再决定是否要把退税拿去做激进还债。
 
 ### 4. 已知的即将到来的支出
 
@@ -161,7 +161,7 @@ keywords:
 - 你已经预期到的医疗支出
 - 你已经看得到的房屋或车辆维护费用
 
-这也是为什么，退税和[2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)很搭。退税可以先给那些以后总会被叫成“意外”的分类打底。
+这也是为什么，退税和[2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)很搭。退税可以先给那些以后总会被叫成“意外”的分类打底。
 
 ### 5. 一小笔明确的改善生活金额
 
@@ -223,11 +223,11 @@ keywords:
 
 这和“把钱留在活期账户里，希望它自己撑到最后，碰巧达到同样效果”完全不是一回事。
 
-如果真正痛的地方就在这里，下一篇最值得读的是[2026 年如何把预算提前一个月：建立一个月缓冲，而不是把预算写成幻想小说](https://expense-budget-tracker.com/zh/blog/how-to-get-a-month-ahead/)。
+如果真正痛的地方就在这里，下一篇最值得读的是[2026 年如何把预算提前一个月：建立一个月缓冲，而不是把预算写成幻想小说](https://nentaf.com/zh/blog/how-to-get-a-month-ahead/)。
 
-## Expense Budget Tracker 在这里能起什么作用
+## Nentaf 在这里能起什么作用
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 在这种场景里很好用，因为一笔退税通常会同时影响系统里的好几个部分：
+[Nentaf](https://nentaf.com/zh/) 在这种场景里很好用，因为一笔退税通常会同时影响系统里的好几个部分：
 
 - 有一笔新收入到账
 - 有些钱会留在活期账户里

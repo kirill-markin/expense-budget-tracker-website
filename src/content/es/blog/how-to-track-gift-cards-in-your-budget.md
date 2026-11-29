@@ -68,7 +68,7 @@ Una tarjeta comprada para regalársela a otra persona es un gasto en regalos. Ex
 
 Supongamos que empiezas con $1.000 en la cuenta corriente y sin saldo en tarjetas de regalo. Eliges el método de cuentas para una tarjeta de un comercio que permite recargas. Todos los importes siguientes están en USD, sin comisiones ni otros movimientos.
 
-Expense Budget Tracker usa importes con signo en el libro mayor. Las compras son asientos `spend` negativos; los reembolsos que revierten compras son asientos `spend` positivos. Una transferencia entre cuentas registradas tiene un asiento `transfer` negativo en la cuenta de origen y otro positivo por el mismo importe en la cuenta de destino.
+Nentaf usa importes con signo en el libro mayor. Las compras son asientos `spend` negativos; los reembolsos que revierten compras son asientos `spend` positivos. Una transferencia entre cuentas registradas tiene un asiento `transfer` negativo en la cuenta de origen y otro positivo por el mismo importe en la cuenta de destino.
 
 | Movimiento | Cuenta y asiento del libro mayor con signo | Saldo de la tarjeta de regalo |
 | --- | --- | ---: |
@@ -111,7 +111,7 @@ Los $15 restantes en la tarjeta del comercio pueden reducir el dinero que necesi
 
 ## Prepara el registro manual
 
-En [Expense Budget Tracker](/features/), registra cada tarjeta o saldo a favor en una tienda como una cuenta normal, asígnale un nombre y usa los asientos del libro mayor anteriores. Este método no requiere un tipo especial de cuenta para tarjetas de regalo. Un nombre como «Tarjeta de regalo de Tienda de Hogar» tampoco excluye automáticamente su saldo del dinero disponible para facturas; mantén esa distinción en tu propia planificación.
+En [Nentaf](/features/), registra cada tarjeta o saldo a favor en una tienda como una cuenta normal, asígnale un nombre y usa los asientos del libro mayor anteriores. Este método no requiere un tipo especial de cuenta para tarjetas de regalo. Un nombre como «Tarjeta de regalo de Tienda de Hogar» tampoco excluye automáticamente su saldo del dinero disponible para facturas; mantén esa distinción en tu propia planificación.
 
 Registra cada movimiento en su fecha real y conserva una referencia al recibo. Después de las compras y los reembolsos, compara el saldo del libro mayor con el saldo confirmado por el comercio. Revisa los pagos combinados, los usos de la tarjeta que falten y los asientos duplicados antes de ajustar el saldo. La [guía de conciliación](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) explica cómo contrastar cada cuenta con sus justificantes.
 

@@ -35,7 +35,7 @@ Then choose where the app and database run:
 
 | Storage | What it means | What it does not mean |
 |---|---|---|
-| Hosted | Entered financial data is stored by Expense Budget Tracker in AWS RDS (Postgres) | Manual entry is still hosted, even without a bank link |
+| Hosted | Entered financial data is stored by Nentaf in AWS RDS (Postgres) | Manual entry is still hosted, even without a bank link |
 | Self-hosted | You operate the app and Postgres database on infrastructure you control | It does not make a separate AI client or provider local |
 
 Self-hosting can still use manual entry. Likewise, using an external AI agent is a separate choice from where the application database lives. This distinction matters more than any broad claim that one setup is simply “private.”
@@ -79,12 +79,12 @@ The typing is also the control. You can recognize that a credit card payment is 
 
 ## A statement import should begin as a draft
 
-Expense Budget Tracker has no automatic bank sync and no browser statement-upload flow. File-assisted imports use a capable terminal AI agent with explicit access to the local statement file, plus the separate direct Agent API.
+Nentaf has no automatic bank sync and no browser statement-upload flow. File-assisted imports use a capable terminal AI agent with explicit access to the local statement file, plus the separate direct Agent API.
 
 A careful import looks like this:
 
 1. Export a CSV, PDF, or other statement file from the bank and save it locally.
-2. Connect the terminal agent starting at `GET https://api.expense-budget-tracker.com/v1/`, following [AI Agent Setup](/docs/agent-setup/).
+2. Connect the terminal agent starting at `GET https://api.nentaf.com/v1/`, following [AI Agent Setup](/docs/agent-setup/).
 3. Complete the email OTP flow. The returned long-lived `ApiKey` should be stored securely outside chat memory.
 4. Have the agent inspect `/v1/schema`, select the intended workspace, and query the same account and date range before preparing changes.
 5. Ask for a draft with the target account, currency, period, row count, categories, and possible duplicates. Do not insert yet.
@@ -180,9 +180,9 @@ No-bank-link budgeting works better as a regular close than as a yearly cleanup.
 
 This cadence makes an **expense tracker without bank sync** dependable without pretending it is automatic.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-Expense Budget Tracker is built around a structured ledger without automatic bank sync. The web app supports manual entry, balances, categories, transfers, budgets, and multiple currencies. Technical users can connect a terminal agent through the direct Agent API, inspect the exposed schema, and review restricted reads and writes before importing a statement.
+Nentaf is built around a structured ledger without automatic bank sync. The web app supports manual entry, balances, categories, transfers, budgets, and multiple currencies. Technical users can connect a terminal agent through the direct Agent API, inspect the exposed schema, and review restricted reads and writes before importing a statement.
 
 The limitations are part of the choice:
 
@@ -194,11 +194,11 @@ The limitations are part of the choice:
 - hosted financial data is stored in the managed AWS RDS (Postgres) service
 - self-hosting adds responsibility for deployment, updates, the database, and backups
 
-If that tradeoff fits, open the [hosted app](https://app.expense-budget-tracker.com/) or follow [Getting Started](/docs/getting-started/). Begin with one account and one closed period. Make the balance match, check the categories separately, and expand only after that first period is trustworthy.
+If that tradeoff fits, open the [hosted app](https://app.nentaf.com/) or follow [Getting Started](/docs/getting-started/). Begin with one account and one closed period. Make the balance match, check the categories separately, and expand only after that first period is trustworthy.
 
 ## Frequently asked questions
 
-### Can I use Expense Budget Tracker without connecting a bank account?
+### Can I use Nentaf without connecting a bank account?
 
 Yes. The web app supports manual transaction entry and has no automatic bank sync. You can also use a capable terminal AI agent to read a statement and send approved records through the direct Agent API.
 

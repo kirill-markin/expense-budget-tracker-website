@@ -5,9 +5,9 @@ description: Agent onboarding and SQL API reference for programmatic access to y
 
 ## Overview
 
-Expense Budget Tracker exposes one public machine API at:
+Nentaf exposes one public machine API at:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 You can use that same surface in two ways:
 
@@ -16,13 +16,13 @@ You can use that same surface in two ways:
 
 All requests use the same Postgres Row Level Security enforcement as the web app.
 
-If your client speaks MCP, use the hosted [MCP connector](/docs/mcp-connector/) at `https://mcp.expense-budget-tracker.com/mcp` and authorize it through browser OAuth. This page covers the separate Agent API onboarding and direct HTTP contract that use a long-lived `ApiKey`.
+If your client speaks MCP, use the hosted [MCP connector](/docs/mcp-connector/) at `https://mcp.nentaf.com/mcp` and authorize it through browser OAuth. This page covers the separate Agent API onboarding and direct HTTP contract that use a long-lived `ApiKey`.
 
 ## Discovery, source, and runtime schema
 
 Start here:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 The discovery response tells agents how to bootstrap auth and what to call next. It also links to the README and implementation source. The API exposes:
 
@@ -37,20 +37,20 @@ If you want Claude Code, Codex, OpenClaw, or another agent to connect itself, st
 
 ### Auth flow
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Read the returned `send_code` action and `bootstrapUrl`
-3. `POST` the user email to `https://auth.expense-budget-tracker.com/api/agent/send-code`
+3. `POST` the user email to `https://auth.nentaf.com/api/agent/send-code`
 4. Receive `otpSessionToken`
 5. Ask the user for the 8-digit code from email
-6. `POST` `code`, `otpSessionToken`, and `label` to `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. `POST` `code`, `otpSessionToken`, and `label` to `https://auth.nentaf.com/api/agent/verify-code`
 7. Receive a long-lived `ApiKey`
 8. Save that key outside chat memory
-9. `GET https://api.expense-budget-tracker.com/v1/me`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
-11. Optionally `POST https://api.expense-budget-tracker.com/v1/workspaces` to create a workspace
-12. `POST https://api.expense-budget-tracker.com/v1/workspaces/{workspaceId}/select`
-13. `GET https://api.expense-budget-tracker.com/v1/schema`
-14. Read with `POST https://api.expense-budget-tracker.com/v1/sql/query` and send approved writes with `POST https://api.expense-budget-tracker.com/v1/sql/execute`
+9. `GET https://api.nentaf.com/v1/me`
+10. `GET https://api.nentaf.com/v1/workspaces`
+11. Optionally `POST https://api.nentaf.com/v1/workspaces` to create a workspace
+12. `POST https://api.nentaf.com/v1/workspaces/{workspaceId}/select`
+13. `GET https://api.nentaf.com/v1/schema`
+14. Read with `POST https://api.nentaf.com/v1/sql/query` and send approved writes with `POST https://api.nentaf.com/v1/sql/execute`
 
 ### Auth header
 
@@ -74,7 +74,7 @@ Scripts, cron jobs, dashboards, and custom apps can call the same API directly o
 Pass the key as an ApiKey auth header:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql/query \
+curl -X POST https://api.nentaf.com/v1/sql/query \
   -H "Authorization: ApiKey ebta_your_key_here" \
   -H "X-Workspace-Id: workspace-id" \
   -H "Content-Type: application/json" \

@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { marketingMediaManifest } from "./src/lib/marketingMedia";
+import { APP_ORIGIN, AUTH_ORIGIN, SITE_NAME, SITE_URL } from "./src/lib/site";
 
 const mediaHosts = [...new Set(marketingMediaManifest.map(({ url }) => new URL(url).hostname))];
 if (mediaHosts.length !== 1 || mediaHosts[0] !== "kisawtnsjrjeautf.public.blob.vercel-storage.com") {
@@ -25,10 +26,10 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   env: {
-    SITE_URL: "https://expense-budget-tracker.com/",
-    SITE_NAME: "Expense Budget Tracker",
-    APP_URL: "https://app.expense-budget-tracker.com",
-    AUTH_URL: "https://auth.expense-budget-tracker.com",
+    SITE_URL: `${SITE_URL}/`,
+    SITE_NAME,
+    APP_URL: APP_ORIGIN,
+    AUTH_URL: AUTH_ORIGIN,
   },
   compiler: {
     removeConsole:

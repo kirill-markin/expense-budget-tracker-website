@@ -7,11 +7,11 @@ description: Registriere dich für die Cloud-Version oder richte in wenigen Minu
 
 Am schnellsten startest du mit der verwalteten Cloud-Version.
 
-1. Öffne [app.expense-budget-tracker.com](https://app.expense-budget-tracker.com)
+1. Öffne [app.nentaf.com](https://app.nentaf.com)
 2. Registriere dich mit deiner E-Mail-Adresse und dem Bestätigungscode aus der E-Mail. Die Anmeldung läuft ohne Passwort.
 3. Erfasse deine Ausgaben in der Web-App
-4. Wenn dein Client MCP unterstützt, füge `https://mcp.expense-budget-tracker.com/mcp` hinzu und autorisiere den Zugriff im Browser
-5. Terminal-Agenten und direkte HTTP-Clients beginnen mit `GET https://api.expense-budget-tracker.com/v1/`
+4. Wenn dein Client MCP unterstützt, füge `https://mcp.nentaf.com/mcp` hinzu und autorisiere den Zugriff im Browser
+5. Terminal-Agenten und direkte HTTP-Clients beginnen mit `GET https://api.nentaf.com/v1/`
 
 Du musst weder etwas installieren noch einen Server einrichten. Postgres trennt die Daten der Arbeitsbereiche durch Zugriffsschutz auf Zeilenebene.
 
@@ -19,9 +19,9 @@ Du musst weder etwas installieren noch einen Server einrichten. Postgres trennt 
 
 Dasselbe Cloud-Benutzerkonto gilt für die Web-App, MCP und die Agent-API.
 
-- Die Weboberfläche unter `https://app.expense-budget-tracker.com`
-- Den gehosteten [MCP-Konnektor](/de/docs/mcp-connector/) unter `https://mcp.expense-budget-tracker.com/mcp` mit OAuth-Autorisierung im Browser
-- Die [Einrichtung der Agent-API](/de/docs/agent-setup/) über `GET https://api.expense-budget-tracker.com/v1/`, anschließend direkte HTTP-Anfragen mit `Authorization: ApiKey <key>`
+- Die Weboberfläche unter `https://app.nentaf.com`
+- Den gehosteten [MCP-Konnektor](/de/docs/mcp-connector/) unter `https://mcp.nentaf.com/mcp` mit OAuth-Autorisierung im Browser
+- Die [Einrichtung der Agent-API](/de/docs/agent-setup/) über `GET https://api.nentaf.com/v1/`, anschließend direkte HTTP-Anfragen mit `Authorization: ApiKey <key>`
 
 ## Selbst hosten
 

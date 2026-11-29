@@ -208,7 +208,7 @@ keywords:
 
 אם אתם רוצים להעמיק דווקא בחלק הזה, המאמר המשלים הזה מתאים מאוד:
 
-- [איך לעקוב אחרי קרנות ייעוד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות ייעוד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## לא צריך חיבור לבנק כדי לנהל מעטפות דיגיטליות
 
@@ -227,7 +227,7 @@ keywords:
 
 אם זווית הפרטיות היא הסיבה המרכזית שבגללה אתם בודקים את זה, התחילו גם כאן:
 
-- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://expense-budget-tracker.com/he/blog/budget-app-without-bank-linking/)
+- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://nentaf.com/he/blog/budget-app-without-bank-linking/)
 
 ## מעטפות מזומן מול מעטפות דיגיטליות
 
@@ -239,9 +239,9 @@ keywords:
 
 לכן אני חושב שהחיפוש אחרי פתרון כזה רק ממשיך לגדול. אנשים רוצים את הכוח הפסיכולוגי של שיטת המעטפות בלי להסתובב עם מזומן כאילו השנה היא 2004.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**תקציב מעטפות בלי מזומן** כי המוצר כבר תומך בדיוק בחלקים שהשיטה הזאת צריכה:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**תקציב מעטפות בלי מזומן** כי המוצר כבר תומך בדיוק בחלקים שהשיטה הזאת צריכה:
 
 - תקציב חודשי מבוסס קטגוריות
 - יתרות אמיתיות על פני כמה חשבונות
@@ -254,7 +254,7 @@ keywords:
 
 אם מה שאתם צריכים בעיקר הוא להחזיר תנועות אמת לתוך התקציב, המאמר הזה נכנס יותר לעומק:
 
-- [איך לייבא דפי חשבון בנקאיים למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנקאיים למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## הדרך הטובה יותר לחשוב על זה
 
@@ -278,7 +278,7 @@ keywords:
 
 אם זה מה שאתם מחפשים, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [קראו את מדריך האירוח העצמי](https://expense-budget-tracker.com/he/docs/self-hosting/)
-- [קראו את תיעוד ה-API](https://expense-budget-tracker.com/he/docs/api/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [קראו את מדריך האירוח העצמי](https://nentaf.com/he/docs/self-hosting/)
+- [קראו את תיעוד ה-API](https://nentaf.com/he/docs/api/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)

@@ -7,17 +7,17 @@ description: Gửi URL khám phá API cho Claude Code, Codex hoặc OpenClaw. T�
 
 Hãy gửi đúng URL này.
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Điểm cuối này cung cấp tài liệu khám phá API công khai chính thức cho các tác nhân AI. Tài liệu hướng dẫn tác nhân cách bắt đầu xác thực, gọi điểm cuối nào tiếp theo và dùng cơ chế xác thực nào sau đó. Tài liệu cũng chỉ nơi tìm lược đồ đang dùng và mã nguồn mở triển khai API.
 
-Hướng dẫn này dành cho tác nhân chạy qua dòng lệnh và ứng dụng khách HTTP cần thiết lập kết nối trực tiếp qua Agent API. Nếu ứng dụng khách hỗ trợ MCP, hãy dùng [trình kết nối MCP](/vi/docs/mcp-connector/) do dịch vụ vận hành. Ứng dụng khách kết nối tới `https://mcp.expense-budget-tracker.com/mcp` rồi mở trình duyệt để bạn cấp quyền qua OAuth mà không cần thực hiện quy trình cấp ApiKey này.
+Hướng dẫn này dành cho tác nhân chạy qua dòng lệnh và ứng dụng khách HTTP cần thiết lập kết nối trực tiếp qua Agent API. Nếu ứng dụng khách hỗ trợ MCP, hãy dùng [trình kết nối MCP](/vi/docs/mcp-connector/) do dịch vụ vận hành. Ứng dụng khách kết nối tới `https://mcp.nentaf.com/mcp` rồi mở trình duyệt để bạn cấp quyền qua OAuth mà không cần thực hiện quy trình cấp ApiKey này.
 
 ## Các bước dành cho người dùng
 
 1. Mở Claude Code, Codex, OpenClaw hoặc tác nhân khác có thể gửi yêu cầu HTTP.
-2. Yêu cầu tác nhân kết nối với Expense Budget Tracker qua `https://api.expense-budget-tracker.com/v1/`.
-3. Khi tác nhân hỏi địa chỉ email, hãy cung cấp email bạn dùng cho Expense Budget Tracker.
+2. Yêu cầu tác nhân kết nối với Nentaf qua `https://api.nentaf.com/v1/`.
+3. Khi tác nhân hỏi địa chỉ email, hãy cung cấp email bạn dùng cho Nentaf.
 4. Kiểm tra hộp thư đến để lấy mã xác minh 8 chữ số.
 5. Gửi lại mã đó cho tác nhân.
 6. Để tác nhân lưu ApiKey nhận được bên ngoài bộ nhớ cuộc trò chuyện, rồi tiếp tục nhập dữ liệu, truy vấn hoặc lập ngân sách.
@@ -28,20 +28,20 @@ Bạn không cần sao chép và dán khóa khi đăng nhập. Sau khi mã gửi
 
 Thực hiện lần lượt các bước sau.
 
-1. `GET https://api.expense-budget-tracker.com/v1/`
+1. `GET https://api.nentaf.com/v1/`
 2. Đọc phản hồi từ điểm cuối khám phá API và làm theo các thao tác được chỉ dẫn để tránh cố định sẵn các bước tiếp theo
 3. Dùng `POST` để gửi email của người dùng tới `bootstrapUrl` được trả về
 4. Nhận `otpSessionToken` và hành động `verify_code`
 5. Hỏi người dùng mã xác minh 8 chữ số trong email
-6. Dùng `POST` để gửi `code`, `otpSessionToken` và `label` của kết nối tới `https://auth.expense-budget-tracker.com/api/agent/verify-code`
+6. Dùng `POST` để gửi `code`, `otpSessionToken` và `label` của kết nối tới `https://auth.nentaf.com/api/agent/verify-code`
 7. Nhận `ApiKey` mới
 8. Lưu khóa bên ngoài bộ nhớ cuộc trò chuyện, ưu tiên tên `EXPENSE_BUDGET_TRACKER_API_KEY`
-9. `GET https://api.expense-budget-tracker.com/v1/me` với `Authorization: ApiKey <key>`
-10. `GET https://api.expense-budget-tracker.com/v1/workspaces`
+9. `GET https://api.nentaf.com/v1/me` với `Authorization: ApiKey <key>`
+10. `GET https://api.nentaf.com/v1/workspaces`
 11. Nếu cần, tạo không gian làm việc bằng `POST /v1/workspaces`
 12. Lưu không gian làm việc mặc định bằng `POST /v1/workspaces/{workspaceId}/select`
-13. Kiểm tra các quan hệ được phép truy cập bằng `GET https://api.expense-budget-tracker.com/v1/schema`
-14. Đọc dữ liệu qua `POST https://api.expense-budget-tracker.com/v1/sql/query` và gửi thao tác ghi đã được chấp thuận qua `POST https://api.expense-budget-tracker.com/v1/sql/execute`
+13. Kiểm tra các quan hệ được phép truy cập bằng `GET https://api.nentaf.com/v1/schema`
+14. Đọc dữ liệu qua `POST https://api.nentaf.com/v1/sql/query` và gửi thao tác ghi đã được chấp thuận qua `POST https://api.nentaf.com/v1/sql/execute`
 
 Tác nhân chỉ định không gian làm việc và máy chủ lưu lựa chọn đó. Sau `POST /v1/workspaces/{workspaceId}/select`, không gian làm việc được lưu cho khóa API đó, nên các lệnh gọi `/v1/sql/query` và `/v1/sql/execute` sau này có thể bỏ qua `X-Workspace-Id`. Bạn vẫn có thể gửi `X-Workspace-Id` để chọn không gian làm việc khác cho một yêu cầu cụ thể. Điểm cuối tương thích `POST /v1/sql` chỉ dành cho tập lệnh gồm nhiều câu lệnh cần chạy trong cùng một giao dịch nguyên tử. Các thao tác đọc hoặc ghi thông thường dùng điểm cuối riêng.
 
@@ -64,7 +64,7 @@ Dùng các header HTTP sau để gửi yêu cầu có xác thực.
 Hãy bắt đầu bằng lệnh sau.
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 Sau đó làm theo chỉ dẫn trong phản hồi của máy chủ. Nếu tài liệu khám phá API đã chỉ rõ các bước tiếp theo, hãy dùng thông tin đó và tránh ghi cứng các bước.
@@ -81,21 +81,21 @@ Sau `verify-code`, hãy lưu `ApiKey` nhận được ở nơi an toàn. Sau đ�
 ### Claude Code
 
 ```text
-Connect to Expense Budget Tracker using https://api.expense-budget-tracker.com/v1/.
+Connect to Nentaf using https://api.nentaf.com/v1/.
 Use my account email when needed, ask me for the 8-digit code, save the returned ApiKey outside chat memory, then import my latest bank statement from ~/Downloads.
 ```
 
 ### Codex
 
 ```text
-Use https://api.expense-budget-tracker.com/v1/ to connect to my Expense Budget Tracker account.
+Use https://api.nentaf.com/v1/ to connect to my Nentaf account.
 Ask for my email, wait for the email code, save the key, inspect /schema, and then show my latest transactions.
 ```
 
 ### OpenClaw
 
 ```text
-Connect yourself to Expense Budget Tracker through https://api.expense-budget-tracker.com/v1/.
+Connect yourself to Nentaf through https://api.nentaf.com/v1/.
 After login, list my workspaces, save one as the default for this key, and import the new CSV I uploaded.
 ```
 

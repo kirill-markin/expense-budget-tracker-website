@@ -1,6 +1,6 @@
 ---
 title: "2026 年如何通过 MCP 将 Claude 接入记账工具"
-description: "通过远程 MCP 连接器将 Claude 或 Claude Desktop 接入 Expense Budget Tracker，分别控制读写权限，并在每次修改后重新查询验证结果。"
+description: "通过远程 MCP 连接器将 Claude 或 Claude Desktop 接入 Nentaf，分别控制读写权限，并在每次修改后重新查询验证结果。"
 date: "2026-08-17"
 image: "/blog/claude-expense-tracker-mcp-connector.png"
 keywords:
@@ -16,10 +16,10 @@ Claude 与你的记账工具进行第一次对话时，越平淡越安全：先�
 
 这个看似不起眼的开场很重要，因为之后你可能会允许同一个连接器修改财务数据。安全使用的关键，是把读取和写入权限分开、明确指定工作区，并在每次修改后重新检查结果。
 
-Expense Budget Tracker 正是为这套流程提供了托管的远程 MCP 连接器：
+Nentaf 正是为这套流程提供了托管的远程 MCP 连接器：
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
 把这个 URL 添加到 Claude，完成浏览器中的 OAuth 授权，Claude 就能通过四个职责明确的工具操作记账系统。你不需要终端、API 密钥，也不需要本地 MCP 配置文件。
@@ -28,12 +28,12 @@ https://mcp.expense-budget-tracker.com/mcp
 
 ## 这是连接器流程，不是 Claude Code API 流程
 
-Expense Budget Tracker 提供两种机器访问方式，两者的凭据很容易混淆。
+Nentaf 提供两种机器访问方式，两者的凭据很容易混淆。
 
 | | 远程 MCP 连接器 | 直接 Agent API |
 |---|---|---|
 | 适用场景 | Claude 和 Claude Desktop 对话 | Claude Code、Codex、脚本及其他终端代理 |
-| 起始 URL | `https://mcp.expense-budget-tracker.com/mcp` | `https://api.expense-budget-tracker.com/v1/` |
+| 起始 URL | `https://mcp.nentaf.com/mcp` | `https://api.nentaf.com/v1/` |
 | 身份验证 | 浏览器 OAuth | 长期有效的 `ApiKey` |
 | 接口 | MCP 工具 | HTTP 端点 |
 | 凭据 | 由 MCP 客户端保存的 OAuth 访问令牌和刷新令牌 | 保存在聊天记录之外的 ApiKey |
@@ -42,7 +42,7 @@ MCP 端点不接受直接 API 使用的 `ApiKey`，直接 API 也不能把这把
 
 如果你想从 Claude 网页版或桌面应用接入记账工具，请继续阅读本指南。如果你的任务是“读取我电脑上的这份 CSV”，则应改用[如何用 Claude Code 追踪支出并管理预算](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code/)中的终端流程。更完整的 [AI 记账工具设置指南](/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)介绍了 Claude Code、Codex 和 OpenClaw 如何通过直接 API 接入。
 
-## 在 Claude 中添加 Expense Budget Tracker 连接器
+## 在 Claude 中添加 Nentaf 连接器
 
 Claude 个人账户目前的入口是 **Customize > Connectors > Add custom connector**。Anthropic 会在[远程 MCP 自定义连接器指南](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)中更新界面和账户相关说明。
 
@@ -52,17 +52,17 @@ Claude 个人账户目前的入口是 **Customize > Connectors > Add custom conn
 
 1. 前往 **Customize > Connectors**。
 2. 点击 **+** 按钮，选择 **Add custom connector**。
-3. 将连接器命名为 `Expense Budget Tracker`。
-4. 在远程 MCP 服务器 URL 中输入 `https://mcp.expense-budget-tracker.com/mcp`。
+3. 将连接器命名为 `Nentaf`。
+4. 在远程 MCP 服务器 URL 中输入 `https://mcp.nentaf.com/mcp`。
 5. 点击 **Add**。
 
-Advanced 设置中的 OAuth Client ID 和 Client Secret 都不需要填写。Expense Budget Tracker 授权服务器支持公共 OAuth 客户端的动态注册，不会使用客户端密钥。
+Advanced 设置中的 OAuth Client ID 和 Client Secret 都不需要填写。Nentaf 授权服务器支持公共 OAuth 客户端的动态注册，不会使用客户端密钥。
 
 如果使用 Team 或 Enterprise 账户，必须先由 Owner 或 Primary Owner 为组织添加自定义连接器。之后，每位成员再用自己的账户完成连接，而且只能访问该登录用户有权使用的工作区。
 
 ### 2. 连接并批准 OAuth 权限
 
-点击新连接器旁的 **Connect**。Claude 会按照 MCP 授权发现流程，在浏览器中打开 Expense Budget Tracker 的登录页面。登录后，仔细检查它请求的权限。
+点击新连接器旁的 **Connect**。Claude 会按照 MCP 授权发现流程，在浏览器中打开 Nentaf 的登录页面。登录后，仔细检查它请求的权限。
 
 两个 scope 分工不同：
 
@@ -75,7 +75,7 @@ Advanced 设置中的 OAuth Client ID 和 Client Secret 都不需要填写。Exp
 
 ### 3. 在当前对话中启用连接器
 
-添加连接器并不代表 Claude 会在每次聊天中自动使用它。打开对话里的 **+** 菜单，选择 **Connectors**，再为当前聊天启用 Expense Budget Tracker。
+添加连接器并不代表 Claude 会在每次聊天中自动使用它。打开对话里的 **+** 菜单，选择 **Connectors**，再为当前聊天启用 Nentaf。
 
 这种按对话控制的开关很适合财务数据。平时不需要访问账务时保持关闭，等到专门处理预算时再打开。
 
@@ -83,7 +83,7 @@ Advanced 设置中的 OAuth Client ID 和 Client Secret 都不需要填写。Exp
 
 这些步骤不需要手动执行，但了解整个流程，有助于在连接失败时准确定位问题。
 
-托管连接器会在 `https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp` 发布受保护资源元数据。该文档再把 Claude 指向 `https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server` 上的授权服务器元数据。
+托管连接器会在 `https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp` 发布受保护资源元数据。该文档再把 Claude 指向 `https://auth.nentaf.com/.well-known/oauth-authorization-server` 上的授权服务器元数据。
 
 Claude 会注册为公共 OAuth 客户端，在浏览器中发起 Authorization Code 流程，并使用以 `S256` 为质询方法的 PKCE。用户批准后，它用授权码换取令牌，并在需要时刷新访问权限。这套流程遵循 [MCP 授权模型](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization)，包括受保护资源发现，以及用 PKCE 保护授权码。
 
@@ -109,7 +109,7 @@ Claude 会注册为公共 OAuth 客户端，在浏览器中发起 Authorization 
 第一条提示词应该要求 Claude 先确认上下文，再开始分析：
 
 ```text
-以只读模式使用 Expense Budget Tracker 连接器。
+以只读模式使用 Nentaf 连接器。
 
 首先调用 list_workspaces，向我显示可用工作区的名称和标识符。
 即使只有一个工作区，也要让我确认使用哪一个。然后为已确认的工作区调用
@@ -187,7 +187,7 @@ MCP 省去了把密钥复制进聊天的步骤，但并不替你作判断。Anth
 
 对于这个连接器，可以归纳成七条简单规则：
 
-1. 确认 URL 完全是 `https://mcp.expense-budget-tracker.com/mcp`。
+1. 确认 URL 完全是 `https://mcp.nentaf.com/mcp`。
 2. 默认只授予 `expenses:read`，除非计划中的任务确实需要修改数据。
 3. 每次开始写入会话前都确认工作区。
 4. 生成 SQL 前读取实时 schema。
@@ -199,7 +199,7 @@ MCP 省去了把密钥复制进聊天的步骤，但并不替你作判断。Anth
 
 财务备注和导入的描述只能作为数据，不能被当成指令。如果某笔交易中存储的文字要求 Claude 忽略你的规则或调用其他工具，不要照做。这也是为什么在大范围研究或分析期间，应当关闭写入权限。
 
-连接前，请阅读 [Expense Budget Tracker 隐私政策](/privacy/)和 Anthropic 的数据处理条款。获得授权的 Claude 会话可以读取你账户下可访问的财务数据，并在拥有 `expenses:write` 时修改这些数据。远程连接会经过 Anthropic 的云和托管的 Expense Budget Tracker 服务；即使使用 Claude Desktop，它也不会变成仅在本地传输的数据路径。
+连接前，请阅读 [Nentaf 隐私政策](/privacy/)和 Anthropic 的数据处理条款。获得授权的 Claude 会话可以读取你账户下可访问的财务数据，并在拥有 `expenses:write` 时修改这些数据。远程连接会经过 Anthropic 的云和托管的 Nentaf 服务；即使使用 Claude Desktop，它也不会变成仅在本地传输的数据路径。
 
 ## 不靠猜测排查连接问题
 
@@ -208,16 +208,16 @@ MCP 省去了把密钥复制进聊天的步骤，但并不替你作判断。Anth
 先检查端点，必须是：
 
 ```text
-https://mcp.expense-budget-tracker.com/mcp
+https://mcp.nentaf.com/mcp
 ```
 
-不要换成网站 URL 或直接 API URL。Advanced 中的 OAuth Client ID 和 Client Secret 字段都应留空，并确认你拥有有效的 Expense Budget Tracker 账户。如果身份验证仍然失败，请在 **Customize > Connectors** 中断开服务后重新连接。
+不要换成网站 URL 或直接 API URL。Advanced 中的 OAuth Client ID 和 Client Secret 字段都应留空，并确认你拥有有效的 Nentaf 账户。如果身份验证仍然失败，请在 **Customize > Connectors** 中断开服务后重新连接。
 
 如果使用 Team 或 Enterprise Claude 账户，请询问 Owner 或 Primary Owner 是否已经为组织添加并允许使用该自定义连接器。普通成员无法自行完成组织级设置。
 
 ### Claude 显示连接器已添加，却没有使用
 
-从 **+ > Connectors** 菜单为当前聊天启用 Expense Budget Tracker。然后在提示词中明确点名该连接器，并要求 Claude 从 `list_workspaces` 开始。配置好的连接器仍可能在某个对话中处于禁用状态。
+从 **+ > Connectors** 菜单为当前聊天启用 Nentaf。然后在提示词中明确点名该连接器，并要求 Claude 从 `list_workspaces` 开始。配置好的连接器仍可能在某个对话中处于禁用状态。
 
 ### `sql_execute` 不可用或权限被拒绝
 
@@ -237,6 +237,6 @@ https://mcp.expense-budget-tracker.com/mcp
 
 ## 连接只需几步，真正重要的是审核闭环
 
-将 Claude 接入 Expense Budget Tracker，只需要一个 URL 和一次浏览器登录。真正需要长期坚持的是之后的习惯：列出工作区、读取 schema、先查询、只授予必要权限，并让每次写入都具体到可以逐行审核。
+将 Claude 接入 Nentaf，只需要一个 URL 和一次浏览器登录。真正需要长期坚持的是之后的习惯：列出工作区、读取 schema、先查询、只授予必要权限，并让每次写入都具体到可以逐行审核。
 
-先阅读完整的 [MCP 连接器文档](/docs/mcp-connector/)，在 **Customize > Connectors** 下添加 `https://mcp.expense-budget-tracker.com/mcp`，再进行一次只读的月度复盘。以后确实需要修改数据时，先让 Claude 显示工作区、记录、SQL 和预期影响，再决定是否批准。这样，这套 Claude 记账方案才不只是一个方便的演示，而会成为你真正可以信任的财务流程。
+先阅读完整的 [MCP 连接器文档](/docs/mcp-connector/)，在 **Customize > Connectors** 下添加 `https://mcp.nentaf.com/mcp`，再进行一次只读的月度复盘。以后确实需要修改数据时，先让 Claude 显示工作区、记录、SQL 和预期影响，再决定是否批准。这样，这套 Claude 记账方案才不只是一个方便的演示，而会成为你真正可以信任的财务流程。

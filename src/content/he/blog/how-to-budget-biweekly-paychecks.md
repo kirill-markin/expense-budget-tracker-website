@@ -155,7 +155,7 @@ keywords:
 
 אם אתם רוצים את צד הקטגוריות בפירוט, המדריך המשלים הזה נכנס לזה יותר לעומק:
 
-- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://expense-budget-tracker.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [איך לנהל תקציב אישי עם קטגוריות הוצאה](https://nentaf.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## תקציב דו-שבועי נהיה קל יותר כשמפסיקים להעמיד פנים שכל חודש מתחיל מאפס
 
@@ -188,7 +188,7 @@ keywords:
 
 אם המצב שלכם באמת משתנה ולא רק דו-שבועי, המאמר הזה יתאים יותר:
 
-- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-irregular-income/)
+- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://nentaf.com/he/blog/how-to-budget-with-irregular-income/)
 
 ## קרנות יעד והחזר חובות צריכים כבר לדעת מה לעשות עם חודשי משכורת נוספת
 
@@ -216,8 +216,8 @@ keywords:
 
 אם אלו הבעיות הגדולות כרגע, גם אלה יעזרו:
 
-- [איך לעקוב אחרי קרנות יעד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
-- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-credit-card-debt-payoff/)
+- [איך לעקוב אחרי קרנות יעד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי החזר חוב בכרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-track-credit-card-debt-payoff/)
 
 ## מקור האמת האמיתי הוא עדיין היתרות שלכם
 
@@ -238,9 +238,9 @@ keywords:
 
 זו גם הסיבה שתקציב דו-שבועי מסתבך במשקי בית שיש בהם יותר מחשבון אחד. אדם אחד מקבל שכר ביום שישי אחד, השני ביום שישי אחר, השכירות יורדת מחשבון אחד, והחיסכון יושב במקום אחר. אם התוכנה לא מצליחה לשמור על הקשרים האלה ישרים, התקציב מתחיל להחמיא לכם.
 
-## למה Expense Budget Tracker מתאים לזה יותר מכלים שמבוססים רק על משכורת
+## למה Nentaf מתאים לזה יותר מכלים שמבוססים רק על משכורת
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**איך לנהל תקציב עם משכורות דו-שבועיות** כי הוא מחזיק את בעיית התזמון מחוברת לשאר המערכת הפיננסית:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**איך לנהל תקציב עם משכורות דו-שבועיות** כי הוא מחזיק את בעיית התזמון מחוברת לשאר המערכת הפיננסית:
 
 - תקציב חודשי לפי קטגוריות במקום תיאטרון של "רק לפי משכורת"
 - יתרות אמיתיות לפי ledger

@@ -57,7 +57,7 @@ keywords:
 
 אם התזמון הוא כבר עכשיו החלק שמסתבך אצלכם, מדריך ההמשך הזה יעזור:
 
-- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## מתמחרים את הלידה מול הביטוח האמיתי שלכם
 
@@ -78,7 +78,7 @@ keywords:
 
 אם הצד הרפואי דורש מערכת קטגוריות עמוקה יותר, המאמר הזה נכנס לזה לעומק:
 
-- [איך לבנות תקציב להוצאות רפואיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-for-medical-expenses/)
+- [איך לבנות תקציב להוצאות רפואיות ב-2026](https://nentaf.com/he/blog/how-to-budget-for-medical-expenses/)
 
 ## חופשת לידה היא לעיתים קרובות השורה שבאמת שוברת את התוכנית
 
@@ -103,7 +103,7 @@ keywords:
 
 אם הורה אחד נושא בחלק גדול יותר מהוצאות הבית בזמן ההתאוששות או החופשה, כדאי גם להחליט על זה בקול רם במקום לאלתר אחר כך:
 
-- [איך לחלק הוצאות עם בן או בת הזוג ב-2026](https://expense-budget-tracker.com/he/blog/how-to-split-expenses-with-your-partner/)
+- [איך לחלק הוצאות עם בן או בת הזוג ב-2026](https://nentaf.com/he/blog/how-to-split-expenses-with-your-partner/)
 
 ## קונים ציוד לתינוק בשלבים
 
@@ -139,7 +139,7 @@ keywords:
 
 אם אתם רוצים שהעלויות הלא אחידות האלה יפסיקו להכות כל פעם חודש אקראי אחר, תתייחסו אליהן כמו לרזרבה ייעודית רגילה:
 
-- [איך לעקוב אחרי חיסכון ייעודי להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי חיסכון ייעודי להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## טיפול בילדים צריך להיות מתומחר לפני שחופשת הלידה נגמרת
 
@@ -164,7 +164,7 @@ keywords:
 
 המאמר הזה מכוון בכוונה לרוחב ולא רק לטיפול בילדים. אם הטיפול יהיה העלות השוטפת המרכזית אחרי החופשה, זה מדריך הקטגוריה העמוק יותר:
 
-- [איך לבנות תקציב להוצאות טיפול בילדים ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-for-childcare-expenses/)
+- [איך לבנות תקציב להוצאות טיפול בילדים ב-2026](https://nentaf.com/he/blog/how-to-budget-for-childcare-expenses/)
 
 ## דוגמה פשוטה לתכנון תקציב לתינוק
 
@@ -196,9 +196,9 @@ keywords:
 
 גם אתם של העתיד תצטרכו את הפיקדון, את דמי הרישום ואת התשלום הראשון למסגרת. תתמחרו אותם בזמן שעדיין אפשר לחסוך לקראתם.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/features/) מתאים לזרימת העבודה הזאת, כי החלק הקשה הוא לא למצוא מחשבון ייעודי לתינוק. החלק הקשה הוא להשאיר כמה שכבות של כספי משק הבית גלויות באותו זמן:
+[Nentaf](https://nentaf.com/he/features/) מתאים לזרימת העבודה הזאת, כי החלק הקשה הוא לא למצוא מחשבון ייעודי לתינוק. החלק הקשה הוא להשאיר כמה שכבות של כספי משק הבית גלויות באותו זמן:
 
 - קטגוריות חודשיות ללידה, פער החופשה, חיתולים, טיפול בילדים והוצאות תמיכה לבית
 - מעקב אחרי תקציב מתוכנן מול בפועל, כך שאפשר להשוות ביושר בין הרזרבה לבין החשבונות האמיתיים
@@ -211,7 +211,7 @@ keywords:
 
 אם היסטוריה מיובאת היא החלק שחסר, התחילו כאן:
 
-- [איך לייבא דפי חשבון בנקאיים למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנקאיים למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## זו המסגרת שאני באמת הייתי משתמש בה
 

@@ -241,9 +241,9 @@ Buscas respuestas aburridas:
 
 Aquí es donde un ciclo corto de revisión ayuda más que otra ronda de contenido financiero. [Cómo hacer una revisión mensual del presupuesto en 2026: una lista de cierre de mes que sí ayuda](/es/blog/how-to-do-a-monthly-budget-review/) es la versión completa si tu cierre de mes todavía va un poco suelto.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja bien en este problema porque las subidas de precios son más fáciles de gestionar cuando categorías, saldos y meses futuros viven en un solo sitio.
+[Nentaf](/es/features/) encaja bien en este problema porque las subidas de precios son más fáciles de gestionar cuando categorías, saldos y meses futuros viven en un solo sitio.
 
 El valor práctico no es que la app haga que los precios bajen por arte de magia.
 

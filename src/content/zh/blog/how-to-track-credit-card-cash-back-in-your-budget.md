@@ -160,9 +160,9 @@ image: "/blog/how-to-track-credit-card-cash-back-in-your-budget.png"
 
 如需更完整的月末流程，可参考[2026 年如何做月度预算复盘](/zh/blog/how-to-do-a-monthly-budget-review/)和[2026 年如何让预算和银行余额对上](/zh/blog/how-to-reconcile-your-budget-with-your-bank-balance/)。
 
-## Expense Budget Tracker 能在这里做什么
+## Nentaf 能在这里做什么
 
-[Expense Budget Tracker 的功能](/zh/features/)可以支持**信用卡返现预算**中的记账部分：
+[Nentaf 的功能](/zh/features/)可以支持**信用卡返现预算**中的记账部分：
 
 - 在每笔交易实际入账的账户中，手动记录收入、支出和转账
 - 比较每月计划值和实际值，同时保留原始消费
@@ -171,7 +171,7 @@ image: "/blog/how-to-track-credit-card-cash-back-in-your-budget.png"
 - 多人一起核查信用卡和奖励时，使用共享工作区
 - 运行可选的、由用户主动发起的 AI 代理或 API 工作流来检查和录入数据
 
-Expense Budget Tracker 不会连接发卡机构、兑换奖励、在后台自动同步信用卡活动、检测账单抵扣、自动对其分类或对账、存储收据、偿还信用卡，也不会发送奖励和还款提醒。每项操作都需要由你录入或明确发起。查看账单的人仍需判断一笔抵扣属于通用奖励、针对特定消费的优惠，还是实际退款。
+Nentaf 不会连接发卡机构、兑换奖励、在后台自动同步信用卡活动、检测账单抵扣、自动对其分类或对账、存储收据、偿还信用卡，也不会发送奖励和还款提醒。每项操作都需要由你录入或明确发起。查看账单的人仍需判断一笔抵扣属于通用奖励、针对特定消费的优惠，还是实际退款。
 
 ## 信用卡返现常见问题
 

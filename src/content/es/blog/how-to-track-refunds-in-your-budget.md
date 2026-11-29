@@ -35,9 +35,9 @@ Antes de fijarte en el signo positivo, pregúntate qué representa el importe re
 
 El banco puede etiquetar varios de estos movimientos como «abono». Eso solo describe la dirección del dinero; no indica si se trata de un reembolso, un reintegro, una recompensa o una transferencia.
 
-## Cómo registra Expense Budget Tracker un reembolso real
+## Cómo registra Nentaf un reembolso real
 
-Expense Budget Tracker almacena cada asiento del libro mayor con un `amount` con signo y uno de tres valores de `kind`: `income`, `spend` o `transfer`.
+Nentaf almacena cada asiento del libro mayor con un `amount` con signo y uno de tres valores de `kind`: `income`, `spend` o `transfer`.
 
 Para el reembolso de una compra, los signos funcionan así:
 
@@ -57,7 +57,7 @@ La cuadrícula del presupuesto invierte el signo de los importes cuyo `kind` es 
 
 El importe positivo del reembolso cumple dos funciones sin fingir que ganaste dinero: ajusta a tu favor el saldo real de la tarjeta y reduce el gasto real en la categoría Clothing. Borrar la compra eliminaría el historial. Registrar el reembolso como `income` dejaría sobrestimado el gasto en Clothing.
 
-Esta regla de signos es específica del libro de Expense Budget Tracker. Si usas otra aplicación o una hoja de cálculo, confirma su convención antes de copiar el ejemplo.
+Esta regla de signos es específica del libro de Nentaf. Si usas otra aplicación o una hoja de cálculo, confirma su convención antes de copiar el ejemplo.
 
 ## Un reembolso a una tarjeta de crédito no es un pago de la tarjeta
 
@@ -121,7 +121,7 @@ Si decides no registrar el saldo restringido como una cuenta, acepta que quedar�
 
 Registra la moneda y el importe que realmente muestra la cuenta receptora. Si una tarjeta denominada en euros muestra una compra de €90 y un reembolso posterior de €90, conserva ambas entradas en euros aunque la moneda de tus informes sea el dólar. Si el extracto de una tarjeta estadounidense muestra, en cambio, importes convertidos a USD, registra esos movimientos contabilizados en USD en vez de reconstruir entradas en euros a partir del recibo.
 
-Expense Budget Tracker almacena las transacciones en sus monedas originales y las convierte para los informes en el momento de la consulta mediante tipos de cambio diarios. Como la compra y el reembolso pueden tener fechas distintas, es posible que dos importes iguales en euros no se compensen exactamente en un informe en dólares. Esa diferencia se debe al tipo de cambio; no demuestra que debas antedatar la fila del reembolso ni reescribirla en dólares.
+Nentaf almacena las transacciones en sus monedas originales y las convierte para los informes en el momento de la consulta mediante tipos de cambio diarios. Como la compra y el reembolso pueden tener fechas distintas, es posible que dos importes iguales en euros no se compensen exactamente en un informe en dólares. Esa diferencia se debe al tipo de cambio; no demuestra que debas antedatar la fila del reembolso ni reescribirla en dólares.
 
 Si el emisor abona un importe diferente o contabiliza una comisión de conversión por separado, conserva esos movimientos reales. No reconstruyas de memoria el tipo de cambio del día de la compra. [Presupuestos multidivisa para expatriados](/blog/multi-currency-budgeting-for-expats/) explica con más detalle la capa de informes.
 
@@ -147,7 +147,7 @@ Si el emisor contabiliza un abono provisional, registra el movimiento positivo d
 
 ## Evita reembolsos duplicados al revisar extractos
 
-Expense Budget Tracker no vincula cuentas bancarias de forma pasiva, no ofrece una herramienta nativa para cargar o importar extractos, no relaciona automáticamente los reembolsos con las compras ni categoriza automáticamente las filas de los extractos.
+Nentaf no vincula cuentas bancarias de forma pasiva, no ofrece una herramienta nativa para cargar o importar extractos, no relaciona automáticamente los reembolsos con las compras ni categoriza automáticamente las filas de los extractos.
 
 Sí ofrece entrada manual en la web, un chat web con IA, la cuadrícula del presupuesto, paneles, saldos, espacios de trabajo compartidos, informes multidivisa, un conector MCP alojado y una Agent API. Un agente de IA puede procesar un archivo que le proporciones expresamente y preparar cambios en el libro mayor, pero ese es un flujo dirigido por el usuario, no una sincronización pasiva ni un importador nativo. Mantén bajo tu control cualquier escritura de datos:
 
@@ -176,4 +176,4 @@ Una cuenta puede conciliar aunque la categoría sea incorrecta, por ejemplo, cua
 
 Así se registran los reembolsos en tu presupuesto sin crear ingresos ficticios: conserva la compra, espera al abono real, introduce una fila positiva de `spend` en la categoría original y concíliala en la cuenta a la que llegó el dinero.
 
-Puedes hacerlo manualmente en [Expense Budget Tracker](/) o usar un agente para preparar una vista previa respaldada por los justificantes antes de aprobarla. El [resumen de funciones](/features/) muestra las herramientas disponibles para presupuestos, saldos, espacios de trabajo compartidos, varias divisas y agentes.
+Puedes hacerlo manualmente en [Nentaf](/) o usar un agente para preparar una vista previa respaldada por los justificantes antes de aprobarla. El [resumen de funciones](/features/) muestra las herramientas disponibles para presupuestos, saldos, espacios de trabajo compartidos, varias divisas y agentes.

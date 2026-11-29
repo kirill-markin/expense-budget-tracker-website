@@ -46,6 +46,6 @@ La variable d’environnement `AUTH_MODE` propose deux modes.
 
 Pour les agents et les programmes, le point d’entrée public de la découverte est `GET /v1/`. L’agent s’authentifie sur le domaine d’authentification avec un code à usage unique reçu par e-mail, obtient une clé API de longue durée (ApiKey), puis exécute ses requêtes SQL via l’API pour programmes derrière API Gateway.
 
-Les clients compatibles avec MCP se connectent séparément à `https://mcp.expense-budget-tracker.com/mcp`. Une API HTTP dédiée dans API Gateway et une fonction Lambda MCP traitent les requêtes à cette adresse. L’autorisation interactive passe par OAuth dans le navigateur, sur le domaine d’authentification.
+Les clients compatibles avec MCP se connectent séparément à `https://mcp.nentaf.com/mcp`. Une API HTTP dédiée dans API Gateway et une fonction Lambda MCP traitent les requêtes à cette adresse. L’autorisation interactive passe par OAuth dans le navigateur, sur le domaine d’authentification.
 
 Chaque utilisateur dispose d’un espace de travail isolé. Les règles de sécurité au niveau des lignes (RLS) vérifient l’appartenance à l’espace à chaque requête, y compris pour les requêtes SQL envoyées par les agents ou les programmes.

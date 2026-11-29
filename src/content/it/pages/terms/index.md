@@ -1,6 +1,6 @@
 ---
 title: Condizioni del servizio
-description: Condizioni del servizio di Expense Budget Tracker.
+description: Condizioni del servizio di Nentaf.
 slug: terms
 sections:
   - type: legal_page
@@ -8,11 +8,11 @@ sections:
 ---
 ## Servizio
 
-Expense Budget Tracker è uno strumento open source per la gestione delle finanze personali. Durante la fase beta, il sito, l’app, l’API e il servizio MCP ospitati sono forniti così come sono e senza costi.
+Nentaf è uno strumento open source per la gestione delle finanze personali. Durante la fase beta, il sito, l’app, l’API e il servizio MCP ospitati sono forniti così come sono e senza costi.
 
 ## Fornitore del servizio
 
-Il servizio ospitato di Expense Budget Tracker è fornito da SAMO DANNI EOOD (partita IVA BG207395566). Expense Budget Tracker è stato creato da Kirill Markin. [kirill-markin.com](https://kirill-markin.com/) è il suo sito personale, collegato al prodotto.
+Il servizio ospitato di Nentaf è fornito da SAMO DANNI EOOD (partita IVA BG207395566). Nentaf è stato creato da Kirill Markin. [kirill-markin.com](https://kirill-markin.com/) è il suo sito personale, collegato al prodotto.
 
 ## I tuoi dati
 

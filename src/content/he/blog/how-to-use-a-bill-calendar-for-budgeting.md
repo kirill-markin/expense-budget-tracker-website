@@ -193,7 +193,7 @@ keywords:
 
 אם אתם רוצים להעמיק בצד של חיסכון ייעודי להוצאות עתידיות, התחילו כאן:
 
-- [איך לעקוב אחרי חיסכון ייעודי להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי חיסכון ייעודי להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## לוח התקציב צריך לעזור לכם להזיז כסף מוקדם יותר, לא להציל את המצב ברגע האחרון
 
@@ -251,9 +251,9 @@ keywords:
 
 הרבה ממה שנקרא **לוח תשלומים לניהול תקציב** מסתבך יותר מדי כי אנשים מנסים לעצב מערכת הפעלה שלמה לפיננסים האישיים שלהם, כשבפועל הם פשוט צריכים לראות טוב יותר את התזמון.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד לתהליך עבודה של **לוח תקציב** גם בלי להפוך את המוצר לאפליקציית תזכורות, כי המרכיבים שבאמת חשובים כבר נמצאים שם:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד לתהליך עבודה של **לוח תקציב** גם בלי להפוך את המוצר לאפליקציית תזכורות, כי המרכיבים שבאמת חשובים כבר נמצאים שם:
 
 - תכנון תקציב חודשי עם חודשים עתידיים
 - יתרות צפויות בתצוגת התקציב, לא רק סכומים שמסתכלים לאחור
@@ -269,9 +269,9 @@ keywords:
 
 אם החודש שלכם צפוף יותר ממה שהייתם רוצים, גם המאמרים המשלימים האלה יכולים לעזור:
 
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
-- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-biweekly-paychecks/)
-- [איך לעקוב אחרי מנויים ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-subscriptions/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://nentaf.com/he/blog/how-to-budget-biweekly-paychecks/)
+- [איך לעקוב אחרי מנויים ב-2026](https://nentaf.com/he/blog/how-to-track-subscriptions/)
 
 ## הכלל השימושי
 
@@ -287,7 +287,7 @@ keywords:
 
 אם זו הבעיה שאתם מנסים לפתור, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [ראו את היכולות](https://expense-budget-tracker.com/he/features/)
-- [פתחו את האפליקציה](https://app.expense-budget-tracker.com/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [ראו את היכולות](https://nentaf.com/he/features/)
+- [פתחו את האפליקציה](https://app.nentaf.com/)
 - [עיינו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)

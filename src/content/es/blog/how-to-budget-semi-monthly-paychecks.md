@@ -172,7 +172,7 @@ Esa distinción importa porque **presupuesto cobrando el 1 y el 15** se vuelve m
 
 Si el principal problema es la presión de las fechas de vencimiento, este artículo complementario encaja bien:
 
-- [Cómo usar un calendario de facturas para hacer un presupuesto en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Cómo usar un calendario de facturas para hacer un presupuesto en 2026](https://nentaf.com/es/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## El hueco más largo es donde los presupuestos semimensuales suelen romperse
 
@@ -215,7 +215,7 @@ Si una nómina tiene que mover dinero antes de que se pague una factura, el pres
 
 Si el dolor mayor viene de tener varias cuentas, esta es la lectura complementaria más útil:
 
-- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Cómo hacer un presupuesto con varias cuentas bancarias en 2026](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Cobrar de forma semimensual se vuelve más fácil cuando los meses futuros dejan de parecer opcionales
 
@@ -238,11 +238,11 @@ Eso no significa que pertenezca al mes actual.
 
 Si el objetivo real es planificar con un mes de margen, empieza también por aquí:
 
-- [Cómo ir un mes por delante en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/)
+- [Cómo ir un mes por delante en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/)
 
-## Por qué Expense Budget Tracker encaja mejor con un presupuesto semimensual que las herramientas centradas solo en la nómina
+## Por qué Nentaf encaja mejor con un presupuesto semimensual que las herramientas centradas solo en la nómina
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien para **cómo hacer un presupuesto con nóminas semimensuales** porque el producto ya cubre las partes que este sistema suele desordenar:
+[Nentaf](https://nentaf.com/es/) encaja muy bien para **cómo hacer un presupuesto con nóminas semimensuales** porque el producto ya cubre las partes que este sistema suele desordenar:
 
 - categorías mensuales en lugar de limitarse a cubos por nómina
 - saldos reales entre cuentas

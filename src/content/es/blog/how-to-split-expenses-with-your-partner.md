@@ -88,7 +88,7 @@ Basa la liquidación en el gasto compartido real, no en el previsto. Si el total
 
 Los $4,000 originales cuentan una sola vez como gasto del hogar. El pago de $350 solo cambia quién lo asumió. Registrar la liquidación como un nuevo ingreso para A u otro gasto para B infla los totales.
 
-Expense Budget Tracker tiene exactamente tres tipos de movimientos en el libro mayor: `income`, `spend` y `transfer`.
+Nentaf tiene exactamente tres tipos de movimientos en el libro mayor: `income`, `spend` y `transfer`.
 
 Cuando ambas cuentas están en un mismo espacio de trabajo:
 
@@ -115,7 +115,7 @@ La [lista de comprobación para la revisión mensual del presupuesto](/blog/how-
 
 ## Qué hace el producto y qué no hace
 
-Las [funciones de Expense Budget Tracker](/features/) facilitan el registro: espacios de trabajo compartidos, varias cuentas, una cuadrícula de presupuesto mensual que compara lo previsto con lo real, saldos calculados a partir del libro mayor, transferencias como movimientos independientes y cuentas en varias divisas. El producto no permite conectar ni sincronizar cuentas bancarias. Tampoco puede decidir qué es justo, obligar a la otra persona a pagar ni convertir el acceso a un espacio de trabajo en la titularidad de una cuenta bancaria real.
+Las [funciones de Nentaf](/features/) facilitan el registro: espacios de trabajo compartidos, varias cuentas, una cuadrícula de presupuesto mensual que compara lo previsto con lo real, saldos calculados a partir del libro mayor, transferencias como movimientos independientes y cuentas en varias divisas. El producto no permite conectar ni sincronizar cuentas bancarias. Tampoco puede decidir qué es justo, obligar a la otra persona a pagar ni convertir el acceso a un espacio de trabajo en la titularidad de una cuenta bancaria real.
 
 Esta es una guía sobre presupuestos, no asesoramiento legal. Marcar algo como «compartido» en una herramienta de seguimiento no determina la titularidad, las obligaciones ni los derechos sobre el dinero; dependen de las condiciones de las cuentas y de la legislación local.
 

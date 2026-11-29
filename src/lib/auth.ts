@@ -1,7 +1,6 @@
 import { DEFAULT_LOCALE, getLanguageTag, type AppLocale } from "@/lib/i18n/config";
+import { APP_ORIGIN as HOSTED_APP_ORIGIN, AUTH_ORIGIN as HOSTED_AUTH_ORIGIN } from "@/lib/site";
 
-const HOSTED_APP_ORIGIN = "https://app.expense-budget-tracker.com";
-const HOSTED_AUTH_ORIGIN = "https://auth.expense-budget-tracker.com";
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? HOSTED_APP_ORIGIN;
 const AUTH_URL = process.env.NEXT_PUBLIC_AUTH_URL ?? HOSTED_AUTH_ORIGIN;
 const APP_ORIGIN = new URL(APP_URL).origin;

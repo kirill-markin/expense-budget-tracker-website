@@ -63,7 +63,7 @@ I would start from three boring facts:
 
 If the transaction history is scattered across multiple bank accounts and cards, pull it together first. Imported transactions are much better than memory when the month is already under pressure:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 The goal is not to build a beautiful budget. The goal is to stop the budget from lying to you.
 
@@ -129,7 +129,7 @@ That order is not glamorous. It is stable.
 
 If you are also trying to separate actual safety cash from money already spoken for, this companion article fits here:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## Your transfers are not expenses
 
@@ -170,7 +170,7 @@ This is where it helps to plan:
 
 Once income stabilizes, this is the next step:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 That article is about building breathing room. This one is about protecting it while the pressure is still fresh.
 
@@ -220,11 +220,11 @@ That order reduces decision fatigue. You do not need twenty clever rules while i
 
 If the main problem is paycheck timing more than the income drop itself, that is a different article:
 
-- [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/)
+- [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits this kind of month because it handles the parts a bare-bones budget makes painfully important:
+[Nentaf](https://nentaf.com/) fits this kind of month because it handles the parts a bare-bones budget makes painfully important:
 
 - essential categories you can cut down fast without losing the structure of the plan
 - real balances across accounts, so the cash position stays visible

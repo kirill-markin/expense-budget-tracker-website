@@ -203,9 +203,9 @@ Nothing magical happened there. The money just got assigned before it could diss
 
 If annual costs are still the hidden problem, [How to Track Sinking Funds in 2026](/blog/how-to-track-sinking-funds/) and [How to Track Subscriptions in 2026](/blog/how-to-track-subscriptions/) usually explain where the missing money went.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) fits this workflow because a raise changes more than one thing at once:
+[Nentaf](/features/) fits this workflow because a raise changes more than one thing at once:
 
 - monthly category targets need updating
 - real account balances need to stay visible
@@ -223,7 +223,7 @@ Usually it disappears through a mix of:
 - one or two quality-of-life upgrades that were fine on their own
 - no monthly review after the first excitement fades
 
-Expense Budget Tracker helps because you can update category targets, watch planned versus actual spending, keep balances honest, and review whether the raise is doing the job you gave it.
+Nentaf helps because you can update category targets, watch planned versus actual spending, keep balances honest, and review whether the raise is doing the job you gave it.
 
 If you want the cleanup pass after the first raised month, [How to Do a Monthly Budget Review in 2026](/blog/how-to-do-a-monthly-budget-review/) is the right companion.
 

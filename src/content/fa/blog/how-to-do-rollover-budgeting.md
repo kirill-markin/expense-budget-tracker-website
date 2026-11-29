@@ -102,7 +102,7 @@ keywords:
 
 اگر می‌خواهید بخش پس‌انداز هدف‌دار را عمیق‌تر ببینید، از اینجا شروع کنید:
 
-- [چطور در ۲۰۲۶ صندوق‌های هزینهٔ آتی را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در ۲۰۲۶ صندوق‌های هزینهٔ آتی را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
 
 ## بودجه‌ریزی با انتقال مانده و پس‌انداز هدف‌دار شبیه هم هستند، نه یکسان
 
@@ -161,8 +161,8 @@ keywords:
 
 اگر خودِ ماه شما هم ناپایدار است، این مقاله‌های همراه هم خوب کنار آن قرار می‌گیرند:
 
-- [چطور در ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-with-irregular-income/)
-- [چطور در ۲۰۲۶ حقوق‌به‌حقوق بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-paycheck-to-paycheck/)
+- [چطور در ۲۰۲۶ با درآمد نامنظم بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-with-irregular-income/)
+- [چطور در ۲۰۲۶ حقوق‌به‌حقوق بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## راه‌اندازی‌ای که خودم واقعاً استفاده می‌کنم
 
@@ -195,9 +195,9 @@ keywords:
 
 انتقال مانده باید نوسان را جذب کند، نه شکاف ساختاری را پنهان.
 
-## Expense Budget Tracker اینجا کجا می‌نشیند
+## Nentaf اینجا کجا می‌نشیند
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای یک گردش‌کار **اپ بودجه با انتقال مانده** انتخاب خوبی است، چون همان چیزهایی را می‌دهد که بیشترین اهمیت را دارند:
+[Nentaf](https://nentaf.com/fa/) برای یک گردش‌کار **اپ بودجه با انتقال مانده** انتخاب خوبی است، چون همان چیزهایی را می‌دهد که بیشترین اهمیت را دارند:
 
 - دید روشن از بودجهٔ برنامه‌ریزی‌شده در برابر خرج واقعیِ هر دسته در نمای ماهانه
 - مانده‌حساب‌های واقعی، تا انتقال مانده از واقعیت نقدی جدا نشود
@@ -210,7 +210,7 @@ keywords:
 
 اگر حریم خصوصی برایتان از اتصال بانکی مهم‌تر است، این مقاله هم نزدیک همین موضوع قرار می‌گیرد:
 
-- [اپ بودجه‌بندی بدون اتصال بانکی در ۲۰۲۶](https://expense-budget-tracker.com/fa/blog/budget-app-without-bank-linking/)
+- [اپ بودجه‌بندی بدون اتصال بانکی در ۲۰۲۶](https://nentaf.com/fa/blog/budget-app-without-bank-linking/)
 
 ## قانون مفید
 

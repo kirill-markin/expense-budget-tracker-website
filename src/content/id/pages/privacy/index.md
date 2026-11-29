@@ -1,6 +1,6 @@
 ---
 title: Kebijakan Privasi
-description: Kebijakan privasi Expense Budget Tracker.
+description: Kebijakan privasi Nentaf.
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ Saat Anda menggunakan versi cloud, kami menyimpan data keuangan yang Anda masukk
 
 ## Pengelola
 
-Layanan cloud Expense Budget Tracker dikelola oleh SAMO DANNI EOOD (VAT: BG207395566). Kirill Markin membuat Expense Budget Tracker. Situs pribadinya, [kirill-markin.com](https://kirill-markin.com/), juga terkait dengan ekosistem produk ini.
+Layanan cloud Nentaf dikelola oleh SAMO DANNI EOOD (VAT: BG207395566). Kirill Markin membuat Nentaf. Situs pribadinya, [kirill-markin.com](https://kirill-markin.com/), juga terkait dengan ekosistem produk ini.
 
 Kebijakan ini berlaku untuk situs web, aplikasi, API, dan layanan MCP jarak jauh yang kami kelola. Instalasi mandiri tetap berada di bawah kendali pengelolanya.
 
@@ -22,9 +22,9 @@ Kami hanya menggunakan data keuangan Anda untuk menyediakan layanan. Kami tidak 
 
 ## MCP dan Klien AI Pihak Ketiga
 
-Saat Anda menghubungkan klien AI ke layanan MCP terkelola, Expense Budget Tracker memproses permintaan otorisasi OAuth, alat yang dipanggil beserta argumennya, ruang kerja yang dipilih, dan catatan keuangan yang diperlukan untuk memenuhi permintaan baca atau menjalankan operasi tulis yang telah disetujui. Perubahan lewat MCP tersimpan dalam data keuangan cloud yang sama dengan perubahan lewat aplikasi web.
+Saat Anda menghubungkan klien AI ke layanan MCP terkelola, Nentaf memproses permintaan otorisasi OAuth, alat yang dipanggil beserta argumennya, ruang kerja yang dipilih, dan catatan keuangan yang diperlukan untuk memenuhi permintaan baca atau menjalankan operasi tulis yang telah disetujui. Perubahan lewat MCP tersimpan dalam data keuangan cloud yang sama dengan perubahan lewat aplikasi web.
 
-Layanan menyimpan nama dan URL pengalihan klien yang terdaftar, metadata koneksi dan cakupan akses, waktu pembuatan, aktivitas, dan pencabutan, serta hash satu arah dari kode otorisasi OAuth, token akses, dan token penyegaran. Layanan tidak menyimpan token OAuth dalam bentuk aslinya. Layanan MCP menerima setiap panggilan alat dan mengembalikan hasil yang diminta. Riwayat percakapan klien AI tidak disimpan sebagai percakapan di dalam Expense Budget Tracker.
+Layanan menyimpan nama dan URL pengalihan klien yang terdaftar, metadata koneksi dan cakupan akses, waktu pembuatan, aktivitas, dan pencabutan, serta hash satu arah dari kode otorisasi OAuth, token akses, dan token penyegaran. Layanan tidak menyimpan token OAuth dalam bentuk aslinya. Layanan MCP menerima setiap panggilan alat dan mengembalikan hasil yang diminta. Riwayat percakapan klien AI tidak disimpan sebagai percakapan di dalam Nentaf.
 
 Klien AI adalah pihak ketiga yang terpisah dan dapat memproses atau menyimpan prompt, argumen alat, serta data keuangan yang dikembalikan sesuai ketentuan dan kebijakan privasinya sendiri. Tinjau kebijakan klien sebelum menghubungkannya. Anda dapat mencabut koneksi MCP kapan saja melalui **Pengaturan > Akses agen dan program**. Lihat bagian Penghapusan Data di bawah untuk mengetahui cara meminta penghapusan akun Anda pada layanan cloud.
 

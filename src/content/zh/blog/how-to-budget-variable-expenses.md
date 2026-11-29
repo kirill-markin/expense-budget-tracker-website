@@ -155,7 +155,7 @@ keywords:
 
 如果你想更详细看这一部分，这篇配套文章讲得更深：
 
-- [2026 年如何做结转预算](https://expense-budget-tracker.com/blog/how-to-do-rollover-budgeting/)
+- [2026 年如何做结转预算](https://nentaf.com/blog/how-to-do-rollover-budgeting/)
 
 ### 3. 对非月度但可预见的支出使用专项预留金
 
@@ -180,7 +180,7 @@ keywords:
 
 这一侧可以先从这里开始：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## 最难的部分不是数学，而是诚实
 
@@ -238,9 +238,9 @@ keywords:
 
 这恰恰就是重点。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) 很适合处理**给可变支出做预算**这件事，因为这个产品已经把真正重要的部件放在一起了：
+[Nentaf](https://nentaf.com/) 很适合处理**给可变支出做预算**这件事，因为这个产品已经把真正重要的部件放在一起了：
 
 - 月度预算网格，可同时看到分类的计划值与实际值
 - 未来月份视图，让不规律支出不必被困在当前月份里
@@ -259,11 +259,11 @@ keywords:
 
 如果麻烦的一部分正好来自账单时间安排，这篇文章很适合接着读：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 如果你感觉整个月本来就已经太紧了，那就先从这篇开始：
 
-- [2026 年如何做到提前一个月预算](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [2026 年如何做到提前一个月预算](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 ## 最有用的一条规则
 

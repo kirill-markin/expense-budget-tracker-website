@@ -2,7 +2,7 @@ import type { PageContent } from "@/lib/content/types";
 
 export const HOME_PAGE_CONTENT_RU: PageContent = {
   locale: "ru",
-  title: "Expense Budget Tracker - трекер личных финансов с открытым исходным кодом",
+  title: "Nentaf - трекер личных финансов с открытым исходным кодом",
   description:
     "Трекер расходов и бюджета с открытым исходным кодом: мультивалютный учет, финансовые дашборды, размещенный MCP-сервер и Agent API.",
   slug: "home",
@@ -18,7 +18,7 @@ export const HOME_PAGE_CONTENT_RU: PageContent = {
         "Трекер личных финансов с открытым исходным кодом, мультивалютным учетом, планированием бюджета, наглядными дашбордами и удобным запуском через агентов. Передайте Claude Code, Codex или OpenClaw один URL для обнаружения API, подтвердите код из письма, и агент сам завершит подключение.",
       primaryLink: {
         label: "Начать работу",
-        href: "https://app.expense-budget-tracker.com",
+        href: "https://app.nentaf.com",
       },
       secondaryLink: {
         label: "Открыть на GitHub",
@@ -26,8 +26,8 @@ export const HOME_PAGE_CONTENT_RU: PageContent = {
       },
       hintText: "Подключите удаленный MCP-клиент с поддержкой OAuth:",
       hintLink: {
-        label: "https://mcp.expense-budget-tracker.com/mcp",
-        href: "https://mcp.expense-budget-tracker.com/mcp",
+        label: "https://mcp.nentaf.com/mcp",
+        href: "https://mcp.nentaf.com/mcp",
       },
     },
     {
@@ -59,7 +59,7 @@ export const HOME_PAGE_CONTENT_RU: PageContent = {
         {
           title: "MCP и Agent API",
           description:
-            "Подключите удаленный MCP-клиент с поддержкой OAuth, чтобы запрашивать финансовые данные с обязательным разрешением expenses:read. Клиент также может запросить необязательное разрешение expenses:write: оно отображается на экране согласия OAuth и требуется для изменения данных. Для агентов командной строки и прямых HTTP-запросов начните с GET https://api.expense-budget-tracker.com/v1/ и используйте Agent API с ApiKey.",
+            "Подключите удаленный MCP-клиент с поддержкой OAuth, чтобы запрашивать финансовые данные с обязательным разрешением expenses:read. Клиент также может запросить необязательное разрешение expenses:write: оно отображается на экране согласия OAuth и требуется для изменения данных. Для агентов командной строки и прямых HTTP-запросов начните с GET https://api.nentaf.com/v1/ и используйте Agent API с ApiKey.",
         },
         {
           title: "Изоляция рабочих пространств",

@@ -231,9 +231,9 @@ That is not mathematically perfect. It is operationally useful.
 
 The point is not to predict every glue stick. The point is to stop the category from turning into a silent credit-card habit.
 
-## Where Expense Budget Tracker fits naturally
+## Where Nentaf fits naturally
 
-[Expense Budget Tracker](/features/) is a good fit here because classroom spending is half category problem and half cash-flow problem.
+[Nentaf](/features/) is a good fit here because classroom spending is half category problem and half cash-flow problem.
 
 The practical setup is straightforward:
 

@@ -136,7 +136,7 @@ keywords:
 
 وهذا أحد الأسباب التي تجعل الموضوع ينسجم جيدًا مع تتبع الاشتراكات. فكثير من التجديدات السنوية تبدو صغيرة إلى أن تصل عدة منها معًا. وإذا كان هذا جزءًا من مشكلتك، فهذا المقال يساعد أيضًا:
 
-- [كيف تتابع الاشتراكات في 2026 وتتجنب خسارة المال في الرسوم المتكررة](https://expense-budget-tracker.com/ar/blog/how-to-track-subscriptions/)
+- [كيف تتابع الاشتراكات في 2026 وتتجنب خسارة المال في الرسوم المتكررة](https://nentaf.com/ar/blog/how-to-track-subscriptions/)
 
 ## افصل بين المصروف وحساب التخزين
 
@@ -178,9 +178,9 @@ keywords:
 
 من المفترض أن يخفف إعداد **كيف تتابع صناديق الادخار** الجيد القلق، لا أن يحول ميزانيتك إلى متحف لإدارة المستقبل.
 
-## ما الذي يفعله Expense Budget Tracker جيدًا هنا
+## ما الذي يفعله Nentaf جيدًا هنا
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لـ **وضع المصروفات السنوية في الميزانية** لأن المنتج يضم القطع التي يحتاجها هذا الأسلوب في مكان واحد:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لـ **وضع المصروفات السنوية في الميزانية** لأن المنتج يضم القطع التي يحتاجها هذا الأسلوب في مكان واحد:
 
 - تخطيط شهري قائم على الفئات
 - أرصدة عبر حسابات حقيقية
@@ -194,7 +194,7 @@ keywords:
 
 إذا كان إنفاقك أكثر تقلبًا من شهر لآخر، فهذه المقالة تنسجم أيضًا مع الفكرة نفسها:
 
-- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-irregular-income/)
+- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://nentaf.com/ar/blog/how-to-budget-with-irregular-income/)
 
 ## مثال عملي
 
@@ -233,7 +233,7 @@ keywords:
 
 والنقطة الأخيرة أهم اليوم مما كانت عليه. فكثير من الناس لديهم الآن تكاليف سنوية بعملة، وحياتهم اليومية بعملة أخرى، ومدخراتهم بعملة ثالثة. وإذا كان هذا وضعك، فهذا المقال المرافق أعمق:
 
-- [إعداد ميزانية متعددة العملات للمغتربين في 2026](https://expense-budget-tracker.com/ar/blog/multi-currency-budgeting-for-expats/)
+- [إعداد ميزانية متعددة العملات للمغتربين في 2026](https://nentaf.com/ar/blog/multi-currency-budgeting-for-expats/)
 
 ## القاعدة الأفضل
 
@@ -251,9 +251,9 @@ keywords:
 
 إذا كنت تبحث عن **تطبيق ميزانية لصناديق الادخار** أفضل، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اقرأ صفحة المزايا](https://expense-budget-tracker.com/ar/features/)
-- [اقرأ دليل الاستضافة الذاتية](https://expense-budget-tracker.com/ar/docs/self-hosting/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اقرأ صفحة المزايا](https://nentaf.com/ar/features/)
+- [اقرأ دليل الاستضافة الذاتية](https://nentaf.com/ar/docs/self-hosting/)
 - [اعرض الشيفرة المصدرية على GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 النسخة المفيدة من صناديق الادخار ليست أن تجعل حياتك المالية أكثر تعقيدًا.

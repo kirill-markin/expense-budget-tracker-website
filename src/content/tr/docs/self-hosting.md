@@ -1,6 +1,6 @@
 ---
 title: Kendi sunucunuzda barındırma rehberi
-description: Expense Budget Tracker'ı Docker Compose ve Postgres ile kendi sunucunuzda çalıştırın.
+description: Nentaf'ı Docker Compose ve Postgres ile kendi sunucunuzda çalıştırın.
 ---
 
 ## Gereksinimler

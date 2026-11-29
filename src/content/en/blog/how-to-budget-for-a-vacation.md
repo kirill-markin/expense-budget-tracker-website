@@ -89,7 +89,7 @@ If the trip target is $2,750 and you want the money ready in five months, the mo
 
 That is not glamorous. It is useful.
 
-Vacation money usually works better as a planned fund than as ordinary monthly discretionary spending. If you want the broader system behind that, [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) goes deeper.
+Vacation money usually works better as a planned fund than as ordinary monthly discretionary spending. If you want the broader system behind that, [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/) goes deeper.
 
 The basic setup can stay simple:
 
@@ -119,7 +119,7 @@ I would keep the model this plain:
 
 That is especially important if you keep travel money in a separate savings account. The savings balance tells you whether the trip is funded. The category spending tells you what the trip actually cost.
 
-If this gets messy because your money is spread across several accounts, [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) is the more relevant companion read.
+If this gets messy because your money is spread across several accounts, [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) is the more relevant companion read.
 
 ## Track what is already committed separately from what is still ahead
 
@@ -166,7 +166,7 @@ I would usually add a buffer of around 5% to 10% of the planned trip cost, depen
 
 The point is not to create permission for sloppy spending. The point is to stop one normal extra fee from pushing the trip onto a credit card balance you did not plan to carry.
 
-If credit cards are already part of the problem, [How to Get Off the Credit Card Float in 2026](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/) is the better article to read before booking the next trip.
+If credit cards are already part of the problem, [How to Get Off the Credit Card Float in 2026](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/) is the better article to read before booking the next trip.
 
 ## International trips need one extra rule: keep the original currency
 
@@ -179,7 +179,7 @@ If you pay a museum ticket in EUR, a hotel tax in GBP, and a dinner in USD on th
 
 Otherwise the vacation turns into a conversion puzzle where the card app, the statement, and the budget all show slightly different versions of the same week.
 
-If multi-currency tracking is the main pain, [Multi-Currency Budgeting for Expats in 2026](https://expense-budget-tracker.com/blog/multi-currency-budgeting-for-expats/) goes deeper on that workflow.
+If multi-currency tracking is the main pain, [Multi-Currency Budgeting for Expats in 2026](https://nentaf.com/blog/multi-currency-budgeting-for-expats/) goes deeper on that workflow.
 
 ## Shared trips need budget clarity before they need split-the-bill math
 
@@ -194,11 +194,11 @@ You still need to know:
 - which parts stay personal
 - whether the shared bookings fit the month that fronts them
 
-If the trip is mainly a shared-expense problem, [How to Track Shared Travel Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-track-shared-travel-expenses/) is the better article. This post is for the question that comes first: can the trip fit the budget without flattening the rest of the month?
+If the trip is mainly a shared-expense problem, [How to Track Shared Travel Expenses in 2026](https://nentaf.com/blog/how-to-track-shared-travel-expenses/) is the better article. This post is for the question that comes first: can the trip fit the budget without flattening the rest of the month?
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because the useful pieces are straightforward:
+[Nentaf](https://nentaf.com/features/) fits this workflow because the useful pieces are straightforward:
 
 - monthly budget categories with planned versus actual tracking
 - balance tracking across real accounts
@@ -230,8 +230,8 @@ There is a real difference between choosing a trip that is worth the money and t
 
 If you want the trip to sit inside a real budget instead of beside it, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [See the features](https://expense-budget-tracker.com/features/)
-- [Open the app](https://app.expense-budget-tracker.com/)
+- [Open Nentaf](https://nentaf.com/)
+- [See the features](https://nentaf.com/features/)
+- [Open the app](https://app.nentaf.com/)
 
 That is the version of a **budget for a trip** I trust most: one full-trip number, one monthly savings job before booking, honest tracking while the trip unfolds, and no financial hangover waiting at home.

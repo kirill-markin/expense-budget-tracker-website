@@ -115,8 +115,8 @@ MyMoney.gov עדיין ממליץ לשלם לעצמכם קודם. בדוח של 
 
 אם זה החלק שבאמת מפיל אתכם, שווה לקרוא קודם את אלה:
 
-- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-biweekly-paychecks/)
+- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך לנהל תקציב עם משכורות דו-שבועיות ב-2026](https://nentaf.com/he/blog/how-to-budget-biweekly-paychecks/)
 
 ## קטגוריה יכולה להיראות בסדר בזמן שהחשבון עצמו כבר מסתבך
 
@@ -164,9 +164,9 @@ MyMoney.gov עדיין ממליץ לשלם לעצמכם קודם. בדוח של 
 
 המאמרים המשלימים האלה נכנסים עמוק יותר לחלוקה הזאת:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
-- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
 ## כמה חשבונות הופכים את תקציב "שלמו לעצמכם קודם" לרגיש יותר
 
@@ -185,7 +185,7 @@ MyMoney.gov עדיין ממליץ לשלם לעצמכם קודם. בדוח של 
 
 אם מבנה החשבונות הוא חלק מהלחץ, המאמר הזה יתאים יותר:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## דרך מעשית להקים את שיטת "שלמו לעצמכם קודם" ב-2026
 
@@ -275,8 +275,8 @@ MyMoney.gov עדיין ממליץ לשלם לעצמכם קודם. בדוח של 
 
 אם מה שאתם באמת צריכים הוא שליטה הדוקה יותר בכל קטגוריה, עדיף להתחיל כאן:
 
-- [איך להשתמש בכלל התקציב 50/30/20 ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-the-50-30-20-budget-rule/)
-- [איך לבנות תקציב בשיטת אפס-יתרה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-do-zero-based-budgeting/)
+- [איך להשתמש בכלל התקציב 50/30/20 ב-2026](https://nentaf.com/he/blog/how-to-use-the-50-30-20-budget-rule/)
+- [איך לבנות תקציב בשיטת אפס-יתרה ב-2026](https://nentaf.com/he/blog/how-to-do-zero-based-budgeting/)
 
 ## תקציב "שלמו לעצמכם קודם" עובד הכי טוב כשהדברים האלה כבר ברובם נכונים
 
@@ -299,9 +299,9 @@ MyMoney.gov עדיין ממליץ לשלם לעצמכם קודם. בדוח של 
 
 זה אומר שהשיטה צריכה יותר מבנה מסביב ממה שהאינטרנט בדרך כלל מוכן להודות.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים היטב ל-**תקציב "שלמו לעצמכם קודם"** כי הוא מטפל בחלקים שבדרך כלל קובעים אם השיטה הפשוטה באמת נשארת פשוטה:
+[Nentaf](https://nentaf.com/he/) מתאים היטב ל-**תקציב "שלמו לעצמכם קודם"** כי הוא מטפל בחלקים שבדרך כלל קובעים אם השיטה הפשוטה באמת נשארת פשוטה:
 
 - תקצוב לפי קטגוריות כשצריך מסגרת קלה סביב הוצאות שזולגות
 - יתרות אמיתיות בין חשבונות, כדי שתוכנית ה-"לחסוך קודם" תישאר מחוברת למזומן אמיתי
@@ -330,7 +330,7 @@ MyMoney.gov עדיין ממליץ לשלם לעצמכם קודם. בדוח של 
 
 אם זה המבנה שאתם רוצים, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [קראו את מדריך ההתחלה](https://expense-budget-tracker.com/he/docs/getting-started/)
-- [קראו את תיעוד ה-API](https://expense-budget-tracker.com/he/docs/api/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [קראו את מדריך ההתחלה](https://nentaf.com/he/docs/getting-started/)
+- [קראו את תיעוד ה-API](https://nentaf.com/he/docs/api/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)

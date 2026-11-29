@@ -171,11 +171,11 @@ keywords:
 
 אם אתם רוצים לסדר גם את החלק המיובא של התהליך, המדריך הזה רלוונטי:
 
-- [איך לייבא דפי חיוב בנקאיים למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חיוב בנקאיים למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ואם הבעיה הגדולה יותר היא פרטיות ואתם לא רוצים בכלל חיבור לבנק, גם זה רלוונטי:
 
-- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://expense-budget-tracker.com/he/blog/budget-app-without-bank-linking/)
+- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://nentaf.com/he/blog/budget-app-without-bank-linking/)
 
 ## בדיקה שבועית מונעת ממזומן להפוך לסיפור מעורפל
 
@@ -213,11 +213,11 @@ keywords:
 
 ואם אתם מפצלים הוצאות נסיעה או הוצאות משותפות אחרות, המאמר הזה עוזר בבעיה המשיקה:
 
-- [איך לעקוב אחרי הוצאות נסיעה משותפות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-shared-travel-expenses/)
+- [איך לעקוב אחרי הוצאות נסיעה משותפות ב-2026](https://nentaf.com/he/blog/how-to-track-shared-travel-expenses/)
 
-## למה Expense Budget Tracker מתאים לזה טוב יותר מרוב אפליקציות התקציב
+## למה Nentaf מתאים לזה טוב יותר מרוב אפליקציות התקציב
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים במיוחד למי שמחפש **איך לעקוב אחרי הוצאות במזומן**, כי שיטת העבודה הזאת כבר נשענת על החלקים שעליהם המוצר בנוי:
+[Nentaf](https://nentaf.com/he/) מתאים במיוחד למי שמחפש **איך לעקוב אחרי הוצאות במזומן**, כי שיטת העבודה הזאת כבר נשענת על החלקים שעליהם המוצר בנוי:
 
 - חשבונות נפרדים ויתרות
 - העברות בין חשבונות
@@ -249,10 +249,10 @@ keywords:
 
 אם אתם רוצים דרך מעשית לנהל מזומן בלי לפצל את החיים הפיננסיים שלכם בין כמה מערכות נפרדות, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [פתחו את האפליקציה](https://app.expense-budget-tracker.com/)
-- [קראו את מדריך האירוח העצמי](https://expense-budget-tracker.com/he/docs/self-hosting/)
-- [קראו את תיעוד ה-API](https://expense-budget-tracker.com/he/docs/api/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [פתחו את האפליקציה](https://app.nentaf.com/)
+- [קראו את מדריך האירוח העצמי](https://nentaf.com/he/docs/self-hosting/)
+- [קראו את תיעוד ה-API](https://nentaf.com/he/docs/api/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 מזומן לא קשה כי המתמטיקה קשה.

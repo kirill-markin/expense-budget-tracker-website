@@ -231,9 +231,9 @@ Keep the original currency on each transaction, then report later in the currenc
 
 This matters for destination weddings, overseas attire orders, and any event where shared travel or vendor billing crosses borders.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because wedding budgeting is mostly a visibility problem:
+[Nentaf](https://nentaf.com/features/) fits this workflow because wedding budgeting is mostly a visibility problem:
 
 - shared workspaces and invites when more than one person needs the same plan
 - a planned-versus-actual budget grid for each wedding category

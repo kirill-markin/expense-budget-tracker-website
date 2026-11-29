@@ -155,7 +155,7 @@ keywords:
 
 如果你想更深入看分类这一层，这篇配套指南更适合：
 
-- [如何用支出分类管理个人预算](https://expense-budget-tracker.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [如何用支出分类管理个人预算](https://nentaf.com/zh/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## 双周预算会变简单，是因为你不再假装每个月都从零开始算
 
@@ -188,7 +188,7 @@ keywords:
 
 如果你的情况是真正的收入波动，而不是单纯双周发薪，这篇更合适：
 
-- [2026 年如何为不规则收入做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-irregular-income/)
+- [2026 年如何为不规则收入做预算](https://nentaf.com/zh/blog/how-to-budget-with-irregular-income/)
 
 ## 专项预留金和债务偿还，应该早就知道如何处理额外发薪月
 
@@ -216,8 +216,8 @@ keywords:
 
 如果这些才是你现在更大的问题，这几篇也值得看：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
-- [2026 年如何追踪信用卡还债进度](https://expense-budget-tracker.com/zh/blog/how-to-track-credit-card-debt-payoff/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪信用卡还债进度](https://nentaf.com/zh/blog/how-to-track-credit-card-debt-payoff/)
 
 ## 真正的事实来源，仍然是余额
 
@@ -238,9 +238,9 @@ keywords:
 
 这也是为什么，双周预算在多账户家庭里会更容易变乱。一个人周五领工资，另一个人隔一周的周五领工资；房租从一个账户扣，储蓄在另一个地方。如果软件不能把这些关系保持诚实，预算就会开始讨好你，而不是帮助你。
 
-## 为什么 Expense Budget Tracker 比只看工资的预算工具更适合这个问题
+## 为什么 Nentaf 比只看工资的预算工具更适合这个问题
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合解决“**如何为双周发薪做预算**”这个问题，因为它把时间问题和财务系统的其他部分放在一起：
+[Nentaf](https://nentaf.com/zh/) 很适合解决“**如何为双周发薪做预算**”这个问题，因为它把时间问题和财务系统的其他部分放在一起：
 
 - 按月的分类预算，而不是只围绕工资演戏
 - 基于总账推导出的真实账户余额

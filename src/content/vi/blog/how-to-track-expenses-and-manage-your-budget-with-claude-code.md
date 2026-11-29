@@ -1,6 +1,6 @@
 ---
 title: "Theo dõi chi tiêu với Claude Code: Kết nối, nhập sao kê và đối soát"
-description: "Kết nối Claude Code với Expense Budget Tracker qua một đường dẫn, kiểm tra và duyệt các giao dịch trước khi nhập sao kê, đối soát số dư và cập nhật ngân sách mà không cần liên kết ngân hàng."
+description: "Kết nối Claude Code với Nentaf qua một đường dẫn, kiểm tra và duyệt các giao dịch trước khi nhập sao kê, đối soát số dư và cập nhật ngân sách mà không cần liên kết ngân hàng."
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ keywords:
 
 Khi dùng Claude Code để theo dõi chi tiêu, bạn cần kiểm tra hai việc. Cộng các khoản đã ghi phải ra đúng số dư ngân hàng, và danh mục của từng giao dịch phải khớp với sao kê bạn đã kiểm tra. Claude Code có thể đọc tệp, tính toán và gọi API. Bạn chọn tài khoản và danh mục, kiểm tra các bản ghi đề xuất rồi duyệt đúng những thay đổi sẽ được ghi.
 
-Expense Budget Tracker không duy trì kết nối trực tiếp với ngân hàng và không có bước tải sao kê lên trong quy trình này. Hãy tự xuất sao kê, đặt tệp ở nơi Claude Code có quyền đọc và chỉ gửi các bản ghi đã duyệt qua Agent API của dịch vụ đám mây. Nếu ưu tiên của bạn là tránh cấp quyền truy cập ngân hàng lâu dài, xem thêm [cách dùng ứng dụng ngân sách không liên kết ngân hàng (tiếng Anh)](/blog/budget-app-without-bank-linking/).
+Nentaf không duy trì kết nối trực tiếp với ngân hàng và không có bước tải sao kê lên trong quy trình này. Hãy tự xuất sao kê, đặt tệp ở nơi Claude Code có quyền đọc và chỉ gửi các bản ghi đã duyệt qua Agent API của dịch vụ đám mây. Nếu ưu tiên của bạn là tránh cấp quyền truy cập ngân hàng lâu dài, xem thêm [cách dùng ứng dụng ngân sách không liên kết ngân hàng (tiếng Anh)](/blog/budget-app-without-bank-linking/).
 
 ![Người phục chế tranh khảm nhấc một miếng ghép xanh đặt sai chỗ ra khỏi dải đất nung, cạnh chiếc cân đồng đang thăng bằng](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Cài đặt và đăng nhập Claude Code theo [hướng dẫn bắt đầu chí
 Chạy `claude` trong thư mục chứa sao kê hoặc cấp quyền truy cập thư mục đó theo cách môi trường của bạn hỗ trợ. Sau đó dán câu lệnh sau.
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-[Đường dẫn dành cho tác nhân trên tên miền ứng dụng](https://app.expense-budget-tracker.com/api/agent) trả về tài liệu khám phá API đang dùng. Hiện tại, tài liệu trả về `https://api.expense-budget-tracker.com/v1/` làm địa chỉ gốc của API, cùng với URL cho các bước xác thực và thao tác SQL. Chỉ cần dán đường dẫn trên tên miền ứng dụng để Claude Code làm theo các URL mà dịch vụ trả về.
+[Đường dẫn dành cho tác nhân trên tên miền ứng dụng](https://app.nentaf.com/api/agent) trả về tài liệu khám phá API đang dùng. Hiện tại, tài liệu trả về `https://api.nentaf.com/v1/` làm địa chỉ gốc của API, cùng với URL cho các bước xác thực và thao tác SQL. Chỉ cần dán đường dẫn trên tên miền ứng dụng để Claude Code làm theo các URL mà dịch vụ trả về.
 
 Cùng một quy trình xác thực qua email dùng cho cả đăng ký và đăng nhập. Khi bạn cung cấp mã xác minh 8 chữ số, Claude Code nhận được `ApiKey` có hiệu lực lâu dài. Hãy duyệt một nơi lưu cụ thể, chẳng hạn tệp lưu thông tin bí mật nằm ngoài phạm vi theo dõi của hệ thống quản lý mã nguồn. Tuyệt đối không đưa khóa vào `CLAUDE.md` hay commit vào kho mã nguồn. [Hướng dẫn thiết lập tác nhân AI](/vi/docs/agent-setup/) mô tả các bước xác thực và chọn không gian làm việc.
 
@@ -55,7 +55,7 @@ Tìm kiếm cách theo dõi chi tiêu với Claude có thể dẫn bạn đến 
 | | Claude Code với Agent API | Claude hoặc Claude Desktop với MCP |
 |---|---|---|
 | Phù hợp khi | Làm việc trong terminal với tệp cục bộ có thể truy cập và gọi HTTP trực tiếp | Trò chuyện trong ứng dụng khách Claude hỗ trợ MCP |
-| Điểm bắt đầu | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| Điểm bắt đầu | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | Xác thực | Mã dùng một lần qua email, sau đó dùng `ApiKey` có hiệu lực lâu dài | OAuth trong trình duyệt |
 | Cách truy cập dữ liệu | URL khám phá API dẫn đến các điểm cuối truy vấn và thực thi | Công cụ `sql_query` và công cụ tùy chọn `sql_execute` |
 | Truy cập sao kê | Tệp và thư mục mà phiên Claude Code đó có quyền truy cập | Trình kết nối từ xa không cấp quyền truy cập tệp cục bộ |
@@ -64,7 +64,7 @@ Mỗi cách dùng thông tin xác thực riêng. Với Claude trên web hoặc m
 
 Việc xử lý dữ liệu và cách tự triển khai cũng có những giới hạn riêng.
 
-- Nhà cung cấp mô hình xử lý dữ liệu độc lập với API và hệ thống lưu trữ của Expense Budget Tracker. Hãy đọc [tài liệu về cách Claude Code sử dụng dữ liệu (tiếng Anh)](https://code.claude.com/docs/en/data-usage) và điều khoản của nhà cung cấp được cấu hình trong bản cài đặt của bạn trước khi chia sẻ sao kê.
+- Nhà cung cấp mô hình xử lý dữ liệu độc lập với API và hệ thống lưu trữ của Nentaf. Hãy đọc [tài liệu về cách Claude Code sử dụng dữ liệu (tiếng Anh)](https://code.claude.com/docs/en/data-usage) và điều khoản của nhà cung cấp được cấu hình trong bản cài đặt của bạn trước khi chia sẻ sao kê.
 - Cấu hình Docker Compose cục bộ trong [hướng dẫn tự lưu trữ](/vi/docs/self-hosting/) khởi động ứng dụng web, dịch vụ xác thực, cơ sở dữ liệu và tiến trình lấy tỷ giá. Cấu hình này không cung cấp Agent API được quản lý dùng trong bài. Kho mã nguồn có cấu hình triển khai AWS riêng, bao gồm API công khai cho chương trình.
 
 ## Xác định phạm vi nhập sao kê
@@ -85,9 +85,9 @@ Bỏ qua các giao dịch đang chờ cho đến khi ngân hàng hạch toán. G
 Bạn có thể đặt các quy tắc sau trong tệp `CLAUDE.md` cục bộ của thư mục tài chính.
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ Một khoản chi lớn có thể chỉ phát sinh một lần. Một khoản c�
 
 Làm theo thứ tự sau với từng sao kê.
 
-1. Bắt đầu từ `https://app.expense-budget-tracker.com/api/agent` và làm theo tài liệu khám phá API.
+1. Bắt đầu từ `https://app.nentaf.com/api/agent` và làm theo tài liệu khám phá API.
 2. Lấy thông tin tài khoản đăng nhập, xác nhận không gian làm việc và kiểm tra lược đồ đang dùng.
 3. Cung cấp cho Claude Code một tệp sao kê có thể đọc và nêu rõ số dư đầu kỳ, cuối kỳ.
 4. Đọc các bút toán trong khoảng thời gian trùng với sao kê và chuẩn bị bản xem trước đầy đủ.

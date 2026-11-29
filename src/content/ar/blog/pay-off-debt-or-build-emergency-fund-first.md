@@ -67,8 +67,8 @@ keywords:
 
 إذا كانت هذه هي المشكلة الحالية، فهذه هي المقالات الأنسب لتبدأ بها:
 
-- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
-- [كيف تضع ميزانية تقشّف أساسية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-make-a-bare-bones-budget/)
+- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://nentaf.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
+- [كيف تضع ميزانية تقشّف أساسية في 2026](https://nentaf.com/ar/blog/how-to-make-a-bare-bones-budget/)
 
 ## صندوق طوارئ أولي يأتي عادة قبل السداد الهجومي
 
@@ -88,7 +88,7 @@ keywords:
 
 هنا يصبح الناس بطوليين على نحو غريب مع الديون. يرسلون كل شيء إلى الرصيد، ويشعرون بالمسؤولية لأسبوعين، ثم تأتيهم مصروفات مزعجة واحدة فيرتفع الرصيد من جديد. هذا ليس زخمًا. بل حلقة تتكرر.
 
-إذا كنت تريد جانب التتبّع الخاص بهذا الاحتياطي النقدي، فاقرأ [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/).
+إذا كنت تريد جانب التتبّع الخاص بهذا الاحتياطي النقدي، فاقرأ [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/).
 
 ## المفاضلة الحقيقية هي الهشاشة أولًا، والفائدة ثانيًا
 
@@ -127,8 +127,8 @@ keywords:
 
 مقالتان مساعدتان مفيدتان هنا:
 
-- [كيف تسبق ميزانيتك بشهر في 2026](https://expense-budget-tracker.com/ar/blog/how-to-get-a-month-ahead/)
-- [كيف تتابع الصناديق المخصصة في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تسبق ميزانيتك بشهر في 2026](https://nentaf.com/ar/blog/how-to-get-a-month-ahead/)
+- [كيف تتابع الصناديق المخصصة في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## متى أميل بقوة أكبر إلى سداد الديون
 
@@ -151,7 +151,7 @@ keywords:
 - طريقة الانهيار الجليدي إذا كنت تريد رياضيات أسرع
 - طريقة كرة الثلج إذا كان السلوك والزخم أهم بالنسبة لك
 
-إذا كان جانب تتبّع الديون هو عنق الزجاجة، فاقرأ [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-credit-card-debt-payoff/).
+إذا كان جانب تتبّع الديون هو عنق الزجاجة، فاقرأ [كيف تتابع سداد ديون بطاقات الائتمان في 2026](https://nentaf.com/ar/blog/how-to-track-credit-card-debt-payoff/).
 
 ## إجابة 100/0 غالبًا درامية أكثر من اللازم
 
@@ -200,8 +200,8 @@ keywords:
 
 إذا كانت هذه هي المشكلة الحقيقية، فعالج الضغط التشغيلي أولًا:
 
-- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-credit-cards/)
-- [كيف تضع ميزانية للرواتب الشهرية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-monthly-paychecks/)
+- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://nentaf.com/ar/blog/how-to-budget-with-credit-cards/)
+- [كيف تضع ميزانية للرواتب الشهرية في 2026](https://nentaf.com/ar/blog/how-to-budget-monthly-paychecks/)
 
 ## مثال عملي
 
@@ -228,9 +228,9 @@ keywords:
 
 قد يبدو هذا أبطأ على الورق. لكنه في الحياة الفعلية يكون أسرع كثيرًا في الغالب، لأن الخطة تتوقف عن الانهيار كلما باغتك الشهر بما لا تريد.
 
-## أين يأتي دور Expense Budget Tracker
+## أين يأتي دور Nentaf
 
-[Expense Budget Tracker](https://app.expense-budget-tracker.com) مفيد هنا لأن سؤال **هل تسدد الديون أم تبني صندوق طوارئ أولًا** هو في الغالب مشكلة وضوح قبل أن يصبح مشكلة سلوك.
+[Nentaf](https://app.nentaf.com) مفيد هنا لأن سؤال **هل تسدد الديون أم تبني صندوق طوارئ أولًا** هو في الغالب مشكلة وضوح قبل أن يصبح مشكلة سلوك.
 
 أنت تحتاج إلى أن ترى الشهر نفسه من عدة زوايا في الوقت نفسه:
 
@@ -240,9 +240,9 @@ keywords:
 - دفعات الديون والإنفاق العادي ضمن صورة تشغيلية واحدة
 - لوحات معلومات تُظهر كيف تتحرك الأرصدة والمصروفات مع الوقت
 
-ولهذا تهم أيضًا [صفحة المزايا](https://expense-budget-tracker.com/ar/features/). فالمنتج يكون في أقوى حالاته عندما تحاول أن تقرر هل يجب أن يحمي الدولار الإضافي التالي هذا الشهر أم يهاجم الدين، ولا تريد أن تكون الإجابة موزعة بين ثلاثة تطبيقات وتبويبين بنكيين.
+ولهذا تهم أيضًا [صفحة المزايا](https://nentaf.com/ar/features/). فالمنتج يكون في أقوى حالاته عندما تحاول أن تقرر هل يجب أن يحمي الدولار الإضافي التالي هذا الشهر أم يهاجم الدين، ولا تريد أن تكون الإجابة موزعة بين ثلاثة تطبيقات وتبويبين بنكيين.
 
-إذا أردت استخدامه، فابدأ من [تطبيق الويب](https://app.expense-budget-tracker.com/). وإذا أردت فحص الشيفرة أولًا، فالمصدر موجود على [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+إذا أردت استخدامه، فابدأ من [تطبيق الويب](https://app.nentaf.com/). وإذا أردت فحص الشيفرة أولًا، فالمصدر موجود على [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
 
 ## القاعدة التي سأحتفظ بها
 

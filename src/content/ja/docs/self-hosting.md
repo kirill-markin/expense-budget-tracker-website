@@ -1,6 +1,6 @@
 ---
 title: セルフホスティングガイド
-description: Docker Compose と Postgres で Expense Budget Tracker を自分のサーバーで動かす手順です。
+description: Docker Compose と Postgres で Nentaf を自分のサーバーで動かす手順です。
 ---
 
 ## 必要なもの

@@ -137,7 +137,7 @@ If neither repayment plan fits after essentials and required minimums, contact t
 
 ## Record the transfer without counting the debt twice
 
-In [Expense Budget Tracker](/), keep both cards as accounts. Record the moved principal as paired, uncategorized transfer entries: the old card's liability falls and the new card's liability rises. Record the transfer fee separately as an expense on the account where it posts. Later checking-to-card payments remain paired transfers; actual interest charges are expenses.
+In [Nentaf](/), keep both cards as accounts. Record the moved principal as paired, uncategorized transfer entries: the old card's liability falls and the new card's liability rises. Record the transfer fee separately as an expense on the account where it posts. Later checking-to-card payments remain paired transfers; actual interest charges are expenses.
 
 That preserves the distinction between moving debt and paying a cost. [How to Budget With Credit Cards](/blog/how-to-budget-with-credit-cards/) explains the ledger entries, and [How to Track Credit Card Debt Payoff](/blog/how-to-track-credit-card-debt-payoff/) covers keeping individual balances visible while repaying them.
 

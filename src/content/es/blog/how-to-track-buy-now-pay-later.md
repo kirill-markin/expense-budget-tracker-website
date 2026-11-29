@@ -132,7 +132,7 @@ Y luego categoriza lo que realmente se ha cobrado, en vez de reconstruir tu vida
 
 Si ahora mismo el paso de importación es lo que más te frena, empieza también por aquí:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## El BNPL se vuelve más peligroso cuando los saldos ya van justos
 
@@ -168,9 +168,9 @@ Sigue siendo calendario.
 
 Simplemente deja de aparentar que es más simple de lo que realmente es.
 
-## Por qué Expense Budget Tracker encaja mejor aquí que la mayoría de herramientas de presupuesto
+## Por qué Nentaf encaja mejor aquí que la mayoría de herramientas de presupuesto
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien para un **presupuesto BNPL** porque el producto ya tiene las piezas que este flujo de trabajo necesita:
+[Nentaf](https://nentaf.com/es/) encaja bien para un **presupuesto BNPL** porque el producto ya tiene las piezas que este flujo de trabajo necesita:
 
 - transacciones importadas desde CSV, capturas de pantalla y extractos bancarios en PDF
 - una vista de presupuesto por categorías para el mes actual y los meses futuros
@@ -194,9 +194,9 @@ Mantén la compra ligada a su categoría real. Lee el calendario de cobros en la
 
 Si eso es lo que buscas, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Lee la guía de autoalojamiento](https://expense-budget-tracker.com/es/docs/self-hosting/)
-- [Lee la documentación de la API](https://expense-budget-tracker.com/es/docs/api/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Lee la guía de autoalojamiento](https://nentaf.com/es/docs/self-hosting/)
+- [Lee la documentación de la API](https://nentaf.com/es/docs/api/)
 - [Consulta el código en GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 El BNPL no es difícil porque las matemáticas sean complicadas.

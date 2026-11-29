@@ -268,9 +268,9 @@ CFPB 在解释[为什么每月房贷付款会变高](https://www.consumerfinance
 
 如果你的现金分散在活期和储蓄里，这一步尤其重要。[2026 年如何用多个银行账户做预算](/zh/blog/how-to-budget-with-multiple-bank-accounts/)会帮助你避免预留金、账单钱和日常消费在入住后慢慢混成一团。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](/zh/features/) 很适合这个工作流，因为买房这件事真正难的，从来不是看懂一个房贷计算器结果，而是在签字之前看清整套预算。
+[Nentaf](/zh/features/) 很适合这个工作流，因为买房这件事真正难的，从来不是看懂一个房贷计算器结果，而是在签字之前看清整套预算。
 
 这里真正有帮助的是：
 

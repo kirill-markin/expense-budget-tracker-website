@@ -1,6 +1,6 @@
 ---
 title: "Claude Code 支出追踪：连接、导入与对账"
-description: "通过一个链接把 Claude Code 接入 Expense Budget Tracker，预览并批准银行对账单导入，核对余额，无需关联银行账户也能更新预算。"
+description: "通过一个链接把 Claude Code 接入 Nentaf，预览并批准银行对账单导入，核对余额，无需关联银行账户也能更新预算。"
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ keywords:
 
 真正实用的 Claude Code 支出追踪方案需要通过两项检查：账本中的资金变动要能解释银行余额，账本中的分类也要与审核后的对账单一致。文件解析、计算和 API 调用可以交给 Claude Code；账户与分类由你选择，待写入的记录由你检查，具体写入内容也由你批准。
 
-在本文这套方案中，Expense Budget Tracker 不会持续连接银行，也没有上传对账单的流程。你需要自行导出对账单，将文件放到 Claude Code 有权读取的位置，再通过托管的 Agent API 发送你已批准的记录。如果你的首要需求是不让应用持续访问银行账户，可以阅读[无需连接银行账户的预算应用](/blog/budget-app-without-bank-linking/)，了解更完整的取舍。
+在本文这套方案中，Nentaf 不会持续连接银行，也没有上传对账单的流程。你需要自行导出对账单，将文件放到 Claude Code 有权读取的位置，再通过托管的 Agent API 发送你已批准的记录。如果你的首要需求是不让应用持续访问银行账户，可以阅读[无需连接银行账户的预算应用](/blog/budget-app-without-bank-linking/)，了解更完整的取舍。
 
 ![马赛克修复师从赤陶色带中夹起一块放错位置的蓝色拼片，旁边的黄铜天平保持平衡](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ keywords:
 在存放对账单的目录中启动 `claude`，或者用当前环境支持的方式授予 Claude Code 访问该目录的权限。然后粘贴下面这段提示词：
 
 ```text
-通过这个服务发现链接连接到 Expense Budget Tracker：
-https://app.expense-budget-tracker.com/api/agent
+通过这个服务发现链接连接到 Nentaf：
+https://app.nentaf.com/api/agent
 
 使用 GET 获取链接内容，读取返回的 JSON，并按照其中当前有效的操作 URL 执行。不要
-猜测或硬编码 API 流程。询问我的 Expense Budget Tracker 邮箱，并启动邮箱 OTP 流程。
+猜测或硬编码 API 流程。询问我的 Nentaf 邮箱，并启动邮箱 OTP 流程。
 请求成功后，如果我没看到邮件，提醒我检查垃圾邮件；再向我索取 8 位验证码，并按照
 返回的验证操作继续执行。
 
@@ -42,7 +42,7 @@ ApiKey。加载我的账户上下文，列出工作区，请我确认目标工�
 财务数据。
 ```
 
-[应用级 Agent 链接](https://app.expense-budget-tracker.com/api/agent)会返回实时服务发现文档。目前，文档会给出 `https://api.expense-budget-tracker.com/v1/` 作为 API 基础地址，并附带身份验证和 SQL 操作 URL。你只需粘贴应用域名下的链接；Claude Code 应当跟随服务返回的 URL，而不是记住内部调用顺序。
+[应用级 Agent 链接](https://app.nentaf.com/api/agent)会返回实时服务发现文档。目前，文档会给出 `https://api.nentaf.com/v1/` 作为 API 基础地址，并附带身份验证和 SQL 操作 URL。你只需粘贴应用域名下的链接；Claude Code 应当跟随服务返回的 URL，而不是记住内部调用顺序。
 
 注册和登录使用同一套邮箱流程。你提供 8 位验证码后，Claude Code 会收到一个长期有效的 `ApiKey`。请批准一个明确的存储位置，例如已排除在源代码管理之外的密钥文件。绝不要把密钥写进 `CLAUDE.md`，也不要提交到代码仓库。[AI Agent 设置](/docs/agent-setup/)说明了底层身份验证和工作区选择流程。
 
@@ -53,7 +53,7 @@ ApiKey。加载我的账户上下文，列出工作区，请我确认目标工�
 | | 通过 Agent API 使用 Claude Code | 通过 MCP 使用 Claude 或 Claude Desktop |
 |---|---|---|
 | 适用场景 | 在终端中处理有权访问的本地文件，并直接发送 HTTP 请求 | 在支持 MCP 的 Claude 客户端中对话 |
-| 起点 | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| 起点 | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | 身份验证 | 邮箱 OTP，随后获得长期有效的 `ApiKey` | 浏览器 OAuth |
 | 数据接口 | 服务发现 URL 指向 query 和 execute 端点 | `sql_query` 和可选的 `sql_execute` 工具 |
 | 对账单访问 | 当前 Claude Code 会话有权访问的文件和目录 | 远程连接器无法访问本地文件 |
@@ -62,7 +62,7 @@ ApiKey。加载我的账户上下文，列出工作区，请我确认目标工�
 
 另外还有两点需要说清楚：
 
-- 模型提供商的数据处理流程与 Expense Budget Tracker 的 API 和存储相互独立。在共享对账单数据前，请查看 [Claude Code 数据使用文档](https://code.claude.com/docs/en/data-usage)，以及你的 Claude Code 安装所配置的提供商条款。
+- 模型提供商的数据处理流程与 Nentaf 的 API 和存储相互独立。在共享对账单数据前，请查看 [Claude Code 数据使用文档](https://code.claude.com/docs/en/data-usage)，以及你的 Claude Code 安装所配置的提供商条款。
 - [自托管指南](/docs/self-hosting/)中的本地 Docker Compose 配置会启动 Web 应用、身份验证服务、数据库和汇率工作进程，但不包含本文使用的托管 Agent API。代码仓库中的 AWS 部署是另一套配置，其中包含公开的机器 API。
 
 ## 明确限定导入范围
@@ -83,9 +83,9 @@ ApiKey。加载我的账户上下文，列出工作区，请我确认目标工�
 下面这组规则适合写进财务目录中的本地 `CLAUDE.md`：
 
 ```markdown
-# Expense Budget Tracker 工作流
+# Nentaf 工作流
 
-- 从 https://app.expense-budget-tracker.com/api/agent 开始，并按照服务发现文档操作。
+- 从 https://app.nentaf.com/api/agent 开始，并按照服务发现文档操作。
 - 编写 SQL 前，确认目标工作区并检查实时 schema。
 - 所有检查和对账都使用读取操作。
 - 写入前，展示源数据合计、潜在重复项、完整 SQL 和预计受影响行数。
@@ -217,7 +217,7 @@ API 返回成功，只能证明请求执行过，不能证明保存的每一个�
 
 处理每份对账单时，都遵循以下固定顺序：
 
-1. 从 `https://app.expense-budget-tracker.com/api/agent` 开始，并按照服务发现文档操作。
+1. 从 `https://app.nentaf.com/api/agent` 开始，并按照服务发现文档操作。
 2. 加载账户上下文，确认工作区，并检查实时 schema。
 3. 向 Claude Code 提供一份它有权访问的对账单文件，并明确余额边界。
 4. 读取日期范围重叠的账本数据，准备完整的导入预览。

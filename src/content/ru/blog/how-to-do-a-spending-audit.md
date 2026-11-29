@@ -60,7 +60,7 @@ keywords:
 
 Если данные разбросаны, сначала импортируйте выписки. Про импорт подробнее здесь:
 
-- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://nentaf.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Для самого аудита правило простое: не оценивайте на глаз то, что можно импортировать.
 
@@ -121,7 +121,7 @@ keywords:
 
 Если система категорий — главное слабое место, настройка подробнее разобрана в соседней статье:
 
-- [Как вести личный бюджет с категориями расходов](https://expense-budget-tracker.com/ru/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Как вести личный бюджет с категориями расходов](https://nentaf.com/ru/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 Для аудита оставайтесь практичными. Лучший список категорий — тот, с которым следующее решение становится очевидным.
 
@@ -207,8 +207,8 @@ keywords:
 
 Если возмещения или общие деньги создают большую часть шума, вот полезные продолжения:
 
-- [Как учитывать расходы, которые вам должны возместить, в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-reimbursable-expenses/)
-- [Как делить расходы с партнером в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-split-expenses-with-your-partner/)
+- [Как учитывать расходы, которые вам должны возместить, в 2026 году](https://nentaf.com/ru/blog/how-to-track-reimbursable-expenses/)
+- [Как делить расходы с партнером в 2026 году](https://nentaf.com/ru/blog/how-to-split-expenses-with-your-partner/)
 
 Аудит должен показать, какая у вас проблема, еще до того, как вы начнете ее решать.
 
@@ -277,13 +277,13 @@ keywords:
 
 Если хотите подключить агента к трекеру, начните отсюда:
 
-- [Как использовать ИИ для учета расходов и ведения бюджета](https://expense-budget-tracker.com/ru/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
-- [Настройка ИИ-трекера расходов для Claude Code, Codex и OpenClaw](https://expense-budget-tracker.com/ru/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
-- [Документация по настройке ИИ-агента](https://expense-budget-tracker.com/ru/docs/agent-setup/)
+- [Как использовать ИИ для учета расходов и ведения бюджета](https://nentaf.com/ru/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)
+- [Настройка ИИ-трекера расходов для Claude Code, Codex и OpenClaw](https://nentaf.com/ru/blog/ai-agent-expense-tracker-claude-code-codex-openclaw/)
+- [Документация по настройке ИИ-агента](https://nentaf.com/ru/docs/agent-setup/)
 
-## Как Expense Budget Tracker вписывается в аудит расходов
+## Как Nentaf вписывается в аудит расходов
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/) полезен здесь потому, что данные аудита не живут в отдельной таблице, оторванной от бюджета.
+[Nentaf](https://nentaf.com/ru/) полезен здесь потому, что данные аудита не живут в отдельной таблице, оторванной от бюджета.
 
 В одной системе могут быть:
 
@@ -308,7 +308,7 @@ keywords:
 
 Без цикла чистки таблиц. Без отдельного файла аудита, который устареет завтра. Просто тот же журнал учета, категории, остатки и бюджетный план остаются связанными.
 
-Если хотите попробовать такой сценарий, начните с [Expense Budget Tracker](https://expense-budget-tracker.com/ru/), прочитайте [руководство по началу работы](https://expense-budget-tracker.com/ru/docs/getting-started/) или посмотрите открытый проект на [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
+Если хотите попробовать такой сценарий, начните с [Nentaf](https://nentaf.com/ru/), прочитайте [руководство по началу работы](https://nentaf.com/ru/docs/getting-started/) или посмотрите открытый проект на [GitHub](https://github.com/kirill-markin/expense-budget-tracker).
 
 ## Аудит успешен, когда следующий месяц становится понятнее
 

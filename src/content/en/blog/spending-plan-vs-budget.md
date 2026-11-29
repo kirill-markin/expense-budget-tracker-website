@@ -139,9 +139,9 @@ Consumer.gov’s basic rhythm is sound: make a plan, record spending, compare th
 
 This loop works whether the document is called a budget, a spending and saving plan, or a monthly spending plan. The name does not keep it accurate. Transactions and reconciliation do.
 
-## Where Expense Budget Tracker fits—and where it does not
+## Where Nentaf fits—and where it does not
 
-[Expense Budget Tracker’s features](/features/) support this workflow with monthly planned and actual category values, ledger-derived account balances, and transfers between your own accounts. It also supports multi-currency accounts and shared workspaces.
+[Nentaf’s features](/features/) support this workflow with monthly planned and actual category values, ledger-derived account balances, and transfers between your own accounts. It also supports multi-currency accounts and shared workspaces.
 
 It does not connect to bank accounts or provide native automatic transaction import or categorization. You remain responsible for getting complete, correctly classified transactions into the ledger and reconciling the balances. If you want a hands-off bank-sync app, this is not that. The workflow is built for explicit control over categories, accounts, transfers, and shared records.
 

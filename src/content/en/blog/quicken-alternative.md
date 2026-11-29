@@ -1,6 +1,6 @@
 ---
 title: "5 Quicken Alternatives in 2026: Choose by Use Case"
-description: "Compare Moneydance, Monarch Money, GnuCash, Actual Budget, and Expense Budget Tracker by bank sync, investing, desktop use, privacy, and migration path."
+description: "Compare Moneydance, Monarch Money, GnuCash, Actual Budget, and Nentaf by bank sync, investing, desktop use, privacy, and migration path."
 date: "2026-03-17"
 updated: "2026-09-12"
 image: "/blog/quicken-alternatives-migration-readers.png"
@@ -21,7 +21,7 @@ Among the **Quicken alternatives** covered here, the shortest answer is:
 - **Monarch Money** fits a household that wants a managed, modern dashboard with connected accounts.
 - **GnuCash** fits someone who wants free, open-source desktop accounting and is willing to work in a double-entry system.
 - **Actual Budget** fits local-first envelope budgeting, with broad transaction-file imports and optional provider-based bank sync.
-- **Expense Budget Tracker** fits people who want an inspectable, native-currency ledger, shared workspaces, and agent access—and accept deliberate imports instead of automatic bank sync.
+- **Nentaf** fits people who want an inspectable, native-currency ledger, shared workspaces, and agent access—and accept deliberate imports instead of automatic bank sync.
 
 None is a universal Quicken replacement. Start with the use-case table, then check the export matrix before moving any data.
 
@@ -35,7 +35,7 @@ None is a universal Quicken replacement. Start with the use-case table, then che
 | [Monarch Money](https://help.monarch.com/hc/en-us/articles/360048393352-Connection-issues) | A managed household dashboard with institution connections and less desktop administration | Connected accounts through aggregation providers; separate CSV imports for transactions and balance history | Connected holdings; manual holdings or balance tracking when a connection is incomplete | Managed web and mobile service | Convert the history you need to transaction and balance CSV files; set up holdings separately |
 | [GnuCash](https://www.gnucash.org/features.phtml) | Free, open-source desktop accounting with reconciliation, reports, investments, and multiple currencies | QIF, OFX/QFX, and CSV file imports; online-banking setup is separate from file import | Stock and mutual-fund accounts, portfolio reports, and price retrieval | Local desktop app on Windows, macOS, and Linux | Use Quicken's QIF export and GnuCash's QIF import assistant, then verify investment data separately |
 | [Actual Budget](https://actualbudget.org/) | Local-first, open-source envelope budgeting | QIF, OFX, QFX, CSV, and CAMT imports; optional provider sync on `actual-server`, triggered manually | No Quicken-like investment suite | Local app, optionally synced through an Actual server | Import QIF transaction history, or use fresh OFX/QFX files account by account |
-| [Expense Budget Tracker](/features/) | A programmable ledger with native-currency entries, shared workspaces, managed hosting or self-hosting | Manual entry or agent-assisted statement imports; no automatic bank sync | No investment or retirement suite | Managed web app or open-source self-hosted deployment | Use a Quicken report or fresh bank/card export as reviewed input; there is no direct Quicken-file importer |
+| [Nentaf](/features/) | A programmable ledger with native-currency entries, shared workspaces, managed hosting or self-hosting | Manual entry or agent-assisted statement imports; no automatic bank sync | No investment or retirement suite | Managed web app or open-source self-hosted deployment | Use a Quicken report or fresh bank/card export as reviewed input; there is no direct Quicken-file importer |
 
 This is a use-case comparison, not a scorecard. A desktop accounting application and a managed household dashboard solve different problems even when both can display a checking-account balance.
 
@@ -92,13 +92,13 @@ Actual has the broadest documented transaction-file list here: [QIF, OFX, QFX, C
 
 Choose Actual when local-first envelope budgeting and flexible statement imports matter more than Quicken's investment, tax, and bill-management suite.
 
-### Expense Budget Tracker: the inspectable-ledger choice
+### Nentaf: the inspectable-ledger choice
 
-Expense Budget Tracker stores each ledger entry in its native currency and converts amounts at read time for reporting. Transfers between your own accounts remain first-class transfer records. It adds shared workspaces, a hosted [MCP connector](/docs/mcp-connector/), a direct Agent API, and an open-source self-hosted option.
+Nentaf stores each ledger entry in its native currency and converts amounts at read time for reporting. Transfers between your own accounts remain first-class transfer records. It adds shared workspaces, a hosted [MCP connector](/docs/mcp-connector/), a direct Agent API, and an open-source self-hosted option.
 
 The boundaries are deliberate: there is no automatic bank sync, investment suite, or direct QDF, QXF, or QIF importer. You can enter transactions manually or give a bank statement or card export to an agent, inspect the proposed rows, and approve the write. The [statement-import guide](/blog/how-to-import-bank-statements-into-an-expense-tracker/) explains that review and reconciliation loop; [Budget Apps Without Bank Linking](/blog/budget-app-without-bank-linking/) covers the privacy and maintenance tradeoff.
 
-Choose Expense Budget Tracker when ledger traceability, multiple native currencies, shared workspaces, agent workflows, or self-hosting are the actual requirements. The [self-hosting guide for developers](/blog/self-hosted-open-source-budget-tracker-for-developers/) is worth reading before taking on the operational side.
+Choose Nentaf when ledger traceability, multiple native currencies, shared workspaces, agent workflows, or self-hosting are the actual requirements. The [self-hosting guide for developers](/blog/self-hosted-open-source-budget-tracker-for-developers/) is worth reading before taking on the operational side.
 
 ## Which Quicken exports can go where?
 
@@ -108,7 +108,7 @@ The official import documentation reviewed for these five alternatives does not 
 
 Those are Quicken Classic for Windows export rules. Quicken Classic for Mac has different menus and available formats, so confirm what your installed version can export before choosing a migration route.
 
-| Source from Quicken or the institution | Moneydance | Monarch Money | GnuCash | Actual Budget | Expense Budget Tracker |
+| Source from Quicken or the institution | Moneydance | Monarch Money | GnuCash | Actual Budget | Nentaf |
 |---|---|---|---|---|---|
 | Working `.QDF` file | [Moneydance cannot read Quicken's native file](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif); export from Quicken first | No documented direct importer | No documented direct importer | No documented direct importer | No direct importer |
 | `.QXF` transfer file | [Moneydance says it cannot read QXF](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif); use an available QIF export instead | No documented direct importer; reconstruct the needed history through CSV | No documented direct importer; use QIF or transaction files instead | No documented direct importer; use QIF or transaction files instead | No direct importer |
@@ -128,7 +128,7 @@ Make the decision reversible even when the destination's import command is not. 
 2. **Inventory the jobs around the ledger.** List connected accounts, investments, scheduled transactions, bill workflows, attachments, tax reports, custom reports, currencies, and business or rental data. Give each one an explicit destination—or decide it stays in Quicken.
 3. **Choose one closed non-investment account.** A checking account or credit card with a refund and a transfer is more informative than an unusually clean sample.
 4. **Choose one source.** Use either a Quicken export or a fresh institution export for one statement period. Record the opening balance, closing balance, and transaction count.
-5. **Use a disposable destination.** Create a new Moneydance or GnuCash file, a test account, a separate Actual budget, a temporary manual Monarch account, or a new Expense Budget Tracker workspace. Do not test inside the destination you already rely on.
+5. **Use a disposable destination.** Create a new Moneydance or GnuCash file, a test account, a separate Actual budget, a temporary manual Monarch account, or a new Nentaf workspace. Do not test inside the destination you already rely on.
 6. **Import a tiny batch first.** Ten to twenty varied transactions are enough to expose reversed signs, broken dates, missing payees, category problems, and duplicate behavior.
 7. **Check transaction meaning, not only the total.** Confirm signs, dates, currencies, split transactions, refunds, and transfers. Two wrong rows can cancel each other while leaving the closing balance looking correct.
 8. **Reconcile the whole period.** Match the destination's closing balance to the chosen source and explain every difference. Then compare the reports or budget views you will actually use.
@@ -140,6 +140,6 @@ For multi-currency finances, include one real cross-currency transfer in the pil
 
 Choose Moneydance for the closest desktop-style replacement and a documented QIF migration. Choose Monarch for managed aggregation and a household dashboard. Choose GnuCash for open-source desktop accounting and a strong QIF path. Choose Actual for local-first envelope budgeting and flexible transaction imports.
 
-Choose Expense Budget Tracker when you specifically want a transparent ledger, native-currency records, shared workspaces, and programmable access. Humans can start at [the managed app](https://app.expense-budget-tracker.com/). A terminal or AI agent should begin at [`https://app.expense-budget-tracker.com/api/agent`](https://app.expense-budget-tracker.com/api/agent); that discovery response supplies the current Agent API base, authentication route, MCP endpoint, and supported actions.
+Choose Nentaf when you specifically want a transparent ledger, native-currency records, shared workspaces, and programmable access. Humans can start at [the managed app](https://app.nentaf.com/). A terminal or AI agent should begin at [`https://app.nentaf.com/api/agent`](https://app.nentaf.com/api/agent); that discovery response supplies the current Agent API base, authentication route, MCP endpoint, and supported actions.
 
 The right alternative is the one that preserves your real workflow with the fewest hidden gaps. Keep the original Quicken file until the replacement has matched a closed period and every non-ledger job has somewhere honest to go.

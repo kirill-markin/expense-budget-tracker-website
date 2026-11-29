@@ -44,11 +44,11 @@ export const messages = {
     humanWebApp: "Web アプリ",
     agentTitle: "AI エージェント向け",
     agentDescription:
-      "MCP に対応するクライアントに Expense Budget Tracker のサーバーを追加すると、付与した権限に応じて AI エージェントが家計データを読み取ったり、更新したりできます。",
+      "MCP に対応するクライアントに Nentaf のサーバーを追加すると、付与した権限に応じて AI エージェントが家計データを読み取ったり、更新したりできます。",
     showcaseEyebrow: "アプリ画面",
     showcaseTitle: "機能一覧の前に、予算管理の画面を見てみましょう",
     showcaseImageAlt:
-      "Expense Budget Tracker の画面。AI チャットと、予算表のカテゴリ、支出の実績額、今月の予算、翌月以降の予定額が表示されています。",
+      "Nentaf の画面。AI チャットと、予算表のカテゴリ、支出の実績額、今月の予算、翌月以降の予定額が表示されています。",
   },
   docs: {
     title: "ドキュメント",
@@ -57,7 +57,7 @@ export const messages = {
   },
   blogIndex: {
     title: "ブログ",
-    description: "Expense Budget Tracker の最新情報、使い方、家計管理のヒントを紹介します。",
+    description: "Nentaf の最新情報、使い方、家計管理のヒントを紹介します。",
     empty: "記事は近日公開予定です。",
   },
   blogPost: {
@@ -66,7 +66,7 @@ export const messages = {
     relatedHeading: "関連記事",
   },
   blogCta: {
-    heading: "Expense Budget Tracker を使ってみる",
+    heading: "Nentaf を使ってみる",
     buttonLabel: "試してみる",
   },
   legal: {

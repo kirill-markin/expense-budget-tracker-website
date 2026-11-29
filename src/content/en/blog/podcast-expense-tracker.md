@@ -37,7 +37,7 @@ An ongoing tracker should answer a different set of questions:
 
 Keep the episode plan, but give every financial transaction a cash date as well. The cash date is when money entered or left an account. The episode or season reference explains what the transaction supported. Those dates often differ, and forcing them into one field makes both production planning and cash forecasting less useful.
 
-Expense Budget Tracker does not have episode tags. Keep the reference in a separate production sheet, invoice, receipt filename, or payment memo. Use the financial ledger for the dated cash movement and its category.
+Nentaf does not have episode tags. Keep the reference in a separate production sheet, invoice, receipt filename, or payment memo. Use the financial ledger for the dated cash movement and its category.
 
 ### Four records are enough for most shows
 
@@ -122,7 +122,7 @@ In a ledger that covers only podcast-controlled accounts, record the $90 cash ex
 
 This keeps one production cost and one settlement trail. Recording both the co-host's purchase and the podcast's reimbursement as expenses in the same total would double-count the ticket.
 
-Expense Budget Tracker does not have accounts-payable or reimbursement-status fields, so the open amount stays in the separate settlement list. [How to Track Reimbursable Expenses](/blog/how-to-track-reimbursable-expenses/) covers the same timing problem in more detail.
+Nentaf does not have accounts-payable or reimbursement-status fields, so the open amount stays in the separate settlement list. [How to Track Reimbursable Expenses](/blog/how-to-track-reimbursable-expenses/) covers the same timing problem in more detail.
 
 ### A co-host contributes to the production pool
 
@@ -147,7 +147,7 @@ A microphone may belong entirely to the podcast setup. A laptop may also handle 
 - invoice or receipt location
 - a factual note about how the item is used
 
-Do not make the tracker calculate a business-use percentage, depreciation, or a tax deduction. Expense Budget Tracker is not built for those jobs. The IRS recordkeeping page says asset records may need the acquisition cost, use, improvements, disposition details, and other information. Keep those source records outside the tracker and let a qualified professional apply the rules that fit your situation.
+Do not make the tracker calculate a business-use percentage, depreciation, or a tax deduction. Nentaf is not built for those jobs. The IRS recordkeeping page says asset records may need the acquisition cost, use, improvements, disposition details, and other information. Keep those source records outside the tracker and let a qualified professional apply the rules that fit your situation.
 
 Separating the podcast's payment accounts from household spending makes this easier. If the same card currently holds microphones, groceries, and streaming subscriptions, start with [How to Separate Business and Personal Expenses](/blog/how-to-separate-business-and-personal-expenses/).
 
@@ -220,7 +220,7 @@ Podcast bookkeeping becomes unpleasant when six months of unlabeled card charges
 
 The same IRS [recordkeeping guidance](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep) says supporting expense documents should identify the payee, amount, proof of payment, date, and what was purchased or provided. U.S. rules do not apply to every reader, but those fields make a solid source-document checklist.
 
-Expense Budget Tracker has no automatic bank sync. Its statement-import workflow uses an AI agent, so you provide the source file and remain responsible for reviewing the result. [How to Import Bank Statements Into an Expense Tracker](/blog/how-to-import-bank-statements-into-an-expense-tracker/) walks through that process.
+Nentaf has no automatic bank sync. Its statement-import workflow uses an AI agent, so you provide the source file and remain responsible for reviewing the result. [How to Import Bank Statements Into an Expense Tracker](/blog/how-to-import-bank-statements-into-an-expense-tracker/) walks through that process.
 
 ## A podcast label does not decide its tax status
 
@@ -230,9 +230,9 @@ For example, the U.S. [Schedule C instructions](https://www.irs.gov/instructions
 
 Keep clean records from the beginning, then ask a qualified adviser which rules apply to the show's income, losses, equipment, ownership arrangement, and filings. A good podcast expense tracker gives that conversation evidence. It does not replace the conversation.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-Expense Budget Tracker is a personal-finance product that can provide the monthly operating view around a podcast:
+Nentaf is a personal-finance product that can provide the monthly operating view around a podcast:
 
 - planned-versus-actual income and spending categories
 - account balances derived from ledger entries

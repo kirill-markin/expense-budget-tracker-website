@@ -62,7 +62,7 @@ That last question matters more than it sounds. A family can look fine until one
 
 Imported transaction history is much more useful than memory here. If expenses are spread across your debit card, one credit card, a sibling's Venmo reimbursements, and your parent's checking account, rebuild the picture from real transactions:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Review the last three to six months, then mark the next obvious care events on the calendar: specialist visits, refill cycles, respite weeks, transportation changes, or the date a temporary arrangement probably stops being temporary.
 
@@ -83,7 +83,7 @@ That separation matters because a reimbursement is not income, and moving money 
 
 If fronted costs are already causing confusion, this is the useful mechanics article:
 
-- [How to Track Reimbursable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-track-reimbursable-expenses/)
+- [How to Track Reimbursable Expenses in 2026](https://nentaf.com/blog/how-to-track-reimbursable-expenses/)
 
 ## Paid care changes the math fast
 
@@ -156,11 +156,11 @@ None of that looks dramatic on its own. Together, it can turn a supposedly modes
 
 If your family is also trying to get cleaner about copays, deductibles, and prescription planning, this article goes deeper on the medical side:
 
-- [How to Budget for Medical Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-medical-expenses/)
+- [How to Budget for Medical Expenses in 2026](https://nentaf.com/blog/how-to-budget-for-medical-expenses/)
 
 And if the one-off safety items keep popping up, do not leave them in miscellaneous spending forever:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Use one monthly care number and one reserve
 
@@ -199,9 +199,9 @@ Before the family quietly absorbs every cost at retail prices, it is worth confi
 
 The practical point is simple: do not build the whole budget on assumptions. Confirm the benefits and authority questions while the care plan is still manageable. Rules vary too much by state, program, and family situation to treat this as legal or financial advice.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits this workflow because elder-care budgeting is usually a structure problem, not a motivation problem.
+[Nentaf](https://nentaf.com/) fits this workflow because elder-care budgeting is usually a structure problem, not a motivation problem.
 
 The product already handles the parts families tend to trip over:
 

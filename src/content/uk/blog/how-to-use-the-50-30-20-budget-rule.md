@@ -132,9 +132,9 @@ keywords:
 
 Якщо головне завдання зараз - саме погашення боргу, ось суміжні матеріали:
 
-- [Як відстежувати погашення боргу по кредитних картках у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-credit-card-debt-payoff/)
-- [Як вести бюджет з кредитними картками у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-credit-cards/)
-- [Як вийти з касового розриву на кредитці у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-get-off-the-credit-card-float/)
+- [Як відстежувати погашення боргу по кредитних картках у 2026 році](https://nentaf.com/uk/blog/how-to-track-credit-card-debt-payoff/)
+- [Як вести бюджет з кредитними картками у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-credit-cards/)
+- [Як вийти з касового розриву на кредитці у 2026 році](https://nentaf.com/uk/blog/how-to-get-off-the-credit-card-float/)
 
 ## Висока вартість житла не ламає правило. Вона змінює спосіб його використання.
 
@@ -227,9 +227,9 @@ keywords:
 
 Якщо проблема саме в цьому, добре підійдуть такі супровідні матеріали:
 
-- [Як планувати бюджет для змінних витрат у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-variable-expenses/)
-- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-sinking-funds/)
-- [Як вести бюджет із перенесенням залишку у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-do-rollover-budgeting/)
+- [Як планувати бюджет для змінних витрат у 2026 році](https://nentaf.com/uk/blog/how-to-budget-variable-expenses/)
+- [Як відстежувати накопичення на заплановані витрати у 2026 році](https://nentaf.com/uk/blog/how-to-track-sinking-funds/)
+- [Як вести бюджет із перенесенням залишку у 2026 році](https://nentaf.com/uk/blog/how-to-do-rollover-budgeting/)
 
 ## Практичний щомісячний процес для правила бюджету 50/30/20
 
@@ -264,11 +264,11 @@ keywords:
 
 Якщо частина плутанини йде саме від структури рахунків, допоможе цей матеріал:
 
-- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Як планувати бюджет із кількома банківськими рахунками у 2026 році](https://nentaf.com/uk/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Де тут доречний Expense Budget Tracker
+## Де тут доречний Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для практичної роботи з **правилом бюджету 50/30/20**, бо продукт уже покриває ті частини, на яких цей метод зазвичай або тримається, або ламається:
+[Nentaf](https://nentaf.com/uk/) добре підходить для практичної роботи з **правилом бюджету 50/30/20**, бо продукт уже покриває ті частини, на яких цей метод зазвичай або тримається, або ламається:
 
 - щомісячне бюджетування за категоріями з видимістю планових і фактичних сум
 - реальні баланси по рахунках, щоб відсотки лишалися прив’язаними до фактичних грошей
@@ -281,7 +281,7 @@ keywords:
 
 Якщо вашим першим пріоритетом усередині кошика 20% зараз є радше резерв грошей, а не погашення боргу, почніть ще й тут:
 
-- [Як відстежувати фінансову подушку у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-track-your-emergency-fund/)
+- [Як відстежувати фінансову подушку у 2026 році](https://nentaf.com/uk/blog/how-to-track-your-emergency-fund/)
 
 ## Корисне правило
 

@@ -18,8 +18,8 @@ import { getLocalizedPath } from "../src/lib/i18n/routing";
 import { getPagePathFromHtmlPathname } from "../src/lib/markdownAssetPaths";
 import { renderMarkdownDocument, renderLlmsText } from "../src/lib/markdownServe";
 
-const APP_URL = "https://app.expense-budget-tracker.com";
-const AUTH_URL = "https://auth.expense-budget-tracker.com";
+const APP_URL = "https://app.nentaf.com";
+const AUTH_URL = "https://auth.nentaf.com";
 const configuredAppUrl = process.env.NEXT_PUBLIC_APP_URL ?? APP_URL;
 const configuredAuthUrl = process.env.NEXT_PUBLIC_AUTH_URL ?? AUTH_URL;
 
@@ -71,8 +71,8 @@ test("entry localization preserves authored hints and only changes approved huma
     authEntry.replace(encodeURIComponent(appEntry), encodeURIComponent(explicitAppEntry)),
     "/docs/getting-started/?locale=ru#cloud",
     "https://example.com/deploy?locale=ru",
-    "https://app.expense-budget-tracker.com.example/budget",
-    "https://app.expense-budget-tracker.com@example.com/budget",
+    "https://app.nentaf.com.example/budget",
+    "https://app.nentaf.com@example.com/budget",
     `${APP_URL}/api/agent#discovery`,
     `${APP_URL}/.well-known/agent.json`,
     `${APP_URL}/v1/`,
@@ -157,7 +157,7 @@ test("Markdown preserves escaped pipes in product links inside tables", async ()
 });
 
 test("Markdown localizes GFM autolinks without source positions", async () => {
-  const markdown = String.raw`Start at https\://app.expense-budget-tracker.com/ here.`;
+  const markdown = String.raw`Start at https\://app.nentaf.com/ here.`;
   const destination = `${APP_URL}/?locale=es`;
 
   assert.equal(resolveMarkdownProductLinks(markdown, "es"), `Start at [${APP_URL}/](${destination}) here.`);
@@ -231,7 +231,7 @@ test("English and localized product pages render matching app links across HTML 
       assert.equal(result.status, 200);
       assert.ok(result.markdown.includes(`(${APP_URL}${hint})`));
     }
-    assert.ok(home.markdown.includes("https://mcp.expense-budget-tracker.com/mcp"));
+    assert.ok(home.markdown.includes("https://mcp.nentaf.com/mcp"));
     assert.ok(pricing.markdown.includes("(https://github.com/kirill-markin/expense-budget-tracker)"));
     assert.ok(docMarkdown.markdown.includes(`\`${APP_URL}\``));
 

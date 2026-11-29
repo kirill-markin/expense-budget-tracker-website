@@ -171,11 +171,11 @@ keywords:
 
 Для стороны, связанной с импортом операций, может пригодиться и этот материал:
 
-- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Как импортировать банковские выписки в трекер расходов в 2026 году](https://nentaf.com/ru/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Если же для вас важнее приватность и вы вообще не хотите подключать банк напрямую, полезен этот:
 
-- [Приложение для бюджета без подключения банка в 2026 году](https://expense-budget-tracker.com/ru/blog/budget-app-without-bank-linking/)
+- [Приложение для бюджета без подключения банка в 2026 году](https://nentaf.com/ru/blog/budget-app-without-bank-linking/)
 
 ## Еженедельная сверка не дает наличным превратиться в туман
 
@@ -213,11 +213,11 @@ keywords:
 
 А если вы делите расходы в поездках или вообще ведете общие траты, этот материал разбирает соседнюю проблему:
 
-- [Как учитывать общие расходы в поездке в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-shared-travel-expenses/)
+- [Как учитывать общие расходы в поездке в 2026 году](https://nentaf.com/ru/blog/how-to-track-shared-travel-expenses/)
 
-## Почему Expense Budget Tracker подходит для этого лучше многих приложений
+## Почему Nentaf подходит для этого лучше многих приложений
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/) хорошо подходит для задачи **как учитывать наличные расходы**, потому что сам такой учет требует именно тех вещей, на которых и строится продукт:
+[Nentaf](https://nentaf.com/ru/) хорошо подходит для задачи **как учитывать наличные расходы**, потому что сам такой учет требует именно тех вещей, на которых и строится продукт:
 
 - отдельные счета и остатки
 - переводы между счетами
@@ -249,10 +249,10 @@ keywords:
 
 Если вам нужен практичный вариант **приложения для конвертного бюджета** без разделения финансовой жизни на несколько несвязанных систем, начните отсюда:
 
-- [Открыть Expense Budget Tracker](https://expense-budget-tracker.com/ru/)
-- [Открыть приложение](https://app.expense-budget-tracker.com/)
-- [Прочитать руководство по самостоятельному развертыванию](https://expense-budget-tracker.com/ru/docs/self-hosting/)
-- [Прочитать API-документацию](https://expense-budget-tracker.com/ru/docs/api/)
+- [Открыть Nentaf](https://nentaf.com/ru/)
+- [Открыть приложение](https://app.nentaf.com/)
+- [Прочитать руководство по самостоятельному развертыванию](https://nentaf.com/ru/docs/self-hosting/)
+- [Прочитать API-документацию](https://nentaf.com/ru/docs/api/)
 - [Посмотреть исходный код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 С наличными проблема не в сложной математике.

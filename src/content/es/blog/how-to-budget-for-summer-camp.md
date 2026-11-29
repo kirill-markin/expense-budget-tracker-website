@@ -239,9 +239,9 @@ Si ese es el dinero con el que estás trabajando:
 
 - [Cómo presupuestar tu devolución de impuestos en 2026](/es/blog/how-to-budget-your-tax-refund/)
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) encaja en este flujo porque presupuestar un campamento de verano es, sobre todo, un problema de visibilidad:
+[Nentaf](/es/features/) encaja en este flujo porque presupuestar un campamento de verano es, sobre todo, un problema de visibilidad:
 
 - una cuadrícula mensual del presupuesto con importes planificados frente a reales
 - una estructura de categorías que permita separar el campamento del cuidado infantil habitual

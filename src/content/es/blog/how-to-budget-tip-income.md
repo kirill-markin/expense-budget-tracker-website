@@ -216,9 +216,9 @@ Un solo mes con muchos turnos fuertes no debería elevar el mínimo de ingresos.
 
 Las retenciones también pueden cambiar el importe abonado por nómina aunque los patrones de trabajo no varíen. Si presentas un nuevo formulario W-4 o el equipo de nóminas corrige un informe anterior, presupuesta a partir del primer abono real después del cambio. [Cómo hacer un presupuesto después de cambiar tu W-4](/es/blog/how-to-budget-after-changing-your-w-4/) explica por qué un cambio en las retenciones no equivale a una subida de sueldo.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) puede cubrir la parte doméstica de este flujo de trabajo sin decidir qué se considera una propina ni cómo debe tributar:
+[Nentaf](/es/features/) puede cubrir la parte doméstica de este flujo de trabajo sin decidir qué se considera una propina ni cómo debe tributar:
 
 - introduce manualmente los ingresos netos de nómina y las propinas en efectivo conservadas
 - mantén el efectivo, la cuenta corriente y la de ahorro como cuentas independientes con saldos actualizados a partir del registro

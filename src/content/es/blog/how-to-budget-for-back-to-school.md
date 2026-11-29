@@ -67,7 +67,7 @@ La lista del colegio nunca es la factura completa. Es solo la parte amable.
 
 Si el gasto está repartido entre varias tarjetas o cuentas, importar el historial de movimientos suele ser más rápido que reconstruirlo todo de memoria:
 
-- [Cómo importar extractos bancarios a un tracker de gastos en 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un tracker de gastos en 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 Cuando tengas el historial, clasifica cada cargo dentro de los cinco bloques anteriores. Normalmente eso te dará una respuesta mejor que cualquier media nacional.
 
@@ -124,11 +124,11 @@ Si esta categoría aparece todos los años, yo no dejaría que siguiera funciona
 
 En la parte mecánica, este artículo encaja muy bien:
 
-- [Cómo hacer seguimiento de fondos para gastos previstos en 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [Cómo hacer seguimiento de fondos para gastos previstos en 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 Y si quieres la versión más amplia, a nivel de todo el año:
 
-- [Cómo hacer un presupuesto anual en 2026](https://expense-budget-tracker.com/blog/how-to-make-an-annual-budget/)
+- [Cómo hacer un presupuesto anual en 2026](https://nentaf.com/blog/how-to-make-an-annual-budget/)
 
 ## Mantén una lista para lo esencial y otra para lo opcional
 
@@ -176,7 +176,7 @@ Esos costes importan mucho, pero responden a otra pregunta. El presupuesto de co
 
 Si el verdadero punto de presión es el cuidado infantil, empieza aquí:
 
-- [Cómo presupuestar los gastos de cuidado infantil en 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-childcare-expenses/)
+- [Cómo presupuestar los gastos de cuidado infantil en 2026](https://nentaf.com/blog/how-to-budget-for-childcare-expenses/)
 
 ## Si dos adultos están pagando, una vista compartida importa más que nunca
 
@@ -209,9 +209,9 @@ Objetivo total: $1,050
 
 Ese total puede resultar un poco brusco cuando lo ves reunido en una sola página. Normalmente es una buena señal. Significa que la categoría por fin está diciendo la verdad.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) encaja en este flujo de trabajo porque la parte difícil no es encontrar una calculadora solo para gastos escolares. La parte difícil es mantener visible el plan mientras el gasto se reparte entre categorías, cuentas y fechas.
+[Nentaf](https://nentaf.com/features/) encaja en este flujo de trabajo porque la parte difícil no es encontrar una calculadora solo para gastos escolares. La parte difícil es mantener visible el plan mientras el gasto se reparte entre categorías, cuentas y fechas.
 
 - categorías presupuestarias mensuales con comparación entre plan y gasto real
 - seguimiento de saldos por cuenta real

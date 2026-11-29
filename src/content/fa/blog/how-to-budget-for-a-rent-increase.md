@@ -94,7 +94,7 @@ keywords:
 
 اگر بخش اسباب‌کشی را با جزئیات بیشتری می‌خواهید، این مقاله عمیق‌تر وارد موضوع می‌شود:
 
-- [چطور در سال ۲۰۲۶ برای هزینه‌های اسباب‌کشی بودجه ببندیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-for-moving-expenses/)
+- [چطور در سال ۲۰۲۶ برای هزینه‌های اسباب‌کشی بودجه ببندیم](https://nentaf.com/fa/blog/how-to-budget-for-moving-expenses/)
 
 اصل حرف ساده است: افزایش ماهانهٔ اجاره را با یک اسباب‌کشیِ خیالی و مجانی مقایسه نکنید.
 
@@ -120,8 +120,8 @@ keywords:
 
 اگر می‌خواهید واضح‌تر ببینید که مسکن چقدر از بقیهٔ بودجه را می‌بلعد، این راهنماهای مرتبط کمک می‌کنند:
 
-- [چطور در سال ۲۰۲۶ از قانون بودجه‌بندی 50/30/20 استفاده کنیم](https://expense-budget-tracker.com/fa/blog/how-to-use-the-50-30-20-budget-rule/)
-- [چطور در سال ۲۰۲۶ یک ماه جلوتر بیفتیم](https://expense-budget-tracker.com/fa/blog/how-to-get-a-month-ahead/)
+- [چطور در سال ۲۰۲۶ از قانون بودجه‌بندی 50/30/20 استفاده کنیم](https://nentaf.com/fa/blog/how-to-use-the-50-30-20-budget-rule/)
+- [چطور در سال ۲۰۲۶ یک ماه جلوتر بیفتیم](https://nentaf.com/fa/blog/how-to-get-a-month-ahead/)
 
 ## ماه را با این ترتیب از نو تنظیم کنید
 
@@ -190,7 +190,7 @@ keywords:
 
 برای همین من بازنویسی اجاره را با این مقاله جفت می‌کنم:
 
-- [چطور در سال ۲۰۲۶ از تقویم قبض‌ها برای بودجه‌بندی استفاده کنیم](https://expense-budget-tracker.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [چطور در سال ۲۰۲۶ از تقویم قبض‌ها برای بودجه‌بندی استفاده کنیم](https://nentaf.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## اشتباه اصلی این است که به دسته‌های باثباتی دستبرد بزنید که واقعاً کار می‌کردند
 
@@ -214,7 +214,7 @@ keywords:
 
 اگر واقعاً به یک نسخهٔ موقت و سبک‌تر از ماه نیاز دارید، این برنامهٔ حساب‌شده کمک می‌کند:
 
-- [چطور در سال ۲۰۲۶ یک بودجهٔ حداقلی بسازیم](https://expense-budget-tracker.com/fa/blog/how-to-make-a-bare-bones-budget/)
+- [چطور در سال ۲۰۲۶ یک بودجهٔ حداقلی بسازیم](https://nentaf.com/fa/blog/how-to-make-a-bare-bones-budget/)
 
 ## وقتی تغییر اجاره داخل همان سیستمِ مانده‌حساب‌ها و انتقال‌ها دیده شود، کار آسان‌تر می‌شود
 
@@ -230,7 +230,7 @@ keywords:
 
 برای یک **بودجهٔ تمدید قرارداد اجاره** این چیدمان خوبی نیست.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای این روال خوب جواب می‌دهد، چون تغییر اجاره لازم نیست در حد یک فرضیه باقی بماند:
+[Nentaf](https://nentaf.com/fa/) برای این روال خوب جواب می‌دهد، چون تغییر اجاره لازم نیست در حد یک فرضیه باقی بماند:
 
 - دستهٔ مسکن را در جدول بودجه به‌روزرسانی می‌کنید
 - بعد از اولین ماهِ تمدید، بودجهٔ برنامه‌ریزی‌شده را با خرج واقعی مقایسه می‌کنید
@@ -241,7 +241,7 @@ keywords:
 
 اگر بخش خانوار هم برایتان مهم است، این مقالهٔ مرتبط را هم ببینید:
 
-- [چطور در ۲۰۲۶ اجاره و قبوض را با هم‌خانه‌ها تقسیم کنید](https://expense-budget-tracker.com/fa/blog/how-to-split-rent-and-utilities-with-roommates/)
+- [چطور در ۲۰۲۶ اجاره و قبوض را با هم‌خانه‌ها تقسیم کنید](https://nentaf.com/fa/blog/how-to-split-rent-and-utilities-with-roommates/)
 
 ## یک روال ساده برای ماه قبل از اعمال تمدید اجاره
 
@@ -274,9 +274,9 @@ keywords:
 
 اگر می‌خواهید یک **بودجهٔ افزایش هزینهٔ مسکن** را بدون درگیر شدن با تمیزکاریِ شیت‌های پراکنده از نو تنظیم کنید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [ویژگی‌ها را ببینید](https://expense-budget-tracker.com/fa/features/)
-- [اپ را باز کنید](https://app.expense-budget-tracker.com/)
-- [مستندات راه‌اندازی ایجنت را بخوانید](https://expense-budget-tracker.com/fa/docs/agent-setup/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [ویژگی‌ها را ببینید](https://nentaf.com/fa/features/)
+- [اپ را باز کنید](https://app.nentaf.com/)
+- [مستندات راه‌اندازی ایجنت را بخوانید](https://nentaf.com/fa/docs/agent-setup/)
 
 بهترین زمان برای حل‌کردن افزایش اجاره این است که قبل از شروع قرارداد جدید، خودتان درسش را بگیرید؛ نه این‌که بگذارید ماندهٔ حساب جاری آن را به شما یاد بدهد.

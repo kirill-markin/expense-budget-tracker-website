@@ -1,6 +1,6 @@
 ---
 title: Dukungan
-description: Panduan dukungan dan pelaporan keamanan untuk Expense Budget Tracker, termasuk layanan MCP terkelola.
+description: Panduan dukungan dan pelaporan keamanan untuk Nentaf, termasuk layanan MCP terkelola.
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ Jangan pernah mengirim kata sandi, cookie sesi, kode OAuth, token akses atau pen
 
 ## Laporan Keamanan
 
-Jangan ungkap dugaan kerentanan di issue GitHub publik. Kirim email ke [markinkirill@gmail.com](mailto:markinkirill@gmail.com) dengan subjek **Expense Budget Tracker security report** dan langkah sesingkat mungkin untuk mengulangi masalah, tanpa data sensitif. Jangan sertakan kredensial aktif atau data keuangan. Jika kredensial akses mungkin telah bocor, cabut koneksi terlebih dahulu melalui **Pengaturan > Akses agen dan program**, lalu ganti kredensial lain yang terdampak.
+Jangan ungkap dugaan kerentanan di issue GitHub publik. Kirim email ke [markinkirill@gmail.com](mailto:markinkirill@gmail.com) dengan subjek **Nentaf security report** dan langkah sesingkat mungkin untuk mengulangi masalah, tanpa data sensitif. Jangan sertakan kredensial aktif atau data keuangan. Jika kredensial akses mungkin telah bocor, cabut koneksi terlebih dahulu melalui **Pengaturan > Akses agen dan program**, lalu ganti kredensial lain yang terdampak.
 
 ## Bug, Hosting Mandiri, dan Pertanyaan Komunitas
 

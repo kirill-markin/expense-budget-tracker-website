@@ -132,7 +132,7 @@ PDF صورت‌حساب بانکی را وارد کنید.
 
 اگر همین مرحلهٔ واردکردن الان بخش آزاردهنده است، از اینجا شروع کنید:
 
-- [چطور در سال ۲۰۲۶ صورت‌حساب بانکی را وارد رهگیر هزینه کنیم](https://expense-budget-tracker.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [چطور در سال ۲۰۲۶ صورت‌حساب بانکی را وارد رهگیر هزینه کنیم](https://nentaf.com/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## BNPL وقتی خطرناک‌تر می‌شود که مانده‌حساب‌ها از قبل تنگ باشند
 
@@ -168,9 +168,9 @@ PDF صورت‌حساب بانکی را وارد کنید.
 
 فقط دیگر وانمود نمی‌کند از چیزی که هست ساده‌تر است.
 
-## چرا Expense Budget Tracker برای این کار بهتر از بیشتر ابزارهای بودجه‌بندی جواب می‌دهد
+## چرا Nentaf برای این کار بهتر از بیشتر ابزارهای بودجه‌بندی جواب می‌دهد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای **بودجه‌بندی خرید اکنون، پرداخت بعدی** انتخاب قدرتمندی است، چون محصول از قبل همان اجزایی را دارد که این گردش‌کار لازم دارد:
+[Nentaf](https://nentaf.com/fa/) برای **بودجه‌بندی خرید اکنون، پرداخت بعدی** انتخاب قدرتمندی است، چون محصول از قبل همان اجزایی را دارد که این گردش‌کار لازم دارد:
 
 - تراکنش‌های واردشده از CSV، اسکرین‌شات و PDF صورت‌حساب بانکی
 - نمای بودجه بر پایهٔ دسته‌بندی برای ماه جاری و ماه‌های آینده
@@ -194,9 +194,9 @@ PDF صورت‌حساب بانکی را وارد کنید.
 
 اگر همین را می‌خواهید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [راهنمای خودمیزبانی را بخوانید](https://expense-budget-tracker.com/fa/docs/self-hosting/)
-- [مستندات API را بخوانید](https://expense-budget-tracker.com/fa/docs/api/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [راهنمای خودمیزبانی را بخوانید](https://nentaf.com/fa/docs/self-hosting/)
+- [مستندات API را بخوانید](https://nentaf.com/fa/docs/api/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)
 
 BNPL سخت نیست چون ریاضی‌اش سخت است.

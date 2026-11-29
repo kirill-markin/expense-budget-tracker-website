@@ -1,13 +1,13 @@
 ---
 title: MCP bağlayıcısı
-description: Bir MCP istemcisini OAuth ile Expense Budget Tracker'a bağlayın ve finansal verileri güvenle sorgulayın veya güncelleyin.
+description: Bir MCP istemcisini OAuth ile Nentaf'a bağlayın ve finansal verileri güvenle sorgulayın veya güncelleyin.
 ---
 
 ## Genel bakış
 
-Expense Budget Tracker, şu adreste barındırılan bir Model Context Protocol (MCP) bağlayıcısı sunar.
+Nentaf, şu adreste barındırılan bir Model Context Protocol (MCP) bağlayıcısı sunar.
 
-`https://mcp.expense-budget-tracker.com/mcp`
+`https://mcp.nentaf.com/mcp`
 
 Uç nokta Streamable HTTP ve OAuth kullanır. Bu adresi, Streamable HTTP üzerinden uzak sunuculara bağlanmayı ve OAuth keşfini destekleyen bir MCP istemcisine verin. Oturum açıp erişimi onaylayabilmeniz için yetkilendirme sırasında tarayıcı açılır.
 
@@ -17,15 +17,15 @@ Bağlayıcı, kimlik bilgisi olarak OAuth erişim ve yenileme belirteçlerini ku
 
 Barındırılan bağlayıcı, korumalı kaynak meta verilerini şu adreste yayımlar.
 
-`https://mcp.expense-budget-tracker.com/.well-known/oauth-protected-resource/mcp`
+`https://mcp.nentaf.com/.well-known/oauth-protected-resource/mcp`
 
 Bu meta veriler istemcileri yetkilendirme sunucusuna yönlendirir. Sunucunun meta verileri şu adreste bulunur.
 
-`https://auth.expense-budget-tracker.com/.well-known/oauth-authorization-server`
+`https://auth.nentaf.com/.well-known/oauth-authorization-server`
 
 Uyumlu istemci şu adımları izler.
 
-1. `https://mcp.expense-budget-tracker.com/mcp` adresine bağlanır ve korumalı kaynak meta verilerini bulur.
+1. `https://mcp.nentaf.com/mcp` adresine bağlanır ve korumalı kaynak meta verilerini bulur.
 2. İstemci sırrı gerektirmeyen bir OAuth istemcisi (public client) olarak dinamik biçimde kaydolur.
 3. Yetkilendirme Kodu (Authorization Code) akışını başlatır ve yetkilendirme adresini kullanıcının tarayıcısında açar.
 4. Her yetkilendirme isteğinde PKCE kullanır. PKCE kod sorgusunu (code challenge) oluşturmak için desteklenen tek yöntem `S256`'dır.
@@ -84,4 +84,4 @@ Sunucu, kullanılabilen SQL komutlarını ve erişime açık ilişkileri sınır
 
 Yetkili bir MCP istemcisi finansal verileri okuyabilir ve `expenses:write` kapsamıyla değiştirebilir. Bağlanmadan önce [gizlilik politikasını](/tr/privacy/) ve istemcinin kendi veri işleme politikasını inceleyin.
 
-Yukarıdaki barındırılan adresler yalnızca yönetilen Expense Budget Tracker hizmeti için geçerlidir. Kendi kurulumunuz için [kendi sunucunuzda barındırma rehberiyle](/tr/docs/self-hosting/) başlayın ve kendi alan adlarınız için MCP uç noktasını ve OAuth meta verilerini yapılandırın. Uygulama kodu [kaynak kod deposunda](https://github.com/kirill-markin/expense-budget-tracker) bulunur.
+Yukarıdaki barındırılan adresler yalnızca yönetilen Nentaf hizmeti için geçerlidir. Kendi kurulumunuz için [kendi sunucunuzda barındırma rehberiyle](/tr/docs/self-hosting/) başlayın ve kendi alan adlarınız için MCP uç noktasını ve OAuth meta verilerini yapılandırın. Uygulama kodu [kaynak kod deposunda](https://github.com/kirill-markin/expense-budget-tracker) bulunur.

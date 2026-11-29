@@ -35,7 +35,7 @@ Después, elige dónde se ejecutan la app y la base de datos:
 
 | Almacenamiento | Qué significa | Qué no significa |
 |---|---|---|
-| Servicio alojado | Expense Budget Tracker almacena en AWS RDS (Postgres) los datos financieros que introduces | Aunque no vincules un banco, los datos introducidos manualmente siguen alojados en el servicio |
+| Servicio alojado | Nentaf almacena en AWS RDS (Postgres) los datos financieros que introduces | Aunque no vincules un banco, los datos introducidos manualmente siguen alojados en el servicio |
 | Autoalojamiento | Tú gestionas la app y la base de datos Postgres en una infraestructura bajo tu control | Un cliente o proveedor de IA independiente no pasa a ejecutarse de forma local por ello |
 
 También puedes combinar el autoalojamiento con el registro manual. Del mismo modo, utilizar un agente de IA externo es una decisión independiente de dónde se encuentre la base de datos de la aplicación. Esta distinción dice más que una afirmación genérica de que una configuración es simplemente «privada».
@@ -79,12 +79,12 @@ Tener que introducir cada movimiento también forma parte del control. Puedes re
 
 ## La importación de un extracto debe empezar como borrador
 
-Expense Budget Tracker no ofrece sincronización bancaria automática ni permite subir extractos desde el navegador. Las importaciones desde archivos utilizan un agente de IA que se ejecuta desde la terminal, con acceso explícito al archivo local del extracto y, por separado, la Agent API directa.
+Nentaf no ofrece sincronización bancaria automática ni permite subir extractos desde el navegador. Las importaciones desde archivos utilizan un agente de IA que se ejecuta desde la terminal, con acceso explícito al archivo local del extracto y, por separado, la Agent API directa.
 
 Una importación cuidadosa sigue estos pasos:
 
 1. Exporta del banco un archivo CSV, PDF u otro tipo de extracto y guárdalo en tu equipo.
-2. Conecta el agente de terminal empezando por `GET https://api.expense-budget-tracker.com/v1/` y sigue la guía de [Configuración del agente de IA](/docs/agent-setup/).
+2. Conecta el agente de terminal empezando por `GET https://api.nentaf.com/v1/` y sigue la guía de [Configuración del agente de IA](/docs/agent-setup/).
 3. Completa el proceso de OTP por correo electrónico. Guarda la `ApiKey` de larga duración que recibas en un lugar seguro, fuera de la memoria del chat.
 4. Pide al agente que inspeccione `/v1/schema`, seleccione el espacio de trabajo previsto y consulte los movimientos de esa misma cuenta en ese mismo intervalo de fechas antes de preparar los cambios.
 5. Solicita un borrador que indique la cuenta de destino, la moneda, el periodo, el número de filas, las categorías y los posibles duplicados. Todavía no insertes nada.
@@ -180,9 +180,9 @@ Llevar un presupuesto sin vincular el banco funciona mejor como un cierre perió
 
 Esta rutina permite que un **control de gastos sin sincronización bancaria** sea fiable sin presentarlo como un proceso automático.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-Expense Budget Tracker está diseñado en torno a un libro contable estructurado sin sincronización bancaria automática. La app web permite registrar transacciones a mano y gestionar saldos, categorías, transferencias, presupuestos y varias monedas. Los usuarios técnicos pueden conectar un agente de terminal mediante la Agent API directa, inspeccionar el esquema disponible y revisar las lecturas restringidas y las escrituras aprobadas antes de importar un extracto.
+Nentaf está diseñado en torno a un libro contable estructurado sin sincronización bancaria automática. La app web permite registrar transacciones a mano y gestionar saldos, categorías, transferencias, presupuestos y varias monedas. Los usuarios técnicos pueden conectar un agente de terminal mediante la Agent API directa, inspeccionar el esquema disponible y revisar las lecturas restringidas y las escrituras aprobadas antes de importar un extracto.
 
 Las limitaciones forman parte de la elección:
 
@@ -194,11 +194,11 @@ Las limitaciones forman parte de la elección:
 - los datos financieros del servicio alojado se almacenan en el servicio gestionado AWS RDS (Postgres)
 - con el autoalojamiento, tú asumes la responsabilidad del despliegue, las actualizaciones, la base de datos y las copias de seguridad
 
-Si este equilibrio encaja contigo, abre la [app alojada](https://app.expense-budget-tracker.com/) o sigue la guía de [Primeros pasos](/docs/getting-started/). Empieza con una cuenta y un periodo cerrado. Haz que el saldo cuadre, revisa las categorías por separado y amplía el sistema solo cuando ese primer periodo sea fiable.
+Si este equilibrio encaja contigo, abre la [app alojada](https://app.nentaf.com/) o sigue la guía de [Primeros pasos](/docs/getting-started/). Empieza con una cuenta y un periodo cerrado. Haz que el saldo cuadre, revisa las categorías por separado y amplía el sistema solo cuando ese primer periodo sea fiable.
 
 ## Preguntas frecuentes
 
-### ¿Puedo usar Expense Budget Tracker sin conectar una cuenta bancaria?
+### ¿Puedo usar Nentaf sin conectar una cuenta bancaria?
 
 Sí. La app web permite registrar transacciones manualmente y no tiene sincronización bancaria automática. También puedes utilizar un agente de IA con las capacidades necesarias que se ejecute desde la terminal para leer un extracto y enviar los registros aprobados mediante la Agent API directa.
 

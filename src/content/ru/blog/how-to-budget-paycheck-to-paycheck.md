@@ -97,8 +97,8 @@ keywords:
 
 Если проблема еще и в самом ритме дохода, хорошо подойдут эти статьи:
 
-- [Как вести бюджет при нерегулярном доходе в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-with-irregular-income/)
-- [Как вести бюджет при зарплате раз в две недели в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-biweekly-paychecks/)
+- [Как вести бюджет при нерегулярном доходе в 2026 году](https://nentaf.com/ru/blog/how-to-budget-with-irregular-income/)
+- [Как вести бюджет при зарплате раз в две недели в 2026 году](https://nentaf.com/ru/blog/how-to-budget-biweekly-paychecks/)
 
 ## Баланс — это правда. План по категориям — это интерпретация
 
@@ -155,8 +155,8 @@ keywords:
 
 Если вы решаете, как такая подушка должна соотноситься с другими целями, помогут эти материалы:
 
-- [Как отслеживать резервный фонд в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-your-emergency-fund/)
-- [Как отслеживать погашение долга по кредитной карте в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-credit-card-debt-payoff/)
+- [Как отслеживать резервный фонд в 2026 году](https://nentaf.com/ru/blog/how-to-track-your-emergency-fund/)
+- [Как отслеживать погашение долга по кредитной карте в 2026 году](https://nentaf.com/ru/blog/how-to-track-credit-card-debt-payoff/)
 
 ## Полезное правило: сначала закройте ближайшее, потом решайте все остальное
 
@@ -196,9 +196,9 @@ keywords:
 
 Смысл не в перфекционизме. Смысл в том, чтобы убрать паническую импровизацию, которая обычно делает плохую неделю еще дороже.
 
-## Почему Expense Budget Tracker подходит для этого лучше, чем большинство приложений для бюджета
+## Почему Nentaf подходит для этого лучше, чем большинство приложений для бюджета
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/) хорошо подходит как **приложение для бюджета от зарплаты до зарплаты**, потому что уже умеет работать с теми частями, которые в таком месяце причиняют больше всего боли:
+[Nentaf](https://nentaf.com/ru/) хорошо подходит как **приложение для бюджета от зарплаты до зарплаты**, потому что уже умеет работать с теми частями, которые в таком месяце причиняют больше всего боли:
 
 - помесячное планирование бюджета с будущими месяцами
 - реальные остатки по всем счетам
@@ -231,7 +231,7 @@ keywords:
 
 Если вы решаете именно эту проблему, начните здесь:
 
-- [Открыть Expense Budget Tracker](https://expense-budget-tracker.com/ru/)
-- [Посмотреть возможности](https://expense-budget-tracker.com/ru/features/)
-- [Открыть приложение](https://app.expense-budget-tracker.com/)
+- [Открыть Nentaf](https://nentaf.com/ru/)
+- [Посмотреть возможности](https://nentaf.com/ru/features/)
+- [Открыть приложение](https://app.nentaf.com/)
 - [Посмотреть исходники на GitHub](https://github.com/kirill-markin/expense-budget-tracker)

@@ -201,9 +201,9 @@ Mantén claras también las etiquetas de la financiación. La aportación de un 
 
 Si pagan varios familiares, elegid un único registro compartido del plan, aunque cada persona siga anotando las transacciones reales en sus propias cuentas. No registres el pago de $1,200 de una persona al cementerio como gasto de otra si el dinero no se ha transferido realmente entre ellas.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-Las [funciones de Expense Budget Tracker](/es/features/) cubren las partes contables y de flujo de caja de este proceso:
+Las [funciones de Nentaf](/es/features/) cubren las partes contables y de flujo de caja de este proceso:
 
 - las categorías mantienen separados los costes de la funeraria, el cementerio, la reunión, los documentos y los viajes
 - la cuadrícula del presupuesto mensual compara los importes planificados con el gasto real

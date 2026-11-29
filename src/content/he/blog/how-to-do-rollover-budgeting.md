@@ -102,7 +102,7 @@ keywords:
 
 אם אתם רוצים להעמיק בצד של קרנות הייעוד, התחילו כאן:
 
-- [איך לעקוב אחרי קרנות ייעוד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות ייעוד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## תקציב מתגלגל וקרנות ייעוד הם בני דודים, לא תאומים
 
@@ -161,8 +161,8 @@ keywords:
 
 אם גם החודש כולו שלכם לא יציב, המאמרים המשלימים האלה מתאימים במיוחד:
 
-- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-irregular-income/)
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://nentaf.com/he/blog/how-to-budget-with-irregular-income/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## זו השיטה שאני באמת הייתי מפעיל
 
@@ -195,9 +195,9 @@ keywords:
 
 גלגול יתרה אמור לספוג תנודות, לא להסתיר פערים מבניים.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד למי שמחפש **אפליקציית תקציב עם גלגול יתרה** כי במוצר כבר קיימים החלקים שבאמת חשובים כאן:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד למי שמחפש **אפליקציית תקציב עם גלגול יתרה** כי במוצר כבר קיימים החלקים שבאמת חשובים כאן:
 
 - נראות חודשית של תכנון מול ביצוע לפי קטגוריה בטבלת התקציב
 - יתרות חשבון אמיתיות, כדי שהגלגול לא יתנתק ממציאות המזומן
@@ -210,7 +210,7 @@ keywords:
 
 אם פרטיות חשובה לכם יותר מסנכרון בנק, המאמר הזה נמצא ממש ליד:
 
-- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://expense-budget-tracker.com/he/blog/budget-app-without-bank-linking/)
+- [אפליקציית תקציב בלי חיבור לבנק ב-2026](https://nentaf.com/he/blog/budget-app-without-bank-linking/)
 
 ## הכלל שבאמת מועיל לזכור
 

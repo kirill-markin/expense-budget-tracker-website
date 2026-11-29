@@ -67,7 +67,7 @@ keywords:
 
 如果这些支出分散在几张卡和多个账户里，导入历史交易通常比靠记忆一点点重建更快：
 
-- [2026 年如何把银行账单导入支出追踪工具](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入支出追踪工具](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 把历史记录找出来之后，再按上面的五个分类整理每一笔支出。这样得出的答案，通常比任何全国平均值都更有参考价值。
 
@@ -124,11 +124,11 @@ keywords:
 
 具体怎么做，这篇文章很适合搭配着看：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 如果你想看更偏全年规划的版本，这篇也适合：
 
-- [2026 年如何制作年度预算](https://expense-budget-tracker.com/blog/how-to-make-an-annual-budget/)
+- [2026 年如何制作年度预算](https://nentaf.com/blog/how-to-make-an-annual-budget/)
 
 ## 先列一张“必需”清单，再列一张“可选”清单
 
@@ -176,7 +176,7 @@ keywords:
 
 如果真正有压力的是照护成本，可以从这里继续看：
 
-- [2026 年如何为育儿照护支出做预算](https://expense-budget-tracker.com/blog/how-to-budget-for-childcare-expenses/)
+- [2026 年如何为育儿照护支出做预算](https://nentaf.com/blog/how-to-budget-for-childcare-expenses/)
 
 ## 如果由两位大人一起付钱，一份共享总览会更重要
 
@@ -209,9 +209,9 @@ keywords:
 
 当这个总数老老实实地摆在一页上时，读起来可能有点刺眼。通常这反而是个好信号，说明这个分类终于开始说真话了。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) 适合这类流程，不是因为你需要一个“专门做开学季预算”的计算器，而是因为真正难的部分，在于当支出分散在不同分类、不同账户、不同日期时，怎么让整个计划始终保持可见。
+[Nentaf](https://nentaf.com/features/) 适合这类流程，不是因为你需要一个“专门做开学季预算”的计算器，而是因为真正难的部分，在于当支出分散在不同分类、不同账户、不同日期时，怎么让整个计划始终保持可见。
 
 - 月度预算分类里可以对照计划和实际
 - 按真实账户追踪余额

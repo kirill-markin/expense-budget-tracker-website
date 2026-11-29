@@ -8,7 +8,7 @@ keywords:
   - "إعداد Codex"
   - "إعداد OpenClaw"
   - "ربط وكيل ذكاء اصطناعي بمتتبع نفقات"
-  - "Expense Budget Tracker API"
+  - "Nentaf API"
   - "استيراد المعاملات بالذكاء الاصطناعي"
   - "متتبع نفقات مفتوح المصدر"
 ---
@@ -26,9 +26,9 @@ keywords:
 
 هذا المسار ممكن، لكنه ليس مصممًا للوكلاء من الأساس.
 
-يوفّر [Expense Budget Tracker](https://expense-budget-tracker.com/ar/) الآن نقطة اكتشاف عامة لوكلاء الطرفية مثل [Claude Code](https://docs.anthropic.com/en/docs/claude-code) وOpenAI Codex وOpenClaw:
+يوفّر [Nentaf](https://nentaf.com/ar/) الآن نقطة اكتشاف عامة لوكلاء الطرفية مثل [Claude Code](https://docs.anthropic.com/en/docs/claude-code) وOpenAI Codex وOpenClaw:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 يعطي المستخدم الوكيل هذا الرابط فقط، ثم يجيب عن سؤالين:
 
@@ -49,7 +49,7 @@ keywords:
 هذا هو الرابط المطلوب كما هو:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 تعيد نقطة النهاية هذه مستند اكتشاف مقروءًا آليًا. ويستطيع الوكيل من خلاله معرفة:
@@ -64,7 +64,7 @@ https://api.expense-budget-tracker.com/v1/
 ## مثال على مطالبة لـ Claude Code
 
 ```text
-اتصل بـ Expense Budget Tracker باستخدام https://api.expense-budget-tracker.com/v1/.
+اتصل بـ Nentaf باستخدام https://api.nentaf.com/v1/.
 اطلب مني البريد الإلكتروني للحساب، ثم انتظر الرمز المكوّن من 8 أرقام الذي يصل إلى صندوق الوارد،
 وأكمِل الإعداد، واحفظ مفتاح `ApiKey` الذي يعود من الخدمة خارج ذاكرة الدردشة،
 ثم استورد المعاملات من ~/Downloads/chase-march-2026.csv وتحقق من الرصيد النهائي.
@@ -73,7 +73,7 @@ https://api.expense-budget-tracker.com/v1/
 ## مثال على مطالبة لـ Codex
 
 ```text
-استخدم https://api.expense-budget-tracker.com/v1/ للاتصال بحسابي في Expense Budget Tracker.
+استخدم https://api.nentaf.com/v1/ للاتصال بحسابي في Nentaf.
 عندما تحتاج إلى معلومات تسجيل الدخول، اطلب مني البريد الإلكتروني ثم الرمز المكوّن من 8 أرقام.
 بعد الإعداد، احفظ المفتاح، وافحص /schema، ثم اعرض لي آخر 20 معاملة وإجمالي إنفاق البقالة هذا الشهر.
 ```
@@ -81,7 +81,7 @@ https://api.expense-budget-tracker.com/v1/
 ## مثال على مطالبة لـ OpenClaw
 
 ```text
-اتصل بحسابي في Expense Budget Tracker عبر https://api.expense-budget-tracker.com/v1/.
+اتصل بحسابي في Nentaf عبر https://api.nentaf.com/v1/.
 بعد تسجيل الدخول، احفظ مساحة عملي الشخصية كمساحة العمل الافتراضية لهذا المفتاح، ثم استورد ملف CSV الذي رفعته.
 استخدم الفئات الحالية كلما أمكن، وأخبرني إذا كان أي رصيد لا يتطابق.
 ```
@@ -95,7 +95,7 @@ https://api.expense-budget-tracker.com/v1/
 يبدأ الوكيل من هنا:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 تخبره الاستجابة بأن البداية تكون مع `send_code`، وتضم عنوان التهيئة الأولية على نطاق المصادقة، وتشير أيضًا إلى مخطط وقت التشغيل وروابط التنفيذ مفتوح المصدر.
@@ -105,7 +105,7 @@ curl https://api.expense-budget-tracker.com/v1/
 يرسل الوكيل عنوان البريد الإلكتروني إلى خدمة المصادقة:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
+curl -X POST https://auth.nentaf.com/api/agent/send-code \
   -H "Content-Type: application/json" \
   -d '{"email":"user@example.com"}'
 ```
@@ -121,7 +121,7 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
 بعد ذلك يستدعي الوكيل:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
+curl -X POST https://auth.nentaf.com/api/agent/verify-code \
   -H "Content-Type: application/json" \
   -d '{
     "code":"12345678",
@@ -139,21 +139,21 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
 بعد التحقق، يستخدم الوكيل `Authorization: ApiKey <key>` ثم يحمّل بيانات الحساب:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/me \
+curl https://api.nentaf.com/v1/me \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 ثم يستعرض مساحات العمل:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/workspaces \
+curl https://api.nentaf.com/v1/workspaces \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 وعند الحاجة، يمكنه إنشاء مساحة عمل جديدة أو حفظ مساحة موجودة صراحةً عبر `POST /v1/workspaces/{workspaceId}/select`.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/select \
+curl -X POST https://api.nentaf.com/v1/workspaces/workspace_123/select \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
@@ -162,7 +162,7 @@ curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/
 بعد ذلك، ينتقل العمل المعتاد على البيانات إلى نطاق التطبيق:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql \
+curl -X POST https://api.nentaf.com/v1/sql \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ" \
   -H "X-Workspace-Id: workspace_123" \
   -H "Content-Type: application/json" \
@@ -217,13 +217,13 @@ curl -X POST https://api.expense-budget-tracker.com/v1/sql \
 
 ## متتبع نفقات مفتوح المصدر مع إعداد مناسب للوكلاء
 
-Expense Budget Tracker مرخّص تحت MIT ومفتوح المصدر بالكامل:
+Nentaf مرخّص تحت MIT ومفتوح المصدر بالكامل:
 
-- [موقع المشروع](https://expense-budget-tracker.com/ar/)
+- [موقع المشروع](https://nentaf.com/ar/)
 - [مستودع GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 - [ملف README على GitHub](https://github.com/kirill-markin/expense-budget-tracker/blob/main/README.md)
-- [توثيق إعداد وكلاء الذكاء الاصطناعي](https://expense-budget-tracker.com/ar/docs/agent-setup/)
-- [مرجع واجهة API](https://expense-budget-tracker.com/ar/docs/api/)
+- [توثيق إعداد وكلاء الذكاء الاصطناعي](https://nentaf.com/ar/docs/agent-setup/)
+- [مرجع واجهة API](https://nentaf.com/ar/docs/api/)
 
 إذا أردت استضافته ذاتيًا، فابدأ بـ:
 
@@ -236,7 +236,7 @@ make up
 وإذا أردت استخدام النسخة المستضافة، فأعطِ وكيلك هذا الرابط:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 وهذا يكفي لكي يبدأ Claude Code أو Codex أو OpenClaw مسار تسجيل الدخول من تلقاء نفسه.

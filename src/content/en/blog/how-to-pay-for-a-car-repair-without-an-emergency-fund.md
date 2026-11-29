@@ -199,9 +199,9 @@ That review is boring. Good. Boring is how you stop one bad week from becoming a
 
 If you already used savings or had to drain a car reserve, pair this with [How to Rebuild Your Emergency Fund in 2026](/blog/how-to-rebuild-your-emergency-fund/) or [How to Track Your Emergency Fund in 2026](/blog/how-to-track-your-emergency-fund/), depending on which bucket took the hit.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/) helps with this kind of repair because the hard part is rarely the arithmetic. The hard part is seeing the repair and the rest of the month in one place.
+[Nentaf](/) helps with this kind of repair because the hard part is rarely the arithmetic. The hard part is seeing the repair and the rest of the month in one place.
 
 The practical workflow is simple:
 

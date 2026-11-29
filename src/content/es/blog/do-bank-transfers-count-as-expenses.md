@@ -58,7 +58,7 @@ Esta matriz evita dos errores distintos: clasificar toda transferencia saliente 
 
 Mover dinero de una cuenta corriente a otra de ahorro es el caso más sencillo. El saldo de la cuenta corriente disminuye en $500, el de la cuenta de ahorro aumenta en $500 y el total dentro del perímetro no cambia. Registra ambos movimientos. Si solo anotas la salida, parece que el dinero desaparece; si solo anotas la entrada, el ahorro parece un ingreso nuevo.
 
-Este registro por pares también funciona cuando [haces un presupuesto con varias cuentas bancarias](https://expense-budget-tracker.com/es/blog/how-to-budget-with-multiple-bank-accounts/). Una transferencia a una cuenta de ahorro no es un gasto si ambas cuentas están incluidas en el presupuesto. Crear una categoría de gasto llamada «Transferencias» no vincula sus saldos y resta utilidad al informe de gastos.
+Este registro por pares también funciona cuando [haces un presupuesto con varias cuentas bancarias](https://nentaf.com/es/blog/how-to-budget-with-multiple-bank-accounts/). Una transferencia a una cuenta de ahorro no es un gasto si ambas cuentas están incluidas en el presupuesto. Crear una categoría de gasto llamada «Transferencias» no vincula sus saldos y resta utilidad al informe de gastos.
 
 ### El pago de una tarjeta liquida un gasto anterior
 
@@ -66,11 +66,11 @@ Una tarjeta de crédito añade un paso. Supongamos que compras $84 en comestible
 
 [La guía de Monarch sobre transferencias](https://help.monarch.com/hc/en-us/articles/360048393292-Transfers-and-Credit-Card-Payments) explica que el cargo original de la tarjeta es el gasto y el pago posterior es una transferencia. Chase también indica que [las transferencias y los pagos entre las cuentas incluidas en su herramienta de presupuestos no se incluyen en el presupuesto](https://www.chase.com/personal/financial-tools/build/spending-budget).
 
-Aunque la tarjeta quede fuera de las cuentas registradas, la clasificación sigue dependiendo de lo que ya hayas anotado. Las compras con tarjeta introducidas manualmente no deben volver a contarse cuando la pagues. Si no registras el detalle de las compras, el pago es una salida real de efectivo, pero un único importe ocultará los comestibles, los viajes y las suscripciones que contiene. Desglosa o importa los movimientos de la tarjeta cuando necesites precisión por categorías. [Cómo hacer un presupuesto con tarjetas de crédito](https://expense-budget-tracker.com/es/blog/how-to-budget-with-credit-cards/) explica el proceso completo.
+Aunque la tarjeta quede fuera de las cuentas registradas, la clasificación sigue dependiendo de lo que ya hayas anotado. Las compras con tarjeta introducidas manualmente no deben volver a contarse cuando la pagues. Si no registras el detalle de las compras, el pago es una salida real de efectivo, pero un único importe ocultará los comestibles, los viajes y las suscripciones que contiene. Desglosa o importa los movimientos de la tarjeta cuando necesites precisión por categorías. [Cómo hacer un presupuesto con tarjetas de crédito](https://nentaf.com/es/blog/how-to-budget-with-credit-cards/) explica el proceso completo.
 
 ### Elige un único método para el efectivo
 
-El efectivo plantea una elección parecida. Si incluyes una cuenta de efectivo en el presupuesto, retirar $100 de un cajero es una transferencia a esa cuenta y las compras posteriores son gastos. Sin esa cuenta, puedes tratar la retirada como un gasto genérico o desglosarla más adelante según el uso real del dinero. Mantener ambos registros duplicaría el mismo gasto. [Cómo registrar los gastos en efectivo](https://expense-budget-tracker.com/es/blog/how-to-track-cash-expenses/) compara ambos métodos.
+El efectivo plantea una elección parecida. Si incluyes una cuenta de efectivo en el presupuesto, retirar $100 de un cajero es una transferencia a esa cuenta y las compras posteriores son gastos. Sin esa cuenta, puedes tratar la retirada como un gasto genérico o desglosarla más adelante según el uso real del dinero. Mantener ambos registros duplicaría el mismo gasto. [Cómo registrar los gastos en efectivo](https://nentaf.com/es/blog/how-to-track-cash-expenses/) compara ambos métodos.
 
 ## Los pagos entre particulares se clasifican por su finalidad
 
@@ -78,7 +78,7 @@ Enviar dinero mediante un banco o una aplicación de pagos no lo convierte en un
 
 A la inversa, si tú pagaste los $72 y recibes $36, registrar el cobro como salario inflaría tus ingresos. Un presupuesto por categorías puede compensar el gasto original de la cena para que el informe refleje solo tus $36. También sirve otro método coherente para los reembolsos; lo importante es mantener el cobro vinculado al coste original.
 
-Este tratamiento se aplica a los reembolsos, no a cualquier pago entre amigos. Devolver dinero que te prestaron liquida un saldo pendiente, mientras que pagar tu parte de una compra registra el gasto que hay detrás. [Cómo registrar los gastos reembolsables](https://expense-budget-tracker.com/es/blog/how-to-track-reimbursable-expenses/) incluye más ejemplos.
+Este tratamiento se aplica a los reembolsos, no a cualquier pago entre amigos. Devolver dinero que te prestaron liquida un saldo pendiente, mientras que pagar tu parte de una compra registra el gasto que hay detrás. [Cómo registrar los gastos reembolsables](https://nentaf.com/es/blog/how-to-track-reimbursable-expenses/) incluye más ejemplos.
 
 ## Una salida prevista no siempre es un gasto
 
@@ -96,11 +96,11 @@ Supongamos que salen €1,000 de una cuenta en euros y entran $1,080 en una cuen
 
 Cada movimiento debe coincidir con su propio extracto. No copies la cifra de origen en la cuenta de destino ni sustituyas ninguno de los importes originales por un valor convertido para el informe. Si el proveedor registra por separado una comisión de conversión de €6, anótala como gasto. Si no aparece ningún cargo independiente, no inventes uno: la diferencia entre los dos importes puede reflejar ya el tipo de cambio ofrecido o el margen aplicado.
 
-Los informes pueden convertir ambos movimientos a una moneda de referencia con un criterio coherente de tipo de cambio según la fecha, sin dejar de conservar los movimientos originales. [Cómo hacer un presupuesto en varias divisas](https://expense-budget-tracker.com/es/blog/multi-currency-budgeting-for-expats/) explica esta capa de conversión para los informes con más detalle.
+Los informes pueden convertir ambos movimientos a una moneda de referencia con un criterio coherente de tipo de cambio según la fecha, sin dejar de conservar los movimientos originales. [Cómo hacer un presupuesto en varias divisas](https://nentaf.com/es/blog/multi-currency-budgeting-for-expats/) explica esta capa de conversión para los informes con más detalle.
 
-## Cómo registrar transferencias bancarias en Expense Budget Tracker
+## Cómo registrar transferencias bancarias en Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) almacena una fila del libro mayor por cada movimiento de cuenta. Los importes negativos representan salidas de una cuenta y los positivos, entradas. Esta convención de signos se aplica a todo el ejemplo siguiente.
+[Nentaf](https://nentaf.com/es/) almacena una fila del libro mayor por cada movimiento de cuenta. Los importes negativos representan salidas de una cuenta y los positivos, entradas. Esta convención de signos se aplica a todo el ejemplo siguiente.
 
 | Evento | Cuenta | Importe | `kind` | `category` | `event_id` |
 |---|---|---:|---|---|---|
@@ -119,7 +119,7 @@ El `event_id` compartido explica por qué dos extractos de cuenta describen una 
 
 ## Revisa una transferencia ambigua antes de guardarla
 
-Cuando aparezca un movimiento ambiguo al [importar un extracto bancario](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/), comprueba cinco detalles:
+Cuando aparezca un movimiento ambiguo al [importar un extracto bancario](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/), comprueba cinco detalles:
 
 1. Identifica la cuenta de origen y la de destino, no solo la etiqueta del banco.
 2. Decide si cada una está dentro del perímetro de tu presupuesto.
@@ -127,6 +127,6 @@ Cuando aparezca un movimiento ambiguo al [importar un extracto bancario](https:/
 4. Conserva un movimiento por cada cuenta registrada y usa el importe real en su divisa.
 5. Separa los intereses y las comisiones explícitas del principal o de los movimientos de la transferencia.
 
-Vincular los movimientos de dos extractos puede exigir tener en cuenta diferencias en las fechas de contabilización, pero los importes no tienen por qué coincidir si las divisas son distintas. Si los saldos siguen sin cuadrar después de clasificar los movimientos, usa un proceso aparte para [conciliar el presupuesto con el saldo bancario](https://expense-budget-tracker.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/) y localizar movimientos que falten o estén duplicados.
+Vincular los movimientos de dos extractos puede exigir tener en cuenta diferencias en las fechas de contabilización, pero los importes no tienen por qué coincidir si las divisas son distintas. Si los saldos siguen sin cuadrar después de clasificar los movimientos, usa un proceso aparte para [conciliar el presupuesto con el saldo bancario](https://nentaf.com/es/blog/how-to-reconcile-your-budget-with-your-bank-balance/) y localizar movimientos que falten o estén duplicados.
 
 Para **registrar transferencias entre cuentas** sin duplicar gastos, conserva cada movimiento en el libro mayor y mantén separadas dos preguntas: ¿cuánto efectivo tiene que salir y qué coste debe incluir el informe de gastos?

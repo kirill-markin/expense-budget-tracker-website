@@ -241,9 +241,9 @@ Pero la sensación normalmente viene de la estructura:
 
 Sin eso, "vivir con los ingresos del mes pasado" se convierte en una de esas frases que suenan muy bien en una libreta y se deshacen el día 6.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja muy bien en **cómo ir un mes por delante** porque el producto ya cubre las partes que suelen decidir si ese colchón es real:
+[Nentaf](https://nentaf.com/es/) encaja muy bien en **cómo ir un mes por delante** porque el producto ya cubre las partes que suelen decidir si ese colchón es real:
 
 - planificación presupuestaria mensual con meses futuros
 - saldos proyectados en la vista de presupuesto
@@ -259,15 +259,15 @@ Trata de ver si la financiación del mes siguiente, los vencimientos de este mes
 
 Si el problema más duro es que cada mes sigue empezando con muy poco margen, lee esto después:
 
-- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo hacer un presupuesto cuando vives de sueldo en sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
 
 Si la presión real está más en el calendario de la tarjeta que en la estructura del mes completo, este también encaja:
 
-- [Cómo salir del float de la tarjeta de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-off-the-credit-card-float/)
+- [Cómo salir del float de la tarjeta de crédito en 2026](https://nentaf.com/es/blog/how-to-get-off-the-credit-card-float/)
 
 Y si los gastos irregulares siguen rompiendo tu progreso, empieza aquí:
 
-- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo realizar un seguimiento de los fondos de amortización en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## La regla útil
 
@@ -285,7 +285,7 @@ Más meses normales.
 
 Si esa es la estructura que buscas, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Ver las funciones](https://expense-budget-tracker.com/es/features/)
-- [Abrir la aplicación](https://app.expense-budget-tracker.com/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Ver las funciones](https://nentaf.com/es/features/)
+- [Abrir la aplicación](https://app.nentaf.com/)
 - [Ver la fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

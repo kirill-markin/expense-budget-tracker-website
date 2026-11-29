@@ -106,8 +106,8 @@ keywords:
 
 这套做法和下面两篇文章特别适合一起用：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 前者负责处理存钱逻辑，后者负责确保到期日不会突然撞上放错钱的账户。
 
@@ -135,8 +135,8 @@ ATTOM 的 [2026 年分析](https://www.attomdata.com/news/market-trends/home-sal
 
 从更广义的房主预算角度看，下面两篇也很适合一起读：
 
-- [2026 年如何为房主保险做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-homeowners-insurance/)
-- [2026 年如何为房屋维护做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-for-home-maintenance/)
+- [2026 年如何为房主保险做预算](https://nentaf.com/zh/blog/how-to-budget-for-homeowners-insurance/)
+- [2026 年如何为房屋维护做预算](https://nentaf.com/zh/blog/how-to-budget-for-home-maintenance/)
 
 ## 在付款变化之前，先把通知读懂
 
@@ -165,7 +165,7 @@ ATTOM 的 [2026 年分析](https://www.attomdata.com/news/market-trends/home-sal
 
 最后这一类账户时点问题，在你把年度账单分散放在活期和储蓄里时尤其常见。如果这里已经开始变乱，这篇文章会很有帮助：
 
-- [2026 年如何用多个银行账户做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用多个银行账户做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## 不要把房产税和紧急备用金混在一起
 
@@ -185,11 +185,11 @@ ATTOM 的 [2026 年分析](https://www.attomdata.com/news/market-trends/home-sal
 
 如果这条线现在已经有些糊了，这篇文章会很适合接着看：
 
-- [2026 年如何追踪紧急备用金](https://expense-budget-tracker.com/zh/blog/how-to-track-your-emergency-fund/)
+- [2026 年如何追踪紧急备用金](https://nentaf.com/zh/blog/how-to-track-your-emergency-fund/)
 
-## Expense Budget Tracker 在这里能帮上什么
+## Nentaf 在这里能帮上什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 适合这类流程，因为房产税从来不只是一笔付款。它同时还是一个预算分类目标、一个账户余额问题，有时还是一个需要多人协作处理的家庭预算问题。
+[Nentaf](https://nentaf.com/zh/features/) 适合这类流程，因为房产税从来不只是一笔付款。它同时还是一个预算分类目标、一个账户余额问题，有时还是一个需要多人协作处理的家庭预算问题。
 
 这里真正有帮助的是：
 
@@ -203,7 +203,7 @@ ATTOM 的 [2026 年分析](https://www.attomdata.com/news/market-trends/home-sal
 
 如果你现在做的不是单独一个分类，而是想把整年也一起安排进去，这篇文章也很相关：
 
-- [2026 年如何制定年度预算](https://expense-budget-tracker.com/zh/blog/how-to-make-an-annual-budget/)
+- [2026 年如何制定年度预算](https://nentaf.com/zh/blog/how-to-make-an-annual-budget/)
 
 ## 如果是我，我会这样设置
 

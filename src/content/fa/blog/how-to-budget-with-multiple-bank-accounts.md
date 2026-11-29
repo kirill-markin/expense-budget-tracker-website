@@ -232,9 +232,9 @@ keywords:
 
 اگر سیستم فقط تراکنش‌های گذشته‌نگر نشان بدهد، فشار عملیاتی دیرتر از زمانی که باید آشکار می‌شود.
 
-## Expense Budget Tracker دقیقاً کجای این ماجرا قرار می‌گیرد
+## Nentaf دقیقاً کجای این ماجرا قرار می‌گیرد
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/fa/) برای **بودجه‌بندی با چند حساب بانکی** انتخاب خیلی خوبی است، چون محصول از قبل همان بخش‌هایی را پوشش می‌دهد که معمولاً اول از همه به مشکل می‌خورند:
+[Nentaf](https://nentaf.com/fa/) برای **بودجه‌بندی با چند حساب بانکی** انتخاب خیلی خوبی است، چون محصول از قبل همان بخش‌هایی را پوشش می‌دهد که معمولاً اول از همه به مشکل می‌خورند:
 
 - مانده‌حساب واقعی در چند حساب
 - انتقال‌هایی که جدا از خرج مدیریت می‌شوند
@@ -250,15 +250,15 @@ keywords:
 
 اگر بخش سخت ماجرا برای خانوادهٔ شما زمان‌بندی است، این مقالهٔ همراه هم انتخاب خوبی است:
 
-- [چطور در ۲۰۲۶ از تقویم پرداخت قبض‌ها برای بودجه‌بندی استفاده کنیم](https://expense-budget-tracker.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [چطور در ۲۰۲۶ از تقویم پرداخت قبض‌ها برای بودجه‌بندی استفاده کنیم](https://nentaf.com/fa/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 اگر مسئلهٔ واقعی این است که پول دسته‌بندی‌ها با هزینه‌های بزرگ‌تر قاطی می‌شود، این مقاله کمک می‌کند:
 
-- [چطور در ۲۰۲۶ صندوق‌های هزینه‌های پیش‌بینی‌شده را دنبال کنیم](https://expense-budget-tracker.com/fa/blog/how-to-track-sinking-funds/)
+- [چطور در ۲۰۲۶ صندوق‌های هزینه‌های پیش‌بینی‌شده را دنبال کنیم](https://nentaf.com/fa/blog/how-to-track-sinking-funds/)
 
 و اگر چیدمان مالی شما آن‌قدر فشرده است که هنوز هم از یک حقوق تا حقوق بعدی تحت فشار می‌مانید، از اینجا شروع کنید:
 
-- [چطور در ۲۰۲۶ حقوق‌به‌حقوق بودجه‌بندی کنیم](https://expense-budget-tracker.com/fa/blog/how-to-budget-paycheck-to-paycheck/)
+- [چطور در ۲۰۲۶ حقوق‌به‌حقوق بودجه‌بندی کنیم](https://nentaf.com/fa/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## قانون مفید
 
@@ -276,7 +276,7 @@ keywords:
 
 اگر چنین چیدمانی می‌خواهید، از اینجا شروع کنید:
 
-- [Expense Budget Tracker را باز کنید](https://expense-budget-tracker.com/fa/)
-- [قابلیت‌ها را ببینید](https://expense-budget-tracker.com/fa/features/)
-- [اپ را باز کنید](https://app.expense-budget-tracker.com/)
+- [Nentaf را باز کنید](https://nentaf.com/fa/)
+- [قابلیت‌ها را ببینید](https://nentaf.com/fa/features/)
+- [اپ را باز کنید](https://app.nentaf.com/)
 - [کد منبع را در GitHub ببینید](https://github.com/kirill-markin/expense-budget-tracker)

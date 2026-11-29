@@ -171,7 +171,7 @@ Sketch the purchase month before you are under contract. You do not need perfect
 
 ## Use one budget system for the whole move, not a side spreadsheet you stop opening
 
-This is where Expense Budget Tracker fits naturally. The useful part is not some special home-buying wizard. It is that the house goal can live inside the same budget system as rent, bills, and your emergency fund.
+This is where Nentaf fits naturally. The useful part is not some special home-buying wizard. It is that the house goal can live inside the same budget system as rent, bills, and your emergency fund.
 
 In practice, that means:
 

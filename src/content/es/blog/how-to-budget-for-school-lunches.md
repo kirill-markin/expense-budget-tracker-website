@@ -209,7 +209,7 @@ Si lo financias a lo largo de diez meses lectivos:
 
 `$461.50 ÷ 10 = $46.15 al mes`
 
-Una aportación fija es más fácil de recordar, pero exige un saldo inicial suficiente para cubrir un mes caro al principio. Un pequeño [fondo para gastos previstos](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) puede guardar la diferencia. Si el flujo de caja es ajustado, usa en su lugar los importes específicos de cada mes del calendario.
+Una aportación fija es más fácil de recordar, pero exige un saldo inicial suficiente para cubrir un mes caro al principio. Un pequeño [fondo para gastos previstos](https://nentaf.com/blog/how-to-track-sinking-funds/) puede guardar la diferencia. Si el flujo de caja es ajustado, usa en su lugar los importes específicos de cada mes del calendario.
 
 ## Costo del almuerzo preparado en casa frente al almuerzo escolar
 
@@ -234,7 +234,7 @@ Frente a un almuerzo de comedor de $3.25, el almuerzo preparado en casa del ejem
 
 Esto no demuestra que llevar el almuerzo de casa siempre sea más barato. Los precios del supermercado, las porciones que rinde cada paquete, el tamaño de las porciones, el desperdicio y el precio local del comedor pueden cambiar el resultado. Usa recibos recientes y divide el precio de cada paquete por el número de porciones aprovechables que obtiene realmente tu hogar. Así, el desperdicio habitual ya queda reflejado en el costo por almuerzo.
 
-Esta es una comparación de costos, no un juicio nutricional. [Cómo presupuestar la compra de alimentos en 2026](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) ofrece un método práctico para convertir las compras de comida en gasto mensual.
+Esta es una comparación de costos, no un juicio nutricional. [Cómo presupuestar la compra de alimentos en 2026](https://nentaf.com/blog/how-to-budget-groceries/) ofrece un método práctico para convertir las compras de comida en gasto mensual.
 
 ## Comprueba si cumples los requisitos para recibir comidas gratis o a precio reducido en 2026–27
 
@@ -262,7 +262,7 @@ En un presupuesto claro para los almuerzos escolares hay que definir qué incluy
 
 Los ingredientes de los almuerzos preparados en casa suelen encajar mejor en la categoría de supermercado porque se compran junto con los alimentos que se consumen en casa. Márcalos temporalmente si quieres comparar con precisión el almuerzo de casa con el del comedor. Incluye las loncheras, las botellas y los recipientes reutilizables en el material para la vuelta a clases, no en las comidas recurrentes.
 
-La guía más amplia, [Cómo presupuestar los gastos de la vuelta a clases en 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/), separa la oleada de compras de agosto de los costos que continúan durante el año.
+La guía más amplia, [Cómo presupuestar los gastos de la vuelta a clases en 2026](https://nentaf.com/blog/how-to-budget-for-back-to-school/), separa la oleada de compras de agosto de los costos que continúan durante el año.
 
 ## Registra la cuenta de comidas escolares sin contar los gastos dos veces
 
@@ -294,7 +294,7 @@ Este método muestra el saldo inicial, las recargas, el consumo de comidas y el 
 | El niño compra un almuerzo de $3.25 | No volver a registrarlo | Gasto de $3.25 en comidas escolares |
 | Saldo del comedor al final del mes | Consultar el portal | Calcularlo a partir de los movimientos registrados |
 
-No registres la recarga de $50 como un gasto y después registres las comidas compradas con ese dinero como más gastos. Eso cuenta el mismo gasto dos veces. [Cómo presupuestar con varias cuentas bancarias en 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) explica el mismo principio de las transferencias dentro del presupuesto general del hogar.
+No registres la recarga de $50 como un gasto y después registres las comidas compradas con ese dinero como más gastos. Eso cuenta el mismo gasto dos veces. [Cómo presupuestar con varias cuentas bancarias en 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) explica el mismo principio de las transferencias dentro del presupuesto general del hogar.
 
 ## Revisa el plan una vez al mes
 
@@ -308,11 +308,11 @@ Al final del mes, compara:
 
 Identifica el motivo de una diferencia antes de cambiar el siguiente presupuesto. Una ausencia, una semana adicional con almuerzo de casa y las compras recurrentes de refrigerios son tres situaciones distintas. Un mes de 22 días no demuestra que todos los meses futuros necesiten el mismo importe.
 
-[Cómo hacer un presupuesto mensual en 2026](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) explica el mismo proceso de comparar lo previsto con lo real para el resto del hogar.
+[Cómo hacer un presupuesto mensual en 2026](https://nentaf.com/blog/how-to-make-a-monthly-budget/) explica el mismo proceso de comparar lo previsto con lo real para el resto del hogar.
 
-## Cómo encaja Expense Budget Tracker
+## Cómo encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) permite crear una categoría mensual de comidas escolares con importes previstos y reales. Su registro contable calcula los saldos de las cuentas a partir de los movimientos registrados y clasifica los traspasos entre tus propias cuentas como transferencias, no como gastos.
+[Nentaf](https://nentaf.com/features/) permite crear una categoría mensual de comidas escolares con importes previstos y reales. Su registro contable calcula los saldos de las cuentas a partir de los movimientos registrados y clasifica los traspasos entre tus propias cuentas como transferencias, no como gastos.
 
 Con el método sencillo, registra cada recarga del comedor y cada comisión del portal como gastos y no añadas nada más. Con el método detallado, registra el saldo del comedor como una cuenta separada, la recarga como una transferencia, la comisión del portal como gasto de la cuenta corriente y las comidas consumidas como gastos. La aplicación no puede saber lo que ha cobrado el portal de la escuela a menos que añadas esos movimientos, así que el portal sigue siendo la fuente para consultar la actividad de cada comida.
 

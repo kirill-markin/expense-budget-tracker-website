@@ -66,7 +66,7 @@ En cuanto esos gastos previstos se mezclan con el dinero reservado para emergenc
 
 Si esta es la parte de tu presupuesto que más se enreda, este artículo complementario entra más a fondo:
 
-- [Cómo hacer seguimiento de tus fondos para gastos previstos en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo hacer seguimiento de tus fondos para gastos previstos en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## El saldo pendiente de la tarjeta hace que tu colchón de seguridad parezca mayor de lo que es
 
@@ -181,9 +181,9 @@ Después mediría cuántos meses cubre el efectivo realmente libre.
 
 Eso es mucho mejor que mirar un total abstracto de ahorro y esperar que "suene" suficientemente serio.
 
-## Por qué Expense Budget Tracker encaja mejor aquí que una simple app de ahorro
+## Por qué Nentaf encaja mejor aquí que una simple app de ahorro
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) funciona bien para **cómo hacer seguimiento de tu fondo de emergencia** porque reúne en un mismo sistema las piezas que de verdad importan:
+[Nentaf](https://nentaf.com/es/) funciona bien para **cómo hacer seguimiento de tu fondo de emergencia** porque reúne en un mismo sistema las piezas que de verdad importan:
 
 - saldos de cuentas reales
 - planificación del presupuesto mensual
@@ -227,7 +227,7 @@ No necesitas una reserva perfecta de seis meses antes de ordenar la estructura. 
 
 Si la amortización de deuda es parte de por qué tu panorama de efectivo parece desordenado, este es el mejor complemento:
 
-- [Cómo hacer seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-credit-card-debt-payoff/)
+- [Cómo hacer seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-track-credit-card-debt-payoff/)
 
 ## La mejor regla
 

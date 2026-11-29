@@ -268,9 +268,9 @@ The budgeting decision becomes much clearer:
 
 That is much more useful than raising the gas category to `$315` and learning nothing from it.
 
-## How I would track this in Expense Budget Tracker
+## How I would track this in Nentaf
 
-[Expense Budget Tracker](/features/) is useful here because the fuel problem is rarely just the fuel number. It is seeing the gas charges, the account balances, and the rest of the month in one place.
+[Nentaf](/features/) is useful here because the fuel problem is rarely just the fuel number. It is seeing the gas charges, the account balances, and the rest of the month in one place.
 
 The practical setup is simple:
 

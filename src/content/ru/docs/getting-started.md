@@ -7,11 +7,11 @@ description: Зарегистрируйтесь в облачной версии
 
 Проще всего начать с нашей облачной версии:
 
-1. Перейдите на [app.expense-budget-tracker.com](https://app.expense-budget-tracker.com)
+1. Перейдите на [app.nentaf.com](https://app.nentaf.com)
 2. Зарегистрируйтесь по электронной почте: пароль не нужен, вход подтверждается одноразовым кодом
 3. Начните вести учет расходов в веб-приложении
-4. Для клиента с поддержкой MCP добавьте `https://mcp.expense-budget-tracker.com/mcp` и разрешите доступ в браузере
-5. Для терминального агента или прямого HTTP-клиента начните с `GET https://api.expense-budget-tracker.com/v1/`
+4. Для клиента с поддержкой MCP добавьте `https://mcp.nentaf.com/mcp` и разрешите доступ в браузере
+5. Для терминального агента или прямого HTTP-клиента начните с `GET https://api.nentaf.com/v1/`
 
 Ничего устанавливать и настраивать на сервере не нужно. Данные каждого рабочего пространства изолированы с помощью политик доступа на уровне строк в Postgres.
 
@@ -19,9 +19,9 @@ description: Зарегистрируйтесь в облачной версии
 
 Одна и та же учетная запись в облачной версии подходит для:
 
-- веб-приложения по адресу `https://app.expense-budget-tracker.com`
-- размещенного [MCP-коннектора](/ru/docs/mcp-connector/) по адресу `https://mcp.expense-budget-tracker.com/mcp` с авторизацией через OAuth в браузере
-- [настройки Agent API](/ru/docs/agent-setup/) с `GET https://api.expense-budget-tracker.com/v1/` и последующих прямых HTTP-запросов с заголовком `Authorization: ApiKey <key>`
+- веб-приложения по адресу `https://app.nentaf.com`
+- размещенного [MCP-коннектора](/ru/docs/mcp-connector/) по адресу `https://mcp.nentaf.com/mcp` с авторизацией через OAuth в браузере
+- [настройки Agent API](/ru/docs/agent-setup/) с `GET https://api.nentaf.com/v1/` и последующих прямых HTTP-запросов с заголовком `Authorization: ApiKey <key>`
 
 ## Самостоятельное размещение
 

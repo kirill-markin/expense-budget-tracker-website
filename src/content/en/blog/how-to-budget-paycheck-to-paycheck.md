@@ -97,8 +97,8 @@ That sounds obvious, but it changes the whole feeling of the system. You stop bu
 
 If your income timing itself is messy, this companion article fits too:
 
-- [How to Budget With Irregular Income in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
-- [How to Budget Biweekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-biweekly-paychecks/)
+- [How to Budget With Irregular Income in 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
+- [How to Budget Biweekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-biweekly-paychecks/)
 
 ## The balance is the truth. The category plan is the interpretation.
 
@@ -155,8 +155,8 @@ That small buffer matters because it changes the timing stress. The point is not
 
 If you are trying to decide where that buffer fits relative to other goals, these companion reads help:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
-- [How to Track Credit Card Debt Payoff in 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Credit Card Debt Payoff in 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
 ## A useful rule is "cover next, then decide"
 
@@ -196,9 +196,9 @@ Maybe the rule is:
 
 The point is not perfection. The point is removing the panicked improvisation that usually makes a bad week more expensive.
 
-## Why Expense Budget Tracker fits this better than most budget apps
+## Why Nentaf fits this better than most budget apps
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for a **paycheck to paycheck budget app** because the product already handles the parts this kind of month makes painful:
+[Nentaf](https://nentaf.com/) is a strong fit for a **paycheck to paycheck budget app** because the product already handles the parts this kind of month makes painful:
 
 - monthly budget planning with future months
 - real balances across accounts
@@ -231,7 +231,7 @@ It is the kind that still helps on the Thursday when the next paycheck has not l
 
 If that is the problem you are trying to solve, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [See the features](https://expense-budget-tracker.com/features/)
-- [Open the app](https://app.expense-budget-tracker.com/)
+- [Open Nentaf](https://nentaf.com/)
+- [See the features](https://nentaf.com/features/)
+- [Open the app](https://app.nentaf.com/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

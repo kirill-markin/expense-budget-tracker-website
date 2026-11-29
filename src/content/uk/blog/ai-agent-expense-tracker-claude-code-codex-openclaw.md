@@ -1,6 +1,6 @@
 ---
-title: "Як підключити ШІ-агента до Expense Budget Tracker: Claude Code, Codex і OpenClaw"
-description: "Як підключити Claude Code, Codex або OpenClaw до Expense Budget Tracker з відкритим кодом. Передайте агенту одну URL-адресу підключення, підтвердьте код із пошти, збережіть отриманий ApiKey і переходьте до роботи."
+title: "Як підключити ШІ-агента до Nentaf: Claude Code, Codex і OpenClaw"
+description: "Як підключити Claude Code, Codex або OpenClaw до Nentaf з відкритим кодом. Передайте агенту одну URL-адресу підключення, підтвердьте код із пошти, збережіть отриманий ApiKey і переходьте до роботи."
 date: "2026-03-10"
 keywords:
   - "ші трекер витрат"
@@ -24,9 +24,9 @@ keywords:
 
 Працювати так можна, але це не найзручніший сценарій для агента.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) тепер публікує окрему URL-адресу підключення для термінальних агентів на кшталт [Claude Code](https://docs.anthropic.com/en/docs/claude-code), OpenAI Codex або OpenClaw:
+[Nentaf](https://nentaf.com/uk/) тепер публікує окрему URL-адресу підключення для термінальних агентів на кшталт [Claude Code](https://docs.anthropic.com/en/docs/claude-code), OpenAI Codex або OpenClaw:
 
-`https://api.expense-budget-tracker.com/v1/`
+`https://api.nentaf.com/v1/`
 
 Користувач передає агенту лише це посилання, а далі відповідає всього на два запитання:
 
@@ -47,7 +47,7 @@ keywords:
 Ось точне посилання:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 Ця адреса повертає машинозчитуваний опис підключення. З нього агент дізнається:
@@ -62,7 +62,7 @@ https://api.expense-budget-tracker.com/v1/
 ## Приклад запиту для Claude Code
 
 ```text
-Підключися до Expense Budget Tracker через https://api.expense-budget-tracker.com/v1/.
+Підключися до Nentaf через https://api.nentaf.com/v1/.
 Запитай у мене адресу електронної пошти для входу, дочекайся 8-значного коду з пошти, заверши налаштування,
 збережи отриманий ApiKey поза пам'яттю чату, а потім імпортуй транзакції з ~/Downloads/chase-march-2026.csv і перевір підсумковий баланс.
 ```
@@ -70,7 +70,7 @@ https://api.expense-budget-tracker.com/v1/
 ## Приклад запиту для Codex
 
 ```text
-Використай https://api.expense-budget-tracker.com/v1/, щоб підключитися до мого облікового запису Expense Budget Tracker.
+Використай https://api.nentaf.com/v1/, щоб підключитися до мого облікового запису Nentaf.
 Коли знадобляться дані для входу, спочатку запитай адресу електронної пошти, а потім 8-значний код із пошти.
 Після налаштування збережи ключ, переглянь /schema і покажи мої останні 20 транзакцій та загальну суму витрат на продукти за цей місяць.
 ```
@@ -78,7 +78,7 @@ https://api.expense-budget-tracker.com/v1/
 ## Приклад запиту для OpenClaw
 
 ```text
-Підключися до Expense Budget Tracker через https://api.expense-budget-tracker.com/v1/.
+Підключися до Nentaf через https://api.nentaf.com/v1/.
 Після входу збережи мій особистий робочий простір як робочий простір за замовчуванням для цього ключа й імпортуй CSV-файл, який я завантажив.
 За можливості використовуй наявні категорії та повідом мені, якщо якийсь баланс не зійдеться.
 ```
@@ -92,7 +92,7 @@ https://api.expense-budget-tracker.com/v1/
 Агент починає тут:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/
+curl https://api.nentaf.com/v1/
 ```
 
 Відповідь повідомляє, що починати треба із `send_code`, містить початкову URL-адресу авторизації на домені авторизації та посилання на runtime-схему й відкритий вихідний код реалізації.
@@ -102,7 +102,7 @@ curl https://api.expense-budget-tracker.com/v1/
 Агент надсилає адресу електронної пошти до сервісу авторизації:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
+curl -X POST https://auth.nentaf.com/api/agent/send-code \
   -H "Content-Type: application/json" \
   -d '{"email":"user@example.com"}'
 ```
@@ -118,7 +118,7 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/send-code \
 Після цього агент викликає:
 
 ```bash
-curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
+curl -X POST https://auth.nentaf.com/api/agent/verify-code \
   -H "Content-Type: application/json" \
   -d '{
     "code":"12345678",
@@ -136,21 +136,21 @@ curl -X POST https://auth.expense-budget-tracker.com/api/agent/verify-code \
 Після перевірки агент використовує `Authorization: ApiKey <key>` і завантажує дані облікового запису:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/me \
+curl https://api.nentaf.com/v1/me \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 Потім він отримує список робочих просторів:
 
 ```bash
-curl https://api.expense-budget-tracker.com/v1/workspaces \
+curl https://api.nentaf.com/v1/workspaces \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
 За потреби він може створити новий робочий простір або явно зберегти наявний через `POST /v1/workspaces/{workspaceId}/select`.
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/select \
+curl -X POST https://api.nentaf.com/v1/workspaces/workspace_123/select \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ"
 ```
 
@@ -159,7 +159,7 @@ curl -X POST https://api.expense-budget-tracker.com/v1/workspaces/workspace_123/
 Після цього звичайна робота з даними відбувається через домен застосунку:
 
 ```bash
-curl -X POST https://api.expense-budget-tracker.com/v1/sql \
+curl -X POST https://api.nentaf.com/v1/sql \
   -H "Authorization: ApiKey ebta_ABCDEFGH_0123456789ABCDEFGHJKMNPQ" \
   -H "X-Workspace-Id: workspace_123" \
   -H "Content-Type: application/json" \
@@ -214,13 +214,13 @@ curl -X POST https://api.expense-budget-tracker.com/v1/sql \
 
 ## Трекер витрат з відкритим кодом і підтримкою агентів
 
-Expense Budget Tracker має ліцензію MIT і повністю відкритий код:
+Nentaf має ліцензію MIT і повністю відкритий код:
 
-- [Сайт проєкту](https://expense-budget-tracker.com/uk/)
+- [Сайт проєкту](https://nentaf.com/uk/)
 - [Репозиторій на GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 - [README на GitHub](https://github.com/kirill-markin/expense-budget-tracker/blob/main/README.md)
-- [Документація з налаштування ШІ-агента](https://expense-budget-tracker.com/uk/docs/agent-setup/)
-- [Довідник API](https://expense-budget-tracker.com/uk/docs/api/)
+- [Документація з налаштування ШІ-агента](https://nentaf.com/uk/docs/agent-setup/)
+- [Довідник API](https://nentaf.com/uk/docs/api/)
 
 Якщо ви хочете розгорнути все самостійно, почніть так:
 
@@ -233,7 +233,7 @@ make up
 Якщо вам підходить хостингова версія, просто дайте своєму агенту ось це посилання:
 
 ```text
-https://api.expense-budget-tracker.com/v1/
+https://api.nentaf.com/v1/
 ```
 
 Цього достатньо, щоб Claude Code, Codex або OpenClaw самостійно пройшли вхід і далі виконували практичну роботу з вашими витратами.

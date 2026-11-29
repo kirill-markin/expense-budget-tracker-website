@@ -67,7 +67,7 @@ keywords:
 
 אם ההוצאות מפוזרות על פני כמה כרטיסים או חשבונות, ייבוא היסטוריית העסקאות בדרך כלל מהיר יותר מלבנות הכול מחדש מהזיכרון:
 
-- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 אחרי שיש לכם את ההיסטוריה, סדרו כל חיוב בתוך חמשת הסעיפים שלמעלה. בדרך כלל זה נותן תשובה טובה יותר מכל ממוצע ארצי.
 
@@ -124,11 +124,11 @@ keywords:
 
 לצד המעשי, המאמר הזה משתלב מצוין:
 
-- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ואם אתם רוצים את הגרסה הרחבה יותר של תכנון שנתי:
 
-- [איך לבנות תקציב שנתי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-make-an-annual-budget/)
+- [איך לבנות תקציב שנתי ב-2026](https://nentaf.com/he/blog/how-to-make-an-annual-budget/)
 
 ## החזיקו רשימה אחת של חובה ורשימה אחת של בחירה
 
@@ -176,7 +176,7 @@ keywords:
 
 אם הלחץ האמיתי הוא דווקא טיפול בילדים, תתחילו כאן:
 
-- [איך לבנות תקציב להוצאות טיפול בילדים ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-for-childcare-expenses/)
+- [איך לבנות תקציב להוצאות טיפול בילדים ב-2026](https://nentaf.com/he/blog/how-to-budget-for-childcare-expenses/)
 
 ## אם שני מבוגרים משלמים, מבט משותף חשוב יותר מתמיד
 
@@ -209,9 +209,9 @@ keywords:
 
 הסכום הכולל הזה יכול להרגיש קצת חצוף כשהוא יושב מולכם על עמוד אחד. בדרך כלל זה סימן טוב. זה אומר שהקטגוריה סוף סוף כנה.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/features/) מתאים לתהליך הזה כי החלק הקשה הוא לא למצוא מחשבון ייעודי רק לבית הספר. החלק הקשה הוא לשמור על התוכנית גלויה בזמן שההוצאות מפוזרות על פני קטגוריות, חשבונות ותאריכים.
+[Nentaf](https://nentaf.com/he/features/) מתאים לתהליך הזה כי החלק הקשה הוא לא למצוא מחשבון ייעודי רק לבית הספר. החלק הקשה הוא לשמור על התוכנית גלויה בזמן שההוצאות מפוזרות על פני קטגוריות, חשבונות ותאריכים.
 
 - קטגוריות תקציב חודשיות עם השוואה בין מתוכנן להוצאה בפועל
 - מעקב יתרות לפי חשבון אמיתי

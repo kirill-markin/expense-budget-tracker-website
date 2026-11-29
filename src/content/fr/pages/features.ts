@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_FR = {
         {
           title: "API pour agents",
           description:
-            "Les agents en ligne de commande et les clients HTTP directs ont leur propre point d’entrée. Commencez par GET https://api.expense-budget-tracker.com/v1/, puis utilisez une clé API (ApiKey) pour exécuter des requêtes SQL restreintes via l’API pour agents. La sécurité au niveau des lignes (RLS) s’applique à chaque requête. L’API permet de sélectionner un espace de travail, limite le débit des requêtes et assure leur traçabilité.",
+            "Les agents en ligne de commande et les clients HTTP directs ont leur propre point d’entrée. Commencez par GET https://api.nentaf.com/v1/, puis utilisez une clé API (ApiKey) pour exécuter des requêtes SQL restreintes via l’API pour agents. La sécurité au niveau des lignes (RLS) s’applique à chaque requête. L’API permet de sélectionner un espace de travail, limite le débit des requêtes et assure leur traçabilité.",
         },
         {
           title: "Serveur MCP hébergé",
           description:
-            "Les clients MCP distants compatibles avec OAuth peuvent se connecter à https://mcp.expense-budget-tracker.com/mcp et consulter vos données financières avec l’autorisation obligatoire expenses:read. Pour ajouter, modifier ou supprimer des données, le client doit aussi demander l’autorisation facultative expenses:write, qui apparaît sur l’écran de consentement OAuth.",
+            "Les clients MCP distants compatibles avec OAuth peuvent se connecter à https://mcp.nentaf.com/mcp et consulter vos données financières avec l’autorisation obligatoire expenses:read. Pour ajouter, modifier ou supprimer des données, le client doit aussi demander l’autorisation facultative expenses:write, qui apparaît sur l’écran de consentement OAuth.",
         },
         {
           title: "Chat IA",

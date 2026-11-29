@@ -70,7 +70,7 @@ If you use more than one account, make the starting view explicit:
 
 If the account side is already messy, this companion guide fits here:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 You are not trying to prove the month was organized. You are trying to build from the balances that actually exist today.
 
@@ -90,7 +90,7 @@ If you skip this and start budgeting from memory, the categories will feel calme
 
 If the transaction history is spread across statements or exports, bring it in first:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 You do not need a perfect historical reconstruction. You need enough of the real month loaded that balances, spending totals, and upcoming obligations stop disagreeing with each other.
 
@@ -118,7 +118,7 @@ That rule stays simple:
 
 The main wrinkle is credit cards. A purchase may already be recorded this month while the cash impact shows up later as a card payment. Keep the purchase and the later payment logically connected instead of treating the payment like a surprise bill:
 
-- [How to Budget With Credit Cards in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
+- [How to Budget With Credit Cards in 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
 
 Mid-month budget setup gets much easier once the same money stops doing two jobs.
 
@@ -171,7 +171,7 @@ These are the things that can still affect the month:
 
 If due dates are part of the stress, pull in the calendar view too:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 That split does two useful things. It stops you from funding the past, and it shows whether the current cash position is enough for the rest of the month without wishful thinking.
 
@@ -195,7 +195,7 @@ Ask:
 
 If the balances and the budget keep disagreeing, fix that early:
 
-- [How to Reconcile Your Budget With Your Bank Balance in 2026](https://expense-budget-tracker.com/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
+- [How to Reconcile Your Budget With Your Bank Balance in 2026](https://nentaf.com/blog/how-to-reconcile-your-budget-with-your-bank-balance/)
 
 This is not glamorous work. It is what turns a mid-month budget from "nice idea" into something you can still trust next week.
 
@@ -227,13 +227,13 @@ Before the current month closes, decide:
 
 If your bigger goal is to stop opening every month mid-flight, this is the right follow-up:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 That article is about building breathing room. This one is about getting the current month under control without rewriting the first half of it.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a good fit for **how to start a budget in the middle of the month** because this workflow needs two things at the same time:
+[Nentaf](https://nentaf.com/) is a good fit for **how to start a budget in the middle of the month** because this workflow needs two things at the same time:
 
 - a clear view of what already happened
 - a practical way to fund what still has to happen

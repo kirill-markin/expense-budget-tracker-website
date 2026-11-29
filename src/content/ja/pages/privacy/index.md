@@ -1,6 +1,6 @@
 ---
 title: プライバシーポリシー
-description: Expense Budget Tracker のプライバシーポリシーです。
+description: Nentaf のプライバシーポリシーです。
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ sections:
 
 ## 運営者
 
-クラウド版の Expense Budget Tracker は、SAMO DANNI EOOD（VAT 登録番号：BG207395566）が運営しています。[kirill-markin.com](https://kirill-markin.com/) は、Expense Budget Tracker の開発者である Kirill Markin の個人サイトです。
+クラウド版の Nentaf は、SAMO DANNI EOOD（VAT 登録番号：BG207395566）が運営しています。[kirill-markin.com](https://kirill-markin.com/) は、Nentaf の開発者である Kirill Markin の個人サイトです。
 
 このポリシーは、当社が運営するウェブサイト、アプリ、API、リモート MCP サービスに適用されます。セルフホスト版は、それぞれの運営者が管理します。
 
@@ -22,7 +22,7 @@ sections:
 
 ## MCP と第三者の AI クライアント
 
-AI クライアントをホスト型 MCP サービスに接続すると、Expense Budget Tracker は OAuth の認可リクエスト、呼び出されたツールとその引数、選択したワークスペース、および読み取りリクエストへの応答や承認済みの書き込みに必要な家計データを処理します。MCP 経由の書き込みは、Web アプリでの変更と同じクラウド上の家計データに反映されます。
+AI クライアントをホスト型 MCP サービスに接続すると、Nentaf は OAuth の認可リクエスト、呼び出されたツールとその引数、選択したワークスペース、および読み取りリクエストへの応答や承認済みの書き込みに必要な家計データを処理します。MCP 経由の書き込みは、Web アプリでの変更と同じクラウド上の家計データに反映されます。
 
 本サービスは、登録済みクライアントの名前とリダイレクト URL、接続とスコープのメタデータ、作成・利用・失効の日時、OAuth の認可コードとアクセストークンおよびリフレッシュトークンの一方向ハッシュ値を保存します。OAuth トークンの値はハッシュ化した状態でのみ保存します。MCP サービスはツールの呼び出しを受け付け、求められた結果を返します。AI クライアント内の会話は、本サービスの会話履歴として保存しません。
 

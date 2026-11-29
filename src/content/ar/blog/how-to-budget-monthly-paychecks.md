@@ -73,7 +73,7 @@ keywords:
 
 الراتب الشهري يصبح أسهل عندما تكون مواعيد الاستحقاق واضحة قبل أن يبدأ الإنفاق في الانفلات. وإذا كان هذا الجزء فوضويًا لديك الآن، فهذه المقالة المكمّلة تستحق القراءة أيضًا:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## الميزانية الشهرية الواحدة ما تزال تحتاج إلى ضوابط أسبوعية
 
@@ -126,7 +126,7 @@ keywords:
 
 إذا كان جانب البطاقات هو ما يشوّه عليك الشهر، فاقرأ هذه بعده:
 
-- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-credit-cards/)
+- [كيف تضع ميزانية مع بطاقات الائتمان في 2026](https://nentaf.com/ar/blog/how-to-budget-with-credit-cards/)
 
 ## صناديق الادخار تمنع راتبًا واحدًا من دفع تكاليف ثلاثة أشهر مختلفة
 
@@ -146,7 +146,7 @@ keywords:
 
 إذا كان ضغط المصروفات السنوية جزءًا من المشكلة، فهذه المقالة مناسبة هنا طبيعيًا:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## صرف الراتب شهريًا ليس هو نفسه أن تكون متقدمًا على ميزانيتك بشهر
 
@@ -169,7 +169,7 @@ keywords:
 
 إذا كان هدفك الحقيقي هو التوقف عن العيش قريبًا جدًا من تاريخ الإيداع، فهذه المقالة المكمّلة تتوسع أكثر:
 
-- [كيف تسبق ميزانيتك بشهر في 2026](https://expense-budget-tracker.com/ar/blog/how-to-get-a-month-ahead/)
+- [كيف تسبق ميزانيتك بشهر في 2026](https://nentaf.com/ar/blog/how-to-get-a-month-ahead/)
 
 ## تعدد الحسابات جيد إذا بقيت التحويلات صادقة
 
@@ -188,7 +188,7 @@ keywords:
 
 إذا كانت بنية الحسابات هي التي تستهلك نصف التوتر عندك، فهذه هي القراءة الأنسب:
 
-- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية مع عدة حسابات بنكية في 2026](https://nentaf.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## يجب أن يصبح الشهر أسهل كلما تقدّم، لا أكثر ضيقًا
 
@@ -205,11 +205,11 @@ keywords:
 
 هذا الموضوع يلامس قليلًا موضوع العيش من راتب إلى راتب، لكنه ليس المشكلة نفسها. الفرق أن ضغط الراتب الشهري قد يختبئ مدة أطول قبل أن يصبح واضحًا. وإذا ظل الشهر هشًا حتى مع إيداع راتب كامل، فقد تساعدك هذه المقالة أيضًا:
 
-- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
+- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://nentaf.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
 
-## أين يأتي دور Expense Budget Tracker
+## أين يأتي دور Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب لسؤال **كيف تضع ميزانية لراتب شهري** لأن الجزء الصعب ليس فقط أن تعطي الراتب وظيفة. الجزء الصعب هو أن تُبقي الشهر كله صادقًا بعد أن يتوقف الإيداع الأول عن الظهور كأنه جديد.
+[Nentaf](https://nentaf.com/ar/) مناسب لسؤال **كيف تضع ميزانية لراتب شهري** لأن الجزء الصعب ليس فقط أن تعطي الراتب وظيفة. الجزء الصعب هو أن تُبقي الشهر كله صادقًا بعد أن يتوقف الإيداع الأول عن الظهور كأنه جديد.
 
 وهنا يمكن للمنتج أن يساعد:
 
@@ -234,4 +234,4 @@ keywords:
 
 هي أقل تعلقًا بحماس يوم الراتب، وأكثر تعلقًا بأن يصبح الشهر أهدأ كلما انكشف بدل أن يصبح أكثر هشاشة.
 
-إذا كانت هذه هي المشكلة التي تحاول حلها، فابدأ مع [Expense Budget Tracker](https://expense-budget-tracker.com/ar/)، وراجع [صفحة المزايا](https://expense-budget-tracker.com/ar/features/)، أو افتح [تطبيق الويب](https://app.expense-budget-tracker.com/).
+إذا كانت هذه هي المشكلة التي تحاول حلها، فابدأ مع [Nentaf](https://nentaf.com/ar/)، وراجع [صفحة المزايا](https://nentaf.com/ar/features/)، أو افتح [تطبيق الويب](https://app.nentaf.com/).

@@ -269,9 +269,9 @@ Comprueba:
 
 Termina con acciones y fechas concretas: quién llamará a la aseguradora, cuándo vence la factura del cuidado infantil, qué transferencia permitida necesita confirmación y cuándo sustituirás una estimación. La revisión debería reducir la incertidumbre, no reabrir toda la separación cada semana.
 
-## Dónde puede ayudar Expense Budget Tracker
+## Dónde puede ayudar Nentaf
 
-Puedes gestionar este plan en una hoja de cálculo o en una herramienta específica. Las [funciones de Expense Budget Tracker](/es/features/) encajan con las tareas contables de un **presupuesto posterior al divorcio** sin decidir ninguna cuestión legal por ti:
+Puedes gestionar este plan en una hoja de cálculo o en una herramienta específica. Las [funciones de Nentaf](/es/features/) encajan con las tareas contables de un **presupuesto posterior al divorcio** sin decidir ninguna cuestión legal por ti:
 
 - crear presupuestos mensuales de gasto planificado frente al real para cada uno de los tres meses de transición
 - usar entradas manuales y categorías claras para los costes puntuales de puesta en marcha, los gastos de los hijos, la manutención y los reembolsos

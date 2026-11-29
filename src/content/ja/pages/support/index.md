@@ -1,6 +1,6 @@
 ---
 title: サポート
-description: ホスト型 MCP サービスを含む Expense Budget Tracker のサポート窓口と、セキュリティ上の問題を報告する方法です。
+description: ホスト型 MCP サービスを含む Nentaf のサポート窓口と、セキュリティ上の問題を報告する方法です。
 slug: support
 sections:
   - type: simple_markdown_page
@@ -23,7 +23,7 @@ sections:
 
 ## セキュリティ上の問題の報告
 
-脆弱性が疑われる場合は、公開の GitHub Issue への投稿を避けてください。件名を **Expense Budget Tracker security report** とし、機密情報を除いた最小限の再現手順を添えて [markinkirill@gmail.com](mailto:markinkirill@gmail.com) にお送りください。有効な認証情報や家計データは記載しないでください。第三者がアクセスできる状態になった可能性がある場合は、まず **設定 → エージェントとプログラムからのアクセス → 接続済みのエージェント** で該当する接続を失効させ、影響を受けたほかの認証情報も更新してください。
+脆弱性が疑われる場合は、公開の GitHub Issue への投稿を避けてください。件名を **Nentaf security report** とし、機密情報を除いた最小限の再現手順を添えて [markinkirill@gmail.com](mailto:markinkirill@gmail.com) にお送りください。有効な認証情報や家計データは記載しないでください。第三者がアクセスできる状態になった可能性がある場合は、まず **設定 → エージェントとプログラムからのアクセス → 接続済みのエージェント** で該当する接続を失効させ、影響を受けたほかの認証情報も更新してください。
 
 ## 不具合、セルフホスティング、コミュニティでの質問
 

@@ -209,7 +209,7 @@ Auf zehn Schulmonate verteilt:
 
 `461,50 $ ÷ 10 = 46,15 $ pro Monat`
 
-Einen festen Beitrag kannst du dir leichter merken. Damit auch ein teurer Monat zu Beginn des Schuljahres gedeckt ist, brauchst du genügend Anfangsguthaben. Eine kleine [zweckgebundene Rücklage](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/) (auf Englisch) kann die Differenz auffangen. Ist das Geld knapp, bleib bei den Beträgen aus dem jeweiligen Monatskalender.
+Einen festen Beitrag kannst du dir leichter merken. Damit auch ein teurer Monat zu Beginn des Schuljahres gedeckt ist, brauchst du genügend Anfangsguthaben. Eine kleine [zweckgebundene Rücklage](https://nentaf.com/blog/how-to-track-sinking-funds/) (auf Englisch) kann die Differenz auffangen. Ist das Geld knapp, bleib bei den Beträgen aus dem jeweiligen Monatskalender.
 
 ## Kosten für mitgebrachtes Essen und Mensaessen vergleichen
 
@@ -234,7 +234,7 @@ Kostet das Mensaessen 3,25 $, sparst du im Beispiel 1,10 $ pro mitgebrachtem Mit
 
 Lebensmittelpreise, Packungsinhalt, Portionsgrößen, Abfälle und der Preis deiner Schule können das Ergebnis umkehren. Nimm aktuelle Kassenbons und teile jeden Packungspreis durch die Anzahl der Portionen, die dein Haushalt tatsächlich daraus zubereiten kann. So fließt ein, was regelmäßig übrig bleibt und weggeworfen wird.
 
-Dieser Vergleich sagt nur etwas über den Preis aus. Wie du Lebensmitteleinkäufe in Monatsausgaben umrechnest, erklärt [Lebensmittel fürs Monatsbudget planen 2026](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) (auf Englisch).
+Dieser Vergleich sagt nur etwas über den Preis aus. Wie du Lebensmitteleinkäufe in Monatsausgaben umrechnest, erklärt [Lebensmittel fürs Monatsbudget planen 2026](https://nentaf.com/blog/how-to-budget-groceries/) (auf Englisch).
 
 ## Anspruch auf kostenloses oder ermäßigtes Schulessen für 2026–27 prüfen
 
@@ -262,7 +262,7 @@ Lege fest, welche Posten ins Schulessensbudget gehören.
 
 Zutaten für mitgebrachtes Essen passen meist besser in die Kategorie Lebensmittel, weil du sie zusammen mit Essen für zu Hause einkaufst. Markiere sie vorübergehend, wenn du für einen genauen Vergleich wissen willst, was dein mitgebrachtes Mittagessen kostet. Brotdosen, Trinkflaschen und wiederverwendbare Behälter gehören zu den Anschaffungen zum Schulstart.
 
-Der umfassendere Ratgeber [Ausgaben zum Schulstart 2026 planen](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/) (auf Englisch) trennt die Einkäufe im August von den Kosten, die das ganze Schuljahr über anfallen.
+Der umfassendere Ratgeber [Ausgaben zum Schulstart 2026 planen](https://nentaf.com/blog/how-to-budget-for-back-to-school/) (auf Englisch) trennt die Einkäufe im August von den Kosten, die das ganze Schuljahr über anfallen.
 
 ## Das Mensakonto erfassen, ohne Ausgaben doppelt zu zählen
 
@@ -294,7 +294,7 @@ Bei dieser Methode siehst du Anfangsguthaben, Aufladungen, verzehrte Mahlzeiten 
 | Das Kind kauft Mittagessen für 3,25 $ | Kein weiterer Eintrag | 3,25 $ als Ausgabe für Schulessen |
 | Mensaguthaben zum Monatsende | Im Portal nachsehen | Aus den erfassten Buchungen berechnen |
 
-Wenn du die Aufladung von 50 $ als Ausgabe buchst und danach auch die damit bezahlten Mahlzeiten als Ausgaben erfasst, zählst du denselben Betrag doppelt. [Mit mehreren Bankkonten budgetieren 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) (auf Englisch) erklärt dasselbe Prinzip für Umbuchungen im gesamten Haushalt.
+Wenn du die Aufladung von 50 $ als Ausgabe buchst und danach auch die damit bezahlten Mahlzeiten als Ausgaben erfasst, zählst du denselben Betrag doppelt. [Mit mehreren Bankkonten budgetieren 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) (auf Englisch) erklärt dasselbe Prinzip für Umbuchungen im gesamten Haushalt.
 
 ## Den Plan einmal im Monat prüfen
 
@@ -308,11 +308,11 @@ Vergleiche am Monatsende jeweils diese Angaben.
 
 Klär die Ursache einer Abweichung, bevor du das nächste Budget änderst. Ein Fehltag, eine zusätzliche Woche mit mitgebrachtem Essen und regelmäßige Snackkäufe sind unterschiedliche Fälle. Ein einzelner Monat mit 22 Schultagen sagt wenig darüber aus, wie viel du in künftigen Monaten einplanen musst.
 
-[Ein Monatsbudget erstellen 2026](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) (auf Englisch) beschreibt denselben Vergleich von Plan- und Istwerten für den restlichen Haushalt.
+[Ein Monatsbudget erstellen 2026](https://nentaf.com/blog/how-to-make-a-monthly-budget/) (auf Englisch) beschreibt denselben Vergleich von Plan- und Istwerten für den restlichen Haushalt.
 
-## Schulessen in Expense Budget Tracker erfassen
+## Schulessen in Nentaf erfassen
 
-In [Expense Budget Tracker](/de/features/) kannst du eine Kategorie fürs Schulessen führen und dort monatlich Plan- und Istbeträge vergleichen. Die App berechnet die Kontostände aus den erfassten Buchungen. Bewegungen zwischen deinen eigenen erfassten Konten behandelt die App als Umbuchungen.
+In [Nentaf](/de/features/) kannst du eine Kategorie fürs Schulessen führen und dort monatlich Plan- und Istbeträge vergleichen. Die App berechnet die Kontostände aus den erfassten Buchungen. Bewegungen zwischen deinen eigenen erfassten Konten behandelt die App als Umbuchungen.
 
 Bei der einfachen Methode erfasst du jede Aufladung und Portalgebühr als Ausgabe. Bei der detaillierten Methode führst du das Mensaguthaben als separates Konto, erfasst die Aufladung als Umbuchung und buchst die Gebühr als Ausgabe vom Girokonto. Die Mahlzeiten buchst du als Ausgaben vom Mensakonto. Die App erfährt erst durch diese Buchungen, was das Schulportal abgebucht hat. Die Angaben zu einzelnen Mahlzeiten kommen weiterhin aus dem Schulportal.
 

@@ -15,7 +15,7 @@ keywords:
 
 En su [página actual de Mint](https://mint.intuit.com/how-mint-works), Intuit remite a Credit Karma a quienes buscan las funciones conocidas de Mint. Es una opción gestionada, pero no responde a la pregunta que se hacen muchos usuarios de perfil técnico que dejaron Mint: ¿dónde deberían guardar ahora sus años de datos presupuestarios y cómo pueden migrarlos sin alterar los saldos sin darse cuenta?
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) es una **alternativa autoalojada a Mint** sólida si valoras más la propiedad de los datos, un libro mayor auditable y las importaciones bajo tu control que la conexión bancaria automática. No es un clon de Mint que puedas usar como sustituto directo sin cambiar nada. No se conecta automáticamente al banco ni se sincroniza con Mint. Debes registrar las transacciones de forma explícita o importar los datos que ya conserves y revisar el resultado.
+[Nentaf](https://nentaf.com/) es una **alternativa autoalojada a Mint** sólida si valoras más la propiedad de los datos, un libro mayor auditable y las importaciones bajo tu control que la conexión bancaria automática. No es un clon de Mint que puedas usar como sustituto directo sin cambiar nada. No se conecta automáticamente al banco ni se sincroniza con Mint. Debes registrar las transacciones de forma explícita o importar los datos que ya conserves y revisar el resultado.
 
 Esa diferencia define toda la decisión. Si quieres que las cuentas se actualicen sin tu intervención, elige un producto basado en la agregación bancaria. Si buscas un sistema financiero que funcione sobre tu propia base de datos Postgres y que puedas inspeccionar fila por fila y automatizar a tu manera, esta opción tiene más sentido.
 
@@ -25,10 +25,10 @@ Esa diferencia define toda la decisión. Si quieres que las cuentas se actualice
 
 | Lo que más te importa | Mejor opción | Motivo |
 |---|---|---|
-| Conexión bancaria automática con poco mantenimiento | Un agregador gestionado | Expense Budget Tracker no sincroniza automáticamente las cuentas bancarias |
-| Una base de datos local o autoalojada | Expense Budget Tracker | La configuración con Docker Compose ejecuta la aplicación web y Postgres en una infraestructura que controlas |
-| Una aplicación gestionada sin tener que operar un servidor | La versión alojada de Expense Budget Tracker | La aplicación alojada ofrece acceso gestionado al libro mayor y a las funciones presupuestarias sin configuración local |
-| Saldos y transferencias que se puedan inspeccionar | Expense Budget Tracker | Los saldos de las cuentas son la suma de los asientos del libro mayor y las transferencias se mantienen como movimientos explícitos en él |
+| Conexión bancaria automática con poco mantenimiento | Un agregador gestionado | Nentaf no sincroniza automáticamente las cuentas bancarias |
+| Una base de datos local o autoalojada | Nentaf | La configuración con Docker Compose ejecuta la aplicación web y Postgres en una infraestructura que controlas |
+| Una aplicación gestionada sin tener que operar un servidor | La versión alojada de Nentaf | La aplicación alojada ofrece acceso gestionado al libro mayor y a las funciones presupuestarias sin configuración local |
+| Saldos y transferencias que se puedan inspeccionar | Nentaf | Los saldos de las cuentas son la suma de los asientos del libro mayor y las transferencias se mantienen como movimientos explícitos en él |
 | Recrear con un clic todas las funciones antiguas de Mint | No lo des por hecho con ninguna opción | Prueba los flujos de trabajo que utilizabas de verdad antes de migrar todo tu historial |
 
 Por eso una **alternativa de código abierto a Mint** no es automáticamente la mejor alternativa para todo el mundo. El autoalojamiento te da control, pero también te obliga a gestionar las actualizaciones, las copias de seguridad, la seguridad y la recuperación. La [guía de autoalojamiento](/docs/self-hosting/) comienza con Docker Compose y también documenta el despliegue de producción en AWS.
@@ -37,7 +37,7 @@ Por eso una **alternativa de código abierto a Mint** no es automáticamente la 
 
 La migración más segura empieza por el modelo de destino, no por las columnas del archivo CSV.
 
-Expense Budget Tracker almacena los datos financieros en Postgres. Su vista `accounts` se deriva de los asientos del libro mayor, en lugar de mantenerse como una lista independiente de saldos. Cada asiento tiene una cuenta, un importe con signo, una moneda original y uno de estos tres tipos: `income`, `spend` o `transfer`.
+Nentaf almacena los datos financieros en Postgres. Su vista `accounts` se deriva de los asientos del libro mayor, en lugar de mantenerse como una lista independiente de saldos. Cada asiento tiene una cuenta, un importe con signo, una moneda original y uno de estos tres tipos: `income`, `spend` o `transfer`.
 
 Esto tiene una consecuencia útil: el saldo actual no es una cifra que se sobrescriba cada vez que el panel parece incorrecto. Es la suma de lo que ha ocurrido en el libro mayor. Por tanto, una importación incorrecta sigue siendo visible y se puede corregir, pero un saldo inicial que falte seguirá faltando.
 
@@ -51,7 +51,7 @@ Si conservas una exportación de Mint, trabaja con una copia y mantén el origin
 
 Documenta el mapeo antes de que un agente o script reciba acceso de escritura:
 
-| Concepto de origen | Destino en Expense Budget Tracker | Decisión que debes tomar |
+| Concepto de origen | Destino en Nentaf | Decisión que debes tomar |
 |---|---|---|
 | Cuenta de Mint | `account_id` estable utilizado por los asientos del libro mayor | Elige un ID y una moneda propia para cada cuenta real; no cambies ese ID a mitad de la importación |
 | Transacción | Una fila de `ledger_entries` | Normaliza la fecha, el importe con signo, la moneda y el tipo `income` o `spend` |
@@ -79,7 +79,7 @@ Es la opción más limpia y, por lo general, la más lenta. Una exportación ext
 
 Para la mayoría de las migraciones, un periodo de extracto ya cerrado sirve mejor como prueba piloto. Elige la fecha inicial del extracto y registra el saldo de origen en ese punto de corte.
 
-Expense Budget Tracker no tiene un campo de saldo inicial ni un tipo de asiento específico para ello. Si necesitas que el gestor muestre el saldo real desde el primer día, una opción es crear un asiento sintético claramente etiquetado justo antes de la primera transacción importada. El saldo positivo de un activo puede ser un asiento `income` positivo; el saldo negativo de una tarjeta o un pasivo puede ser un asiento `spend` negativo.
+Nentaf no tiene un campo de saldo inicial ni un tipo de asiento específico para ello. Si necesitas que el gestor muestre el saldo real desde el primer día, una opción es crear un asiento sintético claramente etiquetado justo antes de la primera transacción importada. El saldo positivo de un activo puede ser un asiento `income` positivo; el saldo negativo de una tarjeta o un pasivo puede ser un asiento `spend` negativo.
 
 Esa fila seguirá contando como ingreso o gasto en los informes que incluyan su fecha. Colócala justo antes de la transición, usa una categoría como `Opening balance`, añade una nota con el extracto y la fecha de origen y comienza después el análisis normal de ingresos y gastos. La etiqueta permite auditar ese ajuste, pero no excluye automáticamente el asiento de los informes. Si también necesitas informes limpios que abarquen la fecha anterior, importar el historial completo es el modelo más seguro.
 
@@ -180,13 +180,13 @@ El producto alojado dispone ahora de dos interfaces independientes para el acces
 
 ### Utiliza el conector MCP alojado si tu cliente lo admite
 
-Conecta un cliente MCP remoto compatible con OAuth a `https://mcp.expense-budget-tracker.com/mcp`. El ámbito obligatorio `expenses:read` permite identificar los espacios de trabajo disponibles, inspeccionar el esquema y hacer consultas. Solicita el ámbito opcional `expenses:write` solo cuando el cliente deba modificar datos.
+Conecta un cliente MCP remoto compatible con OAuth a `https://mcp.nentaf.com/mcp`. El ámbito obligatorio `expenses:read` permite identificar los espacios de trabajo disponibles, inspeccionar el esquema y hacer consultas. Solicita el ámbito opcional `expenses:write` solo cuando el cliente deba modificar datos.
 
 Es un límite de seguridad útil para una migración: primero inspecciona el esquema y las filas existentes con acceso de lectura y después aprueba el acceso de escritura para el lote revisado. La [guía del conector MCP](/docs/mcp-connector/) explica la conexión y el flujo de uso de las herramientas.
 
 ### Utiliza la Agent API para agentes de terminal o HTTP directo
 
-Empieza en `GET https://api.expense-budget-tracker.com/v1/`. La respuesta de descubrimiento guía al agente por la verificación del correo electrónico, la selección del espacio de trabajo, la inspección del esquema y los endpoints SQL restringidos. Las solicitudes autenticadas utilizan una `ApiKey` de larga duración.
+Empieza en `GET https://api.nentaf.com/v1/`. La respuesta de descubrimiento guía al agente por la verificación del correo electrónico, la selección del espacio de trabajo, la inspección del esquema y los endpoints SQL restringidos. Las solicitudes autenticadas utilizan una `ApiKey` de larga duración.
 
 La [guía de configuración de la Agent API](/docs/agent-setup/) es la vía más corta para empezar, mientras que la [referencia de la API](/docs/api/) explica los endpoints de lectura y escritura. Pide al agente que muestre el mapeo propuesto y el lote exacto antes de escribir; después, consulta las filas insertadas y los saldos.
 
@@ -196,7 +196,7 @@ La configuración local básica con Docker Compose inicia Postgres, las migracio
 
 ## Para quién encaja esta alternativa de código abierto a Mint
 
-Expense Budget Tracker encaja bien si quieres:
+Nentaf encaja bien si quieres:
 
 - Postgres como fuente de verdad
 - una opción alojada o tu propio despliegue
@@ -214,7 +214,7 @@ Si aún estás comparando modelos en lugar de productos, [Aplicación de presupu
 
 ## Preguntas frecuentes
 
-### ¿Expense Budget Tracker es un sustituto directo de Mint?
+### ¿Nentaf es un sustituto directo de Mint?
 
 No. Incluye cuentas, asientos del libro mayor, presupuestos, transferencias, informes multidivisa, una aplicación alojada y autoalojamiento. No reproduce la agregación bancaria pasiva de Mint ni ofrece una conexión en tiempo real con Mint.
 
@@ -240,4 +240,4 @@ Una **alternativa local a Mint.com** solo es útil si el libro mayor sigue siend
 
 Estos problemas se pueden gestionar cuando la migración tiene límites claros: conserva la fuente, mapea el modelo, importa una cuenta, concilia en su propia moneda y detente cada vez que las cifras no coincidan.
 
-Si ese flujo de trabajo encaja con lo que buscas en una **alternativa a Mint en 2026**, [abre la aplicación alojada](https://app.expense-budget-tracker.com/) para hacer una prueba gestionada o sigue la [guía de autoalojamiento](/docs/self-hosting/) para ejecutar el sistema por tu cuenta. Puedes inspeccionar el [código fuente](https://github.com/kirill-markin/expense-budget-tracker) antes de confiarle cualquier dato.
+Si ese flujo de trabajo encaja con lo que buscas en una **alternativa a Mint en 2026**, [abre la aplicación alojada](https://app.nentaf.com/) para hacer una prueba gestionada o sigue la [guía de autoalojamiento](/docs/self-hosting/) para ejecutar el sistema por tu cuenta. Puedes inspeccionar el [código fuente](https://github.com/kirill-markin/expense-budget-tracker) antes de confiarle cualquier dato.

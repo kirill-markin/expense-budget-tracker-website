@@ -232,9 +232,9 @@ That matters because the transfer you make today is often really about next week
 
 If the system only shows backward-looking transactions, the operational pressure arrives later than it should.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **budget with multiple bank accounts** because the product already covers the parts that usually break first:
+[Nentaf](https://nentaf.com/) is a strong fit for **budget with multiple bank accounts** because the product already covers the parts that usually break first:
 
 - real balances across accounts
 - transfers handled separately from spending
@@ -250,15 +250,15 @@ It gets solved when the categories, the transfers, and the real balances all sta
 
 If timing is the harder part for your household, this companion article fits well too:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 If the real issue is that category money keeps getting mixed with larger planned expenses, this one helps:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 And if your setup is tight enough that every payday still feels loaded, start here:
 
-- [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/)
+- [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## The useful rule
 
@@ -276,7 +276,7 @@ More boring success.
 
 If that is the setup you want, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [See the features](https://expense-budget-tracker.com/features/)
-- [Open the app](https://app.expense-budget-tracker.com/)
+- [Open Nentaf](https://nentaf.com/)
+- [See the features](https://nentaf.com/features/)
+- [Open the app](https://app.nentaf.com/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

@@ -155,7 +155,7 @@ keywords:
 
 אם אתם רוצים את החלק הזה בפירוט גדול יותר, המאמר המשלים הזה נכנס אליו לעומק:
 
-- [איך לנהל תקציב מתגלגל ב-2026](https://expense-budget-tracker.com/he/blog/how-to-do-rollover-budgeting/)
+- [איך לנהל תקציב מתגלגל ב-2026](https://nentaf.com/he/blog/how-to-do-rollover-budgeting/)
 
 ### 3. משתמשים בקרנות ייעוד להוצאות שאינן חודשיות אבל כן צפויות מראש
 
@@ -180,7 +180,7 @@ keywords:
 
 בשביל החלק הזה, תתחילו כאן:
 
-- [איך לעקוב אחרי קרנות ייעוד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות ייעוד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## החלק הקשה ביותר הוא לא המתמטיקה, אלא הכנות
 
@@ -238,9 +238,9 @@ keywords:
 
 זו כל הנקודה.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים במיוחד לניהול **תקציב להוצאות משתנות**, כי המוצר כבר נותן לכם את המרכיבים שבאמת חשובים:
+[Nentaf](https://nentaf.com/he/) מתאים במיוחד לניהול **תקציב להוצאות משתנות**, כי המוצר כבר נותן לכם את המרכיבים שבאמת חשובים:
 
 - טבלת תקציב חודשית שמציגה בבירור את המתוכנן מול הביצוע בכל קטגוריה
 - תצוגה של חודשים עתידיים, כך שהוצאות לא סדירות לא חייבות להישאר תקועות בחודש הנוכחי
@@ -259,11 +259,11 @@ keywords:
 
 אם תזמון החשבונות הוא חלק מהבלגן, המאמר הבא הוא המשך טבעי:
 
-- [איך להשתמש בלוח חשבונות לתקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח חשבונות לתקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 אם כל החודש כבר מרגיש צפוף מדי, עדיף להתחיל דווקא כאן:
 
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
 ## הכלל השימושי
 

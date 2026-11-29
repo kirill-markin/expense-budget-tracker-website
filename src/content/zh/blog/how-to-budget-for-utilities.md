@@ -93,7 +93,7 @@ keywords:
 
 如果你的预算适合结转，淡季留下来的余量可以自然滚进旺季。如果你更喜欢看得清楚一点，就单独设一个“小型水电高峰预留金”，在昂贵季节到来前先把它存起来。
 
-这其实是 [2026 年如何为可变支出做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-variable-expenses/) 里那套更大框架的一个窄版本。之所以值得单独拿出来讲，是因为水电煤的波动通常足够有季节规律，不是那种可以直接当随机噪音忽略掉的变化。
+这其实是 [2026 年如何为可变支出做预算](https://nentaf.com/zh/blog/how-to-budget-variable-expenses/) 里那套更大框架的一个窄版本。之所以值得单独拿出来讲，是因为水电煤的波动通常足够有季节规律，不是那种可以直接当随机噪音忽略掉的变化。
 
 ## 季节性账单通常都有固定形状
 
@@ -168,14 +168,14 @@ keywords:
 
 如果你现在更头疼的是时间安排，而不是分类金额本身，那就是另一类问题了。那种情况下，这两篇配套文章会更相关：
 
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [2026 年如何在多个银行账户之间做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何在多个银行账户之间做预算](https://nentaf.com/zh/blog/how-to-budget-with-multiple-bank-accounts/)
 
 分类回答的是“要留多少”。账单日历和账户结构回答的是“什么时候付、从哪里付”。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/features/) 适合这类流程，不是因为它有什么花哨的“公共事业专用功能”。真正有用的，是那些能让这个分类保持诚实的基础能力：
+[Nentaf](https://nentaf.com/zh/features/) 适合这类流程，不是因为它有什么花哨的“公共事业专用功能”。真正有用的，是那些能让这个分类保持诚实的基础能力：
 
 - 在预算网格里对照计划金额和实际支出
 - 追踪账户余额，让负责付款的账户始终可见

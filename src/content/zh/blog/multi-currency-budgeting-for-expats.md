@@ -174,9 +174,9 @@ $8 手续费是真实成本，因此不属于转账配对，只在支出中计�
 
 导入对账单时也应遵守同样的规则：保留源文件，预览解析后的记录，检查正负号和币种，核查可能的重复项，并在映射关系获批后再添加记录。[如何将银行对账单导入支出追踪器](/blog/how-to-import-bank-statements-into-an-expense-tracker/)详细介绍了这套审核流程。
 
-## Expense Budget Tracker 的实现方式
+## Nentaf 的实现方式
 
-[Expense Budget Tracker 的多币种功能](/features/)采用了这套账本模型：
+[Nentaf 的多币种功能](/features/)采用了这套账本模型：
 
 - 每条账本记录都保存带符号的金额及其原币
 - 一笔跨币种转账由同一个 `event_id` 下的两条转账记录组成：来源端为负数，目标端为正数，两端都保存实际金额，且 `category` 设为 `NULL`
@@ -188,7 +188,7 @@ $8 手续费是真实成本，因此不属于转账配对，只在支出中计�
 
 托管汇率数据有明确的币种范围。目前，它通过 ECB 数据支持 USD 以及 BGN、DKK、EUR、GBP 和 TRY；通过俄罗斯中央银行支持 RUB；通过塞尔维亚国家银行支持 RSD；通过乌克兰国家银行支持 UAH。它并不覆盖任意币种。迁移账本或依赖合并总额之前，请逐一确认所需币种是否受支持。
 
-你可以通过托管网页界面、内置聊天、托管 MCP 连接器或 Agent API 维护账本。直接通过 HTTP 使用 Agent 时，从 `GET https://api.expense-budget-tracker.com/v1/` 开始，通过 `/v1/sql/query` 读取，并通过 `/v1/sql/execute` 发送已批准的写入操作。[入门指南](/docs/getting-started/)介绍了可用的接入方式，[API 文档](/docs/api/)则说明了身份验证、工作区选择和允许执行的操作。
+你可以通过托管网页界面、内置聊天、托管 MCP 连接器或 Agent API 维护账本。直接通过 HTTP 使用 Agent 时，从 `GET https://api.nentaf.com/v1/` 开始，通过 `/v1/sql/query` 读取，并通过 `/v1/sql/execute` 发送已批准的写入操作。[入门指南](/docs/getting-started/)介绍了可用的接入方式，[API 文档](/docs/api/)则说明了身份验证、工作区选择和允许执行的操作。
 
 它没有原生银行同步功能，也没有原生对账单上传功能。你可以把对账单数据交给 Agent，审核它建议的记录，再让它通过 API 或 MCP 连接器写入已批准的条目。这是一套辅助导入流程，不是被动的银行数据聚合，也不是内置的上传界面。
 

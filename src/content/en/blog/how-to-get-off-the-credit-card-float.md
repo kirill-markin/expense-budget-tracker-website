@@ -271,9 +271,9 @@ Not because dashboards are magical.
 
 Because vague pressure becomes much easier to fix once the pressure has a shape.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for **how to get off the credit card float** because the product already covers the parts that usually break first:
+[Nentaf](https://nentaf.com/) is a strong fit for **how to get off the credit card float** because the product already covers the parts that usually break first:
 
 - real balances across accounts
 - transfers separated from spending
@@ -289,15 +289,15 @@ It is about seeing whether the next card payment, the next bill wave, and the cu
 
 If the pressure is mostly around due dates and account timing, this article fits well next:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 If the pressure comes from several accounts routing money in different directions, start here:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 And if part of the problem is that your safety cash is less available than it looks, this one helps too:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## The useful rule
 
@@ -315,7 +315,7 @@ More room in the month.
 
 If that is the setup you want, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [See the features](https://expense-budget-tracker.com/features/)
-- [Open the app](https://app.expense-budget-tracker.com/)
+- [Open Nentaf](https://nentaf.com/)
+- [See the features](https://nentaf.com/features/)
+- [Open the app](https://app.nentaf.com/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

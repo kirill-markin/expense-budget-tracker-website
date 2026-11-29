@@ -46,6 +46,6 @@ A variável de ambiente `AUTH_MODE` define um dos dois modos.
 
 Para clientes programáticos, `GET /v1/` é o ponto de entrada público para descobrir como usar a API. Na configuração inicial, o agente valida o código de verificação enviado por e-mail no domínio de autenticação e recebe uma ApiKey de longa duração. Com a chave, ele executa SQL pela API para clientes programáticos no API Gateway.
 
-Clientes compatíveis com MCP se conectam separadamente a `https://mcp.expense-budget-tracker.com/mcp`. Uma API HTTP do API Gateway e uma função Lambda dedicadas ao MCP atendem esse caminho. A autorização interativa usa OAuth no navegador pelo domínio de autenticação.
+Clientes compatíveis com MCP se conectam separadamente a `https://mcp.nentaf.com/mcp`. Uma API HTTP do API Gateway e uma função Lambda dedicadas ao MCP atendem esse caminho. A autorização interativa usa OAuth no navegador pelo domínio de autenticação.
 
 Cada usuário recebe um espaço de trabalho isolado. As políticas de RLS verificam se o usuário faz parte do espaço de trabalho em todas as consultas, inclusive nas requisições SQL de clientes programáticos.

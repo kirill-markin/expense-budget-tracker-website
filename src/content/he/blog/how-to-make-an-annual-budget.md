@@ -113,7 +113,7 @@ keywords:
 
 אם אתם עדיין מנסים להפריד בין חיסכון מתוכנן לבין מזומן ביטחון אמיתי, המאמר המשלים הזה יעזור:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
 
 ## תתחילו מ-12 החודשים הקרובים, לא מגרסת הפנטזיה של שנת קלנדרית
 
@@ -153,7 +153,7 @@ keywords:
 
 אם הנתונים הגולמיים עדיין מפוזרים, המאמר הזה עוזר בצד של הניקוי:
 
-- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## התקציב השנתי צריך לתת שמות להוצאות אמיתיות, לא ללחץ עתידי מעורפל
 
@@ -178,7 +178,7 @@ keywords:
 
 אם אתם צריכים את גרסת המערכת שמתמקדת בקטגוריות, תתחילו כאן:
 
-- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## להפוך סכומים שנתיים למשימות חודשיות
 
@@ -224,7 +224,7 @@ keywords:
 
 אם ההוצאות שלכם קופצות מחודש לחודש, המאמר המשלים הזה משתלב מצוין עם המבט השנתי:
 
-- [איך לתקצב הוצאות משתנות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-variable-expenses/)
+- [איך לתקצב הוצאות משתנות ב-2026](https://nentaf.com/he/blog/how-to-budget-variable-expenses/)
 
 ## תקציב שנתי טוב עדיין חייב לכבד את היתרות האמיתיות
 
@@ -252,7 +252,7 @@ keywords:
 
 אם העיתוי של מועדי החיוב הוא חלק מהבעיה, המאמר הזה נכנס לעומק:
 
-- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## שלוש טעויות שגורמות לתקציב שנתי להרגיש חסר תועלת
 
@@ -306,12 +306,12 @@ keywords:
 
 המאמרים האלה עוזרים לחזק קודם את הצד החודשי אם דווקא שם החולשה:
 
-- [איך לעקוב אחרי מנויים ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-subscriptions/)
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך לעקוב אחרי מנויים ב-2026](https://nentaf.com/he/blog/how-to-track-subscriptions/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד למי שמחפשים **איך לבנות תקציב שנתי**, כי תכנון שנתי עובד רק כשהמבט השנתי והביצוע החודשי נשענים על אותו מקור אמת.
+[Nentaf](https://nentaf.com/he/) מתאים מאוד למי שמחפשים **איך לבנות תקציב שנתי**, כי תכנון שנתי עובד רק כשהמבט השנתי והביצוע החודשי נשענים על אותו מקור אמת.
 
 החלקים השימושיים כבר קיימים במוצר:
 

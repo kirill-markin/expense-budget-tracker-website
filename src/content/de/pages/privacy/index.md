@@ -1,6 +1,6 @@
 ---
 title: Datenschutzerklärung
-description: Datenschutzerklärung für Expense Budget Tracker.
+description: Datenschutzerklärung für Nentaf.
 slug: privacy
 sections:
   - type: legal_page
@@ -12,7 +12,7 @@ Wenn du die Cloud-Version nutzt, speichern wir die Finanzdaten, die du eingibst 
 
 ## Betreiber
 
-SAMO DANNI EOOD (USt-IdNr. BG207395566) betreibt die gehostete Version von Expense Budget Tracker. Kirill Markin hat Expense Budget Tracker entwickelt. Seine persönliche Website [kirill-markin.com](https://kirill-markin.com/) gehört zum selben Produktumfeld.
+SAMO DANNI EOOD (USt-IdNr. BG207395566) betreibt die gehostete Version von Nentaf. Kirill Markin hat Nentaf entwickelt. Seine persönliche Website [kirill-markin.com](https://kirill-markin.com/) gehört zum selben Produktumfeld.
 
 Diese Erklärung gilt für die Website, App, API und den über das Internet erreichbaren MCP-Dienst, die wir betreiben. Selbst gehostete Instanzen bleiben unter der Kontrolle ihrer jeweiligen Betreiber.
 
@@ -22,9 +22,9 @@ Wir verwenden deine Finanzdaten ausschließlich, um den Dienst bereitzustellen. 
 
 ## MCP und KI-Clients von Drittanbietern
 
-Wenn du einen KI-Client mit dem gehosteten MCP-Dienst verbindest, verarbeitet Expense Budget Tracker die OAuth-Autorisierungsanfrage, das angeforderte Tool und dessen Argumente, den ausgewählten Arbeitsbereich und die Finanzdaten, die für die Leseanfrage oder die genehmigte Änderung erforderlich sind. Änderungen über MCP werden in demselben Finanzdatenbestand gespeichert wie Änderungen über die Web-App.
+Wenn du einen KI-Client mit dem gehosteten MCP-Dienst verbindest, verarbeitet Nentaf die OAuth-Autorisierungsanfrage, das angeforderte Tool und dessen Argumente, den ausgewählten Arbeitsbereich und die Finanzdaten, die für die Leseanfrage oder die genehmigte Änderung erforderlich sind. Änderungen über MCP werden in demselben Finanzdatenbestand gespeichert wie Änderungen über die Web-App.
 
-Der Dienst speichert den Namen und die Weiterleitungs-URLs des registrierten Clients, Metadaten zur Verbindung und zu den Berechtigungen, die Zeitpunkte von Erstellung, Aktivität und Widerruf sowie Einweg-Hashes der OAuth-Autorisierungscodes sowie der Zugriffs- und Refresh-Tokens. Die OAuth-Tokens im Klartext speichern wir nicht. Der MCP-Dienst speichert die Unterhaltung des KI-Clients nicht als Chat in Expense Budget Tracker. Er empfängt die einzelnen Tool-Anfragen und gibt jeweils das angeforderte Ergebnis zurück.
+Der Dienst speichert den Namen und die Weiterleitungs-URLs des registrierten Clients, Metadaten zur Verbindung und zu den Berechtigungen, die Zeitpunkte von Erstellung, Aktivität und Widerruf sowie Einweg-Hashes der OAuth-Autorisierungscodes sowie der Zugriffs- und Refresh-Tokens. Die OAuth-Tokens im Klartext speichern wir nicht. Der MCP-Dienst speichert die Unterhaltung des KI-Clients nicht als Chat in Nentaf. Er empfängt die einzelnen Tool-Anfragen und gibt jeweils das angeforderte Ergebnis zurück.
 
 Der KI-Client stammt von einem eigenständigen Drittanbieter. Dieser kann Prompts, Tool-Argumente und zurückgegebene Finanzdaten nach seinen eigenen Nutzungsbedingungen und seiner eigenen Datenschutzerklärung verarbeiten oder aufbewahren. Prüfe die Datenschutzerklärung des Anbieters, bevor du den Client verbindest. Unter **Einstellungen > Zugriff für Agenten und Programme** kannst du eine MCP-Verbindung jederzeit widerrufen. Im Abschnitt „Daten löschen“ weiter unten erfährst du, wie du die Löschung deines Benutzerkontos beim gehosteten Dienst beantragst.
 

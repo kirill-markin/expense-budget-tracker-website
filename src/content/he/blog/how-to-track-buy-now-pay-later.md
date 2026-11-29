@@ -132,7 +132,7 @@ BNPL הוא פשוט הוצאה עתידית שכבר התחייבתם אליה.
 
 אם שלב הייבוא הוא החלק המעצבן כרגע, התחילו גם כאן:
 
-- [איך לייבא דפי חיוב בנקאיים ל-Expense Tracker ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חיוב בנקאיים ל-Expense Tracker ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## BNPL נעשה מסוכן יותר כשהיתרות בחשבונות כבר לחוצות
 
@@ -168,9 +168,9 @@ BNPL הוא פשוט הוצאה עתידית שכבר התחייבתם אליה.
 
 זה פשוט מפסיק להעמיד פנים שהוא פשוט יותר ממה שהוא.
 
-## למה Expense Budget Tracker מתאים לזה טוב יותר מרוב כלי התקציב
+## למה Nentaf מתאים לזה טוב יותר מרוב כלי התקציב
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים מאוד ל-**תקציב לקנה עכשיו, שלם אחר כך** כי במוצר כבר יש את החלקים שתהליך העבודה הזה צריך:
+[Nentaf](https://nentaf.com/he/) מתאים מאוד ל-**תקציב לקנה עכשיו, שלם אחר כך** כי במוצר כבר יש את החלקים שתהליך העבודה הזה צריך:
 
 - טרנזקציות מיובאות מ-CSV, מצילומי מסך ומ-PDF של דפי חיוב
 - תצוגת תקציב מבוססת קטגוריות לחודש הנוכחי ולחודשים הבאים
@@ -194,9 +194,9 @@ BNPL הוא פשוט הוצאה עתידית שכבר התחייבתם אליה.
 
 אם זה מה שאתם רוצים, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [קראו את מדריך האירוח העצמי](https://expense-budget-tracker.com/he/docs/self-hosting/)
-- [קראו את תיעוד ה-API](https://expense-budget-tracker.com/he/docs/api/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [קראו את מדריך האירוח העצמי](https://nentaf.com/he/docs/self-hosting/)
+- [קראו את תיעוד ה-API](https://nentaf.com/he/docs/api/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 BNPL לא קשה כי המתמטיקה מסובכת.

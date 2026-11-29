@@ -225,9 +225,9 @@ Al terminar el mes:
 
 Si el mes ya ha empezado, parte de los saldos de hoy y de las obligaciones que aún quedan por pagar. No necesitas fingir que el mes vuelve a empezar. [Cómo empezar un presupuesto a mitad de mes en 2026](/es/blog/how-to-start-a-budget-in-the-middle-of-the-month/) explica cómo hacerlo paso a paso.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-Las [funciones de Expense Budget Tracker](/es/features/) permiten seguir este proceso sin decidir el presupuesto por ti. La cuadrícula mensual reúne por categoría las cantidades planificadas, las reales y las diferencias. Los saldos actualizados de las cuentas proceden del libro mayor, las transferencias entre cuentas propias se tratan como movimientos independientes y los paneles te ayudan a revisar cómo cambian los gastos y los saldos.
+Las [funciones de Nentaf](/es/features/) permiten seguir este proceso sin decidir el presupuesto por ti. La cuadrícula mensual reúne por categoría las cantidades planificadas, las reales y las diferencias. Los saldos actualizados de las cuentas proceden del libro mayor, las transferencias entre cuentas propias se tratan como movimientos independientes y los paneles te ayudan a revisar cómo cambian los gastos y los saldos.
 
 Puedes introducir y categorizar transacciones desde la aplicación web. El proceso documentado en la [configuración del agente de IA](/es/docs/agent-setup/) permite importar extractos bancarios, categorizar los movimientos y comprobar los saldos del libro mayor con los del banco. Este proceso explícito no depende de la sincronización bancaria automática.
 

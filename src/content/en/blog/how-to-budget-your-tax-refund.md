@@ -83,7 +83,7 @@ When the month is fragile, I would keep the plan simple:
 
 This order is less dramatic than throwing the whole refund at debt. It is also how you stop the next repair, copay, or bill timing problem from undoing the whole move.
 
-If you are deciding between debt payoff and cash protection, [Pay Off Debt or Build an Emergency Fund First in 2026](https://expense-budget-tracker.com/blog/pay-off-debt-or-build-emergency-fund-first/) goes deeper on that tradeoff.
+If you are deciding between debt payoff and cash protection, [Pay Off Debt or Build an Emergency Fund First in 2026](https://nentaf.com/blog/pay-off-debt-or-build-emergency-fund-first/) goes deeper on that tradeoff.
 
 ## If the refund is progress money, give it fewer, bigger jobs
 
@@ -132,7 +132,7 @@ Not as random savings.
 
 As actual emergency money.
 
-If you need a cleaner separation between emergency cash and other savings goals, [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/) is the right companion article.
+If you need a cleaner separation between emergency cash and other savings goals, [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/) is the right companion article.
 
 ### 3. High-interest debt payoff
 
@@ -140,7 +140,7 @@ Refund season is one of the few times a larger lump sum lands all at once. That 
 
 Just make sure the month is stable enough first. If the checking balance is still fragile, a dramatic debt payment can get rebuilt very quickly.
 
-If regular spending is still leaning on cards between paychecks, read [How to Get Off the Credit Card Float in 2026](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/) before using the refund for an aggressive payoff plan.
+If regular spending is still leaning on cards between paychecks, read [How to Get Off the Credit Card Float in 2026](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/) before using the refund for an aggressive payoff plan.
 
 ### 4. Known upcoming expenses
 
@@ -155,7 +155,7 @@ Think about things like:
 - medical expenses you already expect
 - home or car maintenance you can already see coming
 
-That is why refunds pair well with [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/). A refund can seed the categories that usually become "surprises" later.
+That is why refunds pair well with [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/). A refund can seed the categories that usually become "surprises" later.
 
 ### 5. One small quality-of-life amount
 
@@ -217,11 +217,11 @@ If every new month still feels like a race between due dates and incoming payche
 
 It is also different from leaving the money in checking and hoping it survives long enough to create the same result by accident.
 
-If this is the real pain point, [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/) is the next article to read.
+If this is the real pain point, [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/) is the next article to read.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is useful here because a refund usually touches several parts of the system at once:
+[Nentaf](https://nentaf.com/) is useful here because a refund usually touches several parts of the system at once:
 
 - new income arrives
 - some money stays in checking

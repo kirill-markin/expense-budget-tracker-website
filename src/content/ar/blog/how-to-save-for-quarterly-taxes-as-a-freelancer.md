@@ -51,7 +51,7 @@ keywords:
 
 إذا كانت المواعيد النهائية هي نقطة الألم المتكررة، فهذه المقالة تتكامل جيدًا مع هذا الأسلوب:
 
-- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://expense-budget-tracker.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [كيف تستخدم تقويم الفواتير في إعداد الميزانية خلال 2026](https://nentaf.com/ar/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 وملاحظة صغيرة فقط: قد تخلق إعفاءات الكوارث الفيدرالية وقواعد الضرائب التقديرية على مستوى الولاية استثناءات، لذلك أبقِ هذه الحالات منفصلة عن طريقتك المعتادة في إدارة المال.
 
@@ -110,7 +110,7 @@ keywords:
 
 إذا كانت لديك عدة حسابات أصلًا ضمن إعدادك المالي، فهذه المقالة تتوسع أكثر في هذا الجانب:
 
-- [كيف تضع ميزانية باستخدام عدة حسابات بنكية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
+- [كيف تضع ميزانية باستخدام عدة حسابات بنكية في 2026](https://nentaf.com/ar/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## الاحتياطي الضريبي ليس صندوق الطوارئ باسم جديد
 
@@ -124,11 +124,11 @@ keywords:
 
 إذا كان هذان الصندوقان يختلطان لديك باستمرار، فهذه المقالة تساعد على الفصل بينهما:
 
-- [كيف تتابع صندوق الطوارئ في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-your-emergency-fund/)
+- [كيف تتابع صندوق الطوارئ في 2026](https://nentaf.com/ar/blog/how-to-track-your-emergency-fund/)
 
 أما إذا كانت المشكلة الأصعب هي أن دخل العملاء نفسه غير منتظم، فهذه المقالة هي الرفيق الأفضل:
 
-- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-irregular-income/)
+- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://nentaf.com/ar/blog/how-to-budget-with-irregular-income/)
 
 ## سير عمل للضرائب ربع السنوية يصمد فعلًا
 
@@ -159,11 +159,11 @@ keywords:
 
 إذا كانت الاستيرادات هي نقطة الضعف الآن، فهذه هي الخطوة التالية المناسبة:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع نفقات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
-## أين يناسب Expense Budget Tracker هذا الأسلوب أفضل من كثير من تطبيقات الميزانية
+## أين يناسب Nentaf هذا الأسلوب أفضل من كثير من تطبيقات الميزانية
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لهذا الأسلوب لأن المنتج يدعم أصلًا الأجزاء التي يعتمد عليها احتياطي الضرائب للمستقل:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لهذا الأسلوب لأن المنتج يدعم أصلًا الأجزاء التي يعتمد عليها احتياطي الضرائب للمستقل:
 
 - شبكة ميزانية شهرية للمقارنة بين المخطط والفعلي عبر الفئات
 - تتبع الأرصدة عبر الحسابات الحقيقية حتى ترى ما إذا كان النقد المحجوز ما زال موجودًا

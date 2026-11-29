@@ -102,7 +102,7 @@ That distinction saves a lot of confusion.
 
 If you want the sinking-fund side of this in more detail, start here:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Rollover budgeting and sinking funds are cousins, not twins
 
@@ -161,8 +161,8 @@ That is why I like **rollover budgeting** for operational categories. It reflect
 
 If your overall month is unstable too, these companion articles fit well:
 
-- [How to Budget With Irregular Income in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-irregular-income/)
-- [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/)
+- [How to Budget With Irregular Income in 2026](https://nentaf.com/blog/how-to-budget-with-irregular-income/)
+- [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## The setup I would actually use
 
@@ -195,9 +195,9 @@ If transportation keeps stealing from future months, the transportation category
 
 Rollover should absorb variation, not hide structural gaps.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a good fit for a **budget app with rollover** workflow because the product already gives you the pieces that matter most:
+[Nentaf](https://nentaf.com/) is a good fit for a **budget app with rollover** workflow because the product already gives you the pieces that matter most:
 
 - monthly planned versus actual category visibility in the budget grid
 - real account balances, so rollover does not drift away from cash reality
@@ -210,7 +210,7 @@ That combination matters because the hard part of **rollover budgeting** is not 
 
 If privacy matters more than bank syncing, this article sits nearby:
 
-- [Budget App Without Bank Linking in 2026](https://expense-budget-tracker.com/blog/budget-app-without-bank-linking/)
+- [Budget App Without Bank Linking in 2026](https://nentaf.com/blog/budget-app-without-bank-linking/)
 
 ## The useful rule
 

@@ -73,7 +73,7 @@ keywords:
 
 שכר חודשי עובד טוב יותר כשממפים את מועדי החיוב לפני שההוצאות מתחילות לנדוד. אם החלק הזה עדיין מבולגן אצלכם, שווה לקרוא גם את המאמר המשלים הזה:
 
-- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## גם תקציב חודשי אחד צריך מעקות בטיחות שבועיים
 
@@ -126,7 +126,7 @@ keywords:
 
 אם הצד של הכרטיסים הוא מה שממשיך לעוות לכם את החודש, קראו אחר כך את זה:
 
-- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-credit-cards/)
+- [איך לנהל תקציב עם כרטיסי אשראי ב-2026](https://nentaf.com/he/blog/how-to-budget-with-credit-cards/)
 
 ## קרנות ייעודיות מונעות ממשכורת אחת לשלם על שלושה חודשים שונים
 
@@ -146,7 +146,7 @@ keywords:
 
 אם הצד של ההוצאות השנתיות הוא חלק מהלחץ, המאמר הזה משתלב כאן טבעית:
 
-- [איך לעקוב אחרי קרנות יעד ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרנות יעד ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## לקבל שכר חודשי זה לא אותו דבר כמו להיות חודש קדימה
 
@@ -169,7 +169,7 @@ keywords:
 
 אם המטרה האמיתית שלכם היא להפסיק לחיות כל כך קרוב ליום ההפקדה, המאמר המשלים הזה נכנס כאן לעומק:
 
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
 ## כמה חשבונות זה בסדר גמור, כל עוד ההעברות נשארות כנות
 
@@ -188,7 +188,7 @@ keywords:
 
 אם מבנה החשבונות הוא חצי מהלחץ אצלכם, זו קריאת ההמשך הטובה יותר:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## החודש אמור להיעשות קל יותר ככל שהוא מתקדם, לא יותר לחוץ
 
@@ -205,11 +205,11 @@ keywords:
 
 הנושא הזה קצת חופף לתקציב ממשכורת למשכורת, אבל זו לא בדיוק אותה בעיה. ההבדל הוא שלחץ של שכר חודשי יכול להתחבא יותר זמן לפני שהוא נהיה ברור. אם החודש עדיין מרגיש שברירי גם עם הפקדה מלאה של משכורת אחת, גם המאמר הזה יכול לעזור:
 
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים ל-**איך לנהל תקציב עם משכורת חודשית** כי החלק הקשה הוא לא רק לתת למשכורת תפקיד. החלק הקשה הוא לשמור על כל החודש כנה גם אחרי שההפקדה הראשונה כבר הפסיקה להרגיש חדשה.
+[Nentaf](https://nentaf.com/he/) מתאים ל-**איך לנהל תקציב עם משכורת חודשית** כי החלק הקשה הוא לא רק לתת למשכורת תפקיד. החלק הקשה הוא לשמור על כל החודש כנה גם אחרי שההפקדה הראשונה כבר הפסיקה להרגיש חדשה.
 
 כאן המוצר יכול לעזור:
 
@@ -234,4 +234,4 @@ keywords:
 
 היא פחות עוסקת בהתרגשות של יום המשכורת ויותר בזה שהחודש ייעשה רגוע יותר ככל שהוא מתקדם, לא שברירי יותר.
 
-אם זו הבעיה שאתם מנסים לפתור, התחילו עם [Expense Budget Tracker](https://expense-budget-tracker.com/he/), עברו על [עמוד הפיצ'רים](https://expense-budget-tracker.com/he/features/), או פתחו את [אפליקציית הווב](https://app.expense-budget-tracker.com/).
+אם זו הבעיה שאתם מנסים לפתור, התחילו עם [Nentaf](https://nentaf.com/he/), עברו על [עמוד הפיצ'רים](https://nentaf.com/he/features/), או פתחו את [אפליקציית הווב](https://app.nentaf.com/).

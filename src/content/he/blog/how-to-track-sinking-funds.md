@@ -134,7 +134,7 @@ keywords:
 
 זו אחת הסיבות שהנושא הזה משתלב טוב עם מעקב מנויים. הרבה חידושים שנתיים נראים קטנים עד שכמה מהם נוחתים יחד. אם זה חלק מהבעיה שלכם, גם המאמר הזה יעזור:
 
-- [איך לעקוב אחרי מנויים ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-subscriptions/)
+- [איך לעקוב אחרי מנויים ב-2026](https://nentaf.com/he/blog/how-to-track-subscriptions/)
 
 ## הפרידו בין ההוצאה לבין המקום שבו הכסף יושב
 
@@ -176,9 +176,9 @@ keywords:
 
 שיטה טובה אמורה להפחית לחץ, לא להפוך את התקציב למפלצת ניהולית.
 
-## מה Expense Budget Tracker עושה טוב כאן
+## מה Nentaf עושה טוב כאן
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים היטב ל-**לתקצב הוצאות שנתיות** כי במוצר כבר יש במקום אחד את כל מה שהתהליך הזה צריך:
+[Nentaf](https://nentaf.com/he/) מתאים היטב ל-**לתקצב הוצאות שנתיות** כי במוצר כבר יש במקום אחד את כל מה שהתהליך הזה צריך:
 
 - תכנון חודשי לפי קטגוריות
 - יתרות מול חשבונות אמיתיים
@@ -192,7 +192,7 @@ keywords:
 
 אם ההוצאות שלכם משתנות יותר מחודש לחודש, גם זה משתלב טוב עם אותה גישה:
 
-- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-irregular-income/)
+- [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://nentaf.com/he/blog/how-to-budget-with-irregular-income/)
 
 ## דוגמה מעשית
 
@@ -231,7 +231,7 @@ keywords:
 
 הנקודה האחרונה הזו חשובה יותר מבעבר. להרבה אנשים היום יש הוצאות שנתיות במטבע אחד, הוצאות יומיומיות במטבע אחר וחסכונות במטבע שלישי. אם זה המצב אצלכם, המאמר המשלים הזה נכנס לזה לעומק:
 
-- [תקציב רב-מטבעי לרילוקיישן ולחיים בחו"ל ב-2026](https://expense-budget-tracker.com/he/blog/multi-currency-budgeting-for-expats/)
+- [תקציב רב-מטבעי לרילוקיישן ולחיים בחו"ל ב-2026](https://nentaf.com/he/blog/multi-currency-budgeting-for-expats/)
 
 ## כלל אצבע טוב יותר
 
@@ -249,9 +249,9 @@ keywords:
 
 אם אתם מחפשים דרך טובה יותר לנהל כסף שמופרש מראש להוצאות צפויות, התחילו כאן:
 
-- [פתחו את Expense Budget Tracker](https://expense-budget-tracker.com/he/)
-- [קראו את עמוד הפיצ'רים](https://expense-budget-tracker.com/he/features/)
-- [קראו את מדריך האירוח העצמי](https://expense-budget-tracker.com/he/docs/self-hosting/)
+- [פתחו את Nentaf](https://nentaf.com/he/)
+- [קראו את עמוד הפיצ'רים](https://nentaf.com/he/features/)
+- [קראו את מדריך האירוח העצמי](https://nentaf.com/he/docs/self-hosting/)
 - [צפו בקוד המקור ב-GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 הגרסה השימושית של השיטה הזו לא מסבכת את הכסף שלכם. היא פשוט דואגת שלכל הוצאה צפויה יהיה מקום ברור בתקציב עוד לפני שהיא מגיעה.

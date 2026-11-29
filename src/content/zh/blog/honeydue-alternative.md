@@ -65,7 +65,7 @@ Honeydue 更讨人喜欢，是因为它明显更考虑伴侣共同使用的场�
 
 如果你最在意的是共享预算，也可以先看这篇：
 
-- [2026 年最适合情侣的预算应用](https://expense-budget-tracker.com/zh/blog/best-budget-app-for-couples/)
+- [2026 年最适合情侣的预算应用](https://nentaf.com/zh/blog/best-budget-app-for-couples/)
 
 ## 更好的替代方案，不是“更会聊天的情侣理财工具”
 
@@ -85,7 +85,7 @@ Honeydue 更讨人喜欢，是因为它明显更考虑伴侣共同使用的场�
 - 当前余额到底是多少
 - 这个月发生了什么，以及整个家庭现在处在什么财务位置
 
-这也是为什么，一旦共同用钱开始进入更真实、更复杂的阶段，[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 会更合适。它把账户、余额、转账、分类和报表放在同一套系统里处理。
+这也是为什么，一旦共同用钱开始进入更真实、更复杂的阶段，[Nentaf](https://nentaf.com/zh/) 会更合适。它把账户、余额、转账、分类和报表放在同一套系统里处理。
 
 这听起来确实没有“情侣理财”那么浪漫。
 
@@ -104,7 +104,7 @@ Honeydue 更讨人喜欢，是因为它明显更考虑伴侣共同使用的场�
 - 余额和交易只有一个事实来源
 - 尽量减少应用之外各自维护私有表格的情况
 
-Expense Budget Tracker 通过共享工作区和邀请来处理这件事。
+Nentaf 通过共享工作区和邀请来处理这件事。
 
 对于**共享预算工具**来说，这比在表面做一层轻量体验、却让底层财务逻辑始终模糊不清，更适合作为长期基础。
 
@@ -136,7 +136,7 @@ Expense Budget Tracker 通过共享工作区和邀请来处理这件事。
 
 如果这正是你的主要痛点，这篇会讲得更深入：
 
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 多币种会让很多“简单的情侣预算工具”很快露出短板
 
@@ -154,7 +154,7 @@ Expense Budget Tracker 通过共享工作区和邀请来处理这件事。
 - 让余额始终对应真实账户
 - 报表阶段再做换算
 
-Expense Budget Tracker 采用的就是这个逻辑。它先保留交易本身的真实面貌，再按你选择的货币生成报表。
+Nentaf 采用的就是这个逻辑。它先保留交易本身的真实面貌，再按你选择的货币生成报表。
 
 这不只是技术偏好。
 
@@ -162,7 +162,7 @@ Expense Budget Tracker 采用的就是这个逻辑。它先保留交易本身的
 
 如果多币种生活正是你觉得当前工具不够用的原因，下一篇更值得看：
 
-- [2026 年外籍人士如何做多币种预算](https://expense-budget-tracker.com/zh/blog/multi-currency-budgeting-for-expats/)
+- [2026 年外籍人士如何做多币种预算](https://nentaf.com/zh/blog/multi-currency-budgeting-for-expats/)
 
 ## 开源之所以重要，是因为共同理财最终会变成家庭基础设施
 
@@ -184,7 +184,7 @@ Expense Budget Tracker 采用的就是这个逻辑。它先保留交易本身的
 
 如果你最看重的是掌控权，可以继续看这里：
 
-- [适合开发者自行部署的开源预算工具](https://expense-budget-tracker.com/zh/blog/self-hosted-open-source-budget-tracker-for-developers/)
+- [适合开发者自行部署的开源预算工具](https://nentaf.com/zh/blog/self-hosted-open-source-budget-tracker-for-developers/)
 
 ## 那么，2026 年最好的 Honeydue 替代方案是什么？
 
@@ -194,10 +194,10 @@ Expense Budget Tracker 采用的就是这个逻辑。它先保留交易本身的
 
 而是换一种模型。
 
-这也是为什么 [Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 会是 2026 年更强的 **Honeydue 替代方案**。不是因为它想把 Honeydue 原样复制出来，而是因为它从一开始就围绕共同理财里那些更关键的部分来设计。等到一段关系里不再纠结“要不要做预算”，而开始认真问“这套系统到底值不值得信任”的时候，这些部分才是真正重要的。
+这也是为什么 [Nentaf](https://nentaf.com/zh/) 会是 2026 年更强的 **Honeydue 替代方案**。不是因为它想把 Honeydue 原样复制出来，而是因为它从一开始就围绕共同理财里那些更关键的部分来设计。等到一段关系里不再纠结“要不要做预算”，而开始认真问“这套系统到底值不值得信任”的时候，这些部分才是真正重要的。
 
 如果你想继续往这个方向了解：
 
-- [打开应用](https://app.expense-budget-tracker.com/)
-- [阅读入门指南](https://expense-budget-tracker.com/zh/docs/getting-started/)
+- [打开应用](https://app.nentaf.com/)
+- [阅读入门指南](https://nentaf.com/zh/docs/getting-started/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)

@@ -44,11 +44,11 @@ export const messages: ReturnType<typeof getSiteMessages> = {
     humanWebApp: "Aplikacja w przeglądarce",
     agentTitle: "Dla agentów AI",
     agentDescription:
-      "Aby połączyć agenta AI, dodaj serwer Expense Budget Tracker do zgodnego klienta MCP. Agent będzie mógł odczytywać dane finansowe i wprowadzać w nich zmiany.",
+      "Aby połączyć agenta AI, dodaj serwer Nentaf do zgodnego klienta MCP. Agent będzie mógł odczytywać dane finansowe i wprowadzać w nich zmiany.",
     showcaseEyebrow: "Widok aplikacji",
     showcaseTitle: "Zobacz obszar roboczy z budżetem przed przejściem do listy funkcji",
     showcaseImageAlt:
-      "Interfejs Expense Budget Tracker z czatem AI i tabelą budżetu, w której widać kategorie, faktyczne wydatki, bieżący miesiąc i plany na kolejne miesiące.",
+      "Interfejs Nentaf z czatem AI i tabelą budżetu, w której widać kategorie, faktyczne wydatki, bieżący miesiąc i plany na kolejne miesiące.",
   },
   docs: {
     title: "Dokumentacja",
@@ -57,7 +57,7 @@ export const messages: ReturnType<typeof getSiteMessages> = {
   },
   blogIndex: {
     title: "Blog",
-    description: "Aktualności, poradniki i wskazówki dotyczące Expense Budget Tracker.",
+    description: "Aktualności, poradniki i wskazówki dotyczące Nentaf.",
     empty: "Wpisy pojawią się wkrótce.",
   },
   blogPost: {
@@ -66,7 +66,7 @@ export const messages: ReturnType<typeof getSiteMessages> = {
     relatedHeading: "Czytaj dalej",
   },
   blogCta: {
-    heading: "Wypróbuj Expense Budget Tracker",
+    heading: "Wypróbuj Nentaf",
     buttonLabel: "Wypróbuj",
   },
   legal: {

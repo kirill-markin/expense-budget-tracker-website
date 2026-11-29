@@ -1,6 +1,6 @@
 ---
 title: Guia de hospedagem própria
-description: Rode o Expense Budget Tracker no seu próprio servidor com Docker Compose e Postgres.
+description: Rode o Nentaf no seu próprio servidor com Docker Compose e Postgres.
 ---
 
 ## Requisitos

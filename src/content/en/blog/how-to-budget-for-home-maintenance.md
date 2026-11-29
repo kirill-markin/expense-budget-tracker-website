@@ -65,8 +65,8 @@ That does not mean every repair should be fully covered by the maintenance fund.
 
 If this line is blurry in your budget already, these related posts help:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## The 1% rule is a starting point, not a promise
 
@@ -210,7 +210,7 @@ That is especially important if you keep house reserves in a separate savings ac
 
 If your budget already has several accounts in play, this companion article is relevant:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## What to do with big repairs
 
@@ -234,7 +234,7 @@ That keeps the maintenance category honest without pretending every homeowner sh
 
 If you already know a major project is coming, it belongs in the annual plan, not in the "we will deal with it later" section of your brain:
 
-- [How to Make an Annual Budget in 2026](https://expense-budget-tracker.com/blog/how-to-make-an-annual-budget/)
+- [How to Make an Annual Budget in 2026](https://nentaf.com/blog/how-to-make-an-annual-budget/)
 
 ## Where insurance, HOA, and utility-linked costs belong
 
@@ -264,9 +264,9 @@ Some items sit right next to utilities without being utilities:
 
 I would usually keep those in home maintenance, not in the utility bill category. They are part of maintaining the systems, not part of consuming the service.
 
-## How Expense Budget Tracker supports this workflow
+## How Nentaf supports this workflow
 
-If you want to manage this in software, [Expense Budget Tracker](https://expense-budget-tracker.com/) covers the parts that usually make home maintenance budgeting awkward in simpler apps:
+If you want to manage this in software, [Nentaf](https://nentaf.com/) covers the parts that usually make home maintenance budgeting awkward in simpler apps:
 
 - monthly category planning for a dedicated home maintenance line
 - imported transactions from statements and exports, so you can estimate the starting number from real history

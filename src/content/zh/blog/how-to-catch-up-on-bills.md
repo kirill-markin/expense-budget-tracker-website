@@ -59,7 +59,7 @@ keywords:
 
 这个排序看的是实际伤害。如果一笔没付就可能在这周触发停供、失效，或者变成更大的麻烦，它就该排在最前面。
 
-如果这个月已经只剩刚需了，也可以一起看[2026 年如何制定极简生存预算](https://expense-budget-tracker.com/zh/blog/how-to-make-a-bare-bones-budget/)。那篇讲的是怎么迅速把这个月压到最小。这篇讲的是当你已经迟付之后，怎么把局面往回拉。
+如果这个月已经只剩刚需了，也可以一起看[2026 年如何制定极简生存预算](https://nentaf.com/zh/blog/how-to-make-a-bare-bones-budget/)。那篇讲的是怎么迅速把这个月压到最小。这篇讲的是当你已经迟付之后，怎么把局面往回拉。
 
 ## 做预算前，先把问题拆开
 
@@ -137,7 +137,7 @@ keywords:
 - 按计划打向风险最高的那笔逾期余额
 - 在活期账户里留一点缓冲，别让下一次自动扣款或价格波动又把局面推回去
 
-现金流问题通常坏在日历顺序上，不是坏在月底总数不够漂亮。如果更深层的问题是账单总在收入到账前先落地，那就接着看[2026 年工资到账前账单先到期，预算该怎么做](https://expense-budget-tracker.com/zh/blog/how-to-budget-when-bills-are-due-before-payday/)。
+现金流问题通常坏在日历顺序上，不是坏在月底总数不够漂亮。如果更深层的问题是账单总在收入到账前先落地，那就接着看[2026 年工资到账前账单先到期，预算该怎么做](https://nentaf.com/zh/blog/how-to-budget-when-bills-are-due-before-payday/)。
 
 ## 先挑一笔逾期账单，作为主要清理目标
 
@@ -185,7 +185,7 @@ keywords:
 - 这个月暂时显得稳定了
 - 下个月带着新的信用卡余额一起到来
 
-如果信用卡账期本来就是问题的一部分，那更适合搭配看的是[2026 年如何摆脱信用卡账期周转](https://expense-budget-tracker.com/zh/blog/how-to-get-off-the-credit-card-float/)和[2026 年如何用信用卡做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-with-credit-cards/)。
+如果信用卡账期本来就是问题的一部分，那更适合搭配看的是[2026 年如何摆脱信用卡账期周转](https://nentaf.com/zh/blog/how-to-get-off-the-credit-card-float/)和[2026 年如何用信用卡做预算](https://nentaf.com/zh/blog/how-to-budget-with-credit-cards/)。
 
 ## 在危机阶段结束前，每周做一次简短检查
 
@@ -199,9 +199,9 @@ keywords:
 
 十分钟就够。重点是，别让意外跑得比计划还快。
 
-## Expense Budget Tracker 在这里能怎么帮忙
+## Nentaf 在这里能怎么帮忙
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/)适合这个流程，因为一旦开始拖欠账单，问题往往会同时卡在分类、时间顺序、账户余额和可见性上。
+[Nentaf](https://nentaf.com/zh/)适合这个流程，因为一旦开始拖欠账单，问题往往会同时卡在分类、时间顺序、账户余额和可见性上。
 
 实际搭法很简单：
 
@@ -211,9 +211,9 @@ keywords:
 - 用导入或手动记账把流水保持诚实
 - 比对计划值和实际值，别再让“我以为我已经付了”成为流程的一部分
 
-这种月份通常会在计划在一个地方、账户余额在另一个地方、逾期账单散落在邮箱和记忆里时彻底散架。Expense Budget Tracker 有帮助，是因为分类、余额、交易和月度计划都在同一个系统里，而不是分散在四个地方。
+这种月份通常会在计划在一个地方、账户余额在另一个地方、逾期账单散落在邮箱和记忆里时彻底散架。Nentaf 有帮助，是因为分类、余额、交易和月度计划都在同一个系统里，而不是分散在四个地方。
 
-如果你正从零开始，最值得先看的入口是[功能页](https://expense-budget-tracker.com/zh/features/)和[入门指南](https://expense-budget-tracker.com/zh/docs/getting-started/)。
+如果你正从零开始，最值得先看的入口是[功能页](https://nentaf.com/zh/features/)和[入门指南](https://nentaf.com/zh/docs/getting-started/)。
 
 ## 一个你真的用得上的补救示例
 
@@ -264,6 +264,6 @@ keywords:
 
 如果更广义的问题是整个月几乎没有任何缓冲，那接下来建议看这几篇：
 
-- [2026 年月光族怎么做预算](https://expense-budget-tracker.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
-- [2026 年如何用账单日历做预算](https://expense-budget-tracker.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [2026 年如何避免透支手续费](https://expense-budget-tracker.com/zh/blog/how-to-avoid-overdraft-fees/)
+- [2026 年月光族怎么做预算](https://nentaf.com/zh/blog/how-to-budget-paycheck-to-paycheck/)
+- [2026 年如何用账单日历做预算](https://nentaf.com/zh/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [2026 年如何避免透支手续费](https://nentaf.com/zh/blog/how-to-avoid-overdraft-fees/)

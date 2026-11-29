@@ -68,7 +68,7 @@ A card bought to give someone else is a gift expense. Keep it out of the balance
 
 Suppose you start with $1,000 in checking and no gift-card balance. You choose the account method for a merchant card that allows top-ups. All amounts below are in USD, with no fees or other transactions.
 
-Expense Budget Tracker uses signed ledger amounts. Purchases are negative `spend` entries; refunds reversing purchases are positive `spend` entries. A transfer between tracked accounts has a negative `transfer` entry in the account it leaves and a matching positive entry in the account it enters.
+Nentaf uses signed ledger amounts. Purchases are negative `spend` entries; refunds reversing purchases are positive `spend` entries. A transfer between tracked accounts has a negative `transfer` entry in the account it leaves and a matching positive entry in the account it enters.
 
 | Event | Account and signed ledger entry | Gift-card balance |
 | --- | --- | ---: |
@@ -111,7 +111,7 @@ The remaining $15 on the merchant card can reduce cash needed for an eligible pu
 
 ## Set up the manual workflow
 
-In [Expense Budget Tracker](/features/), represent a tracked card or store credit with an ordinary, manually named account and use the ledger entries above. This method doesn't require a special gift-card account type. A name such as “Home Store gift card” also doesn't automatically exclude its balance from money available for bills; keep that distinction in your own planning.
+In [Nentaf](/features/), represent a tracked card or store credit with an ordinary, manually named account and use the ledger entries above. This method doesn't require a special gift-card account type. A name such as “Home Store gift card” also doesn't automatically exclude its balance from money available for bills; keep that distinction in your own planning.
 
 Record each movement on its real date and keep a receipt reference. After purchases and refunds, compare the ledger balance with the merchant's confirmed balance. Check split payments, missing redemptions, and duplicate entries before making a balance adjustment. The [reconciliation guide](/blog/how-to-reconcile-your-budget-with-your-bank-balance/) explains how to review each account against its evidence.
 

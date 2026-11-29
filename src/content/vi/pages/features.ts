@@ -36,12 +36,12 @@ export const FEATURES_PAGE_CONTENT_VI: Omit<PageContent, "locale"> & { readonly 
         {
           title: "Agent API",
           description:
-            "Một cách truy cập riêng cho tác nhân dùng CLI hoặc gọi HTTP trực tiếp. Bắt đầu với GET https://api.expense-budget-tracker.com/v1/, sau đó xác thực bằng ApiKey để chạy SQL trong phạm vi cho phép. Agent API áp dụng đầy đủ RLS, cho phép chọn không gian làm việc, giới hạn tần suất yêu cầu và hỗ trợ kiểm toán.",
+            "Một cách truy cập riêng cho tác nhân dùng CLI hoặc gọi HTTP trực tiếp. Bắt đầu với GET https://api.nentaf.com/v1/, sau đó xác thực bằng ApiKey để chạy SQL trong phạm vi cho phép. Agent API áp dụng đầy đủ RLS, cho phép chọn không gian làm việc, giới hạn tần suất yêu cầu và hỗ trợ kiểm toán.",
         },
         {
           title: "Máy chủ MCP trên đám mây",
           description:
-            "Ứng dụng khách hỗ trợ MCP từ xa và OAuth có thể kết nối qua https://mcp.expense-budget-tracker.com/mcp. Để truy vấn dữ liệu tài chính, ứng dụng khách cần quyền expenses:read. Ứng dụng khách cũng có thể yêu cầu quyền expenses:write để thêm, sửa hoặc xóa dữ liệu. Quyền này sẽ hiện trên màn hình cấp quyền OAuth.",
+            "Ứng dụng khách hỗ trợ MCP từ xa và OAuth có thể kết nối qua https://mcp.nentaf.com/mcp. Để truy vấn dữ liệu tài chính, ứng dụng khách cần quyền expenses:read. Ứng dụng khách cũng có thể yêu cầu quyền expenses:write để thêm, sửa hoặc xóa dữ liệu. Quyền này sẽ hiện trên màn hình cấp quyền OAuth.",
         },
         {
           title: "Trò chuyện với AI",

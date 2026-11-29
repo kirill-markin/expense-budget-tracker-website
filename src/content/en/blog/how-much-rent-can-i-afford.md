@@ -186,9 +186,9 @@ Next, model what happens if one person leaves. Check notice periods and obligati
 
 Use [the roommate rent-and-utilities workflow](/blog/how-to-split-rent-and-utilities-with-roommates/) for the split itself. For partners or a longer-running household, [set up one shared household budget](/blog/how-to-manage-a-shared-household-budget/) so both people can see the plan, payments, and backup assumptions.
 
-## Put the proposed apartment into Expense Budget Tracker
+## Put the proposed apartment into Nentaf
 
-The worksheet becomes more useful when it lives beside the rest of the monthly plan. In [Expense Budget Tracker](/), set up the proposed lease before applying:
+The worksheet becomes more useful when it lives beside the rest of the monthly plan. In [Nentaf](/), set up the proposed lease before applying:
 
 1. Add separate monthly budget lines for base rent, utilities, internet, insurance, parking, and every recurring fee.
 2. Keep deposit, movers, utility setup, and essential furnishings in separate one-time categories rather than hiding them inside rent.

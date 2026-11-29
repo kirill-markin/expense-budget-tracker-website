@@ -7,11 +7,11 @@ description: W kilka minut załóż konto w chmurze lub uruchom aplikację na w�
 
 Najszybciej zaczniesz od wersji w chmurze, którą utrzymujemy za Ciebie.
 
-1. Wejdź na [app.expense-budget-tracker.com](https://app.expense-budget-tracker.com).
+1. Wejdź na [app.nentaf.com](https://app.nentaf.com).
 2. Zarejestruj się za pomocą adresu e-mail. Do zalogowania wystarczy jednorazowy kod weryfikacyjny.
 3. Zacznij śledzić wydatki w aplikacji w przeglądarce.
-4. Jeśli Twój klient obsługuje MCP, dodaj `https://mcp.expense-budget-tracker.com/mcp` i przyznaj dostęp w przeglądarce.
-5. Jeśli używasz agenta w terminalu lub klienta HTTP, zacznij od `GET https://api.expense-budget-tracker.com/v1/`.
+4. Jeśli Twój klient obsługuje MCP, dodaj `https://mcp.nentaf.com/mcp` i przyznaj dostęp w przeglądarce.
+5. Jeśli używasz agenta w terminalu lub klienta HTTP, zacznij od `GET https://api.nentaf.com/v1/`.
 
 Nie musisz niczego instalować ani konfigurować własnego serwera. Postgres izoluje dane poszczególnych obszarów roboczych na poziomie wierszy.
 
@@ -19,9 +19,9 @@ Nie musisz niczego instalować ani konfigurować własnego serwera. Postgres izo
 
 Z tego samego konta w chmurze skorzystasz na trzy sposoby.
 
-- Otwórz aplikację w przeglądarce pod adresem `https://app.expense-budget-tracker.com`.
-- Połącz się z [konektorem MCP](/pl/docs/mcp-connector/) w chmurze pod adresem `https://mcp.expense-budget-tracker.com/mcp` i przyznaj dostęp przez OAuth w przeglądarce.
-- Skorzystaj z [API dla agentów](/pl/docs/agent-setup/). Zacznij od `GET https://api.expense-budget-tracker.com/v1/`, a następnie wysyłaj bezpośrednie żądania HTTP z nagłówkiem `Authorization: ApiKey <key>`.
+- Otwórz aplikację w przeglądarce pod adresem `https://app.nentaf.com`.
+- Połącz się z [konektorem MCP](/pl/docs/mcp-connector/) w chmurze pod adresem `https://mcp.nentaf.com/mcp` i przyznaj dostęp przez OAuth w przeglądarce.
+- Skorzystaj z [API dla agentów](/pl/docs/agent-setup/). Zacznij od `GET https://api.nentaf.com/v1/`, a następnie wysyłaj bezpośrednie żądania HTTP z nagłówkiem `Authorization: ApiKey <key>`.
 
 ## Własny hosting
 

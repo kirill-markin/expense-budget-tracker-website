@@ -1,6 +1,7 @@
 import { readPageContent } from "@/lib/content/readPageContent";
 import { getLanguageTag, type AppLocale } from "@/lib/i18n/config";
 import { buildAbsoluteUrl, getLocalizedPath } from "@/lib/i18n/routing";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 interface JsonLdSchemaProps {
   readonly locale: AppLocale;
@@ -29,15 +30,15 @@ const serializeJsonLd = (schema: object): string =>
 export function JsonLdSchema({ locale }: JsonLdSchemaProps): React.JSX.Element {
   const homePageContent = readPageContent("home", locale);
   const homeUrl = buildAbsoluteUrl(
-    "https://expense-budget-tracker.com",
+    SITE_URL,
     getLocalizedPath(locale, "/")
   );
   const languageTag = getLanguageTag(locale);
   const softwareAppSchema = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "@id": "https://expense-budget-tracker.com/#software",
-    name: "Expense Budget Tracker",
+    "@id": `${SITE_URL}/#software`,
+    name: SITE_NAME,
     description: homePageContent.description,
     url: homeUrl,
     inLanguage: languageTag,
@@ -58,7 +59,7 @@ export function JsonLdSchema({ locale }: JsonLdSchemaProps): React.JSX.Element {
     "@context": "https://schema.org",
     "@type": "WebSite",
     url: homeUrl,
-    name: "Expense Budget Tracker",
+    name: SITE_NAME,
     description: homePageContent.description,
     inLanguage: languageTag,
     publisher: publisherOrganization,

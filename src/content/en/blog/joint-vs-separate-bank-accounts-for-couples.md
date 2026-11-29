@@ -177,7 +177,7 @@ The dates should follow the household’s real pay cycle and due dates. The non-
 
 ## Record each event once, even when money moves twice
 
-Account architecture creates movement. The ledger should describe why the money moved without inventing a second purchase. In Expense Budget Tracker, the available ledger kinds are exactly `income`, `spend`, and `transfer`; words such as reimbursement and card payment describe the reason for an event, not additional transaction kinds.
+Account architecture creates movement. The ledger should describe why the money moved without inventing a second purchase. In Nentaf, the available ledger kinds are exactly `income`, `spend`, and `transfer`; words such as reimbursement and card payment describe the reason for an event, not additional transaction kinds.
 
 | What happened | Ledger treatment | What not to do |
 |---|---|---|
@@ -193,7 +193,7 @@ Savings needs both views. The household plan can reserve $600 for savings, while
 
 The same rule applies to credit cards. Record the underlying supermarket, fuel, or insurance charge in its real category. Paying the card later changes balances; it does not recreate the purchases.
 
-The reimbursement row assumes both partners’ payment accounts are inside the household ledger. The full purchase is already household spending, so the repayment only moves cash inside the same boundary. If the ledger tracks only the payer’s side, use one consistent category-offset method for the incoming repayment instead. Expense Budget Tracker does not have a separate reimbursement kind.
+The reimbursement row assumes both partners’ payment accounts are inside the household ledger. The full purchase is already household spending, so the repayment only moves cash inside the same boundary. If the ledger tracks only the payer’s side, use one consistent category-offset method for the incoming repayment instead. Nentaf does not have a separate reimbursement kind.
 
 For the boundary cases—cash withdrawals, external investment accounts, transfer fees, and card interest—read [Do Bank Transfers Count as Expenses?](/blog/do-bank-transfers-count-as-expenses/).
 
@@ -233,9 +233,9 @@ Use this checklist:
 
 That review can be short when the setup is clean. The detailed [monthly budget review checklist](/blog/how-to-do-a-monthly-budget-review/) covers reconciliation and next-month planning when you need a fuller close.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker’s features](/features/) support the budgeting layer without deciding bank ownership or what “fair” means for a couple:
+[Nentaf’s features](/features/) support the budgeting layer without deciding bank ownership or what “fair” means for a couple:
 
 - shared workspaces and invites give both partners one budget view
 - multiple accounts keep the real cash locations visible

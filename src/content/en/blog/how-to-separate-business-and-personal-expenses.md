@@ -259,7 +259,7 @@ I would keep the requirements practical:
 - imports that make cleanup less manual
 - enough monthly planning to see whether the household is relying on sustainable business transfers
 
-[Expense Budget Tracker](/features/) fits that workflow pretty naturally because it is built around accounts, transfers, categories, and month-by-month planning. If you are automating imports or cleanup, the docs on [agent-based workflows](/docs/agent-setup/) and [self-hosting](/docs/self-hosting/) cover the mechanics without splitting the financial picture across disconnected tools.
+[Nentaf](/features/) fits that workflow pretty naturally because it is built around accounts, transfers, categories, and month-by-month planning. If you are automating imports or cleanup, the docs on [agent-based workflows](/docs/agent-setup/) and [self-hosting](/docs/self-hosting/) cover the mechanics without splitting the financial picture across disconnected tools.
 
 ## A clean starting version for this week
 

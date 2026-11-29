@@ -115,8 +115,8 @@ It means the savings amount was chosen without asking the more useful question: 
 
 If this part is the real problem, read this next:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
-- [How to Budget Biweekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-biweekly-paychecks/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Budget Biweekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-biweekly-paychecks/)
 
 ## A category can look fine while the account is getting into trouble
 
@@ -164,9 +164,9 @@ If that separation is fuzzy, the budget feels stronger than it really is.
 
 These companion pieces go deeper on that split:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 ## Multiple accounts make pay-yourself-first budgeting more sensitive
 
@@ -185,7 +185,7 @@ That last one is the giveaway that the system is performing responsibility inste
 
 If the account structure is part of the stress, this article is the closer match:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## A practical way to set up the pay yourself first method in 2026
 
@@ -275,8 +275,8 @@ It is the best fit when the household mostly needs savings discipline and a ligh
 
 If what you really need is tighter control over every category, these are better starting points:
 
-- [How to Use the 50/30/20 Budget Rule in 2026](https://expense-budget-tracker.com/blog/how-to-use-the-50-30-20-budget-rule/)
-- [How to Do Zero-Based Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-do-zero-based-budgeting/)
+- [How to Use the 50/30/20 Budget Rule in 2026](https://nentaf.com/blog/how-to-use-the-50-30-20-budget-rule/)
+- [How to Do Zero-Based Budgeting in 2026](https://nentaf.com/blog/how-to-do-zero-based-budgeting/)
 
 ## The pay-yourself-first budget works best when these are already mostly true
 
@@ -299,9 +299,9 @@ That does not mean you cannot use **reverse budgeting** in those cases.
 
 It means the method needs more structure around it than the internet usually admits.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for a **pay yourself first budget** because it handles the parts that usually decide whether the simple method actually stays simple:
+[Nentaf](https://nentaf.com/) is a strong fit for a **pay yourself first budget** because it handles the parts that usually decide whether the simple method actually stays simple:
 
 - category budgeting when you need light guardrails around drifting spending
 - real balances across accounts, so the save-first plan stays tied to actual cash
@@ -330,7 +330,7 @@ That is how **reverse budgeting** stays simple without turning vague.
 
 If that is the setup you want, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [Read the getting started guide](https://expense-budget-tracker.com/docs/getting-started/)
-- [Read the API docs](https://expense-budget-tracker.com/docs/api/)
+- [Open Nentaf](https://nentaf.com/)
+- [Read the getting started guide](https://nentaf.com/docs/getting-started/)
+- [Read the API docs](https://nentaf.com/docs/api/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)

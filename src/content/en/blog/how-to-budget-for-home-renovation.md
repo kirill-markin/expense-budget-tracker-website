@@ -68,7 +68,7 @@ The lowest quote is often just the least complete story.
 
 For a cosmetic project in a newer home, the contingency might be closer to 10%. For an older home, or anything touching plumbing, electrical, layout, or structural work, I would be more comfortable closer to 15% to 20%.
 
-This is also where planned renovation splits away from normal upkeep. Replacing a worn garbage disposal is usually [home maintenance](https://expense-budget-tracker.com/blog/how-to-budget-for-home-maintenance/). Opening a wall, reworking cabinets, and scheduling trades for eight weeks is a project with its own budget and calendar.
+This is also where planned renovation splits away from normal upkeep. Replacing a worn garbage disposal is usually [home maintenance](https://nentaf.com/blog/how-to-budget-for-home-maintenance/). Opening a wall, reworking cabinets, and scheduling trades for eight weeks is a project with its own budget and calendar.
 
 ## Build the draw schedule before you sign anything
 
@@ -99,7 +99,7 @@ A project can be affordable on paper and still create a cash problem if:
 
 If you plan to put appliances or fixtures on a credit card for points, reserve the cash the same day. Rewards do not solve statement timing.
 
-This is where a renovation budget starts acting more like a bill calendar than a wish list. If due-date pressure is already a weak spot, map the project next to your normal obligations using the same logic from [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/).
+This is where a renovation budget starts acting more like a bill calendar than a wish list. If due-date pressure is already a weak spot, map the project next to your normal obligations using the same logic from [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/).
 
 ## Keep renovation money separate from emergency money
 
@@ -128,7 +128,7 @@ Example:
 - first major deposit due in 8 months
 - monthly renovation saving target: `$24,000 / 8 = $3,000`
 
-That is just a sinking fund with a louder personality. If the monthly target is unrealistic, cut scope or move the start date before signing anything. If you need the mechanics first, read [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/). If the project keeps trying to borrow from true safety cash, read [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/).
+That is just a sinking fund with a louder personality. If the monthly target is unrealistic, cut scope or move the start date before signing anything. If you need the mechanics first, read [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/). If the project keeps trying to borrow from true safety cash, read [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/).
 
 ## Set the change-order rule while you still like the original quote
 
@@ -192,8 +192,8 @@ This gets even more important when the household uses more than one account. A l
 
 Keep the reserve visible, move money early, and treat those internal moves as transfers rather than spending. These companion posts help if the project is crossing accounts or cards:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
-- [How to Budget With Credit Cards in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Credit Cards in 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
 
 ## Track credits, returns, and owner purchases with the same discipline
 
@@ -211,13 +211,13 @@ Those should go back to the original renovation category, not to random income.
 
 If the tile store refunds $380, that should reduce tile or finishes. If a contractor credits back an unused allowance, that should reduce the line that allowance belonged to. Otherwise the project total stays inflated and a future month looks artificially better.
 
-This is the same cleanup rule covered in [How to Track Refunds in Your Budget in 2026](https://expense-budget-tracker.com/blog/how-to-track-refunds-in-your-budget/). The category should tell the truth about net cost after the dust settles.
+This is the same cleanup rule covered in [How to Track Refunds in Your Budget in 2026](https://nentaf.com/blog/how-to-track-refunds-in-your-budget/). The category should tell the truth about net cost after the dust settles.
 
 Owner purchases need the same discipline. Do not let appliances, lighting, drawer hardware, paint, or one heroic hardware-store run disappear into generic shopping. If it belongs to the remodel, send it to the remodel budget.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-This kind of project works better when you treat it as a planned cash-flow system instead of a pile of receipts. In [Expense Budget Tracker](https://expense-budget-tracker.com/features/), the useful setup is intentionally plain:
+This kind of project works better when you treat it as a planned cash-flow system instead of a pile of receipts. In [Nentaf](https://nentaf.com/features/), the useful setup is intentionally plain:
 
 - give the renovation its own categories instead of hiding it inside home or miscellaneous
 - keep the renovation reserve visible against real account balances
@@ -226,7 +226,7 @@ This kind of project works better when you treat it as a planned cash-flow syste
 - review imported bank and card transactions so supplier charges land in the right category
 - update the budget the same day a change order is approved, not two weeks later
 
-That is where Expense Budget Tracker thinking helps. Categories show what the project is consuming. The reserve shows whether the money is really there. The cash-flow view shows whether the rest of the month still works after the next draw hits.
+That is where Nentaf thinking helps. Categories show what the project is consuming. The reserve shows whether the money is really there. The cash-flow view shows whether the rest of the month still works after the next draw hits.
 
 ## A renovation budget that still leaves the month standing
 

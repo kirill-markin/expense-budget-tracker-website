@@ -20,7 +20,7 @@ keywords:
 
 یک کلاینت امن فقط به مسیری برای نوشتن داده نیاز ندارد. ترتیب کار هم مهم است: ابتدا قرارداد فعلی سرویس را بخواند، احراز هویت کند، فضای کاری درست را انتخاب کند، ساختار داده را بررسی کند، داده‌های موجود را بخواند، برای تغییری دقیق از کاربر تأیید بگیرد، شکل نوشتن را روی نمونه‌ای کوچک بیازماید، کار را در دسته‌های حساب‌شده ادامه دهد و در پایان نتیجه را با منبع تطبیق دهد.
 
-در ادامه می‌بینید این گردش‌کار را چطور با ⁦SQL API⁩ محدودشدهٔ ⁦Expense Budget Tracker⁩ بسازید.
+در ادامه می‌بینید این گردش‌کار را چطور با ⁦SQL API⁩ محدودشدهٔ ⁦Nentaf⁩ بسازید.
 
 ![کارگر سوزن راه‌آهن پیش از عبور دسته‌ای کوچک از واگن‌ها، مسیر را با یک واگن آزمایش می‌کند.](/blog/expense-tracking-api.png)
 
@@ -44,17 +44,17 @@ keywords:
 - ردیف‌های بودجه آنچه را قصد داشته‌اید یا اکنون برنامه‌ریزی کرده‌اید ثبت می‌کنند.
 - گزارش‌ها این دو را با هم مقایسه می‌کنند؛ فرایند واردکردن داده نباید آن‌ها را یکی کند.
 
-[قابلیت‌های جدول بودجه و مانده‌حساب](/fa/features/) در ⁦Expense Budget Tracker⁩ بر همین جداسازی تکیه دارند. کلاینت ⁦API⁩ هم باید آن را حفظ کند.
+[قابلیت‌های جدول بودجه و مانده‌حساب](/fa/features/) در ⁦Nentaf⁩ بر همین جداسازی تکیه دارند. کلاینت ⁦API⁩ هم باید آن را حفظ کند.
 
 ## از قرارداد فعلی سرویس شروع کنید
 
-نقطهٔ شروع عمومی، [سند شناسایی ⁦Expense Budget Tracker⁩](https://api.expense-budget-tracker.com/v1/) است. این سند روند فعلی احراز هویت را توضیح می‌دهد، کلاینت را به ساختار دادهٔ زمان اجرا هدایت می‌کند، به پیاده‌سازی متن‌باز پیوند می‌دهد و به اسکریپت یا عامل می‌گوید در مرحلهٔ بعد کدام مسیر را فراخوانی کند.
+نقطهٔ شروع عمومی، [سند شناسایی ⁦Nentaf⁩](https://api.nentaf.com/v1/) است. این سند روند فعلی احراز هویت را توضیح می‌دهد، کلاینت را به ساختار دادهٔ زمان اجرا هدایت می‌کند، به پیاده‌سازی متن‌باز پیوند می‌دهد و به اسکریپت یا عامل می‌گوید در مرحلهٔ بعد کدام مسیر را فراخوانی کند.
 
 همین پاسخ‌های زنده را قرارداد سرویس بدانید. فهرستی ذخیره‌شده از رابطه‌ها یا نمونه‌کدی قدیمی ممکن است منسوخ شود، بی‌آنکه در نگاه اول مشکوک به نظر برسد.
 
 ترتیب فعلی راه‌اندازی این است:
 
-1. `GET https://api.expense-budget-tracker.com/v1/` را بارگذاری کنید.
+1. `GET https://api.nentaf.com/v1/` را بارگذاری کنید.
 2. ایمیل کاربر را به `bootstrapUrl` بازگردانده‌شده بفرستید.
 3. کد ۸ رقمی ارسال‌شده با ایمیل را از کاربر بخواهید و بعد، اقدام تأییدی را که سرویس برگردانده دنبال کنید.
 4. `ApiKey` بلندمدت را بیرون از حافظهٔ گفت‌وگو ذخیره کنید.
@@ -71,7 +71,7 @@ keywords:
 
 ```bash
 curl --fail --silent --show-error \
-  https://api.expense-budget-tracker.com/v1/
+  https://api.nentaf.com/v1/
 ```
 
 پس از تأیید، کلید بازگردانده‌شده را در سامانهٔ امن مدیریت اسرار یا یک متغیر محیطی محلی نگه دارید. در مستندات و اسکریپت‌ها از جای‌نگهداری کاملاً مشخص استفاده کنید؛ کلیدی که واقعی به نظر برسد هیچ مزیتی ندارد.
@@ -85,7 +85,7 @@ export EXPENSE_BUDGET_TRACKER_API_KEY="<paste-returned-key-here>"
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/me
+  https://api.nentaf.com/v1/me
 ```
 
 ### فضای کاری را صریح انتخاب کنید
@@ -95,7 +95,7 @@ curl --fail --silent --show-error \
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/workspaces
+  https://api.nentaf.com/v1/workspaces
 ```
 
 ```bash
@@ -104,7 +104,7 @@ export EXPENSE_BUDGET_TRACKER_WORKSPACE_ID="<workspace-id-from-list>"
 curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  "https://api.expense-budget-tracker.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
+  "https://api.nentaf.com/v1/workspaces/$EXPENSE_BUDGET_TRACKER_WORKSPACE_ID/select"
 ```
 
 پس از این انتخاب، لازم نیست درخواست‌های بعدی `/v1/sql` هدر `X-Workspace-Id` را بفرستند. این هدر همچنان برای تغییر موقت فضای کاری در یک درخواست در دسترس است. آن را یک تغییر عمدی بدانید، نه جزئیاتی که برای راحتی در تابعی کمکی پنهان شود. ساده‌ترین راه برای قراردادن دادهٔ درست در جای اشتباه، نامرئی‌کردن فضای کاری فعال است.
@@ -116,7 +116,7 @@ curl --fail --silent --show-error \
 ```bash
 curl --fail --silent --show-error \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
-  https://api.expense-budget-tracker.com/v1/schema
+  https://api.nentaf.com/v1/schema
 ```
 
 پیش از تولید SQL، پاسخ را کامل بخوانید. این موارد را بررسی کنید:
@@ -151,7 +151,7 @@ curl --fail --silent --show-error \
   -X POST \
   -H "Authorization: ApiKey $EXPENSE_BUDGET_TRACKER_API_KEY" \
   -H "Content-Type: application/json" \
-  https://api.expense-budget-tracker.com/v1/sql \
+  https://api.nentaf.com/v1/sql \
   -d '{"sql":"SELECT * FROM accounts LIMIT 10"}'
 ```
 
@@ -237,7 +237,7 @@ curl --fail --silent --show-error \
 
 اسکریپتی با رفتار قطعی برای یک قالب ثابت ⁦CSV⁩ مناسب است. عامل هوش مصنوعی زمانی کمک می‌کند که فایل‌های ⁦PDF⁩، تصویر صفحه، شرح ناهماهنگ نام فروشندگان یا تصمیم‌های مربوط به دسته‌بندی به تفسیر نیاز داشته باشند. هر دو باید همان ترتیب شناسایی، تأیید و تطبیق را دنبال کنند.
 
-⁦Expense Budget Tracker⁩ اتصال خودکار به بانک ندارد. شما صورت‌حساب، فایل خروجی، تصویر صفحه یا دادهٔ منبع دیگری را فراهم می‌کنید و اسکریپت یا عامل با همان ورودی کار می‌کند. [راهنمای واردکردن صورت‌حساب بانکی](/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/) و راهنمای [بودجه‌بندی بدون اتصال بانکی](/fa/blog/budget-app-without-bank-linking/) این گردش‌کار را با جزئیات بیشتری توضیح می‌دهند.
+⁦Nentaf⁩ اتصال خودکار به بانک ندارد. شما صورت‌حساب، فایل خروجی، تصویر صفحه یا دادهٔ منبع دیگری را فراهم می‌کنید و اسکریپت یا عامل با همان ورودی کار می‌کند. [راهنمای واردکردن صورت‌حساب بانکی](/fa/blog/how-to-import-bank-statements-into-an-expense-tracker/) و راهنمای [بودجه‌بندی بدون اتصال بانکی](/fa/blog/budget-app-without-bank-linking/) این گردش‌کار را با جزئیات بیشتری توضیح می‌دهند.
 
 سند شناسایی برای عامل‌ها اهمیت ویژه‌ای دارد: ⁦Claude Code⁩، ⁦Codex⁩ یا هر ابزار دیگری که بتواند درخواست ⁦HTTP⁩ بفرستد، می‌تواند از یک نشانی شروع کند و اقدام‌هایی را دنبال کند که سرویس برمی‌گرداند. کاربر همچنان کد ایمیلی را ارائه می‌کند، نوشتن داده را تأیید می‌کند و `ApiKey` را بیرون از حافظهٔ گفت‌وگو نگه می‌دارد.
 

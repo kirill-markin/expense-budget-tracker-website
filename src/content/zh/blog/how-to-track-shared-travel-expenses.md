@@ -92,7 +92,7 @@ keywords:
 
 如果某个人拥有那份表格，那么整趟旅行预算就默默依赖于这个人是否一直保持条理。其他人基本上只能看截图，然后问一句“这个总额是最新的吗？”
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 在这类旅行规划里走的是更好的路线：
+[Nentaf](https://nentaf.com/zh/) 在这类旅行规划里走的是更好的路线：
 
 - 支持邀请的共享 workspace
 - 在同一个系统里同时拥有余额和转账
@@ -144,9 +144,9 @@ keywords:
 
 如果你已经觉得这些描述很熟悉，这几篇配套文章会更深入：
 
-- [2026 年最适合情侣的预算应用](https://expense-budget-tracker.com/zh/blog/best-budget-app-for-couples/)
-- [2026 年外籍人士如何做多币种预算](https://expense-budget-tracker.com/zh/blog/multi-currency-budgeting-for-expats/)
-- [2026 年如何把银行账单导入记账工具](https://expense-budget-tracker.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [2026 年最适合情侣的预算应用](https://nentaf.com/zh/blog/best-budget-app-for-couples/)
+- [2026 年外籍人士如何做多币种预算](https://nentaf.com/zh/blog/multi-currency-budgeting-for-expats/)
+- [2026 年如何把银行账单导入记账工具](https://nentaf.com/zh/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## 这里真正有价值的 AI，不是聊天框本身
 
@@ -160,12 +160,12 @@ keywords:
 
 这正是 AI 真正能帮上忙的地方。
 
-Expense Budget Tracker 已经为 Claude Code、Codex 和 OpenClaw 提供了公开 API 和面向代理的接入方式，这比在仪表盘上硬贴一个“AI”标签然后假装创新，实用得多。
+Nentaf 已经为 Claude Code、Codex 和 OpenClaw 提供了公开 API 和面向代理的接入方式，这比在仪表盘上硬贴一个“AI”标签然后假装创新，实用得多。
 
 如果你想看技术细节，可以从这里开始：
 
-- [代理接入指南](https://expense-budget-tracker.com/zh/docs/agent-setup/)
-- [API 文档](https://expense-budget-tracker.com/zh/docs/api/)
+- [代理接入指南](https://nentaf.com/zh/docs/agent-setup/)
+- [API 文档](https://nentaf.com/zh/docs/api/)
 
 我不会因为一个**旅行支出追踪器**有聊天框就选它。我会在它能不能减少我在普通一天的预订、吃饭和报销之后留下的清理工作时，才真正看重它。
 
@@ -187,7 +187,7 @@ Expense Budget Tracker 已经为 Claude Code、Codex 和 OpenClaw 提供了公�
 
 但如果你希望这趟旅行住进一套真正的预算里，跨真实账户、真实转账和多个币种，那更好的答案就是一套真正的财务系统。
 
-这正是 [Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 适合的地方。
+这正是 [Nentaf](https://nentaf.com/zh/) 适合的地方。
 
 我会这样描述这组取舍：分账 App 很擅长计算谁欠谁，而共享预算追踪器更擅长回答这趟旅行到底花了多少钱、钱具体去了哪里、以及它如何嵌进你其他财务生活里。
 
@@ -197,9 +197,9 @@ Expense Budget Tracker 已经为 Claude Code、Codex 和 OpenClaw 提供了公�
 
 如果你想找一种更平静的方式来处理**分摊旅行费用**，可以从这里开始：
 
-- [打开 Expense Budget Tracker](https://expense-budget-tracker.com/zh/)
-- [查看功能页面](https://expense-budget-tracker.com/zh/features/)
-- [打开应用](https://app.expense-budget-tracker.com/)
+- [打开 Nentaf](https://nentaf.com/zh/)
+- [查看功能页面](https://nentaf.com/zh/features/)
+- [打开应用](https://app.nentaf.com/)
 - [在 GitHub 上查看源码](https://github.com/kirill-markin/expense-budget-tracker)
 
 旅行本来应该留下照片、故事，也许还有一顿稍微贵过头的晚饭。

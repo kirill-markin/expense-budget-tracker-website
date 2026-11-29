@@ -9,12 +9,12 @@ keywords:
   - "自托管预算应用"
   - "无需关联银行账户的预算应用"
   - "Rocket Money 账单协商替代方案"
-  - "Rocket Money 与 Expense Budget Tracker 对比"
+  - "Rocket Money 与 Nentaf 对比"
 ---
 
 Rocket Money 的导出文件，只能说明它按你选择的时间范围和筛选条件导出了哪些交易。它不能证明银行或信用卡的每一笔正式入账记录都曾同步到应用里。要确认数据是否完整，必须拿一个已经结账的期间与最终对账单逐笔核对。
 
-这个区别比罗列一长串功能更重要。Rocket Money 把账户同步、周期性扣费识别、个人预算，以及代办取消订阅和账单协商等服务放在了一起。Expense Budget Tracker 则是一套开源账本：可以自行托管、检查底层记录，也可以通过智能体或受限 SQL 访问。它不提供 Rocket Money 那一层人工与自动化服务。
+这个区别比罗列一长串功能更重要。Rocket Money 把账户同步、周期性扣费识别、个人预算，以及代办取消订阅和账单协商等服务放在了一起。Nentaf 则是一套开源账本：可以自行托管、检查底层记录，也可以通过智能体或受限 SQL 访问。它不提供 Rocket Money 那一层人工与自动化服务。
 
 如果为了掌控账本和基础设施，你愿意接受手动录入或人工审核的交易流程，那么这款 **2026 年 Rocket Money 替代方案**值得考虑。如果核心需求是发现订阅并请人协助处理，Rocket Money 多半更合适。
 
@@ -24,13 +24,13 @@ Rocket Money 的导出文件，只能说明它按你选择的时间范围和筛�
 
 如果账户自动更新、周期性扣费识别、代办取消订阅、账单协商、信用工具、净资产追踪或自动储蓄，替你省掉了家庭成员很难长期稳定完成的工作，那就继续用 Rocket Money。免费套餐已经包含订阅追踪、预算和账单提醒等核心工具；Premium 还提供取消订阅，以及更多自定义和自动化功能（[Rocket Money 费用指南](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost)）。
 
-如果你需要可查验的原币种账本、由账本记录计算的余额、作为独立账本类型的转账、共享工作区、基于 OAuth 的 MCP 连接器、直连 Agent API，或自己维护的 Docker/Postgres 部署，可以试试 [Expense Budget Tracker](/features/)。自托管版本免费，托管云版本目前也[在测试期间免费](/pricing/)。
+如果你需要可查验的原币种账本、由账本记录计算的余额、作为独立账本类型的转账、共享工作区、基于 OAuth 的 MCP 连接器、直连 Agent API，或自己维护的 Docker/Postgres 部署，可以试试 [Nentaf](/features/)。自托管版本免费，托管云版本目前也[在测试期间免费](/pricing/)。
 
-代价也很明确。Expense Budget Tracker 不提供银行流水同步、自动识别订阅、代办取消订阅、账单协商、信用监控或自动储蓄，也没有一键导入 Rocket Money 数据的工具。交易要么在网页端手动录入，要么交给外部终端智能体按文件流程处理，再由你审核。
+代价也很明确。Nentaf 不提供银行流水同步、自动识别订阅、代办取消订阅、账单协商、信用监控或自动储蓄，也没有一键导入 Rocket Money 数据的工具。交易要么在网页端手动录入，要么交给外部终端智能体按文件流程处理，再由你审核。
 
-## Rocket Money 与 Expense Budget Tracker 对比
+## Rocket Money 与 Nentaf 对比
 
-| 选择依据 | Rocket Money | Expense Budget Tracker |
+| 选择依据 | Rocket Money | Nentaf |
 | --- | --- | --- |
 | 主要用途 | 连接账户的个人财务中心，涵盖支出、预算、周期性扣费和可选的人工服务 | 账本与月度计划/实际对比预算，强调对数据和部署方式的明确控制 |
 | 交易进入方式 | 同步已关联的美国金融账户；Premium 还支持仅限移动端的手动交易 | 网页端手动录入，或通过外部终端智能体执行并审核文件流程；不连接银行 |
@@ -43,29 +43,29 @@ Rocket Money 的导出文件，只能说明它按你选择的时间范围和筛�
 | 币种与地区 | 面向使用美国本土银行的美国用户 | 以原币种保存记录，并在读取时换算为工作区的报告币种 |
 | 托管与访问 | 厂商管理的云端消费产品；Premium 可以导出所选期间的交易数据 | 托管云服务或开源自托管、托管式 OAuth MCP，以及用 ApiKey 认证的受限 SQL |
 
-只看自动化和配套服务，Rocket Money 明显领先。如果财务记录本身必须可查验，或需要供自定义软件访问，Expense Budget Tracker 才更合适。
+只看自动化和配套服务，Rocket Money 明显领先。如果财务记录本身必须可查验，或需要供自定义软件访问，Nentaf 才更合适。
 
 所以，“**开源 Rocket Money 替代方案**”这个说法也容易让人误会。它替代的是 Rocket Money 的交易账本和预算层，并不是订阅管理、账单协商、信用工具和储蓄服务的开源复刻。
 
-Rocket Money 目前的适用范围也很明确：用户需要居住在美国，并使用美国本土银行（[国际银行支持说明](https://help.rocketmoney.com/en/articles/79778-does-rocket-money-support-international-banks)）。Expense Budget Tracker 可以保存不同账户的原币种数据，但这不等于支持国际银行流水同步——它根本不连接银行。
+Rocket Money 目前的适用范围也很明确：用户需要居住在美国，并使用美国本土银行（[国际银行支持说明](https://help.rocketmoney.com/en/articles/79778-does-rocket-money-support-international-banks)）。Nentaf 可以保存不同账户的原币种数据，但这不等于支持国际银行流水同步——它根本不连接银行。
 
 ## 两款产品解决的不是同一件事
 
 Rocket Money 从连接金融账户开始。它查找交易、对支出分类、识别周期性扣费，还能把一部分发现直接变成行动。免费用户可以查看和追踪订阅；Premium 会员可以请 Rocket Money 代为取消。不过，有些服务商不受支持，仍需用户自行处理（[订阅取消说明](https://help.rocketmoney.com/en/articles/934402-how-do-i-cancel-a-subscription-on-rocket-money)）。
 
-Expense Budget Tracker 从账本记录开始。每一笔正式入账的资金变动都归属于某个账户，保留原币种，并影响持续更新的余额。月度表格把计划金额与账本计算出的实际金额放在一起比较。两个自有账户之间的资金移动只算转账，不会变成新的收入或支出。
+Nentaf 从账本记录开始。每一笔正式入账的资金变动都归属于某个账户，保留原币种，并影响持续更新的余额。月度表格把计划金额与账本计算出的实际金额放在一起比较。两个自有账户之间的资金移动只算转账，不会变成新的收入或支出。
 
 如果你想直接从记录中回答问题、检查 schema，或围绕账本搭建自己的流程，这种模型就很有用。托管式 MCP 连接器通过浏览器 OAuth 授权；直连 Agent API 使用长期有效的 ApiKey，支持选择工作区、检查 schema、执行受限读取查询，以及运行经过批准的写入语句。[智能体设置指南](/docs/agent-setup/)介绍了具体接入方式。
 
 但账本不会因此变成订阅管理服务。一笔 Netflix 周期性扣费可以被正确归类为支出，账本却仍不知道订阅由谁负责、何时续费、是否已取消，以及服务何时真正终止。这些信息应放在单独的续订清单里；[订阅追踪指南](/blog/how-to-track-subscriptions/)给出了一套实用结构。
 
-账单协商也有同样的边界。就服务而言，Expense Budget Tracker 不是 **Rocket Money 账单协商替代方案**。协商成功后，Rocket Money 会收取第一年节省金额的 35%–60%，比例由用户在这个区间内选择（[Rocket Money 价格和协商费用](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost)）。账本能记录服务商在协商前后实际收取了多少钱，但不会替你打电话或谈费率。
+账单协商也有同样的边界。就服务而言，Nentaf 不是 **Rocket Money 账单协商替代方案**。协商成功后，Rocket Money 会收取第一年节省金额的 35%–60%，比例由用户在这个区间内选择（[Rocket Money 价格和协商费用](https://help.rocketmoney.com/en/articles/2217739-how-much-does-rocket-money-cost)）。账本能记录服务商在协商前后实际收取了多少钱，但不会替你打电话或谈费率。
 
 ## 关联银行账户既省事，也决定了数据怎么走
 
 Rocket Money 的大多数账户连接使用 Plaid，Fidelity 则通过 Akoya 连接。Rocket Money 表示，它不会接收或保存银行登录凭据；同步的数据托管在云端，并在传输和静态存储时加密（[Rocket Money 安全说明](https://www.rocketmoney.com/security)）。因此，不关联银行账户不该被说成是在逃离一款本质上不安全的产品。
 
-真正的差别在日常操作。Rocket Money 会自动同步关联账户的数据，日常维护少得多。Expense Budget Tracker 允许你自己选择源文件和时间范围，但仍然需要有人录入或导入每一行，并核对结果。
+真正的差别在日常操作。Rocket Money 会自动同步关联账户的数据，日常维护少得多。Nentaf 允许你自己选择源文件和时间范围，但仍然需要有人录入或导入每一行，并核对结果。
 
 自托管只改变数据最终存放在哪里，并不会移除所有接触过数据的系统。服务器访问控制、Postgres 备份、升级、凭据和灾难恢复都要由你负责。如果外部终端智能体或 AI 服务商处理过对账单，即使账本运行在自己的服务器上，它们也依然在数据流转链路中。[无需关联银行账户的预算应用指南](/blog/budget-app-without-bank-linking/)更完整地解释了这项取舍，也没有把手动文件流程说成天然更私密。
 
@@ -77,7 +77,7 @@ Rocket Money 提供免费套餐和 Premium 套餐。截至 2026 年 8 月 30 日
 
 账单协商还会另收成功费。如果谈下来的节省金额高于成功费与自己处理这件事的时间成本之和，这项服务可能值得用。提交账单前，先查看最新条款。
 
-Expense Budget Tracker 的自托管版本免费并提供源代码；云托管版本在测试期间也免费开放全部功能。不过，要公平比较成本，仍需算上服务器、备份、维护，以及审核文件花掉的时间。“免费自托管”只说明软件本身不收费，并不代表整套财务流程无需投入。
+Nentaf 的自托管版本免费并提供源代码；云托管版本在测试期间也免费开放全部功能。不过，要公平比较成本，仍需算上服务器、备份、维护，以及审核文件花掉的时间。“免费自托管”只说明软件本身不收费，并不代表整套财务流程无需投入。
 
 ## CSV 是一份凭证，不是完整的系统备份
 
@@ -104,7 +104,7 @@ Premium 用户可以在 Rocket Money 中手动添加交易，但只能在移动�
 
 Rocket Money 不会把每一笔流入都算作收入。它目前的指南会把内部转账、购物退款、账单报销和业务费用报销与真正的收入分开（[收入交易指南](https://help.rocketmoney.com/en/articles/3584528-fixing-your-income-transactions)）。迁移时也应保留这种经济含义，不能把所有正数金额一律归为收入。
 
-| Rocket Money 中的记录 | Expense Budget Tracker 中的处理方式 | 还需从其他来源核实什么 |
+| Rocket Money 中的记录 | Nentaf 中的处理方式 | 还需从其他来源核实什么 |
 | --- | --- | --- |
 | 已入账的购物交易 | 在实际付款账户中记一笔原币种支出 | 对账单日期、金额、商家，以及是否重复 |
 | 工资或其他外部收入 | 在实际收款账户中记一笔收入 | 这笔入账是否确实是收入，而非转账或报销 |
@@ -122,7 +122,7 @@ Rocket Money 不会把每一笔流入都算作收入。它目前的指南会把�
 
 ## 先试迁移一个已结账期间
 
-Expense Budget Tracker 没有一键导入 Rocket Money 数据的功能，因此试迁移期间应继续保留 Rocket Money。一个已经出具最终对账单的完整账期，足以暴露同步缺口、重复记录、退款、转账和错误分类，同时数据量又不至于大到无法逐项检查。
+Nentaf 没有一键导入 Rocket Money 数据的功能，因此试迁移期间应继续保留 Rocket Money。一个已经出具最终对账单的完整账期，足以暴露同步缺口、重复记录、退款、转账和错误分类，同时数据量又不至于大到无法逐项检查。
 
 ### 1. 动手前先保存 Rocket Money 数据
 
@@ -201,7 +201,7 @@ Rocket Money 表示，删除账户会永久清除数据，无法撤销。删除�
 - 净资产、信用、Financial Goals、自动储蓄或共享账户功能
 - 由厂商管理的美国消费级产品，而不是自行运营财务软件
 
-如果你更需要下面这些能力，选 Expense Budget Tracker：
+如果你更需要下面这些能力，选 Nentaf：
 
 - 开源的**自托管预算应用**，或使用相同账本模型的托管版本
 - [无需关联银行账户的预算应用](/blog/budget-app-without-bank-linking/)
@@ -214,4 +214,4 @@ Rocket Money 表示，删除账户会永久清除数据，无法撤销。删除�
 
 本文仅供教育参考，不构成个性化财务建议。转移资金或删除数据前，请根据自己的情况核实最新价格、服务资格、安全条款、税务处理方式，以及关闭账户的后果。
 
-最稳妥的做法不是一次性彻底切换。先把 [Expense Budget Tracker](https://app.expense-budget-tracker.com/) 和 Rocket Money 放在一起使用，只迁移一个已结账期间；原有流程和原始凭证都保留到数字完全一致为止。
+最稳妥的做法不是一次性彻底切换。先把 [Nentaf](https://app.nentaf.com/) 和 Rocket Money 放在一起使用，只迁移一个已结账期间；原有流程和原始凭证都保留到数字完全一致为止。

@@ -241,9 +241,9 @@ keywords:
 
 ومن دون ذلك، تصبح عبارة "العيش على دخل الشهر الماضي" واحدة من تلك العبارات التي تبدو رائعة على الورق، ثم تنهار يوم 6 من الشهر.
 
-## أين يأتي دور Expense Budget Tracker
+## أين يأتي دور Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جدًا لسؤال **كيف تسبق ميزانيتك بشهر** لأن المنتج يغطي أصلًا الأجزاء التي تحدد غالبًا ما إذا كان الهامش حقيقيًا:
+[Nentaf](https://nentaf.com/ar/) مناسب جدًا لسؤال **كيف تسبق ميزانيتك بشهر** لأن المنتج يغطي أصلًا الأجزاء التي تحدد غالبًا ما إذا كان الهامش حقيقيًا:
 
 - تخطيط الميزانية الشهرية مع الأشهر المقبلة
 - الأرصدة المتوقعة في عرض الميزانية
@@ -259,15 +259,15 @@ keywords:
 
 إذا كانت المشكلة الأصعب هي أن كل شهر ما زال يبدأ بمساحة ضيقة أكثر من اللازم، فاقرأ هذا بعده:
 
-- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
+- [كيف تضع ميزانية من راتب إلى راتب في 2026](https://nentaf.com/ar/blog/how-to-budget-paycheck-to-paycheck/)
 
 وإذا كان الضغط الحقيقي من توقيت البطاقة أكثر من بنية الشهر كلها، فهذا يناسبك أيضًا:
 
-- [كيف تتخلص من تعويم البطاقة الائتمانية في 2026](https://expense-budget-tracker.com/ar/blog/how-to-get-off-the-credit-card-float/)
+- [كيف تتخلص من تعويم البطاقة الائتمانية في 2026](https://nentaf.com/ar/blog/how-to-get-off-the-credit-card-float/)
 
 وإذا كانت المصروفات غير المنتظمة ما زالت تكسر تقدمك، فابدأ من هنا:
 
-- [كيف تتابع صناديق الادخار في 2026](https://expense-budget-tracker.com/ar/blog/how-to-track-sinking-funds/)
+- [كيف تتابع صناديق الادخار في 2026](https://nentaf.com/ar/blog/how-to-track-sinking-funds/)
 
 ## القاعدة المفيدة
 
@@ -285,7 +285,7 @@ keywords:
 
 إذا كانت هذه هي البنية التي تريدها، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اطلع على المزايا](https://expense-budget-tracker.com/ar/features/)
-- [افتح التطبيق](https://app.expense-budget-tracker.com/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اطلع على المزايا](https://nentaf.com/ar/features/)
+- [افتح التطبيق](https://app.nentaf.com/)
 - [شاهد الشيفرة على GitHub](https://github.com/kirill-markin/expense-budget-tracker)

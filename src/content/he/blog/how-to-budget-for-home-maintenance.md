@@ -65,8 +65,8 @@ keywords:
 
 אם הקו הזה כבר מטושטש בתקציב שלכם, הפוסטים האלה יעזרו:
 
-- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
 
 ## כלל ה-1% הוא נקודת פתיחה, לא הבטחה
 
@@ -210,7 +210,7 @@ keywords:
 
 אם כבר יש כמה חשבונות שמשתתפים בתקציב שלכם, המאמר המשלים הזה רלוונטי:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## מה עושים עם תיקונים גדולים
 
@@ -234,7 +234,7 @@ keywords:
 
 אם אתם כבר יודעים שפרויקט גדול מתקרב, המקום שלו הוא בתוכנית השנתית, לא במגירה המנטלית שנקראת "נטפל בזה אחר כך":
 
-- [איך לבנות תקציב שנתי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-make-an-annual-budget/)
+- [איך לבנות תקציב שנתי ב-2026](https://nentaf.com/he/blog/how-to-make-an-annual-budget/)
 
 ## איפה נכנסות עלויות ביטוח, HOA ועלויות שצמודות לחשבונות השירותים
 
@@ -264,9 +264,9 @@ keywords:
 
 אני בדרך כלל הייתי משאיר אותם תחת תחזוקת בית, לא בקטגוריית חשבון החשמל, המים או הגז. הם חלק מתחזוקת המערכות, לא חלק מצריכת השירות עצמה.
 
-## איך Expense Budget Tracker תומך בתהליך הזה
+## איך Nentaf תומך בתהליך הזה
 
-אם אתם רוצים לנהל את זה בתוכנה, [Expense Budget Tracker](https://expense-budget-tracker.com/he/) מכסה את החלקים שבדרך כלל הופכים תקצוב תחזוקת בית למסורבל באפליקציות פשוטות יותר:
+אם אתם רוצים לנהל את זה בתוכנה, [Nentaf](https://nentaf.com/he/) מכסה את החלקים שבדרך כלל הופכים תקצוב תחזוקת בית למסורבל באפליקציות פשוטות יותר:
 
 - תכנון חודשי לפי קטגוריות עבור שורת תחזוקת בית ייעודית
 - עסקאות מיובאות מדפי חשבון ומקובצי ייצוא, כך שאפשר להעריך את מספר הפתיחה לפי היסטוריה אמיתית

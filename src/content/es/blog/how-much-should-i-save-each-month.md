@@ -305,9 +305,9 @@ Si el objetivo te obligó a volver a sacar dinero del ahorro, acumular deuda nue
 
 Un mes no revelará todas las facturas anuales. Sí mostrará si el objetivo básico encaja con las fechas reales de cobros y pagos. Sigue revisándolo a medida que lleguen las épocas más caras.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-En [Expense Budget Tracker](https://expense-budget-tracker.com/es/), este cálculo queda junto a los datos del libro mayor que sirven para comprobarlo.
+En [Nentaf](https://nentaf.com/es/), este cálculo queda junto a los datos del libro mayor que sirven para comprobarlo.
 
 El flujo de trabajo práctico es sencillo:
 

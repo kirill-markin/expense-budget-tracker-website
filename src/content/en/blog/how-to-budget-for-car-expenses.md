@@ -61,7 +61,7 @@ I would look back for:
 
 If the history is split across cards and bank accounts, import it first instead of rebuilding it from memory:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 You are looking for the pattern, not a courtroom-grade reconstruction.
 
@@ -82,7 +82,7 @@ I would not bury them inside a broad transport category if you actually want to 
 
 If insurance is paid every six or twelve months instead of monthly, do not label it "unexpected." Give it a monthly job anyway. That is exactly where a sinking-fund style setup helps:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## Gas, charging, tolls, and parking are driving costs, not surprises
 
@@ -100,7 +100,7 @@ For your own budget, I would use one of these approaches:
 
 If variable categories already keep causing trouble elsewhere, this companion article fits well:
 
-- [How to Budget Variable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/)
+- [How to Budget Variable Expenses in 2026](https://nentaf.com/blog/how-to-budget-variable-expenses/)
 
 ## Repairs and maintenance need their own reserve
 
@@ -151,7 +151,7 @@ If annual registration is $240 and inspection is $60, that is a $25 monthly job.
 
 This is one reason timing matters almost as much as category math. If the due dates keep sneaking up on you, the budget probably needs a calendar layer too:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Parking and tolls deserve a decision, not an afterthought
 
@@ -185,7 +185,7 @@ If every larger repair automatically comes out of the emergency fund, the budget
 
 This article goes deeper on that distinction:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## A simple monthly car-budget example
 
@@ -227,17 +227,17 @@ If you move money into savings for future repairs or registration, that is not t
 
 If your setup uses several accounts, this matters a lot:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ### Forgetting that credit cards change timing, not category logic
 
 A gas purchase on the card is still gas when you buy it. The later card payment is how you settled it, not a second transportation expense:
 
-- [How to Budget With Credit Cards in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
+- [How to Budget With Credit Cards in 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) fits this workflow because the useful part is not some special car module. It is the basic budgeting structure:
+[Nentaf](https://nentaf.com/features/) fits this workflow because the useful part is not some special car module. It is the basic budgeting structure:
 
 - monthly budget categories with planned versus actual spending
 - balance tracking across your real accounts

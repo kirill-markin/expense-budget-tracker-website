@@ -111,7 +111,7 @@ If I were setting up a **first job budget** from scratch, I would keep the order
 
 That order works because it forces the expensive decisions to happen with real numbers in front of you. It also keeps "I think I can afford that" from turning into an accidental monthly commitment.
 
-You can use broad frameworks like the 50/30/20 method if they help you think, and this companion guide goes deeper on that approach: [How to Use the 50/30/20 Budget Rule in 2026](https://expense-budget-tracker.com/blog/how-to-use-the-50-30-20-budget-rule/).
+You can use broad frameworks like the 50/30/20 method if they help you think, and this companion guide goes deeper on that approach: [How to Use the 50/30/20 Budget Rule in 2026](https://nentaf.com/blog/how-to-use-the-50-30-20-budget-rule/).
 
 For a brand-new **new graduate budget**, I would treat those percentages as reference points, not a pass-fail test. Entry-level income, city rent, student loans, and commuting costs can distort the ratios fast. The useful question is simpler: are the essentials covered, is savings starting, and are the fun categories small enough that you can repeat this next pay period without panic?
 
@@ -156,7 +156,7 @@ If that happens:
 
 A partial first check is not a useful baseline for **how to budget first job salary** long term. It is a bridge. Treat it like one, then rebuild once the first full paycheck lands.
 
-If your timing is messy and you are effectively setting up the system midstream, this related guide is a good follow-up: [How to Start a Budget in the Middle of the Month in 2026](https://expense-budget-tracker.com/blog/how-to-start-a-budget-in-the-middle-of-the-month/).
+If your timing is messy and you are effectively setting up the system midstream, this related guide is a good follow-up: [How to Start a Budget in the Middle of the Month in 2026](https://nentaf.com/blog/how-to-start-a-budget-in-the-middle-of-the-month/).
 
 ## Use the first 90 days to build habits, not a perfect system
 
@@ -209,15 +209,15 @@ That separation keeps you from reinventing the budget every payday.
 
 If you already know your payroll cadence, use the matching guide instead of forcing a one-size-fits-all method:
 
-- [How to Budget Biweekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-biweekly-paychecks/)
-- [How to Budget Monthly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-monthly-paychecks/)
-- [How to Budget Weekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-weekly-paychecks/)
+- [How to Budget Biweekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-biweekly-paychecks/)
+- [How to Budget Monthly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-monthly-paychecks/)
+- [How to Budget Weekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-weekly-paychecks/)
 
-And if the bigger goal is building enough breathing room that one late bill does not wreck the month, read [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/).
+And if the bigger goal is building enough breathing room that one late bill does not wreck the month, read [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/).
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is useful once you want this plan somewhere more durable than notes, screenshots, and a rough idea of what is left in checking.
+[Nentaf](https://nentaf.com/) is useful once you want this plan somewhere more durable than notes, screenshots, and a rough idea of what is left in checking.
 
 For a **budgeting your first paycheck** workflow, the practical fit is straightforward:
 
@@ -229,7 +229,7 @@ For a **budgeting your first paycheck** workflow, the practical fit is straightf
 
 That is especially useful when your first few paychecks are messy. One check is partial, one has a deduction you forgot about, one covers a surprise bill, and suddenly memory is doing too much work.
 
-If you want to see the product surface first, the [features page](https://expense-budget-tracker.com/features/) is the right overview. If you want the setup path, start with the [getting started guide](https://expense-budget-tracker.com/docs/getting-started/).
+If you want to see the product surface first, the [features page](https://nentaf.com/features/) is the right overview. If you want the setup path, start with the [getting started guide](https://nentaf.com/docs/getting-started/).
 
 The practical benefit is simple: a **take-home pay budget** gets easier when your categories, balances, and actual spending history live in one place. That matters a lot in the first few months of a job, when the plan is still settling and it is easy to confuse "I got paid" with "I can afford a permanent upgrade."
 

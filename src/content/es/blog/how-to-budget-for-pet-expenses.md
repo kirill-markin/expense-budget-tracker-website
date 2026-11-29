@@ -138,7 +138,7 @@ Lo que intentas responder son dos preguntas bastante aburridas, pero muy útiles
 
 Si tus movimientos están repartidos entre varias cuentas o tarjetas, importar primero los extractos te puede ahorrar bastante tiempo:
 
-- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://expense-budget-tracker.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Cómo importar extractos bancarios a un rastreador de gastos en 2026](https://nentaf.com/es/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 La meta no es tener una hoja de cálculo perfecta. La meta es tener una cifra creíble.
 
@@ -205,7 +205,7 @@ Un **fondo de emergencia para mascotas** específico no tiene que estar completo
 
 Si la estructura de tu fondo de emergencia ya forma parte del problema, este artículo complementario viene muy al caso:
 
-- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
 
 La idea no es abrir diez cuentas de ahorro distintas. La idea es dejar de fingir que todos los costes inesperados pertenecen a la misma pila.
 
@@ -226,7 +226,7 @@ Como mínimo, poneos de acuerdo en:
 
 Si el problema más amplio es la visibilidad del dinero compartido, este artículo ayuda:
 
-- [La mejor app de presupuesto para parejas en 2026](https://expense-budget-tracker.com/es/blog/best-budget-app-for-couples/)
+- [La mejor app de presupuesto para parejas en 2026](https://nentaf.com/es/blog/best-budget-app-for-couples/)
 
 ## Deja de esconder los costes de tu mascota en "varios"
 
@@ -244,7 +244,7 @@ No necesitas veinte categorías. Necesitas la estructura suficiente para respond
 
 Es la misma idea que hace más legible el resto del presupuesto:
 
-- [Cómo gestionar un presupuesto personal con categorías de gasto en 2026](https://expense-budget-tracker.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [Cómo gestionar un presupuesto personal con categorías de gasto en 2026](https://nentaf.com/es/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## Un flujo mensual sencillo para el presupuesto de tu mascota
 
@@ -274,9 +274,9 @@ Las mascotas mayores suelen necesitar más cuidados, más medicación, más prue
 
 Cuando planificas ese cambio, el presupuesto se vuelve más tranquilo.
 
-## Por qué Expense Budget Tracker encaja en este flujo de trabajo
+## Por qué Nentaf encaja en este flujo de trabajo
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja en **cómo presupuestar los gastos de tu mascota** porque resuelve la parte aburrida que aquí sí importa:
+[Nentaf](https://nentaf.com/es/) encaja en **cómo presupuestar los gastos de tu mascota** porque resuelve la parte aburrida que aquí sí importa:
 
 - importar transacciones reales desde extractos bancarios
 - categorizar el gasto de la mascota de forma consistente en lugar de reconstruir la lista cada mes

@@ -97,8 +97,8 @@ Parece obvio, pero cambia por completo la sensación del sistema. Dejas de presu
 
 Si, además, tus ingresos llegan de forma irregular, este artículo complementario también encaja:
 
-- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-irregular-income/)
-- [Cómo hacer un presupuesto con ingresos quincenales en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-biweekly-paychecks/)
+- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/es/blog/how-to-budget-with-irregular-income/)
+- [Cómo hacer un presupuesto con ingresos quincenales en 2026](https://nentaf.com/es/blog/how-to-budget-biweekly-paychecks/)
 
 ## El saldo dice la verdad. Las categorías son la interpretación
 
@@ -155,8 +155,8 @@ Ese colchón pequeño importa porque cambia el estrés del calendario. La idea n
 
 Si estás intentando decidir cómo encaja ese colchón frente a otros objetivos, estos artículos te pueden ayudar:
 
-- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-your-emergency-fund/)
-- [Cómo hacer seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-credit-card-debt-payoff/)
+- [Cómo hacer seguimiento de tu fondo de emergencia en 2026](https://nentaf.com/es/blog/how-to-track-your-emergency-fund/)
+- [Cómo hacer seguimiento del pago de la deuda de tarjetas de crédito en 2026](https://nentaf.com/es/blog/how-to-track-credit-card-debt-payoff/)
 
 ## Una regla útil es "cubre lo siguiente y luego decide"
 
@@ -196,9 +196,9 @@ Tal vez la regla sea:
 
 La cuestión no es la perfección. La cuestión es eliminar la improvisación con pánico, que casi siempre hace que una mala semana salga todavía más cara.
 
-## Por qué Expense Budget Tracker encaja mejor aquí que la mayoría de apps de presupuesto
+## Por qué Nentaf encaja mejor aquí que la mayoría de apps de presupuesto
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien como **app de presupuesto de sueldo en sueldo** porque el producto ya resuelve las partes que este tipo de mes vuelve especialmente dolorosas:
+[Nentaf](https://nentaf.com/es/) encaja bien como **app de presupuesto de sueldo en sueldo** porque el producto ya resuelve las partes que este tipo de mes vuelve especialmente dolorosas:
 
 - planificación de presupuestos mensuales con meses futuros
 - saldos reales entre cuentas
@@ -231,7 +231,7 @@ Es el tipo de consejo que sigue sirviendo un jueves, cuando el próximo sueldo t
 
 Si ese es el problema que estás intentando resolver, empieza aquí:
 
-- [Abrir Expense Budget Tracker](https://expense-budget-tracker.com/es/)
-- [Ver las características](https://expense-budget-tracker.com/es/features/)
-- [Abrir la aplicación](https://app.expense-budget-tracker.com/)
+- [Abrir Nentaf](https://nentaf.com/es/)
+- [Ver las características](https://nentaf.com/es/features/)
+- [Abrir la aplicación](https://app.nentaf.com/)
 - [Ver la fuente en GitHub](https://github.com/kirill-markin/expense-budget-tracker)

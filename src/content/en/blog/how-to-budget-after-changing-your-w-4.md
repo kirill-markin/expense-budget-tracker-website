@@ -223,9 +223,9 @@ These are the mistakes I would watch:
 
 If you are trying to move toward a smaller refund on purpose, that can be fine. The budget just needs to admit what you are doing. A smaller refund usually means more money in paychecks during the year. It should not mean the month got a little looser and the tax math disappeared from view.
 
-## Where Expense Budget Tracker helps
+## Where Nentaf helps
 
-[Expense Budget Tracker](/features/) is useful here because a W-4 change is not just a tax topic. It is a category and timing problem.
+[Nentaf](/features/) is useful here because a W-4 change is not just a tax topic. It is a category and timing problem.
 
 The practical workflow is straightforward:
 

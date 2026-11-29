@@ -102,7 +102,7 @@ Esa distinción evita mucha confusión.
 
 Si quieres profundizar en esa parte, empieza aquí:
 
-- [Cómo seguir tus fondos de previsión en 2026](https://expense-budget-tracker.com/es/blog/how-to-track-sinking-funds/)
+- [Cómo seguir tus fondos de previsión en 2026](https://nentaf.com/es/blog/how-to-track-sinking-funds/)
 
 ## El saldo acumulado y los fondos de previsión son primos, no gemelos
 
@@ -161,8 +161,8 @@ Por eso me gusta el **presupuesto con saldo acumulado** en las categorías del d
 
 Si tu mes en general también es inestable, estos artículos complementan bien esta idea:
 
-- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-with-irregular-income/)
-- [Cómo presupuestar sueldo a sueldo en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-paycheck-to-paycheck/)
+- [Cómo hacer un presupuesto con ingresos irregulares en 2026](https://nentaf.com/es/blog/how-to-budget-with-irregular-income/)
+- [Cómo presupuestar sueldo a sueldo en 2026](https://nentaf.com/es/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## La configuración que yo usaría de verdad
 
@@ -195,9 +195,9 @@ Si el transporte sigue robando dinero a los meses futuros, la categoría de tran
 
 El saldo acumulado debería absorber variaciones, no esconder carencias estructurales.
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) encaja bien en un flujo de trabajo de **app de presupuesto con saldo acumulado** porque el producto ya te da las piezas que más importan:
+[Nentaf](https://nentaf.com/es/) encaja bien en un flujo de trabajo de **app de presupuesto con saldo acumulado** porque el producto ya te da las piezas que más importan:
 
 - visibilidad mensual de lo planificado frente a lo real por categoría en la tabla del presupuesto
 - saldos reales de las cuentas, para que el saldo acumulado no se desligue del efectivo disponible
@@ -210,7 +210,7 @@ Esa combinación importa porque la parte difícil de un **presupuesto con saldo 
 
 Si te importa más la privacidad que la sincronización bancaria, este artículo encaja bien aquí:
 
-- [App de presupuesto sin vinculación bancaria en 2026](https://expense-budget-tracker.com/es/blog/budget-app-without-bank-linking/)
+- [App de presupuesto sin vinculación bancaria en 2026](https://nentaf.com/es/blog/budget-app-without-bank-linking/)
 
 ## La regla útil
 

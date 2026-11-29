@@ -94,7 +94,7 @@ Calculate:
 
 If you need the moving side in detail, this article goes deeper:
 
-- [How to Budget for Moving Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-for-moving-expenses/)
+- [How to Budget for Moving Expenses in 2026](https://nentaf.com/blog/how-to-budget-for-moving-expenses/)
 
 The point is simple: do not compare a monthly rent increase against an imaginary free move.
 
@@ -120,8 +120,8 @@ That is what a **rent increase affordability** check should catch.
 
 If you want a clean way to see whether housing is eating the rest of the budget, these related guides help:
 
-- [How to Use the 50/30/20 Budget Rule in 2026](https://expense-budget-tracker.com/blog/how-to-use-the-50-30-20-budget-rule/)
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Use the 50/30/20 Budget Rule in 2026](https://nentaf.com/blog/how-to-use-the-50-30-20-budget-rule/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 ## Rework the month in this order
 
@@ -190,7 +190,7 @@ If rent hits on the 1st, a card payment hits on the 3rd, and the paycheck lands 
 
 That is why I would pair the rent rewrite with:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## The mistake is raiding stable categories that were doing real work
 
@@ -214,7 +214,7 @@ That is the right instinct. A rent increase should make the budget more honest a
 
 If you do need a leaner temporary version of the month, use a deliberate stripped-down plan:
 
-- [How to Make a Bare-Bones Budget in 2026](https://expense-budget-tracker.com/blog/how-to-make-a-bare-bones-budget/)
+- [How to Make a Bare-Bones Budget in 2026](https://nentaf.com/blog/how-to-make-a-bare-bones-budget/)
 
 ## This gets easier when the rent change is visible in the same system as balances and transfers
 
@@ -230,7 +230,7 @@ The transfer you need before rent is sitting in your head.
 
 That is a bad setup for a **lease renewal budget**.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) fits this workflow well because the rent change does not have to stay theoretical:
+[Nentaf](https://nentaf.com/) fits this workflow well because the rent change does not have to stay theoretical:
 
 - update the housing category in the budget grid
 - compare planned versus actual after the first renewal month
@@ -241,7 +241,7 @@ That is a bad setup for a **lease renewal budget**.
 
 If the household side matters too, this is the related article:
 
-- [How to Split Rent and Utilities With Roommates in 2026](https://expense-budget-tracker.com/blog/how-to-split-rent-and-utilities-with-roommates/)
+- [How to Split Rent and Utilities With Roommates in 2026](https://nentaf.com/blog/how-to-split-rent-and-utilities-with-roommates/)
 
 ## A simple workflow for the month before the renewal hits
 
@@ -274,9 +274,9 @@ What breaks the month is usually the sloppy rewrite after it.
 
 If you want to rework a **housing cost increase budget** without spreadsheet cleanup, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [See the features](https://expense-budget-tracker.com/features/)
-- [Open the app](https://app.expense-budget-tracker.com/)
-- [Read the agent setup docs](https://expense-budget-tracker.com/docs/agent-setup/)
+- [Open Nentaf](https://nentaf.com/)
+- [See the features](https://nentaf.com/features/)
+- [Open the app](https://app.nentaf.com/)
+- [Read the agent setup docs](https://nentaf.com/docs/agent-setup/)
 
 The best time to fix a rent increase is before the new lease starts teaching the lesson in checking-account language.

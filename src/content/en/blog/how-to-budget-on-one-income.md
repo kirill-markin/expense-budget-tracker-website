@@ -107,8 +107,8 @@ That is especially important in a **how to live on one income** setup because on
 
 If income rhythm is part of the problem too, these companion articles go deeper:
 
-- [How to Budget Biweekly Paychecks in 2026](https://expense-budget-tracker.com/blog/how-to-budget-biweekly-paychecks/)
-- [How to Budget Paycheck to Paycheck in 2026](https://expense-budget-tracker.com/blog/how-to-budget-paycheck-to-paycheck/)
+- [How to Budget Biweekly Paychecks in 2026](https://nentaf.com/blog/how-to-budget-biweekly-paychecks/)
+- [How to Budget Paycheck to Paycheck in 2026](https://nentaf.com/blog/how-to-budget-paycheck-to-paycheck/)
 
 ## One-income households need sinking funds even more than dual-income ones
 
@@ -131,7 +131,7 @@ That is why I would rather underfund a few nice-to-have categories than pretend 
 
 If you want the full sinking-fund side of that system, start here:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## One income does not mean one person should carry the whole mental load
 
@@ -152,7 +152,7 @@ If both people touch the household money, shared access is usually healthier tha
 
 For household-sharing setups, this related article fits too:
 
-- [Best Budget App for Couples in 2026](https://expense-budget-tracker.com/blog/best-budget-app-for-couples/)
+- [Best Budget App for Couples in 2026](https://nentaf.com/blog/best-budget-app-for-couples/)
 
 ## The first buffer does not need to be impressive
 
@@ -171,8 +171,8 @@ The point is not to feel rich. The point is to make the household less fragile.
 
 If you are deciding how that buffer relates to debt and real emergency cash, these help:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
-- [How to Track Credit Card Debt Payoff in 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Credit Card Debt Payoff in 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
 
 ## The workflow I would actually use
 
@@ -192,9 +192,9 @@ No fantasy budgeting language required.
 
 No pretending that one income becomes easy if the spreadsheet colors are calm enough.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for a **one income budget app** because the product already supports the parts that usually make this setup hold together:
+[Nentaf](https://nentaf.com/) is a strong fit for a **one income budget app** because the product already supports the parts that usually make this setup hold together:
 
 - monthly category budgeting with planned versus actual visibility
 - real balances across accounts instead of category optimism alone
@@ -207,7 +207,7 @@ That combination matters because **budgeting for one income family** life is not
 
 If the privacy side matters too, this companion piece fits right next to this one:
 
-- [Budget App Without Bank Linking in 2026](https://expense-budget-tracker.com/blog/budget-app-without-bank-linking/)
+- [Budget App Without Bank Linking in 2026](https://nentaf.com/blog/budget-app-without-bank-linking/)
 
 ## The useful rule
 

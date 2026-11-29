@@ -171,7 +171,7 @@ image: "/blog/how-to-budget-for-ai-subscriptions.png"
 
 这也是为什么，完整预算视图会比一次性的取消订阅工具更有用。取消工具只能告诉你某笔扣费存在，预算会告诉你这笔扣费到底挤掉了什么。
 
-Expense Budget Tracker 很适合放在这个位置上。你可以在同一个地方追踪账户、支出、转账、分类和月度预算，再通过仪表盘判断这套 AI 订阅到底是真的小，还是只是单条看起来不显眼。如果你想清理导入后的软件扣费，产品内置的 AI 聊天也能帮上忙。如果你想走更技术一点的方式，文档里也有 [Agent 接入指南](/zh/docs/agent-setup/)、[SQL API](/zh/docs/api/) 和 [自托管说明](/zh/docs/self-hosting/)；核心流程可以先从 [入门指南](/zh/docs/getting-started/) 和 [功能介绍](/zh/features/) 开始。
+Nentaf 很适合放在这个位置上。你可以在同一个地方追踪账户、支出、转账、分类和月度预算，再通过仪表盘判断这套 AI 订阅到底是真的小，还是只是单条看起来不显眼。如果你想清理导入后的软件扣费，产品内置的 AI 聊天也能帮上忙。如果你想走更技术一点的方式，文档里也有 [Agent 接入指南](/zh/docs/agent-setup/)、[SQL API](/zh/docs/api/) 和 [自托管说明](/zh/docs/self-hosting/)；核心流程可以先从 [入门指南](/zh/docs/getting-started/) 和 [功能介绍](/zh/features/) 开始。
 
 如果你已经在用 AI 处理自己的财务，这篇配套文章很适合接着读：[如何用 AI 记录支出并管理预算](/zh/blog/how-to-use-ai-to-track-expenses-and-manage-your-budget/)。如果软件扣费总是在后台悄悄冒出来，而你又在努力守住每周支出，那就再看这篇：[2026 年这周我还能花多少钱](/zh/blog/how-much-can-i-spend-this-week/)。
 

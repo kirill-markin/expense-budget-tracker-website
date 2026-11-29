@@ -69,9 +69,9 @@ keywords:
 
 אם החודש עצמו עדיין מרגיש לא יציב, המדריכים המשלימים האלה הם נקודת פתיחה טובה יותר:
 
-- [איך לבנות תקציב הישרדותי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-make-a-bare-bones-budget/)
-- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-paycheck-to-paycheck/)
-- [איך להתקדם חודש קדימה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-get-a-month-ahead/)
+- [איך לבנות תקציב הישרדותי ב-2026](https://nentaf.com/he/blog/how-to-make-a-bare-bones-budget/)
+- [איך לנהל תקציב ממשכורת למשכורת ב-2026](https://nentaf.com/he/blog/how-to-budget-paycheck-to-paycheck/)
+- [איך להתקדם חודש קדימה ב-2026](https://nentaf.com/he/blog/how-to-get-a-month-ahead/)
 
 ## לבנות מחדש בשכבות כדי שהיעד יישאר שימושי
 
@@ -87,7 +87,7 @@ keywords:
 
 הניצחון הראשון צריך להיות פונקציונלי, לא מרשים. אם הקרן ירדה מ-9,000 דולר ל-6,200 דולר, יעד המילוי השימושי הבא יכול להיות השתתפות עצמית אחת, חודש אחד של הוצאות חיוניות, או כל מספר אחר שהופך את ההפתעה הבאה לפחות יקרה. אם הקרן ירדה כמעט לאפס, הכרית הראשונה חשובה אפילו יותר.
 
-אם עדיין לא הגדרתם בצורה נקייה את היעד לטווח הארוך, קראו אחר כך את [כמה קרן חירום צריכה להיות לי ב-2026](https://expense-budget-tracker.com/he/blog/how-much-emergency-fund-should-i-have/).
+אם עדיין לא הגדרתם בצורה נקייה את היעד לטווח הארוך, קראו אחר כך את [כמה קרן חירום צריכה להיות לי ב-2026](https://nentaf.com/he/blog/how-much-emergency-fund-should-i-have/).
 
 ## להפריד בין בנייה מחדש של חירום אמיתי לבין עלויות עתידיות צפויות
 
@@ -112,8 +112,8 @@ keywords:
 
 המאמרים הקשורים האלה יעזרו אם זה החלק העיקרי שמבלבל אתכם:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
-- [איך לעקוב אחרי חיסכון ייעודי ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי חיסכון ייעודי ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## בחרו שיטת מילוי אחת שאפשר לחזור עליה
 
@@ -162,7 +162,7 @@ keywords:
 
 כך הבנייה מחדש ממשיכה גם בחודשים דקים יותר.
 
-אם תנודתיות בהכנסה היא הבעיה המרכזית, [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-irregular-income/) נכנס לזה לעומק.
+אם תנודתיות בהכנסה היא הבעיה המרכזית, [איך לנהל תקציב עם הכנסה לא סדירה ב-2026](https://nentaf.com/he/blog/how-to-budget-with-irregular-income/) נכנס לזה לעומק.
 
 ## הכסף חייב להגיע ממקור מסוים
 
@@ -210,7 +210,7 @@ keywords:
 - לא להרעיב קניות מזון, שירותים או תחבורה כדי לעמוד ביעד החיסכון
 - אם צריך, להשתמש בתרומת בנייה מחדש קטנה יותר שבאמת נשארת במקום
 
-אם המתח הוא בין חוב לחיסכון, [לסלק חוב או לבנות קודם קרן חירום ב-2026](https://expense-budget-tracker.com/he/blog/pay-off-debt-or-build-emergency-fund-first/) הוא המאמר המשלים המתאים יותר.
+אם המתח הוא בין חוב לחיסכון, [לסלק חוב או לבנות קודם קרן חירום ב-2026](https://nentaf.com/he/blog/pay-off-debt-or-build-emergency-fund-first/) הוא המאמר המשלים המתאים יותר.
 
 ## אם הקרן כיסתה חשבונות רגילים, תתייחסו לזה כאיתות תקציבי
 
@@ -235,7 +235,7 @@ keywords:
 - העברה של עלויות שנתיות לחיסכון ייעודי
 - ארגון מחדש של תזמון החשבונות בין משכורות
 
-אם זה קרה בעקבות הפסקת עבודה, [איך לנהל תקציב אחרי פיטורים ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-after-a-layoff/) הוא כנראה המאמר הרלוונטי יותר לקרוא קודם.
+אם זה קרה בעקבות הפסקת עבודה, [איך לנהל תקציב אחרי פיטורים ב-2026](https://nentaf.com/he/blog/how-to-budget-after-a-layoff/) הוא כנראה המאמר הרלוונטי יותר לקרוא קודם.
 
 ## תנו לתוכנית הבנייה מחדש קו סיום ברור
 
@@ -270,9 +270,9 @@ keywords:
 
 חמש דקות מספיקות אם הקטגוריות והיתרות כבר יושבות במקום אחד.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים טוב ל-**איך לבנות מחדש את קרן החירום שלכם** כי זו לא רק שאלה של חשבון חיסכון. זו שאלה של תמונה מלאה של כל התקציב.
+[Nentaf](https://nentaf.com/he/) מתאים טוב ל-**איך לבנות מחדש את קרן החירום שלכם** כי זו לא רק שאלה של חשבון חיסכון. זו שאלה של תמונה מלאה של כל התקציב.
 
 החלקים המועילים כאן מאוד מעשיים:
 
@@ -285,12 +285,12 @@ keywords:
 
 אם נתוני המקור מבולגנים, התחילו קודם מייבוא מסודר של החשבונות:
 
-- [איך לייבא דפי בנק לתוך מעקב הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי בנק לתוך מעקב הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 אם אתם רוצים את התמונה הרחבה יותר של המוצר, הנה גם העמודים הראשיים:
 
-- [פיצ'רים](https://expense-budget-tracker.com/he/features/)
-- [התחלה](https://expense-budget-tracker.com/he/docs/getting-started/)
+- [פיצ'רים](https://nentaf.com/he/features/)
+- [התחלה](https://nentaf.com/he/docs/getting-started/)
 
 ## הכלל הטוב יותר
 

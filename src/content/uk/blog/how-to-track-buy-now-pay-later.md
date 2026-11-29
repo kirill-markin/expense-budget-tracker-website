@@ -132,7 +132,7 @@ BNPL буквально означає майбутні витрати, на я�
 
 Якщо саме етап імпорту зараз дратує найбільше, почніть звідси:
 
-- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [Як імпортувати банківські виписки в трекер витрат у 2026 році](https://nentaf.com/uk/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## BNPL стає небезпечнішим, коли баланси по рахунках і так уже напружені
 
@@ -168,9 +168,9 @@ BNPL буквально означає майбутні витрати, на я�
 
 Просто система перестає вдавати, ніби все простіше, ніж є насправді.
 
-## Чому Expense Budget Tracker підходить для цього краще за більшість бюджетних інструментів
+## Чому Nentaf підходить для цього краще за більшість бюджетних інструментів
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для **бюджету розстрочок BNPL**, тому що в продукті вже є частини, які потрібні цьому сценарію:
+[Nentaf](https://nentaf.com/uk/) добре підходить для **бюджету розстрочок BNPL**, тому що в продукті вже є частини, які потрібні цьому сценарію:
 
 - імпортовані транзакції з CSV, скриншотів і PDF-виписок
 - бюджет по категоріях для поточного та майбутніх місяців
@@ -194,9 +194,9 @@ BNPL буквально означає майбутні витрати, на я�
 
 Якщо вам потрібен саме такий підхід, почніть тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Прочитати гайд із самостійного розгортання](https://expense-budget-tracker.com/uk/docs/self-hosting/)
-- [Прочитати довідник API](https://expense-budget-tracker.com/uk/docs/api/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Прочитати гайд із самостійного розгортання](https://nentaf.com/uk/docs/self-hosting/)
+- [Прочитати довідник API](https://nentaf.com/uk/docs/api/)
 - [Подивитися код на GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 BNPL складний не тому, що там складна математика.

@@ -244,9 +244,9 @@ Do not spend a verbal summer-school assignment, a tutoring schedule, or an invoi
 
 If summer income changes month to month, [How to Budget With Irregular Income in 2026](/blog/how-to-budget-with-irregular-income/) has a separate workflow for it.
 
-## A practical setup in Expense Budget Tracker
+## A practical setup in Nentaf
 
-[Expense Budget Tracker](/features/) can keep the plan tied to the real ledger without trying to act like a payroll system.
+[Nentaf](/features/) can keep the plan tied to the real ledger without trying to act like a payroll system.
 
 1. Create a salary income category and set the monthly planned amount to annual expected net teacher pay divided by 12.
 2. Set planned amounts for regular expense categories. Use a clearly named savings account for the summer reserve and follow its ledger-derived balance.

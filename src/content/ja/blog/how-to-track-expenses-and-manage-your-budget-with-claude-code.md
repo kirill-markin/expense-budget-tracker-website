@@ -1,6 +1,6 @@
 ---
 title: "Claude Code で支出管理｜接続から銀行明細の取り込み、残高照合まで"
-description: "リンクひとつで Claude Code を Expense Budget Tracker に接続。銀行と連携せずに明細の取り込み内容を確認・承認し、残高を照合して予算を更新できます。"
+description: "リンクひとつで Claude Code を Nentaf に接続。銀行と連携せずに明細の取り込み内容を確認・承認し、残高を照合して予算を更新できます。"
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ keywords:
 
 Claude Code で支出を管理するなら、入出金の記録から計算した残高が銀行の残高と合うか、分類が確認済みの明細と合うかを、それぞれ確かめます。ファイルの解析、計算、API の呼び出しは Claude Code に任せられます。口座やカテゴリは自分で選び、登録予定の明細と、実際に書き込む内容を確認してから承認します。
 
-この手順では、Expense Budget Tracker と銀行の常時接続や、アプリへの明細のアップロードは行いません。銀行明細を自分でエクスポートして Claude Code が読み取れる場所に置き、取り込みを承認した明細だけをクラウド版の Agent API に送信します。銀行への継続的なアクセスを避けたい場合は、[銀行連携なしで使う家計管理アプリ（英語）](/blog/budget-app-without-bank-linking/) に、選び方や運用上の違いをまとめています。
+この手順では、Nentaf と銀行の常時接続や、アプリへの明細のアップロードは行いません。銀行明細を自分でエクスポートして Claude Code が読み取れる場所に置き、取り込みを承認した明細だけをクラウド版の Agent API に送信します。銀行への継続的なアクセスを避けたい場合は、[銀行連携なしで使う家計管理アプリ（英語）](/blog/budget-app-without-bank-linking/) に、選び方や運用上の違いをまとめています。
 
 ![水平に釣り合った真鍮の天秤のそばで、モザイクの修復士がテラコッタ色の帯に紛れた青いタイルを外している](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Anthropic の [公式クイックスタート](https://code.claude.com/docs/ja/q
 明細のあるディレクトリで `claude` を起動するか、お使いの環境に合った方法でそのディレクトリへのアクセスを許可します。その後、次のプロンプトを貼り付けます。
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-[アプリドメインのエージェント用リンク](https://app.expense-budget-tracker.com/api/agent) は、接続手順を示す最新の案内を返します。現在は、API のベース URL として `https://api.expense-budget-tracker.com/v1/` が記載され、認証と SQL の各アクションの URL も示されます。アプリ側のリンクを貼り付けると、Claude Code はサービスが返すその時点の URL に従って処理を進めます。
+[アプリドメインのエージェント用リンク](https://app.nentaf.com/api/agent) は、接続手順を示す最新の案内を返します。現在は、API のベース URL として `https://api.nentaf.com/v1/` が記載され、認証と SQL の各アクションの URL も示されます。アプリ側のリンクを貼り付けると、Claude Code はサービスが返すその時点の URL に従って処理を進めます。
 
 登録もログインも、同じメール認証の手順を使います。8 桁の確認コードを渡すと、Claude Code が長期間有効な `ApiKey` を受け取ります。バージョン管理の対象外にしたシークレットファイルなど、具体的な保存先を承認してください。キーを `CLAUDE.md` に書いたり、リポジトリにコミットしたりしないでください。認証とワークスペースの設定手順は [AI エージェントの設定](/ja/docs/agent-setup/) にあります。
 
@@ -55,7 +55,7 @@ workspace. Do not write financial data.
 | | Claude Code と Agent API | Claude または Claude Desktop と MCP |
 |---|---|---|
 | 向いている用途 | アクセス可能なローカルファイルを使い、HTTP で直接操作するターミナル作業 | MCP 対応の Claude クライアントでの会話 |
-| 接続先 | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| 接続先 | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | 認証 | メールで届くワンタイムの確認コードで認証し、長期間有効な `ApiKey` を取得 | ブラウザで OAuth 認可 |
 | データ操作 | 案内の URL から照会・実行エンドポイントを利用 | `sql_query` と、任意の `sql_execute` ツール |
 | 明細へのアクセス | その Claude Code セッションで利用できるファイルとディレクトリ | リモートコネクタからローカルファイルにはアクセスできない |
@@ -64,7 +64,7 @@ workspace. Do not write financial data.
 
 次の 2 点も確認してください。
 
-- モデル提供者によるデータ処理は、Expense Budget Tracker の API やデータ保存とは別です。明細データを共有する前に、[Claude Code のデータ利用に関するドキュメント](https://code.claude.com/docs/ja/data-usage) と、設定している提供者の利用規約を確認してください。
+- モデル提供者によるデータ処理は、Nentaf の API やデータ保存とは別です。明細データを共有する前に、[Claude Code のデータ利用に関するドキュメント](https://code.claude.com/docs/ja/data-usage) と、設定している提供者の利用規約を確認してください。
 - [セルフホスティングガイド](/ja/docs/self-hosting/) のローカル Docker Compose 環境では、Web アプリ、認証サービス、データベース、為替レート取得ワーカーが起動します。ここで使うクラウド版の Agent API は含まれません。リポジトリにある AWS デプロイ構成はこれとは別で、プログラム向けの公開 API を含みます。
 
 ## インポートする口座と期間を決める
@@ -85,9 +85,9 @@ Claude Code には次の 6 つの情報を渡します。
 家計用のディレクトリでは、ローカルの `CLAUDE.md` に次のようなルールを書いておくと便利です。
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ read. Report any stored value that differs from the approved proposal.
 
 どの明細でも、手順は同じです。
 
-1. `https://app.expense-budget-tracker.com/api/agent` を出発点に、返された案内に従います。
+1. `https://app.nentaf.com/api/agent` を出発点に、返された案内に従います。
 2. アカウント情報を取得し、ワークスペースを確認して実行時のスキーマを調べます。
 3. Claude Code が読める明細ファイルを 1 つ渡し、照合する期間と、その期首・期末の残高を明示します。
 4. 期間が重なる台帳データを読み取り、全行のインポートプレビューを作ります。

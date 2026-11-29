@@ -155,7 +155,7 @@ If one month is lighter and the next is louder, a rollover buffer can smooth the
 
 If you want that part in more detail, this companion article goes deeper:
 
-- [How to Do Rollover Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-do-rollover-budgeting/)
+- [How to Do Rollover Budgeting in 2026](https://nentaf.com/blog/how-to-do-rollover-budgeting/)
 
 ### 3. Use sinking funds for non-monthly but foreseeable costs
 
@@ -180,7 +180,7 @@ That is future spending with worse manners.
 
 For that side, start here:
 
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
 
 ## The hardest part is not math. It is honesty.
 
@@ -238,9 +238,9 @@ That is not inefficiency.
 
 That is the whole point.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a good fit for **budget variable expenses** workflows because the product already gives you the parts that matter:
+[Nentaf](https://nentaf.com/) is a good fit for **budget variable expenses** workflows because the product already gives you the parts that matter:
 
 - a monthly budget grid with planned versus actual category visibility
 - future-month views, so irregular costs do not need to stay trapped in the current month
@@ -259,11 +259,11 @@ You want both the plan and the cash position visible at the same time.
 
 If bill timing is part of the mess, this article fits well next:
 
-- [How to Use a Bill Calendar for Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [How to Use a Bill Calendar for Budgeting in 2026](https://nentaf.com/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 If the whole month feels too tight already, start here instead:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 ## The useful rule
 

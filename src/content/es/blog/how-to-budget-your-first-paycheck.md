@@ -111,7 +111,7 @@ Si yo montara un **presupuesto primer trabajo** desde cero, mantendría el orden
 
 Ese orden funciona porque obliga a tomar las decisiones caras con números reales delante. También evita que un "creo que me lo puedo permitir" se convierta en un compromiso mensual accidental.
 
-Puedes usar marcos generales como el método 50/30/20 si te ayudan a pensar, y esta guía complementaria profundiza más en ese enfoque: [Cómo usar la regla de presupuesto 50/30/20 en 2026](https://expense-budget-tracker.com/es/blog/how-to-use-the-50-30-20-budget-rule/).
+Puedes usar marcos generales como el método 50/30/20 si te ayudan a pensar, y esta guía complementaria profundiza más en ese enfoque: [Cómo usar la regla de presupuesto 50/30/20 en 2026](https://nentaf.com/es/blog/how-to-use-the-50-30-20-budget-rule/).
 
 Para un **presupuesto para recién graduados** de verdad, yo trataría esos porcentajes como puntos de referencia, no como un examen de aprobado o suspenso. Un sueldo de entrada, el alquiler en una ciudad cara, los préstamos estudiantiles y los costes de desplazamiento pueden deformar los porcentajes muy rápido. La pregunta útil es más simple: ¿están cubiertos los básicos, está arrancando el ahorro y son lo bastante pequeñas las categorías de ocio como para repetir este mismo plan en el siguiente periodo de pago sin entrar en pánico?
 
@@ -156,7 +156,7 @@ Si eso pasa:
 
 Una primera nómina parcial no es una base útil a largo plazo para **cómo presupuestar el sueldo de tu primer trabajo**. Es un puente. Trátala como tal y vuelve a montar el sistema cuando llegue la primera nómina completa.
 
-Si el calendario se te ha quedado desordenado y en la práctica estás montando el sistema a mitad de camino, esta guía relacionada es un buen siguiente paso: [Cómo empezar un presupuesto a mitad de mes en 2026](https://expense-budget-tracker.com/es/blog/how-to-start-a-budget-in-the-middle-of-the-month/).
+Si el calendario se te ha quedado desordenado y en la práctica estás montando el sistema a mitad de camino, esta guía relacionada es un buen siguiente paso: [Cómo empezar un presupuesto a mitad de mes en 2026](https://nentaf.com/es/blog/how-to-start-a-budget-in-the-middle-of-the-month/).
 
 ## Usa los primeros 90 días para construir hábitos, no un sistema perfecto
 
@@ -209,15 +209,15 @@ Esa separación evita que reinventes el presupuesto en cada día de cobro.
 
 Si ya conoces tu frecuencia de pago, usa la guía que encaja en lugar de forzar un único método para todo:
 
-- [Cómo hacer un presupuesto si cobras cada dos semanas en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-biweekly-paychecks/)
-- [Cómo hacer un presupuesto si cobras una vez al mes en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-monthly-paychecks/)
-- [Cómo hacer un presupuesto si cobras cada semana en 2026](https://expense-budget-tracker.com/es/blog/how-to-budget-weekly-paychecks/)
+- [Cómo hacer un presupuesto si cobras cada dos semanas en 2026](https://nentaf.com/es/blog/how-to-budget-biweekly-paychecks/)
+- [Cómo hacer un presupuesto si cobras una vez al mes en 2026](https://nentaf.com/es/blog/how-to-budget-monthly-paychecks/)
+- [Cómo hacer un presupuesto si cobras cada semana en 2026](https://nentaf.com/es/blog/how-to-budget-weekly-paychecks/)
 
-Y si el objetivo más grande es construir suficiente margen como para que una factura tardía no arruine el mes, lee [Cómo ir un mes por delante en 2026](https://expense-budget-tracker.com/es/blog/how-to-get-a-month-ahead/).
+Y si el objetivo más grande es construir suficiente margen como para que una factura tardía no arruine el mes, lee [Cómo ir un mes por delante en 2026](https://nentaf.com/es/blog/how-to-get-a-month-ahead/).
 
-## Dónde encaja Expense Budget Tracker
+## Dónde encaja Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/es/) resulta útil en cuanto quieres tener este plan en un lugar más sólido que unas notas, unas capturas de pantalla y una idea aproximada de cuánto queda en la cuenta corriente.
+[Nentaf](https://nentaf.com/es/) resulta útil en cuanto quieres tener este plan en un lugar más sólido que unas notas, unas capturas de pantalla y una idea aproximada de cuánto queda en la cuenta corriente.
 
 Para un flujo de **presupuestar tu primera nómina**, el uso práctico es sencillo:
 
@@ -229,7 +229,7 @@ Para un flujo de **presupuestar tu primera nómina**, el uso práctico es sencil
 
 Eso es especialmente útil cuando tus primeras nóminas vienen desordenadas. Una es parcial, otra trae una deducción que habías olvidado, otra cubre una factura sorpresa, y de pronto tu memoria está haciendo demasiado trabajo.
 
-Si prefieres ver primero cómo es el producto, la [página de funciones](https://expense-budget-tracker.com/es/features/) es la mejor vista general. Si quieres la ruta de configuración, empieza por la [guía de introducción](https://expense-budget-tracker.com/es/docs/getting-started/).
+Si prefieres ver primero cómo es el producto, la [página de funciones](https://nentaf.com/es/features/) es la mejor vista general. Si quieres la ruta de configuración, empieza por la [guía de introducción](https://nentaf.com/es/docs/getting-started/).
 
 El beneficio práctico es simple: un **presupuesto con sueldo neto** se vuelve más fácil cuando tus categorías, tus saldos y tu historial real de gasto viven en un solo sitio. Eso importa mucho durante los primeros meses de un trabajo, cuando el plan todavía se está asentando y es fácil confundir "me han pagado" con "me puedo permitir una mejora permanente".
 

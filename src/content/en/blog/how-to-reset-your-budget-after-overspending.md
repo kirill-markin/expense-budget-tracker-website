@@ -58,9 +58,9 @@ Pull in the real transaction history from every account that touched the month:
 
 If the data is scattered, import it first. This part is much easier when you are looking at actual transactions instead of trying to reconstruct the month from memory:
 
-- [How to Import Bank Statements Into an Expense Tracker in 2026](https://expense-budget-tracker.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [How to Import Bank Statements Into an Expense Tracker in 2026](https://nentaf.com/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
-If you want the broader diagnostic workflow, [How to Do a Spending Audit in 2026](https://expense-budget-tracker.com/blog/how-to-do-a-spending-audit/) goes deeper on the review side. The difference here is that a **budget reset** is not only asking where the money went. It is deciding how the next month should recover.
+If you want the broader diagnostic workflow, [How to Do a Spending Audit in 2026](https://nentaf.com/blog/how-to-do-a-spending-audit/) goes deeper on the review side. The difference here is that a **budget reset** is not only asking where the money went. It is deciding how the next month should recover.
 
 ## Separate one-off misses from recurring leaks
 
@@ -109,7 +109,7 @@ This is where budgets turn into fiction. The budget grid says the month survived
 
 If your "buffer" is actually emergency money, be honest about that too. Raiding emergency cash for normal overspending is sometimes necessary, but it should look like an explicit tradeoff, not invisible cleanup:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 I think this is the cleanest rule in a **budget reset after overspending**: overspending has to be covered by real cash, resized in the plan, or admitted as debt pressure.
 
@@ -139,7 +139,7 @@ Some categories are not really "overspending" categories at all. They are variab
 
 That is where this companion guide helps:
 
-- [How to Budget Variable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/)
+- [How to Budget Variable Expenses in 2026](https://nentaf.com/blog/how-to-budget-variable-expenses/)
 
 The point of a **monthly budget reset** is not to make every category stricter. It is to make the categories more honest.
 
@@ -177,13 +177,13 @@ That is enough. You do not need a grand reinvention after you overspent your bud
 
 If the larger goal is building more breathing room so bad months stop cascading, read this next:
 
-- [How to Get a Month Ahead in 2026](https://expense-budget-tracker.com/blog/how-to-get-a-month-ahead/)
+- [How to Get a Month Ahead in 2026](https://nentaf.com/blog/how-to-get-a-month-ahead/)
 
 That article is about buffer-building. This one is about stabilizing the month right after the hit.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a strong fit for a **budget reset** workflow because the product already gives you the pieces that make recovery decisions easier to trust:
+[Nentaf](https://nentaf.com/) is a strong fit for a **budget reset** workflow because the product already gives you the pieces that make recovery decisions easier to trust:
 
 - a monthly budget grid with planned versus actual category visibility
 - balances across accounts, so the budget and the cash position stay connected

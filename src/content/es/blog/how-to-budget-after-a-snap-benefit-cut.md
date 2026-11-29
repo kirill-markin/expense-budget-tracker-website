@@ -284,9 +284,9 @@ Después, pregúntate qué causó cada diferencia:
 
 Un mes con el beneficio reducido basta para sustituir estimaciones por cifras mejores. No basta para considerar que cada semana de gasto elevado es un patrón permanente. [Cómo hacer una revisión mensual del presupuesto en 2026](/es/blog/how-to-do-a-monthly-budget-review/) ofrece una lista de comprobación más completa para el cierre de mes.
 
-## Cómo encaja Expense Budget Tracker
+## Cómo encaja Nentaf
 
-[Expense Budget Tracker](/es/features/) puede ayudarte con la parte contable de este plan:
+[Nentaf](/es/features/) puede ayudarte con la parte contable de este plan:
 
 - registrar las compras en el libro mayor y asignarlas a categorías claras de alimentos y productos no cubiertos por SNAP
 - fijar las cantidades planificadas por el propio hogar y compararlas con el gasto real registrado
@@ -295,7 +295,7 @@ Un mes con el beneficio reducido basta para sustituir estimaciones por cifras me
 
 Si quieres que ambas fuentes de financiación estén visibles, utiliza categorías manuales o notas para distinguir los alimentos pagados con EBT de los pagados con dinero del hogar, ya sea en efectivo o con tarjeta. Registra cada compra una sola vez. El libro mayor debería permitirte conciliar el gasto en alimentos elegibles, el gasto en productos que no pueden pagarse con EBT y el dinero que todavía necesitas para las facturas.
 
-Expense Budget Tracker no se conecta a una cuenta EBT, no calcula la elegibilidad para SNAP, no interpreta notificaciones sobre beneficios, no predice decisiones estatales ni presenta solicitudes de audiencia imparcial. Esas tareas corresponden a la agencia estatal y a las notificaciones oficiales. El rastreador te ayuda a mantener visibles el plan del hogar, el gasto registrado, las diferencias por categoría y los saldos.
+Nentaf no se conecta a una cuenta EBT, no calcula la elegibilidad para SNAP, no interpreta notificaciones sobre beneficios, no predice decisiones estatales ni presenta solicitudes de audiencia imparcial. Esas tareas corresponden a la agencia estatal y a las notificaciones oficiales. El rastreador te ayuda a mantener visibles el plan del hogar, el gasto registrado, las diferencias por categoría y los saldos.
 
 ## Preguntas frecuentes sobre el recorte de beneficios de SNAP
 

@@ -1,6 +1,6 @@
 ---
 title: "用 Claude Code 記帳，從連線、匯入對帳單到核對餘額"
-description: "用一個連結將 Claude Code 接上 Expense Budget Tracker。預覽並核准對帳單匯入、核對餘額、更新預算，全程無須連結銀行帳戶。"
+description: "用一個連結將 Claude Code 接上 Nentaf。預覽並核准對帳單匯入、核對餘額、更新預算，全程無須連結銀行帳戶。"
 date: "2026-03-05"
 updated: "2026-09-11"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
@@ -17,7 +17,7 @@ keywords:
 
 用 Claude Code 記帳時，需要做兩項檢查。帳上資金異動要能對上銀行餘額，各筆交易的分類也要符合你核對過的對帳單。Claude Code 可以解析檔案、計算金額、呼叫 API。帳戶和類別由你決定，預計新增的記錄和實際寫入的內容也要由你審查和核准。
 
-Expense Budget Tracker 在這套流程中不會維持與銀行的直接連線，也沒有上傳對帳單的功能。先自行匯出對帳單，放到 Claude Code 有權讀取的位置，再透過託管的 Agent API 傳送已核准的記錄。若你最在意的是避免長期授權存取銀行資料，可以參閱[不需連結銀行帳戶的預算工具（英文）](/blog/budget-app-without-bank-linking/)，了解這種做法的取捨。
+Nentaf 在這套流程中不會維持與銀行的直接連線，也沒有上傳對帳單的功能。先自行匯出對帳單，放到 Claude Code 有權讀取的位置，再透過託管的 Agent API 傳送已核准的記錄。若你最在意的是避免長期授權存取銀行資料，可以參閱[不需連結銀行帳戶的預算工具（英文）](/blog/budget-app-without-bank-linking/)，了解這種做法的取捨。
 
 ![馬賽克修復師從陶紅色飾帶上取下一塊放錯位置的藍色瓷磚，旁邊的黃銅天平仍保持平衡](/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png)
 
@@ -28,11 +28,11 @@ Expense Budget Tracker 在這套流程中不會維持與銀行的直接連線，
 在對帳單所在的目錄啟動 `claude`，或用你目前設定支援的方式讓它存取該目錄。接著貼上這段提示詞。
 
 ```text
-Connect to Expense Budget Tracker from this discovery link:
-https://app.expense-budget-tracker.com/api/agent
+Connect to Nentaf from this discovery link:
+https://app.nentaf.com/api/agent
 
 Fetch it with GET, read the returned JSON, and follow the current action URLs. Do not
-guess or hardcode the API flow. Ask me for my Expense Budget Tracker email and start
+guess or hardcode the API flow. Ask me for my Nentaf email and start
 the email OTP flow.
 After that request succeeds, tell me to check spam or junk if the message is not
 visible, ask me for the 8-digit code, and follow the returned verification action.
@@ -44,7 +44,7 @@ key, and inspect the live schema. Run one small read-only query to confirm the s
 workspace. Do not write financial data.
 ```
 
-[應用程式網域上的代理程式入口](https://app.expense-budget-tracker.com/api/agent)會傳回最新的 API 探索文件。目前回應提供的 API 基底網址是 `https://api.expense-budget-tracker.com/v1/`，也會提供身分驗證和 SQL 操作的網址。貼上應用程式網域的連結即可，Claude Code 應依照服務回傳的網址操作。
+[應用程式網域上的代理程式入口](https://app.nentaf.com/api/agent)會傳回最新的 API 探索文件。目前回應提供的 API 基底網址是 `https://api.nentaf.com/v1/`，也會提供身分驗證和 SQL 操作的網址。貼上應用程式網域的連結即可，Claude Code 應依照服務回傳的網址操作。
 
 註冊和登入使用同一套電子郵件流程。你提供 8 位數驗證碼後，Claude Code 會收到長期有效的 `ApiKey`。請核准一個具體的儲存位置，例如排除在版本控制之外的機密檔案。請勿將金鑰寫進 `CLAUDE.md` 或提交到儲存庫。[AI 代理程式設定](/zh-hant/docs/agent-setup/)列出了身分驗證和工作空間選擇的完整步驟。
 
@@ -55,7 +55,7 @@ workspace. Do not write financial data.
 | | Claude Code 搭配 Agent API | Claude 網頁版或 Claude Desktop 搭配 MCP |
 |---|---|---|
 | 適用情境 | 在終端機處理可讀取的本機檔案，直接發送 HTTP 請求 | 在支援 MCP 的 Claude 用戶端中對話 |
-| 入口 | `https://app.expense-budget-tracker.com/api/agent` | `https://mcp.expense-budget-tracker.com/mcp` |
+| 入口 | `https://app.nentaf.com/api/agent` | `https://mcp.nentaf.com/mcp` |
 | 身分驗證 | 電子郵件一次性驗證碼，接著使用長期有效的 `ApiKey` | 瀏覽器 OAuth |
 | 資料介面 | 探索回應提供的查詢與執行端點 | `sql_query` 和選用的 `sql_execute` 工具 |
 | 對帳單存取 | 該次 Claude Code 工作階段可存取的檔案和目錄 | 遠端連接器無法存取本機檔案 |
@@ -64,7 +64,7 @@ workspace. Do not write financial data.
 
 分享檔案和選擇部署方式前，還有兩點要留意。
 
-- 模型供應商處理資料的流程與 Expense Budget Tracker 的 API 和資料儲存分開。分享對帳單資料前，請查看 [Claude Code 資料使用說明（英文）](https://code.claude.com/docs/en/data-usage)，以及你所設定的供應商條款。
+- 模型供應商處理資料的流程與 Nentaf 的 API 和資料儲存分開。分享對帳單資料前，請查看 [Claude Code 資料使用說明（英文）](https://code.claude.com/docs/en/data-usage)，以及你所設定的供應商條款。
 - [自行架設指南](/zh-hant/docs/self-hosting/)中的本機 Docker Compose 設定會啟動網頁應用程式、身分驗證服務、資料庫和匯率背景工作程序。這套設定不包含本文使用的託管 Agent API。如採用儲存庫中的 AWS 部署方式，則會包含供程式呼叫的公開 API。
 
 ## 界定這次匯入的範圍
@@ -85,9 +85,9 @@ workspace. Do not write financial data.
 你可以在財務資料目錄的本機 `CLAUDE.md` 加上下列規則。
 
 ```markdown
-# Expense Budget Tracker workflow
+# Nentaf workflow
 
-- Start from https://app.expense-budget-tracker.com/api/agent and follow discovery.
+- Start from https://app.nentaf.com/api/agent and follow discovery.
 - Confirm the target workspace and inspect the live schema before writing SQL.
 - Use the read action for all inspection and reconciliation.
 - Before a write, show the source totals, possible duplicates, exact SQL, and expected rows.
@@ -226,7 +226,7 @@ read. Report any stored value that differs from the approved proposal.
 
 每份對帳單都依下列順序處理。
 
-1. 從 `https://app.expense-budget-tracker.com/api/agent` 開始，依探索回應執行。
+1. 從 `https://app.nentaf.com/api/agent` 開始，依探索回應執行。
 2. 載入帳號資訊、確認工作空間，並檢視即時結構描述。
 3. 給 Claude Code 一份可讀取的對帳單，並明確提供期初與期末餘額。
 4. 讀取同一期間的帳本資料，產生完整的匯入預覽。

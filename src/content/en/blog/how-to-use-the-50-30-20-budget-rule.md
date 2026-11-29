@@ -132,9 +132,9 @@ Keep the split honest.
 
 If debt payoff is the main job right now, these related articles go deeper:
 
-- [How to Track Credit Card Debt Payoff in 2026](https://expense-budget-tracker.com/blog/how-to-track-credit-card-debt-payoff/)
-- [How to Budget With Credit Cards in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-credit-cards/)
-- [How to Get Off the Credit Card Float in 2026](https://expense-budget-tracker.com/blog/how-to-get-off-the-credit-card-float/)
+- [How to Track Credit Card Debt Payoff in 2026](https://nentaf.com/blog/how-to-track-credit-card-debt-payoff/)
+- [How to Budget With Credit Cards in 2026](https://nentaf.com/blog/how-to-budget-with-credit-cards/)
+- [How to Get Off the Credit Card Float in 2026](https://nentaf.com/blog/how-to-get-off-the-credit-card-float/)
 
 ## High housing costs do not break the rule. They change how you use it.
 
@@ -227,9 +227,9 @@ If your needs bucket keeps drifting upward, it helps to separate:
 
 If that is the real issue, these companion articles fit well:
 
-- [How to Budget Variable Expenses in 2026](https://expense-budget-tracker.com/blog/how-to-budget-variable-expenses/)
-- [How to Track Sinking Funds in 2026](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/)
-- [How to Do Rollover Budgeting in 2026](https://expense-budget-tracker.com/blog/how-to-do-rollover-budgeting/)
+- [How to Budget Variable Expenses in 2026](https://nentaf.com/blog/how-to-budget-variable-expenses/)
+- [How to Track Sinking Funds in 2026](https://nentaf.com/blog/how-to-track-sinking-funds/)
+- [How to Do Rollover Budgeting in 2026](https://nentaf.com/blog/how-to-do-rollover-budgeting/)
 
 ## A practical monthly workflow for the 50/30/20 budget rule
 
@@ -264,11 +264,11 @@ That is why I would not use a **50/30/20 budgeting app** or spreadsheet that onl
 
 If account structure is part of the mess, this article helps:
 
-- [How to Budget With Multiple Bank Accounts in 2026](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/)
+- [How to Budget With Multiple Bank Accounts in 2026](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/)
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) is a good fit for a practical **50/30/20 budget rule** workflow because the product already supports the parts that usually make this method hold up:
+[Nentaf](https://nentaf.com/) is a good fit for a practical **50/30/20 budget rule** workflow because the product already supports the parts that usually make this method hold up:
 
 - monthly category budgeting with planned versus actual visibility
 - real balances across accounts, so the percentages stay tied to actual cash
@@ -281,7 +281,7 @@ That combination matters because the hard part of the **50/30/20 budget rule** i
 
 If your first priority inside the 20% bucket is cash reserves rather than debt payoff, start here too:
 
-- [How to Track Your Emergency Fund in 2026](https://expense-budget-tracker.com/blog/how-to-track-your-emergency-fund/)
+- [How to Track Your Emergency Fund in 2026](https://nentaf.com/blog/how-to-track-your-emergency-fund/)
 
 ## The useful rule
 

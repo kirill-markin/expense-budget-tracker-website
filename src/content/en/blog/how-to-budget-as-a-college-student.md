@@ -239,9 +239,9 @@ For costs that repeat next term, use a dedicated reserve and start rebuilding it
 
 If you study abroad, set day-to-day category targets in the currency you spend. Keep each transaction in its original currency and convert only for reporting; a converted total does not change the local price of groceries.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker's features](/features/) support this workflow without deciding what a student should spend.
+[Nentaf's features](/features/) support this workflow without deciding what a student should spend.
 
 - the monthly budget grid keeps planned and actual income and spending separate
 - transfers remain distinct from income and expenses

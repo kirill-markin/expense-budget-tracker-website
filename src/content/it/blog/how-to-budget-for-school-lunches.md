@@ -209,7 +209,7 @@ Distribuiti su dieci mesi di scuola:
 
 `$461.50 ÷ 10 = $46.15 al mese`
 
-Una quota fissa è più facile da ricordare. Parti con fondi sufficienti a coprire un mese di spesa elevata a inizio anno. Puoi tenere la differenza in un piccolo [fondo per spese previste (in inglese)](https://expense-budget-tracker.com/blog/how-to-track-sinking-funds/). Se hai poco margine di liquidità, mantieni gli importi calcolati mese per mese.
+Una quota fissa è più facile da ricordare. Parti con fondi sufficienti a coprire un mese di spesa elevata a inizio anno. Puoi tenere la differenza in un piccolo [fondo per spese previste (in inglese)](https://nentaf.com/blog/how-to-track-sinking-funds/). Se hai poco margine di liquidità, mantieni gli importi calcolati mese per mese.
 
 ## Quanto costa il pranzo da casa rispetto alla mensa?
 
@@ -234,7 +234,7 @@ In questo esempio, portare il pranzo da casa costa $1.10 in meno rispetto alla m
 
 Il pranzo da casa non è sempre più economico. Prezzi al supermercato, porzioni per confezione, quantità effettive, sprechi e tariffa della scuola possono cambiare il risultato. Usa scontrini recenti e dividi il prezzo di ogni confezione per il numero di porzioni che la tua famiglia riesce effettivamente a usare. Il costo di ciascun pranzo includerà così gli sprechi abituali.
 
-Il confronto riguarda solo il costo. La [guida al budget per la spesa alimentare nel 2026 (in inglese)](https://expense-budget-tracker.com/blog/how-to-budget-groceries/) spiega come ricavare la spesa mensile dagli acquisti di alimentari.
+Il confronto riguarda solo il costo. La [guida al budget per la spesa alimentare nel 2026 (in inglese)](https://nentaf.com/blog/how-to-budget-groceries/) spiega come ricavare la spesa mensile dagli acquisti di alimentari.
 
 ## Verifica i requisiti per i pasti gratuiti o a prezzo ridotto nel 2026–27
 
@@ -262,7 +262,7 @@ Per avere un budget della mensa chiaro, includi:
 
 Gli ingredienti per il pranzo da casa di solito rientrano nella spesa alimentare, perché li compri insieme al resto del cibo per la famiglia. Se vuoi confrontare con precisione pranzo da casa e mensa, usa un’etichetta temporanea. Portapranzo, borracce e contenitori riutilizzabili rientrano nel materiale per il rientro a scuola.
 
-La [guida al budget per il rientro a scuola nel 2026 (in inglese)](https://expense-budget-tracker.com/blog/how-to-budget-for-back-to-school/) distingue gli acquisti concentrati ad agosto dalle spese che proseguono durante l’anno.
+La [guida al budget per il rientro a scuola nel 2026 (in inglese)](https://nentaf.com/blog/how-to-budget-for-back-to-school/) distingue gli acquisti concentrati ad agosto dalle spese che proseguono durante l’anno.
 
 ## Registra il conto della mensa senza contare due volte la spesa
 
@@ -294,7 +294,7 @@ Questo metodo mostra saldo iniziale, ricariche, pasti consumati e saldo finale. 
 | Tuo figlio compra un pranzo da $3.25 | Non registrarlo di nuovo | Spesa di $3.25 per i pasti scolastici |
 | Saldo della mensa a fine mese | Controllalo sul portale | Calcolalo dalle registrazioni |
 
-Se registri la ricarica di $50 come spesa, evita di registrare anche i pasti comprati con quel denaro. Conteresti la stessa spesa due volte. La [guida al budget con più conti bancari nel 2026 (in inglese)](https://expense-budget-tracker.com/blog/how-to-budget-with-multiple-bank-accounts/) applica lo stesso principio dei trasferimenti al resto delle finanze familiari.
+Se registri la ricarica di $50 come spesa, evita di registrare anche i pasti comprati con quel denaro. Conteresti la stessa spesa due volte. La [guida al budget con più conti bancari nel 2026 (in inglese)](https://nentaf.com/blog/how-to-budget-with-multiple-bank-accounts/) applica lo stesso principio dei trasferimenti al resto delle finanze familiari.
 
 ## Rivedi il piano una volta al mese
 
@@ -308,11 +308,11 @@ A fine mese, confronta:
 
 Prima di modificare il budget del mese successivo, individua la causa dello scostamento. Un’assenza, una settimana in più con pranzo da casa e l’acquisto regolare di merende sono tre casi diversi. Un mese di 22 giorni non basta per assegnare lo stesso importo a tutti i mesi futuri.
 
-La [guida al budget mensile nel 2026 (in inglese)](https://expense-budget-tracker.com/blog/how-to-make-a-monthly-budget/) applica lo stesso confronto tra pianificato ed effettivo al resto delle spese familiari.
+La [guida al budget mensile nel 2026 (in inglese)](https://nentaf.com/blog/how-to-make-a-monthly-budget/) applica lo stesso confronto tra pianificato ed effettivo al resto delle spese familiari.
 
-## Come usare Expense Budget Tracker
+## Come usare Nentaf
 
-In [Expense Budget Tracker](https://expense-budget-tracker.com/it/features/) puoi creare una categoria per i pasti scolastici nel budget mensile e confrontare gli importi pianificati con quelli effettivi. L’app calcola i saldi dei conti a partire dalle registrazioni e contabilizza gli spostamenti tra i tuoi conti come trasferimenti.
+In [Nentaf](https://nentaf.com/it/features/) puoi creare una categoria per i pasti scolastici nel budget mensile e confrontare gli importi pianificati con quelli effettivi. L’app calcola i saldi dei conti a partire dalle registrazioni e contabilizza gli spostamenti tra i tuoi conti come trasferimenti.
 
 Con il metodo semplice, registra come spese solo la ricarica della mensa e la commissione del portale. Con il metodo dettagliato, tieni il saldo della mensa in un conto separato, registra la ricarica come trasferimento, registra la commissione come spesa sul conto corrente e registra i pasti consumati come spese. L’app conosce solo gli addebiti che aggiungi. Per sapere quali pasti sono stati addebitati, fai riferimento al portale della scuola.
 

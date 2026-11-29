@@ -147,11 +147,11 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       humanWebApp: "Web App",
       agentTitle: "For AI agent",
       agentDescription:
-        "Connect your AI agent over MCP: add the Expense Budget Tracker server to any compatible MCP client and it can read and update your financial data.",
+        "Connect your AI agent over MCP: add the Nentaf server to any compatible MCP client and it can read and update your financial data.",
       showcaseEyebrow: "Real interface",
       showcaseTitle: "See the budget workspace before you read the feature list",
       showcaseImageAlt:
-        "Expense Budget Tracker interface showing AI chat, budget categories, actual expenses, current month, and future plans.",
+        "Nentaf interface showing AI chat, budget categories, actual expenses, current month, and future plans.",
     },
     docs: {
       title: "Documentation",
@@ -160,7 +160,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
     },
     blogIndex: {
       title: "Blog",
-      description: "Updates, tutorials, and insights about Expense Budget Tracker.",
+      description: "Updates, tutorials, and insights about Nentaf.",
       empty: "Posts coming soon.",
     },
     blogPost: {
@@ -169,7 +169,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       relatedHeading: "Read next",
     },
     blogCta: {
-      heading: "Try Expense Budget Tracker",
+      heading: "Try Nentaf",
       buttonLabel: "Try it",
     },
     legal: {
@@ -220,12 +220,12 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       humanWebApp: "Aplicación web",
       agentTitle: "Para agentes de IA",
       agentDescription:
-        "Conecta tu agente de IA mediante MCP: añade el servidor de Expense Budget Tracker a cualquier cliente MCP compatible y podrá leer y actualizar tus datos financieros.",
+        "Conecta tu agente de IA mediante MCP: añade el servidor de Nentaf a cualquier cliente MCP compatible y podrá leer y actualizar tus datos financieros.",
       showcaseEyebrow: "Interfaz real",
       showcaseTitle:
         "Mira el espacio de trabajo del presupuesto antes de leer la lista de funciones",
       showcaseImageAlt:
-        "Interfaz de Expense Budget Tracker con chat de IA, categorías de presupuesto, gastos reales, mes actual y planes futuros.",
+        "Interfaz de Nentaf con chat de IA, categorías de presupuesto, gastos reales, mes actual y planes futuros.",
     },
     docs: {
       title: "Documentación",
@@ -234,7 +234,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
     },
     blogIndex: {
       title: "Blog",
-      description: "Novedades, tutoriales e ideas sobre Expense Budget Tracker.",
+      description: "Novedades, tutoriales e ideas sobre Nentaf.",
       empty: "Próximamente habrá publicaciones.",
     },
     blogPost: {
@@ -243,7 +243,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       relatedHeading: "Sigue leyendo",
     },
     blogCta: {
-      heading: "Prueba Expense Budget Tracker",
+      heading: "Prueba Nentaf",
       buttonLabel: "Pruébalo",
     },
     legal: {
@@ -294,12 +294,12 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       humanWebApp: "Веб-приложение",
       agentTitle: "Для ИИ-агента",
       agentDescription:
-        "Подключите своего ИИ-агента по MCP: добавьте сервер Expense Budget Tracker в любой совместимый MCP-клиент, и он сможет читать и обновлять ваши финансовые данные.",
+        "Подключите своего ИИ-агента по MCP: добавьте сервер Nentaf в любой совместимый MCP-клиент, и он сможет читать и обновлять ваши финансовые данные.",
       showcaseEyebrow: "Настоящий интерфейс",
       showcaseTitle:
         "Посмотрите на рабочее пространство бюджета до чтения списка возможностей",
       showcaseImageAlt:
-        "Интерфейс Expense Budget Tracker с ИИ-чатом, бюджетными категориями, фактическими расходами, текущим месяцем и будущими планами.",
+        "Интерфейс Nentaf с ИИ-чатом, бюджетными категориями, фактическими расходами, текущим месяцем и будущими планами.",
     },
     docs: {
       title: "Документация",
@@ -308,7 +308,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
     },
     blogIndex: {
       title: "Блог",
-      description: "Обновления, руководства и идеи по Expense Budget Tracker.",
+      description: "Обновления, руководства и идеи по Nentaf.",
       empty: "Публикации скоро появятся.",
     },
     blogPost: {
@@ -317,7 +317,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       relatedHeading: "Читайте дальше",
     },
     blogCta: {
-      heading: "Попробуйте Expense Budget Tracker",
+      heading: "Попробуйте Nentaf",
       buttonLabel: "Попробовать",
     },
     legal: {
@@ -368,12 +368,12 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       humanWebApp: "Вебзастосунок",
       agentTitle: "Для AI-агента",
       agentDescription:
-        "Підключіть свого AI-агента через MCP: додайте сервер Expense Budget Tracker до будь-якого сумісного MCP-клієнта, і він зможе читати й оновлювати ваші фінансові дані.",
+        "Підключіть свого AI-агента через MCP: додайте сервер Nentaf до будь-якого сумісного MCP-клієнта, і він зможе читати й оновлювати ваші фінансові дані.",
       showcaseEyebrow: "Реальний інтерфейс",
       showcaseTitle:
         "Подивіться на робочий простір бюджету ще до списку можливостей",
       showcaseImageAlt:
-        "Інтерфейс Expense Budget Tracker з AI-чатом, бюджетними категоріями, фактичними витратами, поточним місяцем і майбутніми планами.",
+        "Інтерфейс Nentaf з AI-чатом, бюджетними категоріями, фактичними витратами, поточним місяцем і майбутніми планами.",
     },
     docs: {
       title: "Документація",
@@ -382,7 +382,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
     },
     blogIndex: {
       title: "Блог",
-      description: "Оновлення, посібники та ідеї про Expense Budget Tracker.",
+      description: "Оновлення, посібники та ідеї про Nentaf.",
       empty: "Публікації незабаром з’являться.",
     },
     blogPost: {
@@ -391,7 +391,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       relatedHeading: "Читайте далі",
     },
     blogCta: {
-      heading: "Спробуйте Expense Budget Tracker",
+      heading: "Спробуйте Nentaf",
       buttonLabel: "Спробувати",
     },
     legal: {
@@ -442,11 +442,11 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       humanWebApp: "اپلیکیشن وب",
       agentTitle: "برای عامل هوش مصنوعی",
       agentDescription:
-        "عامل هوش مصنوعی خود را از طریق MCP متصل کنید: سرور Expense Budget Tracker را به هر کلاینت سازگار با MCP اضافه کنید تا بتواند داده‌های مالی شما را بخواند و به‌روزرسانی کند.",
+        "عامل هوش مصنوعی خود را از طریق MCP متصل کنید: سرور Nentaf را به هر کلاینت سازگار با MCP اضافه کنید تا بتواند داده‌های مالی شما را بخواند و به‌روزرسانی کند.",
       showcaseEyebrow: "رابط واقعی",
       showcaseTitle: "قبل از خواندن فهرست امکانات، فضای کاری بودجه را ببینید",
       showcaseImageAlt:
-        "رابط Expense Budget Tracker با گفت‌وگوی هوش مصنوعی، دسته‌بندی بودجه، هزینه‌های واقعی، ماه جاری و برنامه‌های آینده.",
+        "رابط Nentaf با گفت‌وگوی هوش مصنوعی، دسته‌بندی بودجه، هزینه‌های واقعی، ماه جاری و برنامه‌های آینده.",
     },
     docs: {
       title: "مستندات",
@@ -455,7 +455,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
     },
     blogIndex: {
       title: "وبلاگ",
-      description: "به‌روزرسانی‌ها، راهنماها و نکته‌ها درباره Expense Budget Tracker.",
+      description: "به‌روزرسانی‌ها، راهنماها و نکته‌ها درباره Nentaf.",
       empty: "مطلب‌ها به‌زودی منتشر می‌شوند.",
     },
     blogPost: {
@@ -464,7 +464,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       relatedHeading: "ادامه مطلب",
     },
     blogCta: {
-      heading: "Expense Budget Tracker را امتحان کنید",
+      heading: "Nentaf را امتحان کنید",
       buttonLabel: "امتحان کنید",
     },
     legal: {
@@ -515,11 +515,11 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       humanWebApp: "Web 应用",
       agentTitle: "面向 AI 智能体",
       agentDescription:
-        "通过 MCP 连接你的 AI 智能体：将 Expense Budget Tracker 服务器添加到任意兼容的 MCP 客户端，它就能读取和更新你的财务数据。",
+        "通过 MCP 连接你的 AI 智能体：将 Nentaf 服务器添加到任意兼容的 MCP 客户端，它就能读取和更新你的财务数据。",
       showcaseEyebrow: "真实界面",
       showcaseTitle: "先看看预算工作区，再读功能列表",
       showcaseImageAlt:
-        "Expense Budget Tracker 界面，展示 AI 聊天、预算分类、实际支出、当前月份和未来计划。",
+        "Nentaf 界面，展示 AI 聊天、预算分类、实际支出、当前月份和未来计划。",
     },
     docs: {
       title: "文档",
@@ -527,7 +527,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
     },
     blogIndex: {
       title: "博客",
-      description: "关于 Expense Budget Tracker 的更新、教程和实践经验。",
+      description: "关于 Nentaf 的更新、教程和实践经验。",
       empty: "文章即将发布。",
     },
     blogPost: {
@@ -536,7 +536,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       relatedHeading: "继续阅读",
     },
     blogCta: {
-      heading: "试用 Expense Budget Tracker",
+      heading: "试用 Nentaf",
       buttonLabel: "立即试用",
     },
     legal: {
@@ -587,11 +587,11 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       humanWebApp: "تطبيق الويب",
       agentTitle: "لوكلاء الذكاء الاصطناعي",
       agentDescription:
-        "اربط وكيل الذكاء الاصطناعي عبر MCP: أضف خادم Expense Budget Tracker إلى أي عميل MCP متوافق، وسيتمكن من قراءة بياناتك المالية وتحديثها.",
+        "اربط وكيل الذكاء الاصطناعي عبر MCP: أضف خادم Nentaf إلى أي عميل MCP متوافق، وسيتمكن من قراءة بياناتك المالية وتحديثها.",
       showcaseEyebrow: "واجهة حقيقية",
       showcaseTitle: "شاهد مساحة عمل الميزانية قبل قراءة قائمة الميزات",
       showcaseImageAlt:
-        "واجهة Expense Budget Tracker تعرض دردشة ذكاء اصطناعي وفئات الميزانية والمصروفات الفعلية والشهر الحالي والخطط القادمة.",
+        "واجهة Nentaf تعرض دردشة ذكاء اصطناعي وفئات الميزانية والمصروفات الفعلية والشهر الحالي والخطط القادمة.",
     },
     docs: {
       title: "التوثيق",
@@ -600,7 +600,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
     },
     blogIndex: {
       title: "المدونة",
-      description: "تحديثات ودروس وأفكار عملية حول Expense Budget Tracker.",
+      description: "تحديثات ودروس وأفكار عملية حول Nentaf.",
       empty: "ستتوفر المقالات قريبًا.",
     },
     blogPost: {
@@ -609,7 +609,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       relatedHeading: "اقرأ التالي",
     },
     blogCta: {
-      heading: "جرّب Expense Budget Tracker",
+      heading: "جرّب Nentaf",
       buttonLabel: "جرّبه",
     },
     legal: {
@@ -660,11 +660,11 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       humanWebApp: "אפליקציית ווב",
       agentTitle: "לסוכני AI",
       agentDescription:
-        "חברו את סוכן ה-AI שלכם דרך MCP: הוסיפו את שרת Expense Budget Tracker לכל לקוח MCP תואם, והוא יוכל לקרוא ולעדכן את הנתונים הפיננסיים שלכם.",
+        "חברו את סוכן ה-AI שלכם דרך MCP: הוסיפו את שרת Nentaf לכל לקוח MCP תואם, והוא יוכל לקרוא ולעדכן את הנתונים הפיננסיים שלכם.",
       showcaseEyebrow: "ממשק אמיתי",
       showcaseTitle: "ראו את סביבת העבודה של התקציב לפני רשימת היכולות",
       showcaseImageAlt:
-        "ממשק Expense Budget Tracker המציג צ'אט AI, קטגוריות תקציב, הוצאות בפועל, החודש הנוכחי ותוכניות עתידיות.",
+        "ממשק Nentaf המציג צ'אט AI, קטגוריות תקציב, הוצאות בפועל, החודש הנוכחי ותוכניות עתידיות.",
     },
     docs: {
       title: "תיעוד",
@@ -673,7 +673,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
     },
     blogIndex: {
       title: "בלוג",
-      description: "עדכונים, מדריכים ותובנות על Expense Budget Tracker.",
+      description: "עדכונים, מדריכים ותובנות על Nentaf.",
       empty: "פוסטים יפורסמו בקרוב.",
     },
     blogPost: {
@@ -682,7 +682,7 @@ const SITE_MESSAGES: Readonly<Record<AppLocale, SiteMessages>> = {
       relatedHeading: "להמשך קריאה",
     },
     blogCta: {
-      heading: "נסו את Expense Budget Tracker",
+      heading: "נסו את Nentaf",
       buttonLabel: "נסו עכשיו",
     },
     legal: {

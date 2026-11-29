@@ -176,7 +176,7 @@ keywords:
 
 אם אתם כבר יודעים שבעיית התזמון היא המקום שבו התקציב מתחיל לברוח לכם מהידיים, המאמר הזה משתלב טוב עם מעבר דירה:
 
-- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://expense-budget-tracker.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [איך להשתמש בלוח תשלומים לניהול תקציב ב-2026](https://nentaf.com/he/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## קרן מעבר עובדת טוב יותר מלהעמיד פנים שזו "שונות"
 
@@ -195,7 +195,7 @@ keywords:
 
 אם תכנון של קרן ייעודית הוא החלק שאתם צריכים קודם, התחילו כאן:
 
-- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-sinking-funds/)
+- [איך לעקוב אחרי כסף שמיועד להוצאות עתידיות ב-2026](https://nentaf.com/he/blog/how-to-track-sinking-funds/)
 
 ## החזרים וחלוקת עלויות עם שותפים צריכים להישאר נפרדים
 
@@ -220,11 +220,11 @@ keywords:
 
 זה המאמר המשלים הנכון אם גם תזמון ההחזר הוא חלק מהבלגן:
 
-- [איך לעקוב אחרי הוצאות שמוחזרות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-reimbursable-expenses/)
+- [איך לעקוב אחרי הוצאות שמוחזרות ב-2026](https://nentaf.com/he/blog/how-to-track-reimbursable-expenses/)
 
 אם המעבר כולל גם שני אנשים שמנהלים כמה חשבונות, גם זה רלוונטי:
 
-- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
+- [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](https://nentaf.com/he/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## עמלות חיבור וקניות של השבוע הראשון מצטברות מהר
 
@@ -245,7 +245,7 @@ keywords:
 
 אם אתם רוצים פירוט עמוק יותר על צד החשבונות השוטפים, המאמר הזה נכנס לזה:
 
-- [איך לתקצב חשמל, מים, גז ואינטרנט ב-2026](https://expense-budget-tracker.com/he/blog/how-to-budget-for-utilities/)
+- [איך לתקצב חשמל, מים, גז ואינטרנט ב-2026](https://nentaf.com/he/blog/how-to-budget-for-utilities/)
 
 בדרך כלל יש כאן גם שכבה שנייה:
 
@@ -277,9 +277,9 @@ keywords:
 
 לא כיף. עדיין שימושי.
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים היטב כשמחפשים **אפליקציית תקציב למעבר דירה**, כי מעבר נוגע בכמה שכבות בבת אחת:
+[Nentaf](https://nentaf.com/he/) מתאים היטב כשמחפשים **אפליקציית תקציב למעבר דירה**, כי מעבר נוגע בכמה שכבות בבת אחת:
 
 - טבלת התקציב החודשית להשוואה בין מתוכנן לבין ההוצאה בפועל
 - מעקב אחר יתרות כדי לראות איזה חשבון יספוג את החיוב הבא
@@ -289,7 +289,7 @@ keywords:
 
 זו בדיוק הסיטואציה שבה תקציב מתפרק אם הקטגוריות יושבות במקום אחד, היתרות במקום אחר, ורשימת המעבר חיה באפליקציית ההערות.
 
-בתוך Expense Budget Tracker, אני הייתי שומר את תהליך העבודה פשוט:
+בתוך Nentaf, אני הייתי שומר את תהליך העבודה פשוט:
 
 1. ליצור קבוצת קטגוריות זמנית למעבר או קרן מעבר
 2. לפצל את עלויות המעבר לחיפוש, יציאה, שבוע מעבר והתארגנות

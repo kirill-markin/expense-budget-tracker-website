@@ -140,7 +140,7 @@ keywords:
 
 وإذا كان تنظيف الكشوف هو الجزء المرهق حاليًا، فابدأ من هنا أيضًا:
 
-- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://expense-budget-tracker.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [كيف تستورد الكشوف البنكية إلى متتبع مصروفات في 2026](https://nentaf.com/ar/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 ## يصبح سداد الديون أصعب عندما تبقى الأشهر القادمة فارغة
 
@@ -161,7 +161,7 @@ keywords:
 
 وهذا يهم أكثر إذا كان دخلك غير منتظم. وإذا كانت هذه أيضًا جزءًا من مشكلتك، فالمقال المرافق الأنسب هو:
 
-- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://expense-budget-tracker.com/ar/blog/how-to-budget-with-irregular-income/)
+- [كيف تضع ميزانية مع دخل غير منتظم في 2026](https://nentaf.com/ar/blog/how-to-budget-with-irregular-income/)
 
 ## يجب أن يجيب تطبيق الميزانية المخصص لسداد الديون عن بضعة أسئلة مملة بوضوح
 
@@ -179,9 +179,9 @@ keywords:
 
 أريد نظامًا يتصرف مثل دفتر أستاذ صادق ومعه سطح تخطيط ملحق.
 
-## لماذا يناسب Expense Budget Tracker هذا أفضل من معظم تطبيقات الميزانية الاستهلاكية
+## لماذا يناسب Nentaf هذا أفضل من معظم تطبيقات الميزانية الاستهلاكية
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ar/) مناسب جيدًا لـ **كيف تتابع سداد ديون بطاقات الائتمان** لأن المنتج يملك بالفعل القطع التي يحتاجها هذا الأسلوب:
+[Nentaf](https://nentaf.com/ar/) مناسب جيدًا لـ **كيف تتابع سداد ديون بطاقات الائتمان** لأن المنتج يملك بالفعل القطع التي يحتاجها هذا الأسلوب:
 
 - أرصدة جارية لكل حساب
 - تخطيط ميزانية شهري عبر الشهر الحالي والأشهر القادمة
@@ -205,9 +205,9 @@ keywords:
 
 إذا كان هذا ما تريده، فابدأ من هنا:
 
-- [افتح Expense Budget Tracker](https://expense-budget-tracker.com/ar/)
-- [اقرأ دليل الاستضافة الذاتية](https://expense-budget-tracker.com/ar/docs/self-hosting/)
-- [اقرأ توثيق API](https://expense-budget-tracker.com/ar/docs/api/)
+- [افتح Nentaf](https://nentaf.com/ar/)
+- [اقرأ دليل الاستضافة الذاتية](https://nentaf.com/ar/docs/self-hosting/)
+- [اقرأ توثيق API](https://nentaf.com/ar/docs/api/)
 - [اعرض الشيفرة المصدرية على GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 يمكن أن تنجح طريقة كرة الثلج أو الانهيار كلتاهما.

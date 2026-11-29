@@ -1,6 +1,6 @@
 ---
 title: "Alternativa a Actual Budget en 2026: multidivisa, IA y acceso SQL"
-description: "Compara la presupuestación local por sobres de Actual con el libro mayor en monedas nativas, los espacios compartidos, MCP y el acceso SQL por HTTP de Expense Budget Tracker."
+description: "Compara la presupuestación local por sobres de Actual con el libro mayor en monedas nativas, los espacios compartidos, MCP y el acceso SQL por HTTP de Nentaf."
 date: "2026-08-27"
 image: "/blog/actual-budget-alternative.jpg"
 keywords:
@@ -16,7 +16,7 @@ Actual Budget permite marcar una cuenta como EUR, USD o GBP, pero sigue calculan
 
 Eso no convierte a Actual en una mala app de presupuesto. Para un hogar que opera en una sola moneda y busca presupuestación por sobres, acceso sin conexión, buenas importaciones y conexiones bancarias opcionales, puede ser la mejor elección.
 
-La necesidad de una **alternativa a Actual Budget en 2026** aparece cuando el modelo de datos deja de encajar: necesitas conciliar por separado varias monedas nativas, dos personas requieren acceso explícito a un espacio de trabajo o un agente remoto —o un servicio que no use Node— necesita acceso por HTTP. [Expense Budget Tracker](/features/) está pensado para esos casos. A cambio, prescinde de algunas comodidades de Actual, como la importación integrada de archivos financieros y la sincronización con cuentas bancarias conectadas.
+La necesidad de una **alternativa a Actual Budget en 2026** aparece cuando el modelo de datos deja de encajar: necesitas conciliar por separado varias monedas nativas, dos personas requieren acceso explícito a un espacio de trabajo o un agente remoto —o un servicio que no use Node— necesita acceso por HTTP. [Nentaf](/features/) está pensado para esos casos. A cambio, prescinde de algunas comodidades de Actual, como la importación integrada de archivos financieros y la sincronización con cuentas bancarias conectadas.
 
 Ninguno sustituye al otro sin cambiar la forma de trabajar.
 
@@ -26,11 +26,11 @@ Ninguno sustituye al otro sin cambiar la forma de trabajar.
 
 Quédate con Actual si organizas tu dinero mediante sobres, te importa tener una copia local en cada dispositivo o dependes de sus importaciones, conexiones bancarias, reglas, transacciones programadas, informes o cifrado de extremo a extremo opcional.
 
-Prueba Expense Budget Tracker si necesitas registros en varias monedas nativas, un espacio de trabajo compartido basado en SQL, MCP alojado o una API HTTP directa. Ten presente su principal limitación: no ofrece conexión bancaria. Debes introducir las transacciones o pedir expresamente a un agente que procese un extracto o archivo. Incluso entonces, una persona debe comprobar las escrituras del agente, las dos partes de cada transferencia y los saldos resultantes.
+Prueba Nentaf si necesitas registros en varias monedas nativas, un espacio de trabajo compartido basado en SQL, MCP alojado o una API HTTP directa. Ten presente su principal limitación: no ofrece conexión bancaria. Debes introducir las transacciones o pedir expresamente a un agente que procese un extracto o archivo. Incluso entonces, una persona debe comprobar las escrituras del agente, las dos partes de cada transferencia y los saldos resultantes.
 
-## Actual Budget y Expense Budget Tracker, cara a cara
+## Actual Budget y Nentaf, cara a cara
 
-| Requisito | Actual Budget | Expense Budget Tracker |
+| Requisito | Actual Budget | Nentaf |
 | --- | --- | --- |
 | Método presupuestario | Presupuestación local-first por sobres de forma predeterminada, con un presupuesto de seguimiento opcional | Cuadrícula mensual que compara lo planificado con lo real, basada en un libro mayor y un historial de cambios del presupuesto |
 | Arquitectura de datos | Cada dispositivo conserva una copia del presupuesto; el servidor de Actual que elijas añade sincronización y funciones de servidor | Servicio alojado o app web autoalojada con Postgres y Row-Level Security por espacio de trabajo |
@@ -67,7 +67,7 @@ La solución oficial de Actual explica con franqueza lo que hace. Creas reglas p
 
 Puede bastar para algunas compras ocasionales en el extranjero. Resulta mucho más incómodo cuando un hogar cobra habitualmente en EUR, ahorra en USD, paga con una tarjeta en GBP y necesita conciliar cada cuenta en su propia moneda.
 
-Expense Budget Tracker conserva el importe y la moneda originales en cada movimiento del libro mayor. Los tipos diarios de ECB, CBR y NBS convierten los movimientos a la moneda de informe del espacio de trabajo al consultar los datos. La transacción almacenada no se sustituye por un importe convertido de antemano. Las transferencias entre cuentas propias se modelan como movimientos propios del libro mayor, también cuando intervienen monedas distintas.
+Nentaf conserva el importe y la moneda originales en cada movimiento del libro mayor. Los tipos diarios de ECB, CBR y NBS convierten los movimientos a la moneda de informe del espacio de trabajo al consultar los datos. La transacción almacenada no se sustituye por un importe convertido de antemano. Las transferencias entre cuentas propias se modelan como movimientos propios del libro mayor, también cuando intervienen monedas distintas.
 
 Así puedes hacer tres comprobaciones útiles:
 
@@ -85,18 +85,18 @@ La CLI oficial ofrece otra vía útil. Permite trabajar con cuentas, transaccion
 
 Ambas interfaces sirven para automatizar con Node una instalación de Actual existente. Lo que no ofrecen es un endpoint HTTP genérico.
 
-Expense Budget Tracker expone dos interfaces remotas:
+Nentaf expone dos interfaces remotas:
 
 - El [conector MCP alojado](/docs/mcp-connector/) utiliza Streamable HTTP y OAuth en el navegador. El permiso `expenses:read` permite descubrir espacios de trabajo, inspeccionar el esquema y ejecutar consultas de solo lectura. Las modificaciones exigen el permiso independiente `expenses:write`.
 - La [SQL Agent API](/docs/api/) utiliza una ApiKey de larga duración. Un script puede enumerar y seleccionar espacios de trabajo, inspeccionar el esquema permitido, ejecutar una consulta de lectura restringida o enviar por HTTP una única instrucción `INSERT`, `UPDATE` o `DELETE` aprobada. Row-Level Security sigue aplicándose al espacio de trabajo seleccionado.
 
-Elige la API de Actual si quieres automatizar Actual con Node. Elige Expense Budget Tracker si necesitas MCP remoto o acceso HTTP directo desde scripts y servicios escritos en cualquier lenguaje.
+Elige la API de Actual si quieres automatizar Actual con Node. Elige Nentaf si necesitas MCP remoto o acceso HTTP directo desde scripts y servicios escritos en cualquier lenguaje.
 
 ## Una conexión bancaria no equivale a importar con un agente
 
 Actual permite importar movimientos desde cuentas bancarias conectadas mediante proveedores configurados. No es una fuente que se actualice continuamente: la [guía de sincronización bancaria](https://actualbudget.org/docs/advanced/bank-sync/) actual indica que debes iniciar la sincronización desde una cuenta o desde la vista All Accounts. Aun así, la conexión evita descargar y entregar un extracto cada vez que quieres actualizar los datos.
 
-Expense Budget Tracker no tiene conexión bancaria. Su chat con IA, el conector MCP y la Agent API pueden ayudarte a procesar extractos, pero solo después de que tú inicies el trabajo. Proporcionas un CSV, PDF, captura de pantalla o extracto; el agente inspecciona el esquema y los datos existentes; después propone o escribe movimientos en el libro mayor con el acceso que hayas autorizado.
+Nentaf no tiene conexión bancaria. Su chat con IA, el conector MCP y la Agent API pueden ayudarte a procesar extractos, pero solo después de que tú inicies el trabajo. Proporcionas un CSV, PDF, captura de pantalla o extracto; el agente inspecciona el esquema y los datos existentes; después propone o escribe movimientos en el libro mayor con el acceso que hayas autorizado.
 
 Este sistema te permite controlar la fuente y el intervalo de fechas, pero deja la conciliación en tus manos. Después de cualquier escritura, comprueba el número de transacciones, las fechas, los signos, las monedas, las categorías, las dos partes de cada transferencia y los saldos de cierre. Un analizador de extractos puede generar movimientos que parecen correctos y, aun así, equivocarse.
 
@@ -106,15 +106,15 @@ La [guía para importar extractos bancarios](/blog/how-to-import-bank-statements
 
 Actual sincroniza un archivo de presupuesto entre dispositivos. Su [documentación multiusuario](https://actualbudget.org/docs/getting-started/sync/#multi-user-support) actual indica que dos personas pueden editar el mismo archivo, pero recomienda evitar el uso simultáneo porque los cambios incompatibles pueden causar problemas. Se puede compartir, pero el archivo de presupuesto sigue siendo la unidad de colaboración.
 
-En Expense Budget Tracker, el espacio de trabajo define el límite. Los usuarios se incorporan a un espacio compartido y Row-Level Security de Postgres mantiene sus datos separados de los demás espacios. Resulta útil cuando las finanzas personales y las del hogar necesitan un control de acceso explícito, en lugar de depender de un archivo compartido.
+En Nentaf, el espacio de trabajo define el límite. Los usuarios se incorporan a un espacio compartido y Row-Level Security de Postgres mantiene sus datos separados de los demás espacios. Resulta útil cuando las finanzas personales y las del hogar necesitan un control de acceso explícito, en lugar de depender de un archivo compartido.
 
-El autoalojamiento tampoco resuelve por sí solo la elección. Actual es local-first; el servidor amplía ese modelo con sincronización, acceso desde el navegador y el móvil, conexiones bancarias y acceso programático. Expense Budget Tracker es una app web construida sobre una base de datos Postgres central. Su [guía de autoalojamiento](/docs/self-hosting/) utiliza Docker Compose para los servicios de la aplicación, el worker de tipos de cambio y la base de datos.
+El autoalojamiento tampoco resuelve por sí solo la elección. Actual es local-first; el servidor amplía ese modelo con sincronización, acceso desde el navegador y el móvil, conexiones bancarias y acceso programático. Nentaf es una app web construida sobre una base de datos Postgres central. Su [guía de autoalojamiento](/docs/self-hosting/) utiliza Docker Compose para los servicios de la aplicación, el worker de tipos de cambio y la base de datos.
 
-El coste operativo es distinto. Con Expense Budget Tracker, te haces cargo de las copias de seguridad de la base de datos, las credenciales, las actualizaciones y la recuperación. Si usas Actual con servidor de sincronización, también debes operarlo y hacer copias de seguridad, aunque cada dispositivo conserva además una copia local del presupuesto. Elige la arquitectura que querrías recuperar durante un incidente serio, no la que suene más independiente en una página de funciones.
+El coste operativo es distinto. Con Nentaf, te haces cargo de las copias de seguridad de la base de datos, las credenciales, las actualizaciones y la recuperación. Si usas Actual con servidor de sincronización, también debes operarlo y hacer copias de seguridad, aunque cada dispositivo conserva además una copia local del presupuesto. Elige la arquitectura que querrías recuperar durante un incidente serio, no la que suene más independiente en una página de funciones.
 
 ## Cómo probar la migración con poco riesgo
 
-Expense Budget Tracker no incluye un importador directo desde Actual. Mantén Actual como fuente de verdad mientras realizas una pequeña prueba en paralelo. Se trata de encontrar las discrepancias antes de que se propaguen por años de historial.
+Nentaf no incluye un importador directo desde Actual. Mantén Actual como fuente de verdad mientras realizas una pequeña prueba en paralelo. Se trata de encontrar las discrepancias antes de que se propaguen por años de historial.
 
 ### 1. Haz una copia de seguridad de Actual e inventaría lo que perderías
 
@@ -128,7 +128,7 @@ Escoge una cuenta representativa y un mes con un extracto definitivo. Si incluye
 
 Crea fuera de ambos sistemas una pequeña tabla de correspondencias:
 
-| Datos de Actual | Destino en Expense Budget Tracker | Decisión que debes registrar |
+| Datos de Actual | Destino en Nentaf | Decisión que debes registrar |
 | --- | --- | --- |
 | Cuenta | Cuenta del libro mayor | ID estable, moneda nativa y punto de partida |
 | Categoría | Categoría del libro mayor | Mismo nombre o una sustitución documentada |
@@ -179,7 +179,7 @@ Elige Actual Budget si buscas:
 - cifrado de extremo a extremo opcional para los datos sincronizados del presupuesto
 - automatización mediante un paquete Node o una CLI conectada a un servidor de Actual
 
-Elige Expense Budget Tracker si necesitas:
+Elige Nentaf si necesitas:
 
 - movimientos del libro mayor en sus monedas nativas, con conversión al generar informes
 - transferencias como movimientos propios y saldos de cuenta derivados del libro mayor
@@ -188,6 +188,6 @@ Elige Expense Budget Tracker si necesitas:
 - acceso SQL directo por HTTP para agentes, scripts y servicios
 - servicio alojado o autoalojamiento con Docker y Postgres
 
-Para el primer grupo, Actual cumple la función adecuada. Para el segundo, [abre Expense Budget Tracker](https://app.expense-budget-tracker.com/) junto a Actual y prueba un mes cerrado. Conserva intacto el sistema anterior hasta que cuadren tanto las cifras como la rutina.
+Para el primer grupo, Actual cumple la función adecuada. Para el segundo, [abre Nentaf](https://app.nentaf.com/) junto a Actual y prueba un mes cerrado. Conserva intacto el sistema anterior hasta que cuadren tanto las cifras como la rutina.
 
 Si quieres comparar más opciones, la [guía de alternativas a YNAB](/blog/ynab-alternative/) analiza la presupuestación guiada frente al control del sistema. La [guía de alternativas a Quicken](/blog/quicken-alternative/) aborda una migración más amplia desde una herramienta de finanzas de escritorio, con más flujos de trabajo que conservar.

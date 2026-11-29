@@ -106,8 +106,8 @@ keywords:
 
 Такой подход особенно хорошо работает вместе с этими статьями:
 
-- [Как отслеживать накопительные фонды в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-sinking-funds/)
-- [Как использовать календарь платежей для бюджета в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Как отслеживать накопительные фонды в 2026 году](https://nentaf.com/ru/blog/how-to-track-sinking-funds/)
+- [Как использовать календарь платежей для бюджета в 2026 году](https://nentaf.com/ru/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 Первая отвечает за логику накопления. Вторая помогает не обнаружить срок оплаты в момент, когда деньги лежат не на том счете.
 
@@ -135,8 +135,8 @@ keywords:
 
 Для более широкой части про владение жильем хорошо подходят еще эти материалы:
 
-- [Как заложить страхование жилья в бюджет в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-for-homeowners-insurance/)
-- [Как заложить обслуживание дома в бюджет в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-for-home-maintenance/)
+- [Как заложить страхование жилья в бюджет в 2026 году](https://nentaf.com/ru/blog/how-to-budget-for-homeowners-insurance/)
+- [Как заложить обслуживание дома в бюджет в 2026 году](https://nentaf.com/ru/blog/how-to-budget-for-home-maintenance/)
 
 ## Читайте уведомление до того, как поменяется платеж
 
@@ -165,7 +165,7 @@ keywords:
 
 Последняя проблема со сроками движения денег особенно важна, если вы распределяете годовые счета между текущим и накопительным счетом. Если тут уже начинается путаница, полезно перейти к этой статье:
 
-- [Как вести бюджет с несколькими банковскими счетами в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-budget-with-multiple-bank-accounts/)
+- [Как вести бюджет с несколькими банковскими счетами в 2026 году](https://nentaf.com/ru/blog/how-to-budget-with-multiple-bank-accounts/)
 
 ## Не смешивайте налог на недвижимость с резервным фондом
 
@@ -185,11 +185,11 @@ keywords:
 
 Если эта граница уже размыта, полезна вот эта статья:
 
-- [Как отслеживать резервный фонд в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-track-your-emergency-fund/)
+- [Как отслеживать резервный фонд в 2026 году](https://nentaf.com/ru/blog/how-to-track-your-emergency-fund/)
 
-## Где здесь помогает Expense Budget Tracker
+## Где здесь помогает Nentaf
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/ru/features/) хорошо вписывается в такой процесс, потому что налог на недвижимость - это не один платеж. Это и целевая категория бюджета, и вопрос остатков на счетах, и иногда задача координации между несколькими взрослыми в одном доме.
+[Nentaf](https://nentaf.com/ru/features/) хорошо вписывается в такой процесс, потому что налог на недвижимость - это не один платеж. Это и целевая категория бюджета, и вопрос остатков на счетах, и иногда задача координации между несколькими взрослыми в одном доме.
 
 Что здесь реально полезно:
 
@@ -203,7 +203,7 @@ keywords:
 
 Если вы собираете весь годовой бюджет, а не только одну категорию, вам пригодится и эта статья:
 
-- [Как составить годовой бюджет в 2026 году](https://expense-budget-tracker.com/ru/blog/how-to-make-an-annual-budget/)
+- [Как составить годовой бюджет в 2026 году](https://nentaf.com/ru/blog/how-to-make-an-annual-budget/)
 
 ## Какой вариант я бы использовал сам
 

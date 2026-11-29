@@ -243,9 +243,9 @@ keywords:
 
 这对目的地婚礼、海外礼服订单，以及任何跨境分摊旅行或供应商费用的安排都很重要。
 
-## Expense Budget Tracker 适合放在哪一环
+## Nentaf 适合放在哪一环
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/features/) 很适合这个工作流，因为婚礼预算说到底，大多是一个可见性问题：
+[Nentaf](https://nentaf.com/features/) 很适合这个工作流，因为婚礼预算说到底，大多是一个可见性问题：
 
 - 当不止一个人需要看同一份计划时，可以用共享工作区和邀请
 - 为每个婚礼分类建立计划对比实际的预算网格

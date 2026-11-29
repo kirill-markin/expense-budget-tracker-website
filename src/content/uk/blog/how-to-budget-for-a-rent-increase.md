@@ -94,7 +94,7 @@ keywords:
 
 Якщо потрібно детально розкласти саме сторону переїзду, ось окремий матеріал:
 
-- [Як закласти в бюджет витрати на переїзд у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-budget-for-moving-expenses/)
+- [Як закласти в бюджет витрати на переїзд у 2026 році](https://nentaf.com/uk/blog/how-to-budget-for-moving-expenses/)
 
 Суть проста: не порівнюйте щомісячне підвищення оренди з уявним безкоштовним переїздом.
 
@@ -120,8 +120,8 @@ keywords:
 
 Якщо хочете швидко побачити, чи житло вже з’їдає решту бюджету, тут допоможуть суміжні матеріали:
 
-- [Як застосовувати правило бюджету 50/30/20 у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-use-the-50-30-20-budget-rule/)
-- [Як вийти на місяць уперед у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-get-a-month-ahead/)
+- [Як застосовувати правило бюджету 50/30/20 у 2026 році](https://nentaf.com/uk/blog/how-to-use-the-50-30-20-budget-rule/)
+- [Як вийти на місяць уперед у 2026 році](https://nentaf.com/uk/blog/how-to-get-a-month-ahead/)
 
 ## Перебудовуйте місяць ось у такому порядку
 
@@ -190,7 +190,7 @@ keywords:
 
 Саме тому я б поєднав переписування оренди ще й ось із цим:
 
-- [Як користуватися календарем платежів для бюджету у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
+- [Як користуватися календарем платежів для бюджету у 2026 році](https://nentaf.com/uk/blog/how-to-use-a-bill-calendar-for-budgeting/)
 
 ## Найгірша помилка - урізати стабільні категорії, які справді тримали бюджет
 
@@ -214,7 +214,7 @@ keywords:
 
 Якщо вам усе ж потрібна тимчасово жорсткіша версія місяця, використайте свідомий режим урізаного бюджету:
 
-- [Як скласти бюджет виживання у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-make-a-bare-bones-budget/)
+- [Як скласти бюджет виживання у 2026 році](https://nentaf.com/uk/blog/how-to-make-a-bare-bones-budget/)
 
 ## Усе стає простішим, коли зміна оренди видима в тій самій системі, що й баланси та перекази
 
@@ -230,7 +230,7 @@ keywords:
 
 Для **бюджету на продовження оренди** це погана конфігурація.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/uk/) добре підходить для такого сценарію, бо зміна оренди не мусить лишатися теоретичною:
+[Nentaf](https://nentaf.com/uk/) добре підходить для такого сценарію, бо зміна оренди не мусить лишатися теоретичною:
 
 - ви оновлюєте категорію житла в бюджеті
 - порівнюєте план і факт після першого місяця з новою орендою
@@ -241,7 +241,7 @@ keywords:
 
 Якщо важлива ще й побутова сторона, ось суміжний матеріал:
 
-- [Як ділити оренду й комуналку з сусідами по квартирі у 2026 році](https://expense-budget-tracker.com/uk/blog/how-to-split-rent-and-utilities-with-roommates/)
+- [Як ділити оренду й комуналку з сусідами по квартирі у 2026 році](https://nentaf.com/uk/blog/how-to-split-rent-and-utilities-with-roommates/)
 
 ## Простий сценарій на місяць перед новою орендою
 
@@ -274,9 +274,9 @@ keywords:
 
 Якщо хочете перебудувати **бюджет при зростанні витрат на житло** без прибирання в таблицях, почніть тут:
 
-- [Відкрити Expense Budget Tracker](https://expense-budget-tracker.com/uk/)
-- [Переглянути можливості](https://expense-budget-tracker.com/uk/features/)
-- [Відкрити застосунок](https://app.expense-budget-tracker.com/)
-- [Прочитати інструкцію для агентів](https://expense-budget-tracker.com/uk/docs/agent-setup/)
+- [Відкрити Nentaf](https://nentaf.com/uk/)
+- [Переглянути можливості](https://nentaf.com/uk/features/)
+- [Відкрити застосунок](https://app.nentaf.com/)
+- [Прочитати інструкцію для агентів](https://nentaf.com/uk/docs/agent-setup/)
 
 Найкращий час виправити наслідки підвищення оренди - ще до того, як новий договір почне пояснювати вам цей урок мовою залишку на поточному рахунку.

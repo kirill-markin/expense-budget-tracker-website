@@ -138,7 +138,7 @@ keywords:
 
 אם העסקאות מפוזרות על פני כמה חשבונות או כרטיסים, ייבוא דפי חשבון קודם יכול לחסוך זמן:
 
-- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://expense-budget-tracker.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
+- [איך לייבא דפי חשבון בנק למנהל הוצאות ב-2026](https://nentaf.com/he/blog/how-to-import-bank-statements-into-an-expense-tracker/)
 
 המטרה היא לא גיליון מושלם. המטרה היא מספר אמין.
 
@@ -205,7 +205,7 @@ keywords:
 
 אם מבנה קרן החירום הוא כבר חלק מהבעיה, המאמר המשלים הזה רלוונטי:
 
-- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://expense-budget-tracker.com/he/blog/how-to-track-your-emergency-fund/)
+- [איך לעקוב אחרי קרן החירום שלכם ב-2026](https://nentaf.com/he/blog/how-to-track-your-emergency-fund/)
 
 המטרה היא לא לפתוח עשרה חשבונות חיסכון שונים. המטרה היא להפסיק להעמיד פנים שכל הוצאה לא צפויה שייכת לאותה ערימה.
 
@@ -226,7 +226,7 @@ keywords:
 
 אם הבעיה הרחבה יותר היא שקיפות כספית בין בני זוג, זה יעזור:
 
-- [אפליקציית התקציב הטובה ביותר לזוגות ב-2026](https://expense-budget-tracker.com/he/blog/best-budget-app-for-couples/)
+- [אפליקציית התקציב הטובה ביותר לזוגות ב-2026](https://nentaf.com/he/blog/best-budget-app-for-couples/)
 
 ## הפסיקו להחביא הוצאות על חיות מחמד תחת "שונות"
 
@@ -244,7 +244,7 @@ keywords:
 
 זה אותו רעיון שעוזר לשמור גם על שאר התקציב קריא:
 
-- [איך לנהל תקציב אישי עם קטגוריות הוצאה ב-2026](https://expense-budget-tracker.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
+- [איך לנהל תקציב אישי עם קטגוריות הוצאה ב-2026](https://nentaf.com/he/blog/how-to-manage-personal-budget-with-expense-categories/)
 
 ## תהליך חודשי פשוט לתקציב חיית מחמד
 
@@ -274,9 +274,9 @@ keywords:
 
 ברגע שמתכננים את השינוי הזה, התקציב נעשה רגוע יותר.
 
-## למה Expense Budget Tracker מתאים לתהליך העבודה הזה
+## למה Nentaf מתאים לתהליך העבודה הזה
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/he/) מתאים במיוחד למי שמחפשים **איך לתקצב הוצאות על חיות מחמד**, כי הוא תומך בחלקים המשעממים שבאמת חשובים כאן:
+[Nentaf](https://nentaf.com/he/) מתאים במיוחד למי שמחפשים **איך לתקצב הוצאות על חיות מחמד**, כי הוא תומך בחלקים המשעממים שבאמת חשובים כאן:
 
 - ייבוא של עסקאות אמיתיות מדפי חשבון בנק
 - סיווג עקבי של הוצאות על חיות מחמד במקום לבנות מחדש את הרשימה כל חודש

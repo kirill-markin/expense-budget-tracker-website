@@ -318,9 +318,9 @@ If withholding looks too high or too low across the year, use the official [IRS 
 
 Commission payment rights are a separate question from withholding. The [U.S. Department of Labor's commissions overview](https://www.dol.gov/general/topic/wages/commissions) describes a commission as a payment based on the amount of sales and says the FLSA itself does not require commission payments. The compensation plan, employer records, other federal rules, and state law can still matter. Use the appropriate source for the specific question instead of treating a budget formula as a legal conclusion.
 
-## Where Expense Budget Tracker fits
+## Where Nentaf fits
 
-[Expense Budget Tracker](/features/) can hold the household side of commission budgeting without pretending to be a commission or payroll system:
+[Nentaf](/features/) can hold the household side of commission budgeting without pretending to be a commission or payroll system:
 
 - enter cleared income and expenses manually
 - set monthly planned income and expense values, then compare them with actuals

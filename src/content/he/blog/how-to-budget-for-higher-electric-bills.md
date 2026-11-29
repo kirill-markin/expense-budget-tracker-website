@@ -241,9 +241,9 @@ image: "/blog/how-to-budget-for-higher-electric-bills.png"
 
 אם התשלום על החשבון ממשיך לצאת מכמה חשבונות בנק, או שאדם אחד משלם את החשמל ואחר מטפל בשכר הדירה ובמצרכים, [איך לנהל תקציב עם כמה חשבונות בנק ב-2026](/he/blog/how-to-budget-with-multiple-bank-accounts/) הוא מדריך הניקוי הנכון. אם הקטגוריה ויתרות החשבונות כבר לא מתיישבות זו עם זו, קראו את [איך ליישב את התקציב עם יתרת הבנק שלכם ב-2026](/he/blog/how-to-reconcile-your-budget-with-your-bank-balance/).
 
-## איפה Expense Budget Tracker נכנס לתמונה
+## איפה Nentaf נכנס לתמונה
 
-[Expense Budget Tracker](/he/features/) עוזר כאן כי חשבון חשמל גבוה הוא כמעט אף פעם לא רק מספר אחד.
+[Nentaf](/he/features/) עוזר כאן כי חשבון חשמל גבוה הוא כמעט אף פעם לא רק מספר אחד.
 
 המשימה המעשית היא להשאיר ארבעה דברים גלויים באותו זמן:
 

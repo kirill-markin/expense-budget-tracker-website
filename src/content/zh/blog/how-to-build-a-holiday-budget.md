@@ -251,9 +251,9 @@ NerdWallet 的 2025 holiday spending report 给出的提醒最直接：2024 年�
 
 如果 1 月一开头你就有一笔清不掉的余额，问题通常更早就埋下了。是节日计划在结账那一刻就结束了，没有一路跟着钱走到账单。
 
-## Expense Budget Tracker 在这里适合做什么
+## Nentaf 在这里适合做什么
 
-[Expense Budget Tracker](/zh/features/) 很适合这套流程，因为节日支出只有放进整个月的同一份预算里，才会更容易看明白。
+[Nentaf](/zh/features/) 很适合这套流程，因为节日支出只有放进整个月的同一份预算里，才会更容易看明白。
 
 如果你想做下面这些事，它会很顺手：
 

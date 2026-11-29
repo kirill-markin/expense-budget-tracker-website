@@ -64,7 +64,7 @@ If you want a guided method inside a polished SaaS product, YNAB still makes sen
 
 If you want something more inspectable, programmable, and portable, you probably do not want "YNAB but cheaper." You want a different model.
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/) starts from that different model.
+[Nentaf](https://nentaf.com/) starts from that different model.
 
 It is an **open source budget tracker** built on Postgres, which sounds a bit technical until you realize what it changes.
 
@@ -74,7 +74,7 @@ That matters.
 
 ## This is where the open-source budget tracker path gets more interesting
 
-Expense Budget Tracker is not trying to win by looking friendlier than YNAB. It is trying to be more honest about what personal finance eventually turns into.
+Nentaf is not trying to win by looking friendlier than YNAB. It is trying to be more honest about what personal finance eventually turns into.
 
 You need transactions, obviously. But you also need balances across accounts, transfers between your own accounts that do not pretend to be spending, and a budget view that can show past actuals next to future plans without becoming a spreadsheet crime scene.
 
@@ -94,7 +94,7 @@ I think the useful version is simpler than that.
 
 Give the system a real interface.
 
-Expense Budget Tracker exposes a **budget app with SQL API** model. That means an AI agent can do work that actually counts:
+Nentaf exposes a **budget app with SQL API** model. That means an AI agent can do work that actually counts:
 
 - read your current categories first
 - import transactions from CSV, PDF, or screenshots
@@ -110,8 +110,8 @@ They are tired of systems that look modern but still push all the repetitive wor
 
 If you want the exact product surface here, these are the relevant docs:
 
-- [AI agent setup](https://expense-budget-tracker.com/docs/agent-setup/)
-- [API docs](https://expense-budget-tracker.com/docs/api/)
+- [AI agent setup](https://nentaf.com/docs/agent-setup/)
+- [API docs](https://nentaf.com/docs/api/)
 
 ## Multi-currency budgeting is usually where the pretty apps start lying
 
@@ -123,7 +123,7 @@ I see this a lot with **multi currency budgeting**.
 
 The math is not the hard part. The model is the hard part.
 
-Expense Budget Tracker stores transactions in their original currency and converts at reporting time using daily exchange rates. That is the correct order. Store the original truth first. Report later.
+Nentaf stores transactions in their original currency and converts at reporting time using daily exchange rates. That is the correct order. Store the original truth first. Report later.
 
 Once you do that, the rest gets calmer.
 
@@ -131,7 +131,7 @@ Balances stay grounded in the real accounts. Historical views stay less fake. Fu
 
 If this is your pain point, this article is the more direct companion piece:
 
-- [Multi-Currency Budgeting for Expats in 2026](https://expense-budget-tracker.com/blog/multi-currency-budgeting-for-expats/)
+- [Multi-Currency Budgeting for Expats in 2026](https://nentaf.com/blog/multi-currency-budgeting-for-expats/)
 
 ## Self-hosted budget app matters even if you do not self-host on day one
 
@@ -143,7 +143,7 @@ Either they want to know the product can stay theirs later, or they want to know
 
 That is a reasonable instinct.
 
-With Expense Budget Tracker, you can use the hosted version and move later, or self-host from the start with Docker and Postgres. The point is not that everyone should self-host immediately. The point is that the option changes the power dynamic.
+With Nentaf, you can use the hosted version and move later, or self-host from the start with Docker and Postgres. The point is not that everyone should self-host immediately. The point is that the option changes the power dynamic.
 
 You are not begging an app to keep behaving.
 
@@ -151,7 +151,7 @@ You are using software that can still belong to you.
 
 If you want the technical path, it is here:
 
-- [Self-hosting guide](https://expense-budget-tracker.com/docs/self-hosting/)
+- [Self-hosting guide](https://nentaf.com/docs/self-hosting/)
 
 ## So what is the best YNAB alternative in 2026?
 
@@ -159,12 +159,12 @@ If your top priority is the smoothest consumer budgeting experience with the lea
 
 If your priority is ownership, better automation, self-hosting, SQL access, and a finance model that stays sane when life gets less tidy, then an **open source budget tracker** is the more interesting answer.
 
-That is where [Expense Budget Tracker](https://expense-budget-tracker.com/) fits.
+That is where [Nentaf](https://nentaf.com/) fits.
 
 I would put it this way:
 
 - YNAB is stronger as a guided budgeting product
-- Expense Budget Tracker is stronger as a finance system you can inspect, automate, and control
+- Nentaf is stronger as a finance system you can inspect, automate, and control
 
 That is not the same audience.
 
@@ -174,9 +174,9 @@ But it is exactly the audience that tends to search for a **YNAB alternative** a
 
 If you are actively looking for a **YNAB alternative in 2026**, start here:
 
-- [Open Expense Budget Tracker](https://expense-budget-tracker.com/)
-- [Read the self-hosting guide](https://expense-budget-tracker.com/docs/self-hosting/)
-- [Read the API docs](https://expense-budget-tracker.com/docs/api/)
+- [Open Nentaf](https://nentaf.com/)
+- [Read the self-hosting guide](https://nentaf.com/docs/self-hosting/)
+- [Read the API docs](https://nentaf.com/docs/api/)
 - [View the source on GitHub](https://github.com/kirill-markin/expense-budget-tracker)
 
 YNAB is not the villain here.

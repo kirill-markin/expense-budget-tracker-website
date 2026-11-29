@@ -236,7 +236,7 @@ Por eso también el fondo de emergencia tiene que conectarse con el resto del pr
 
 ## Mantén la cifra unida a un presupuesto real
 
-[Expense Budget Tracker](/es/) resulta útil aquí por una razón práctica: mantiene la meta del fondo de emergencia unida al presupuesto real.
+[Nentaf](/es/) resulta útil aquí por una razón práctica: mantiene la meta del fondo de emergencia unida al presupuesto real.
 
 Eso significa que puedes:
 
@@ -262,4 +262,4 @@ Para muchos hogares, la respuesta práctica es:
 
 Esa es una respuesta mucho más útil a **cuánto fondo de emergencia debería tener** que una cifra de ahorro al azar sin contexto detrás.
 
-Si quieres gestionar esa meta dentro de un presupuesto real en vez de dejarla en una promesa vaga de ahorro, [Expense Budget Tracker](/es/) te da una estructura práctica: puedes seguir tus gastos imprescindibles, separar el efectivo de emergencia real del ahorro para gastos previstos y ver cuántos meses de protección tienes de verdad.
+Si quieres gestionar esa meta dentro de un presupuesto real en vez de dejarla en una promesa vaga de ahorro, [Nentaf](/es/) te da una estructura práctica: puedes seguir tus gastos imprescindibles, separar el efectivo de emergencia real del ahorro para gastos previstos y ver cuántos meses de protección tienes de verdad.

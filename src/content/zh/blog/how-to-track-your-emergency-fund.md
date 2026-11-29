@@ -72,7 +72,7 @@ keywords:
 
 如果这里正是你预算最容易变乱的地方，这篇配套文章会更深入：
 
-- [2026 年如何追踪专项预留金](https://expense-budget-tracker.com/zh/blog/how-to-track-sinking-funds/)
+- [2026 年如何追踪专项预留金](https://nentaf.com/zh/blog/how-to-track-sinking-funds/)
 
 ## 信用卡浮账会让安全感数字变得好看却不真实
 
@@ -187,9 +187,9 @@ Bankrate 在 2026 年的报道显示，只有 46% 的美国人拥有足够覆盖
 
 这比盯着一个抽象的储蓄总额发呆，并希望它看起来足够“成熟”，要好得多。
 
-## 为什么 Expense Budget Tracker 比普通储蓄小组件更适合这件事
+## 为什么 Nentaf 比普通储蓄小组件更适合这件事
 
-[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 很适合处理**如何追踪紧急备用金**，因为它把这里真正相关的部分都放在了同一个模型里：
+[Nentaf](https://nentaf.com/zh/) 很适合处理**如何追踪紧急备用金**，因为它把这里真正相关的部分都放在了同一个模型里：
 
 - 真实账户余额
 - 月度预算规划
@@ -233,7 +233,7 @@ Bankrate 在 2026 年的报道显示，只有 46% 的美国人拥有足够覆盖
 
 如果债务偿还正是让你的现金图景变乱的原因，这篇文章会更贴近你的情况：
 
-- [2026 年如何追踪信用卡还债进度](https://expense-budget-tracker.com/zh/blog/how-to-track-credit-card-debt-payoff/)
+- [2026 年如何追踪信用卡还债进度](https://nentaf.com/zh/blog/how-to-track-credit-card-debt-payoff/)
 
 ## 更好的原则
 
@@ -247,4 +247,4 @@ Bankrate 在 2026 年的报道显示，只有 46% 的美国人拥有足够覆盖
 
 多一点诚实现金。
 
-如果你想要的正是这种系统，[Expense Budget Tracker](https://expense-budget-tracker.com/zh/) 提供的就是最实用的那套结构：导入交易，把计划支出和真正的安全现金分开，让转账保持干净，再用你真正生活着的预算去衡量这笔钱。
+如果你想要的正是这种系统，[Nentaf](https://nentaf.com/zh/) 提供的就是最实用的那套结构：导入交易，把计划支出和真正的安全现金分开，让转账保持干净，再用你真正生活着的预算去衡量这笔钱。

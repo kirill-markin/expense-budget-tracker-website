@@ -1,6 +1,6 @@
 ---
 title: Uruchomienie na własnym serwerze
-description: Uruchom Expense Budget Tracker na własnym serwerze za pomocą Docker Compose i Postgres.
+description: Uruchom Nentaf na własnym serwerze za pomocą Docker Compose i Postgres.
 ---
 
 ## Wymagania
