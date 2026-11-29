@@ -1,15 +1,10 @@
 import type { MetadataRoute } from "next";
-import { join } from "path";
 import {
   getAvailableBlogIndexLocales,
   getAvailableBlogLocales,
   listBlogPosts,
+  readBlogPost,
 } from "@/lib/blog";
-import {
-  getBlogFilePath,
-  getContentSectionDirectories,
-  getDocFilePath,
-} from "@/lib/content/contentPaths";
 import {
   getAvailableDocIndexLocales,
   getAvailableDocLocales,
@@ -20,17 +15,11 @@ import { getAbsoluteUrl, getLocalizedPath } from "@/lib/i18n/routing";
 import {
   getAvailableLocalesForMarketingPage,
   getMarketingPageRoutePath,
-  getMarketingPageSourcePath,
   MARKETING_PAGE_SLUGS,
 } from "@/lib/content/readPageContent";
 import { getLanguageAlternates } from "@/lib/seo/getLanguageAlternates";
 import { checkSitemap, type SitemapEntry } from "@/lib/sitemap/checkSitemap";
-import {
-  getFileLastModified,
-  getNewestDirectoryFileLastModified,
-} from "@/lib/sitemap/getLastModified";
-
-const APP_DIR = join(process.cwd(), "src/app", "(default)");
+import { getSitemapLastModified } from "@/lib/sitemap/getLastModified";
 
 function getOptionalAlternates(
   routePath: string,
@@ -47,40 +36,12 @@ function getOptionalAlternates(
   };
 }
 
-function getNewestLocaleDirectoryFileLastModified(
-  directoryPaths: ReadonlyArray<string>
-): Date | null {
-  return directoryPaths.reduce<Date | null>((latestDate, directoryPath) => {
-    const currentDate = getNewestDirectoryFileLastModified(directoryPath);
-
-    if (currentDate === null) {
-      return latestDate;
-    }
-
-    if (latestDate === null || currentDate > latestDate) {
-      return currentDate;
-    }
-
-    return latestDate;
-  }, null);
-}
-
 export default function sitemap(): MetadataRoute.Sitemap {
   const availableBlogIndexLocales = getAvailableBlogIndexLocales();
   const availableDocIndexLocales = getAvailableDocIndexLocales();
   const blogPosts = listBlogPosts("en");
   const docs = listDocs("en");
-  const newestBlogLastModified = getNewestLocaleDirectoryFileLastModified(
-    getContentSectionDirectories("blog")
-  );
-  const blogIndexLastModified =
-    newestBlogLastModified ??
-    getFileLastModified(join(APP_DIR, "blog", "page.tsx"));
-  const docsIndexLastModified = getNewestLocaleDirectoryFileLastModified(
-    getContentSectionDirectories("docs")
-  );
-
-  if (docsIndexLastModified === null) {
+  if (availableDocIndexLocales.length === 0) {
     throw new Error("Missing docs markdown files for sitemap");
   }
 
@@ -97,7 +58,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
       return availableLocales.map((locale) => ({
         url: getAbsoluteUrl(getLocalizedPath(locale, getMarketingPageRoutePath(slug))),
-        lastModified: getFileLastModified(getMarketingPageSourcePath(slug, locale)),
         changeFrequency,
         priority,
         alternates,
@@ -109,7 +69,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...availableBlogIndexLocales.map((locale) => {
       return {
         url: getAbsoluteUrl(getLocalizedPath(locale, "/blog/")),
-        lastModified: blogIndexLastModified,
         changeFrequency: "weekly" as const,
         priority: 0.7,
         alternates: getOptionalAlternates("/blog/", availableBlogIndexLocales),
@@ -117,7 +76,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
     ...availableDocIndexLocales.map((locale) => ({
       url: getAbsoluteUrl(getLocalizedPath(locale, "/docs/")),
-      lastModified: docsIndexLastModified,
       changeFrequency: "monthly" as const,
       priority: 0.7,
       alternates: getOptionalAlternates("/docs/", availableDocIndexLocales),
@@ -131,13 +89,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       availableLocales
     );
 
-    return availableLocales.map((locale) => ({
-      url: getAbsoluteUrl(getLocalizedPath(locale, `/blog/${post.slug}/`)),
-      lastModified: getFileLastModified(getBlogFilePath(post.slug, locale)),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-      alternates,
-    }));
+    return availableLocales.map((locale) => {
+      const localizedPost = readBlogPost(post.slug, locale);
+      if (localizedPost === null) {
+        throw new Error(`Missing blog content for sitemap: ${post.slug} (${locale})`);
+      }
+
+      return {
+        url: getAbsoluteUrl(getLocalizedPath(locale, `/blog/${post.slug}/`)),
+        lastModified: getSitemapLastModified(localizedPost.updated ?? localizedPost.date),
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+        alternates,
+      };
+    });
   });
 
   const docEntries: SitemapEntry[] = docs.flatMap((doc) => {
@@ -149,7 +114,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     return availableLocales.map((locale) => ({
       url: getAbsoluteUrl(getLocalizedPath(locale, `/docs/${doc.slug}/`)),
-      lastModified: getFileLastModified(getDocFilePath(doc.slug, locale)),
       changeFrequency: "monthly" as const,
       priority: 0.5,
       alternates,
