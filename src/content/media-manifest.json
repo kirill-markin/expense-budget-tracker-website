@@ -1030,6 +1030,21 @@
     "bytes": 2780715
   },
   {
+    "publicPath": "/blog/how-to-track-provisional-credit-in-your-budget.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/66e7bbcdce521be32dea322cd542b7366779f29452f8178daf7e93c6e2ff9970.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "66e7bbcdce521be32dea322cd542b7366779f29452f8178daf7e93c6e2ff9970",
+    "bytes": 245910,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/872b6b9c1cb19c062efcf843305059454ac0190be0f44f4a812f4c3232257c9b.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "872b6b9c1cb19c062efcf843305059454ac0190be0f44f4a812f4c3232257c9b",
+      "bytes": 2717334
+    }
+  },
+  {
     "publicPath": "/blog/how-to-track-refunds-in-your-budget-v2.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/81c72ab35c5c7f7e50e56481f427b5c1e306c6f5bc2cb51f221431047600dd41.png",
     "width": 1672,
