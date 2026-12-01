@@ -831,6 +831,21 @@
     "bytes": 2047400
   },
   {
+    "publicPath": "/blog/how-to-close-your-budget-at-year-end.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/ff4d5c3ec696f25f7b8a3ab4deee3d27ec7f36e1cdea604468e847fcec154c3a.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ff4d5c3ec696f25f7b8a3ab4deee3d27ec7f36e1cdea604468e847fcec154c3a",
+    "bytes": 257192,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/2667c976a181402ae96edce6794707fab52a2e4249de07807ac5e671860732e6.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "2667c976a181402ae96edce6794707fab52a2e4249de07807ac5e671860732e6",
+      "bytes": 2838358
+    }
+  },
+  {
     "publicPath": "/blog/how-to-do-a-monthly-budget-review.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/5456c0e7eefe2f80402a7a1b5bf3c6a2f5d9666edc35bf3cdba325177eb8fd80.png",
     "width": 1672,
