@@ -1,4 +1,5 @@
 import type { DebugImage, Event, EventItem, Exception, StackFrame, Transport } from "@sentry/core";
+import { redactSentryMessage } from "./sentryRedaction";
 
 export type SentryEnvironment = "preview" | "production";
 type SentryRuntime = "browser" | "nodejs";
@@ -7,7 +8,19 @@ const CLIENT_CHUNK = /^app:\/\/\/_next\/(static\/(?:immutable\/)?chunks\/[\w.-]+
 const SERVER_CHUNK = /^(?:app:\/\/\/_next\/|(?:file:\/\/)?\/(?:[^?#]*\/)?\.next\/)(server\/(?:middleware\.js|(?:app|chunks)\/[\w./()[\]~-]+\.[cm]?js))(?:[?#].*)?$/;
 const DEBUG_ID = /^[a-f\d]{8}(?:-[a-f\d]{4}){3}-[a-f\d]{12}$/i;
 const EVENT_ID = /^[a-f\d]{32}$/i;
-const BUILTIN_ERRORS = ["Error", "AggregateError", "EvalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"];
+const EXCEPTION_TYPES = [
+  "Error", "AggregateError", "EvalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError",
+  "DOMException", "ErrorEvent", "AbortError", "DataCloneError", "InvalidStateError", "NetworkError", "NotAllowedError",
+  "NotFoundError", "NotSupportedError", "OperationError", "QuotaExceededError", "SecurityError", "TimeoutError",
+  "UnhandledRejection", "UnknownError",
+];
+const CAPTURE_MECHANISMS = [
+  "internal",
+  "auto.browser.global_handlers.onerror",
+  "auto.browser.global_handlers.onunhandledrejection",
+  "auto.function.nextjs.on_request_error",
+  "auto.function.nextjs.proxy",
+];
 
 export const errorMonitoringOptions = {
   sendDefaultPii: false,
@@ -36,16 +49,23 @@ function getCodeFile(value: string | undefined, runtime: SentryRuntime): string 
   return path ? `app:///_next/${path}` : undefined;
 }
 
-function sanitizeException(exception: Exception, runtime: SentryRuntime): Exception {
+function sanitizeException(exception: Exception, runtime: SentryRuntime, eventMessage: string | undefined): Exception {
   const frames: StackFrame[] = (exception.stacktrace?.frames ?? []).flatMap((frame) => {
     const filename = getCodeFile(frame.abs_path ?? frame.filename, runtime);
     return filename ? [{ filename, lineno: frame.lineno, colno: frame.colno, in_app: frame.in_app }] : [];
   });
+  const message = (typeof exception.value === "string" && exception.value.trim()) ||
+    (typeof eventMessage === "string" && eventMessage.trim()) || "No error message";
+  const mechanism = exception.mechanism;
 
   return {
-    type: exception.type && BUILTIN_ERRORS.includes(exception.type) ? exception.type : "Error",
-    value: "Exception details redacted",
-    mechanism: { type: "generic", handled: exception.mechanism?.handled },
+    type: exception.type && EXCEPTION_TYPES.includes(exception.type) ? exception.type : "Error",
+    value: redactSentryMessage(message),
+    mechanism: {
+      type: mechanism && CAPTURE_MECHANISMS.includes(mechanism.type) ? mechanism.type : "generic",
+      handled: mechanism?.handled,
+      synthetic: mechanism?.synthetic,
+    },
     stacktrace: frames.length ? { frames } : undefined,
   };
 }
@@ -53,6 +73,13 @@ function sanitizeException(exception: Exception, runtime: SentryRuntime): Except
 function sanitizeEvent(event: Event, environment: SentryEnvironment, runtime: SentryRuntime): Event | null {
   const exceptions = event.exception?.values;
   if (!exceptions?.length) return null;
+
+  const values = exceptions.map((exception, index) =>
+    sanitizeException(exception, runtime, index === exceptions.length - 1 ? event.message : undefined)
+  );
+  const hasRetainedFrames = values.some((exception) => exception.stacktrace);
+  const hasReceivedFrames = exceptions.some((exception) => exception.stacktrace?.frames?.length);
+  const stackState = hasRetainedFrames ? "retained" : hasReceivedFrames ? "filtered" : "stackless";
 
   const images: DebugImage[] = (event.debug_meta?.images ?? []).flatMap((image) => {
     const codeFile = getCodeFile(image.code_file, runtime);
@@ -68,8 +95,8 @@ function sanitizeEvent(event: Event, environment: SentryEnvironment, runtime: Se
     level: "error",
     environment,
     release: /^[a-f\d]{40}$/.test(event.release ?? "") ? event.release : undefined,
-    tags: { runtime },
-    exception: { values: exceptions.map((exception) => sanitizeException(exception, runtime)) },
+    tags: { runtime, stack_state: stackState },
+    exception: { values },
     debug_meta: images.length ? { images } : undefined,
   };
 }
