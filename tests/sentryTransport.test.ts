@@ -186,6 +186,8 @@ test("Sentry removes credentials from exception text and keeps the failure reada
       "Redirect to /callback?[redacted] failed",
     ],
     ["token: Bearer private-token", "token: [redacted]"],
+    ["Non-Error promise rejection captured with value: token: private-token; status=401", "Non-Error promise rejection captured with value: token: [redacted]; status=401"],
+    ["Non-Error promise rejection captured with value: Parser reached an unexpected delimiter, token: bracket", "Non-Error promise rejection captured with value: Parser reached an unexpected delimiter, token: bracket"],
     ["Login rejected: auth token: Basic cHJpdmF0ZTpwYXNz; status=401", "Login rejected: auth token: [redacted]; status=401"],
     ["Login rejected: token: Basic cHJpdmF0ZTpwYXNz;status=401", "Login rejected: token: [redacted];status=401"],
     ['Login rejected: token: "Basic cHJpdmF0ZTpwYXNz"', 'Login rejected: token: "[redacted]"'],
