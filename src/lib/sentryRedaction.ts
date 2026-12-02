@@ -1,3 +1,5 @@
+export const SENTRY_REJECTION_PREFIX = "Non-Error promise rejection captured with value: ";
+
 const REDACTED = "[redacted]";
 const QUOTED_VALUE = String.raw`"(?:\\[\s\S]|[^"\\])*(?:"|$)|'(?:\\[\s\S]|[^'\\])*(?:'|$)|\x60(?:\\[\s\S]|[^\x60\\])*(?:\x60|$)`;
 const UNQUOTED_VALUE = String.raw`\S*[^\s"'\x60<>,;)}]|\S+`;
@@ -22,7 +24,7 @@ const CREDENTIAL_FIELD = new RegExp(
   String.raw`((?:(?<![a-z\d])(?:${CREDENTIAL_NAME})["'\x60]?[ \t]*[:=]|${BARE_TOKEN_FIELD})[ \t]*)(${QUOTED_VALUE}|${AUTHORIZATION_VALUE}|(?:${AUTHORIZATION_SCHEME})?(?:${UNQUOTED_VALUE}))`,
   "gi",
 );
-const NATIVE_ERROR_PREFIX = String.raw`(?:Non-Error promise rejection captured with value: )?(?:TypeError: )?`;
+const NATIVE_ERROR_PREFIX = String.raw`(?:TypeError: )?`;
 const INVALID_HEADER_VALUE = new RegExp(
   String.raw`^(${NATIVE_ERROR_PREFIX}Headers\.(?:append|set): )"[\s\S]*" is an invalid header value\.$`,
 );
@@ -93,7 +95,8 @@ function redactRequestUrl(_match: string, wrapper: string, reason: string, input
 }
 
 export function redactSentryMessage(message: string): string {
-  const redacted = message
+  const prefix = message.startsWith(SENTRY_REJECTION_PREFIX) ? SENTRY_REJECTION_PREFIX : "";
+  const redacted = message.slice(prefix.length)
     .replace(INVALID_HEADER_VALUE, `$1"${REDACTED}" is an invalid header value.`)
     .replace(REQUEST_URL, redactRequestUrl)
     .replace(URI_USER_INFO, `$1${REDACTED}@`)
@@ -102,7 +105,7 @@ export function redactSentryMessage(message: string): string {
     .replace(CREDENTIAL_FIELD, redactField)
     .replace(BEARER, `$1${REDACTED}`);
 
-  return redactUriCredentials(redacted, RELATIVE_URI_VALUE)
+  return prefix + redactUriCredentials(redacted, RELATIVE_URI_VALUE)
     .replace(URI_SUFFIX, `$1${REDACTED}`)
     .replace(JWT, REDACTED);
 }
