@@ -5,7 +5,6 @@
   "allowScripts": {
     "esbuild@0.28.2": true,
     "fsevents": false,
-    "sharp@0.35.5": true,
     "unrs-resolver@1.13.0": true
   },
   "description": "Marketing website for Expense Budget Tracker",
@@ -29,8 +28,8 @@
     "media:migrate": "tsx scripts/migrateMedia.ts"
   },
   "dependencies": {
-    "@sentry/core": "11.20.0",
-    "@sentry/nextjs": "11.20.0",
+    "@sentry/core": "11.22.0",
+    "@sentry/nextjs": "11.22.0",
     "gray-matter": "^4.0.3",
     "next": "16.4.6",
     "react": "^19.3.1",
@@ -42,20 +41,20 @@
   "devDependencies": {
     "@google-cloud/bigquery": "^9.6.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^26.6.7",
-    "@types/react": "^19.3.1",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vercel/blob": "2.9.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "16.4.6",
-    "postcss": "^8.5.33",
-    "sharp": "0.35.5",
+    "postcss": "^8.5.34",
+    "sharp": "0.35.6",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   },
   "engines": {
-    "node": "^26.13.1"
+    "node": "^26.14.0"
   },
   "overrides": {
     "next": {
