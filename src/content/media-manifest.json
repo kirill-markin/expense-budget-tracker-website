@@ -1004,6 +1004,21 @@
     "bytes": 2191527
   },
   {
+    "publicPath": "/blog/how-to-track-classroom-supply-reimbursements.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/8a9efaf82449efde67ba0e5e2e7d4db8685998e9d37faa352bb7595709ee6063.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "8a9efaf82449efde67ba0e5e2e7d4db8685998e9d37faa352bb7595709ee6063",
+    "bytes": 212708,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/8e53a1be4ebc271571115185cf1341b382191fa01208f5fb40e15cd8034783c7.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "8e53a1be4ebc271571115185cf1341b382191fa01208f5fb40e15cd8034783c7",
+      "bytes": 2582125
+    }
+  },
+  {
     "publicPath": "/blog/how-to-track-credit-card-cash-back-in-your-budget.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/3b1fb1e4beae5e92c2a3f6eb71d22d6cfd1e8a360c882390fb7d4fec5a08e837.png",
     "width": 1672,
