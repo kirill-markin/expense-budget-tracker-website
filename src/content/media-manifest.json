@@ -900,6 +900,21 @@
     "bytes": 2298447
   },
   {
+    "publicPath": "/blog/how-to-import-old-transactions-without-double-counting-starting-balance.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/34c08db58b09015af785d448e0bf5964ea24f12f12c2dc4177e1179dff68dbb3.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "34c08db58b09015af785d448e0bf5964ea24f12f12c2dc4177e1179dff68dbb3",
+    "bytes": 382824,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/2726ad19297f5bab74543bda2e6524f033171c28ac1e0cd4952b2220fe4920fd.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "2726ad19297f5bab74543bda2e6524f033171c28ac1e0cd4952b2220fe4920fd",
+      "bytes": 3390863
+    }
+  },
+  {
     "publicPath": "/blog/how-to-lower-monthly-bills.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/9f5bfbc073d18ccf7d2b8d0a9f86a50949d3752de0773c142c8b0041b8d3e5f8.png",
     "width": 1672,
