@@ -384,6 +384,21 @@
     "bytes": 322536
   },
   {
+    "publicPath": "/blog/how-to-budget-for-a-high-water-bill-after-a-leak.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f15fb1dc1dc4741286aab33183472f28ce4ef3f29c1bd7c3b9bec59c15c10f6c.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f15fb1dc1dc4741286aab33183472f28ce4ef3f29c1bd7c3b9bec59c15c10f6c",
+    "bytes": 236546,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/ad5a0b7ef37e0e2b1f6b0f53201d6a807f8e59243bb0b4aa2d7df2fc56aed94a.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ad5a0b7ef37e0e2b1f6b0f53201d6a807f8e59243bb0b4aa2d7df2fc56aed94a",
+      "bytes": 2764171
+    }
+  },
+  {
     "publicPath": "/blog/how-to-budget-for-a-hobby.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/6ce781322cad8ea65ee02e3e22e13bf16d56896751f79d8d37004bf4f524df63.png",
     "width": 1536,
