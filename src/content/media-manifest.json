@@ -790,6 +790,21 @@
     "bytes": 2356486
   },
   {
+    "publicPath": "/blog/how-to-budget-when-you-get-paid-early-for-christmas.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/409ae542336589fef857d237d20ddd3686559178b4aad1fb2b20cecb05afa0d5.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "409ae542336589fef857d237d20ddd3686559178b4aad1fb2b20cecb05afa0d5",
+    "bytes": 350800,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/b21c971bcf55b55e248351f043de951ba35d05da176abcfe4524724e0ea06a42.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "b21c971bcf55b55e248351f043de951ba35d05da176abcfe4524724e0ea06a42",
+      "bytes": 3276210
+    }
+  },
+  {
     "publicPath": "/blog/how-to-budget-with-adhd.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/5ee7622b064e1a9e29cb0c662318d19b0419e52576980b52038906a820a4fdc8.png",
     "width": 1672,
