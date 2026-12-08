@@ -463,6 +463,21 @@
     "bytes": 2445551
   },
   {
+    "publicPath": "/blog/how-to-budget-for-an-hoa-special-assessment.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/12b56e515cbd5c9b69345f09f282300c943873392648f15924ac7ad1f4288b63.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "12b56e515cbd5c9b69345f09f282300c943873392648f15924ac7ad1f4288b63",
+    "bytes": 310644,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/b4c09f0c8d7b8277a4c300ec4516ee54b6af672e31b087e01953f13689a73471.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "b4c09f0c8d7b8277a4c300ec4516ee54b6af672e31b087e01953f13689a73471",
+      "bytes": 2969555
+    }
+  },
+  {
     "publicPath": "/blog/how-to-budget-for-back-to-school.jpg",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/c4f25d4ba909c102d5cb5d7ee4fb10ebcf47197ca97f0aed24b6336082cc1f1c.jpg",
     "width": 1672,
