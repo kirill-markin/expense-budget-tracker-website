@@ -28,10 +28,10 @@
     "media:migrate": "tsx scripts/migrateMedia.ts"
   },
   "dependencies": {
-    "@sentry/core": "11.22.0",
-    "@sentry/nextjs": "11.22.0",
+    "@sentry/core": "11.24.0",
+    "@sentry/nextjs": "11.24.0",
     "gray-matter": "^4.0.3",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remark": "^15.0.1",
@@ -39,14 +39,14 @@
     "remark-html": "^16.0.1"
   },
   "devDependencies": {
-    "@google-cloud/bigquery": "^9.6.1",
+    "@google-cloud/bigquery": "^9.7.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vercel/blob": "2.9.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.1",
     "postcss": "^8.5.34",
     "sharp": "0.35.6",
     "tailwindcss": "^4.3.5",
