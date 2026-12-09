@@ -914,6 +914,21 @@
     }
   },
   {
+    "publicPath": "/blog/how-to-export-your-quicken-budget.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/b3c65a9b29344b26a6a2aac891d31cec14793d5a84b0d960fcca71942535249a.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b3c65a9b29344b26a6a2aac891d31cec14793d5a84b0d960fcca71942535249a",
+    "bytes": 263166,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/e0af3a1f9d892300fa4829e1cbb55e03ef6f08f6699f72a293f38d156b0f33df.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "e0af3a1f9d892300fa4829e1cbb55e03ef6f08f6699f72a293f38d156b0f33df",
+      "bytes": 2784243
+    }
+  },
+  {
     "publicPath": "/blog/how-to-fix-reversed-credit-card-transactions-in-a-csv-import.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/fc84f5e7e30dabf12d92c49361e9ee91189965e415a320d5f981c4999436cb65.webp",
     "width": 1536,
