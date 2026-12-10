@@ -3,11 +3,10 @@
   "framework": "nextjs",
   "routes": [
     {
-      "src": "^/(?:(?:es|ru|uk|fa|zh|ar|he|de|fr|id|it|ja|ko|pl|pt-br|tr|vi|zh-hant)/)?support/?$",
+      "src": "^/(?:(?:es|ru|uk|fa|zh|ar|he|de|fr|id|it|ja|ko|pl|pt-br|tr|vi|zh-hant)/)?support/$",
       "caseSensitive": true,
       "methods": ["POST"],
-      "status": 405,
-      "headers": { "Allow": "GET, HEAD" }
+      "dest": "/api/support-method-not-allowed/"
     },
     {
       "src": "^/(?!(?:_next|api|__markdown)(?:/|$)|(?:analytics-catalog\\.v1\\.json|llms\\.txt|robots\\.txt|sitemap\\.xml)$|.*\\.(?:svg|png|jpe?g|gif|webp|avif|tiff?|ico)$).*$",

@@ -236,9 +236,6 @@ async function requestPreviewBody(
     if (response.status === 401 || response.status === 403) {
       throw new Error(`${label} returned HTTP ${response.status}. Confirm VERCEL_PREVIEW_AUTOMATION_SECRET matches the project's Vercel automation secret.`);
     }
-    if (response.status >= 300 && response.status < 400) {
-      throw new Error(`${label} returned a redirect (HTTP ${response.status}). Verify the preview route and deployment protection.`);
-    }
     validateResponse(response, label);
   });
 }
@@ -281,12 +278,24 @@ export async function checkVercelPreviewMarkdown(): Promise<void> {
     }
     console.log(`Verified HTML and Markdown negotiation for ${route.path} and explicit Markdown at ${route.markdownPath}.`);
   }
-  for (const path of [FRENCH_SUPPORT_PATH, `${FRENCH_SUPPORT_PATH}/`]) {
+  for (const path of [FRENCH_SUPPORT_PATH, "/support"]) {
+    const canonicalPath = `${path}/`;
+    const canonicalUrl = `${origin}${canonicalPath}`;
     await requestPreviewBody(origin, secret, "POST", path, "text/html", (response, label) => {
+      if (response.status !== 308) throw new Error(`${label} returned HTTP ${response.status}. Expected 308.`);
+      const location = response.headers.get("location");
+      if (location !== canonicalPath && location !== canonicalUrl) {
+        throw new Error(`${label} expected Location ${canonicalUrl}. Received ${JSON.stringify(location)}.`);
+      }
+    });
+    console.log(`Verified POST ${path} redirects with HTTP 308 to ${canonicalPath}.`);
+
+    const body = await requestPreviewBody(origin, secret, "POST", canonicalPath, "text/html", (response, label) => {
       if (response.status !== 405) throw new Error(`${label} returned HTTP ${response.status}. Expected 405.`);
       const allow = response.headers.get("allow");
       if (allow !== "GET, HEAD") throw new Error(`${label} expected Allow: GET, HEAD. Received ${JSON.stringify(allow)}.`);
     });
-    console.log(`Verified POST ${path} returns HTTP 405 with Allow: GET, HEAD.`);
+    if (body !== "") throw new Error(`POST ${canonicalPath} expected an empty HTTP 405 response body.`);
+    console.log(`Verified POST ${canonicalPath} returns an empty HTTP 405 with Allow: GET, HEAD.`);
   }
 }
