@@ -23,6 +23,7 @@ type DeploymentStatus = {
   environment_url: string;
 };
 
+type Method = "GET" | "POST";
 type MediaType = "text/html" | "text/markdown";
 
 type Variant = {
@@ -39,6 +40,8 @@ const HTML: Variant = {
 const MARKDOWN: Variant = { accept: "text/markdown", mediaType: "text/markdown", vary: ["accept"] };
 const EXPLICIT_MARKDOWN: Variant = { accept: "text/html", mediaType: "text/markdown", vary: [] };
 
+const FRENCH_SUPPORT_PATH = "/fr/support";
+
 const ROUTES = [
   {
     path: "/",
@@ -53,6 +56,13 @@ const ROUTES = [
     html: /<h1\b[^>]*>\s*Getting Started\s*<\/h1>/i,
     markdown: /^# Getting Started\r?\n\r?\n## \S/,
     order: [MARKDOWN, HTML, MARKDOWN],
+  },
+  {
+    path: `${FRENCH_SUPPORT_PATH}/`,
+    markdownPath: `${FRENCH_SUPPORT_PATH}.md`,
+    html: /<h1\b[^>]*>\s*Assistance\s*<\/h1>/i,
+    markdown: /^# Assistance\r?\n\r?\n## \S/,
+    order: [HTML, MARKDOWN],
   },
 ] as const;
 
@@ -71,6 +81,7 @@ function requirePreviewOrigin(value: unknown): string {
 
 async function fetchTextWithRetry(
   url: string,
+  method: Method,
   headers: HeadersInit,
   label: string,
   deadline: number,
@@ -80,7 +91,7 @@ async function fetchTextWithRetry(
     const controller = new AbortController();
     const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(timeout)]);
     try {
-      const response = await fetch(url, { headers, redirect: "manual", signal }).catch(() =>
+      const response = await fetch(url, { method, headers, redirect: "manual", signal }).catch(() =>
         new Error(`${label} request failed or timed out.`)
       );
       if (response instanceof Error) return response;
@@ -115,7 +126,7 @@ async function fetchTextWithRetry(
 
 async function githubList<T>(url: string, token: string, deadline: number): Promise<readonly T[]> {
   const label = `GitHub Deployments API ${new URL(url).pathname}`;
-  const body = await fetchTextWithRetry(url, {
+  const body = await fetchTextWithRetry(url, "GET", {
     accept: "application/vnd.github+json",
     authorization: `Bearer ${token}`,
     "x-github-api-version": "2026-03-10",
@@ -209,10 +220,17 @@ export async function findVercelPreview(): Promise<void> {
   throw new Error(`Timed out waiting for ${waitingFor} for ${head}. Check the PR head's Vercel deployment and GitHub integration.`);
 }
 
-async function getPreviewBody(origin: string, secret: string, path: string, variant: Variant): Promise<string> {
-  const label = `GET ${path} with Accept: ${variant.accept}`;
-  return fetchTextWithRetry(`${origin}${path}`, {
-    accept: variant.accept,
+async function requestPreviewBody(
+  origin: string,
+  secret: string,
+  method: Method,
+  path: string,
+  accept: MediaType,
+  validateResponse: (response: Response, label: string) => void,
+): Promise<string> {
+  const label = `${method} ${path} with Accept: ${accept}`;
+  return fetchTextWithRetry(`${origin}${path}`, method, {
+    accept,
     "x-vercel-protection-bypass": secret,
   }, label, Date.now() + 2 * REQUEST_TIMEOUT_MS, (response) => {
     if (response.status === 401 || response.status === 403) {
@@ -221,6 +239,12 @@ async function getPreviewBody(origin: string, secret: string, path: string, vari
     if (response.status >= 300 && response.status < 400) {
       throw new Error(`${label} returned a redirect (HTTP ${response.status}). Verify the preview route and deployment protection.`);
     }
+    validateResponse(response, label);
+  });
+}
+
+async function getPreviewBody(origin: string, secret: string, path: string, variant: Variant): Promise<string> {
+  return requestPreviewBody(origin, secret, "GET", path, variant.accept, (response, label) => {
     if (response.status !== 200) throw new Error(`${label} returned HTTP ${response.status}. Expected 200.`);
 
     const mediaType = response.headers.get("content-type")?.split(";")[0].trim().toLowerCase();
@@ -256,5 +280,13 @@ export async function checkVercelPreviewMarkdown(): Promise<void> {
       throw new Error(`GET ${route.markdownPath} returned different content from negotiated Markdown at ${route.path}.`);
     }
     console.log(`Verified HTML and Markdown negotiation for ${route.path} and explicit Markdown at ${route.markdownPath}.`);
+  }
+  for (const path of [FRENCH_SUPPORT_PATH, `${FRENCH_SUPPORT_PATH}/`]) {
+    await requestPreviewBody(origin, secret, "POST", path, "text/html", (response, label) => {
+      if (response.status !== 405) throw new Error(`${label} returned HTTP ${response.status}. Expected 405.`);
+      const allow = response.headers.get("allow");
+      if (allow !== "GET, HEAD") throw new Error(`${label} expected Allow: GET, HEAD. Received ${JSON.stringify(allow)}.`);
+    });
+    console.log(`Verified POST ${path} returns HTTP 405 with Allow: GET, HEAD.`);
   }
 }
