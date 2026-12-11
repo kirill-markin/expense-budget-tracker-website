@@ -550,6 +550,21 @@
     "bytes": 2170872
   },
   {
+    "publicPath": "/blog/how-to-budget-for-heating-oil-delivery.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/8ba6d22468cf946990d1e933f60b9558bd702e55bcf75af316ce05f49628d603.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "8ba6d22468cf946990d1e933f60b9558bd702e55bcf75af316ce05f49628d603",
+    "bytes": 237098,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/a8c4f75c3f5dd97fb3f286075beba3b7591b63f26f39b0db5b26ec59bc7647e6.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a8c4f75c3f5dd97fb3f286075beba3b7591b63f26f39b0db5b26ec59bc7647e6",
+      "bytes": 2650426
+    }
+  },
+  {
     "publicPath": "/blog/how-to-budget-for-higher-electric-bills.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/d0fc733762e0e2e49604dcddc4ebebf70a5bd4d3988d4d8e893120a49a07dc28.png",
     "width": 1672,
