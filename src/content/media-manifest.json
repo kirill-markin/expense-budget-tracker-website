@@ -542,6 +542,21 @@
     "bytes": 2168474
   },
   {
+    "publicPath": "/blog/how-to-budget-for-gifts.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/4ad73b0d7461be4d8b0cfc7e544e3d874bfd27895f992cf8a1b307ebfbbecaac.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4ad73b0d7461be4d8b0cfc7e544e3d874bfd27895f992cf8a1b307ebfbbecaac",
+    "bytes": 212570,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/c7e557c989665e475d94551e564ec252a201c0e124718490a25610589e9f5247.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c7e557c989665e475d94551e564ec252a201c0e124718490a25610589e9f5247",
+      "bytes": 2675460
+    }
+  },
+  {
     "publicPath": "/blog/how-to-budget-for-health-insurance.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/2dcc5141c2e39b264417b4468e7770b75376559622c8c4d79c55665899b729f0.png",
     "width": 1672,
