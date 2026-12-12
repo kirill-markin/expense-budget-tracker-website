@@ -1,8 +1,8 @@
 ---
-title: "5 Quicken Alternatives in 2026: Choose by Use Case"
-description: "Compare Moneydance, Monarch Money, GnuCash, Actual Budget, and Nentaf by bank sync, investing, desktop use, privacy, and migration path."
+title: "Quicken Alternatives: Free Windows Picks and How to Move Your Data"
+description: "Compare free Quicken alternatives for Windows by use case, then see which tools accept QIF or CSV and how to test your migration before switching."
 date: "2026-03-17"
-updated: "2026-09-12"
+updated: "2026-12-12"
 image: "/blog/quicken-alternatives-migration-readers.png"
 keywords:
   - "quicken alternatives"
@@ -13,27 +13,30 @@ keywords:
   - "software similar to quicken"
 ---
 
-A Quicken file can quietly become three systems at once: a checkbook, an investment tracker, and an archive of scheduled bills, attachments, tax categories, and reports. That is why choosing a replacement by interface alone usually goes wrong. The useful question is which jobs must survive—and which export can actually carry them.
+## Free Quicken alternatives for Windows
 
-Among the **Quicken alternatives** covered here, the shortest answer is:
+These three free Windows desktop apps support QIF imports. Choose by what you do most in Quicken.
 
-- **Moneydance** is the closest fit for a broad, desktop-based personal-finance workflow.
-- **Monarch Money** fits a household that wants a managed, modern dashboard with connected accounts.
-- **GnuCash** fits someone who wants free, open-source desktop accounting and is willing to work in a double-entry system.
-- **Actual Budget** fits local-first envelope budgeting, with broad transaction-file imports and optional provider-based bank sync.
-- **Nentaf** fits people who want an inspectable, native-currency ledger, shared workspaces, and agent access—and accept deliberate imports instead of automatic bank sync.
+- **GnuCash** fits double-entry accounting and statement reconciliation. Import your Quicken export with its QIF assistant. [Windows download](https://www.gnucash.org/download.phtml) · [QIF import guide](https://www.gnucash.org/docs/v5/C/gnucash-manual/trans-import.html)
+- **HomeBank** fits a simple register for checking and credit-card accounts. Import your Quicken QIF into a new HomeBank file. [Windows download](https://www.gethomebank.org/en/downloads.php) · [Supported import formats](https://www.gethomebank.org/en/features.php)
+- **Actual Budget** fits envelope budgeting. Open the account in your budget and import its QIF transaction history. [Windows download](https://actualbudget.org/download/) · [Transaction import guide](https://actualbudget.org/docs/transactions/importing/)
 
-None is a universal Quicken replacement. Start with the use-case table, then check the export matrix before moving any data.
+In Quicken Classic for Windows, choose **File → File Export → QIF File** and select an account and date range for your first import. All three apps read the exported `.QIF` file. Keep the working `.QDF` file and a Quicken backup for your full archive. [Quicken's Windows export instructions](https://info.quicken.com/win/export-data-from-quicken)
+
+If your destination uses CSV, follow the [Quicken transaction export guide for Mac and Windows](/blog/how-to-export-quicken-transactions-to-csv/).
 
 ![An archivist tests one intact financial archive against five different migration readers](/blog/quicken-alternatives-migration-readers.png)
 
 ## Choose the job before the product
+
+Nentaf publishes this guide and is one of the products in the comparison.
 
 | Alternative | Best fit | Bank data | Investing | Where it runs | Most practical Quicken path |
 |---|---|---|---|---|---|
 | [Moneydance](https://infinitekind.com/landing) | A traditional desktop finance app on macOS, Windows, or Linux | OFX Direct Connect where the bank supports it, optional Moneydance+ aggregation in the U.S. and Canada, and manual file imports | Investment accounts, portfolio views, cost basis, and downloaded prices | Desktop app with local data | Export one QIF file from Quicken, then import it into a new Moneydance data set |
 | [Monarch Money](https://help.monarch.com/hc/en-us/articles/360048393352-Connection-issues) | A managed household dashboard with institution connections and less desktop administration | Connected accounts through aggregation providers; separate CSV imports for transactions and balance history | Connected holdings; manual holdings or balance tracking when a connection is incomplete | Managed web and mobile service | Convert the history you need to transaction and balance CSV files; set up holdings separately |
 | [GnuCash](https://www.gnucash.org/features.phtml) | Free, open-source desktop accounting with reconciliation, reports, investments, and multiple currencies | QIF, OFX/QFX, and CSV file imports; online-banking setup is separate from file import | Stock and mutual-fund accounts, portfolio reports, and price retrieval | Local desktop app on Windows, macOS, and Linux | Use Quicken's QIF export and GnuCash's QIF import assistant, then verify investment data separately |
+| [HomeBank](https://www.gethomebank.org/en/features.php) | A free register for everyday accounts and spending reports | QIF, OFX/QFX, and CSV file imports | Asset accounts for balance tracking | Desktop app with a Windows installer, Linux packages, and third-party macOS packages | Import a Quicken QIF export, then review account mappings and duplicates |
 | [Actual Budget](https://actualbudget.org/) | Local-first, open-source envelope budgeting | QIF, OFX, QFX, CSV, and CAMT imports; optional provider sync on `actual-server`, triggered manually | No Quicken-like investment suite | Local app, optionally synced through an Actual server | Import QIF transaction history, or use fresh OFX/QFX files account by account |
 | [Nentaf](/features/) | A programmable ledger with native-currency entries, shared workspaces, managed hosting or self-hosting | Manual entry or agent-assisted statement imports; no automatic bank sync | No investment or retirement suite | Managed web app or open-source self-hosted deployment | Use a Quicken report or fresh bank/card export as reviewed input; there is no direct Quicken-file importer |
 
@@ -56,7 +59,7 @@ Keep Quicken, or keep it as one part of your setup, if you depend on:
 
 Quicken's Windows guide covers [accounts, downloads, investments, budgets, reports, reconciliation, attachments, and multiple currencies](https://info.quicken.com/win/about-working-with-quicken). Replacing that file with two or three disconnected products can be a downgrade even if each replacement looks better in isolation.
 
-## Five alternatives, five different tradeoffs
+## What each alternative does well
 
 ### Moneydance: the desktop-first choice
 
@@ -80,15 +83,19 @@ Choose Monarch when connected accounts and a managed household view matter more 
 
 GnuCash is the **open source Quicken alternative** for someone comfortable with double-entry accounting. It provides reconciliation, scheduled transactions, customizable reports, multi-currency accounts, investment accounts, and desktop builds for Windows, macOS, and Linux.
 
-The migration path is unusually direct for this list: GnuCash officially documents a [QIF assistant for Quicken data](https://www.gnucash.org/docs/v5/C/gnucash-manual/trans-import.html). The same manual documents OFX/QFX and CSV transaction imports; duplicate matching is part of the generic importer used by OFX/QFX and CSV, while the QIF assistant has its own review steps and limitations. The tradeoff is the accounting model. Categories become income and expense accounts, and transfers are balanced entries. That structure is powerful, but it asks more of the person maintaining the books.
+GnuCash documents a [QIF assistant for Quicken data](https://www.gnucash.org/docs/v5/C/gnucash-manual/trans-import.html). The same manual documents OFX/QFX and CSV transaction imports; duplicate matching is part of the generic importer used by OFX/QFX and CSV, while the QIF assistant has its own review steps and limitations. The tradeoff is the accounting model. Categories become income and expense accounts, and transfers are balanced entries. That structure is powerful, but it asks more of the person maintaining the books.
 
 Choose GnuCash when free and open-source desktop accounting is the requirement. Test the QIF export with a copy of your data before deciding that securities, duplicates, account mapping, and other Quicken-specific conventions survived.
+
+### HomeBank for a simple register
+
+HomeBank tracks everyday accounts, categories, and transfers, with spending reports and scheduled transactions. Its import tools let you review potential duplicates. After importing a Quicken QIF, verify the opening balance, categories, and both sides of any transfers. [HomeBank features](https://www.gethomebank.org/en/features.php)
 
 ### Actual Budget: the local-first envelope choice
 
 Actual Budget is built around envelope budgeting and a local-first data model. The app works with local data and can sync through a server you choose. If you enable its optional end-to-end encryption, Actual encrypts budget data before it leaves the device; its documentation also says data on the local device remains unencrypted. If you enable bank sync, provider credentials live on `actual-server` and are not covered by the budget-data encryption.
 
-Actual has the broadest documented transaction-file list here: [QIF, OFX, QFX, CSV, and CAMT](https://actualbudget.org/docs/transactions/importing/). Optional bank integration supports regional providers, including SimpleFIN Bridge for North American institutions, but [fetching transactions is a manual action](https://actualbudget.org/docs/advanced/bank-sync/), not an unattended background sync.
+Actual imports [QIF, OFX, QFX, CSV, and CAMT transaction files](https://actualbudget.org/docs/transactions/importing/). Optional bank integration supports regional providers, including SimpleFIN Bridge for North American institutions, but [fetching transactions is a manual action](https://actualbudget.org/docs/advanced/bank-sync/), not an unattended background sync.
 
 Choose Actual when local-first envelope budgeting and flexible statement imports matter more than Quicken's investment, tax, and bill-management suite.
 
@@ -104,19 +111,19 @@ Choose Nentaf when ledger traceability, multiple native currencies, shared works
 
 The extensions are easy to confuse. **QDF** is the working Quicken Classic for Windows data file. **QXF** is Quicken Transfer Format. **QIF** is the older Quicken Interchange Format. **QFX** is a bank-transaction exchange file related to OFX; it is not QXF.
 
-The official import documentation reviewed for these five alternatives does not describe a direct path from a working QDF file. Quicken's current Windows [QXF documentation](https://info.quicken.com/win/how-do-i-export-data-to-a-qxf-file) frames QXF as a transfer format between Quicken files. QXF includes eligible non-investment, non-business accounts plus their transactions, scheduled transactions, categories, and tags. It excludes investment and business accounts, budgets, attachments, reports, and application settings.
+The documented migration paths below start with an export from Quicken or the financial institution. Quicken's current Windows [QXF documentation](https://info.quicken.com/win/how-do-i-export-data-to-a-qxf-file) frames QXF as a transfer format between Quicken files. QXF includes eligible non-investment, non-business accounts plus their transactions, scheduled transactions, categories, and tags. It excludes investment and business accounts, budgets, attachments, reports, and application settings.
 
 Those are Quicken Classic for Windows export rules. Quicken Classic for Mac has different menus and available formats, so confirm what your installed version can export before choosing a migration route.
 
-| Source from Quicken or the institution | Moneydance | Monarch Money | GnuCash | Actual Budget | Nentaf |
-|---|---|---|---|---|---|
-| Working `.QDF` file | [Moneydance cannot read Quicken's native file](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif); export from Quicken first | No documented direct importer | No documented direct importer | No documented direct importer | No direct importer |
-| `.QXF` transfer file | [Moneydance says it cannot read QXF](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif); use an available QIF export instead | No documented direct importer; reconstruct the needed history through CSV | No documented direct importer; use QIF or transaction files instead | No documented direct importer; use QIF or transaction files instead | No direct importer |
-| `.QIF` export | Documented Quicken migration path | No documented direct importer; convert the needed data to Monarch's CSV structure | Documented Quicken import assistant; verify accounts and investments | Documented transaction import | No direct importer; use reviewed report or statement data instead |
-| Quicken report exported to Excel, then saved as CSV | Not a full migration; [Moneydance directs finance-app CSV files to its Text File Importer extension](https://infinitekind.tenderapp.com/kb/online-banking-and-bill-pay/importing-csv-files) rather than the normal bank CSV flow | Transaction CSV import; balance history is a separate CSV import, holdings are separate, and budgets do not transfer | Transaction CSV import with account and column mapping | Transaction CSV import with field mapping | Manual or agent-assisted input after review; no built-in file uploader |
-| Fresh bank or card export | Direct OFX/QFX/QIF import; CSV with manual mapping | Transaction CSV; separate dated-balance CSV if available | QIF, OFX/QFX, or transaction CSV | QIF, OFX/QFX, CSV, or CAMT | Manual or agent-assisted statement import; no built-in file uploader |
+| Source from Quicken or the institution | Moneydance | Monarch Money | GnuCash | HomeBank | Actual Budget | Nentaf |
+|---|---|---|---|---|---|---|
+| Working `.QDF` file | [Moneydance cannot read Quicken's native file](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif); export from Quicken first | No documented direct importer | No documented direct importer | Open in Quicken and export to QIF | No documented direct importer | No direct importer |
+| `.QXF` transfer file | [Moneydance says it cannot read QXF](https://infinitekind.tenderapp.com/kb/importing-data-from-other-programs/importing-from-quicken-without-qif); use an available QIF export instead | No documented direct importer; reconstruct the needed history through CSV | No documented direct importer; use QIF or transaction files instead | Create a QIF export from the original Quicken file | No documented direct importer; use QIF or transaction files instead | No direct importer |
+| `.QIF` export | Documented Quicken migration path | No documented direct importer; convert the needed data to Monarch's CSV structure | Documented Quicken import assistant; verify accounts and investments | Import QIF and review account mappings and duplicates | Documented transaction import | No direct importer; use reviewed report or statement data instead |
+| Quicken transaction report saved as CSV | Not a full migration; [Moneydance directs finance-app CSV files to its Text File Importer extension](https://infinitekind.tenderapp.com/kb/online-banking-and-bill-pay/importing-csv-files) rather than the normal bank CSV flow | Transaction CSV import; balance history is a separate CSV import, holdings are separate, and budgets do not transfer | Transaction CSV import with account and column mapping | Reformat the columns to match the [HomeBank CSV specification](https://www.gethomebank.org/help/misc-csvformat.html) | Transaction CSV import with field mapping | Manual or agent-assisted input after review; no built-in file uploader |
+| Fresh bank or card export | Direct OFX/QFX/QIF import; CSV with manual mapping | Transaction CSV; separate dated-balance CSV if available | QIF, OFX/QFX, or transaction CSV | QIF or OFX/QFX, or CSV formatted for HomeBank | QIF, OFX/QFX, CSV, or CAMT | Manual or agent-assisted statement import; no built-in file uploader |
 
-Quicken's own [export guide](https://info.quicken.com/win/export-data-from-quicken) describes QIF as a legacy transfer format and lets you export report data to Excel. If a destination requires CSV, you can save a suitable worksheet as CSV in a spreadsheet tool. Either way, the result is still a report—not the source database. It needs the correct account, date, sign, category, and transfer mapping before import.
+A QIF export contains the data you select in Quicken, and each destination decides what it can import. Check investments and scheduled transactions separately, and keep your Quicken archive for attachments and reports. For a CSV migration, verify the account, dates, signs, categories, and transfers in the exported transaction rows before importing them.
 
 For a first pilot, a fresh bank or card export is often cleaner than a long Quicken report. The statement period has a known boundary and a closing balance you can reconcile. Use the Quicken report instead when preserving its edited payees, categories, or memos matters more. Never load both sources for the same account and dates.
 
@@ -126,9 +133,9 @@ Make the decision reversible even when the destination's import command is not. 
 
 1. **Back up Quicken.** Preserve the working QDF file and create a normal Quicken backup before exporting anything. Keep Quicken available throughout the pilot.
 2. **Inventory the jobs around the ledger.** List connected accounts, investments, scheduled transactions, bill workflows, attachments, tax reports, custom reports, currencies, and business or rental data. Give each one an explicit destination—or decide it stays in Quicken.
-3. **Choose one closed non-investment account.** A checking account or credit card with a refund and a transfer is more informative than an unusually clean sample.
+3. **Choose one closed statement period.** Use a non-investment account with a refund and a transfer, such as a checking account or credit card.
 4. **Choose one source.** Use either a Quicken export or a fresh institution export for one statement period. Record the opening balance, closing balance, and transaction count.
-5. **Use a disposable destination.** Create a new Moneydance or GnuCash file, a test account, a separate Actual budget, a temporary manual Monarch account, or a new Nentaf workspace. Do not test inside the destination you already rely on.
+5. **Use a disposable destination.** Create a new Moneydance, GnuCash, or HomeBank file, a test account, a separate Actual budget, a temporary manual Monarch account, or a new Nentaf workspace. Do not test inside the destination you already rely on.
 6. **Import a tiny batch first.** Ten to twenty varied transactions are enough to expose reversed signs, broken dates, missing payees, category problems, and duplicate behavior.
 7. **Check transaction meaning, not only the total.** Confirm signs, dates, currencies, split transactions, refunds, and transfers. Two wrong rows can cancel each other while leaving the closing balance looking correct.
 8. **Reconcile the whole period.** Match the destination's closing balance to the chosen source and explain every difference. Then compare the reports or budget views you will actually use.
@@ -138,7 +145,7 @@ For multi-currency finances, include one real cross-currency transfer in the pil
 
 ## The practical shortlist
 
-Choose Moneydance for the closest desktop-style replacement and a documented QIF migration. Choose Monarch for managed aggregation and a household dashboard. Choose GnuCash for open-source desktop accounting and a strong QIF path. Choose Actual for local-first envelope budgeting and flexible transaction imports.
+Choose Moneydance for the closest desktop-style replacement and a documented QIF migration. Choose Monarch for managed aggregation and a household dashboard. Choose GnuCash for double-entry accounting, HomeBank for a simple register, or Actual Budget for local-first envelope budgeting.
 
 Choose Nentaf when you specifically want a transparent ledger, native-currency records, shared workspaces, and programmable access. Humans can start at [the managed app](https://app.nentaf.com/). A terminal or AI agent should begin at [`https://app.nentaf.com/api/agent`](https://app.nentaf.com/api/agent); that discovery response supplies the current Agent API base, authentication route, MCP endpoint, and supported actions.
 

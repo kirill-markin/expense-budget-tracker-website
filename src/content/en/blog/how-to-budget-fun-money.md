@@ -2,6 +2,7 @@
 title: "How Much Fun Money Should You Budget Each Month?"
 description: "Calculate a realistic monthly fun-money budget after bills, savings, and irregular costs, then turn it into a weekly pace you can actually follow."
 date: "2026-08-26"
+updated: "2026-12-12"
 keywords:
   - "how much fun money should i have"
   - "fun money budget"
@@ -12,9 +13,9 @@ keywords:
 image: "/blog/how-to-budget-fun-money.png"
 ---
 
-If you are asking **how much fun money should I have**, use the part of your flexible remainder that fits your priorities and recent spending. That remainder exists only after required bills, essentials, debt minimums, your chosen savings floor, irregular-cost contributions, and a checking buffer are covered. A universal percentage cannot do that calculation for you.
+The household in the worked example below budgets **$280 a month for everyday fun**. It sets aside $4,500 of its $5,200 monthly take-home income for bills, essentials, debt minimums, its chosen savings floor, irregular costs, and a checking buffer. That leaves $700, and $420 goes to other optional goals.
 
-Use this calculation:
+Use this calculation to find the flexible remainder in your own budget.
 
 `flexible remainder = monthly take-home income - essentials and required bills - debt minimums - chosen savings floor - true-monthly irregular-cost contributions - checking buffer`
 
@@ -57,11 +58,11 @@ What remains is the flexible remainder. It is the upper limit for all optional j
 
 `selected fun-money amount = flexible remainder × your chosen fun-money share`
 
-Keep the share between 0% and 100%. You can use it to make the choice repeatable, or subtract named optional priorities as in the first formula. Either way, the share is a decision, not a benchmark.
+Keep the share between 0% and 100%. You can use it to make the choice repeatable, or subtract named optional priorities as shown above. Either way, the share is a decision, not a benchmark.
 
 ## A worked example that balances completely
 
-Suppose one person has $5,200 of monthly take-home income:
+Suppose a household has $5,200 of monthly take-home income.
 
 | Monthly job | Amount |
 | --- | ---: |
@@ -85,7 +86,7 @@ Now give the full $700 a job:
 | Optional clothing and household purchases | $90 |
 | **Total flexible remainder assigned** | **$700** |
 
-In this example, everyday fun gets 40% of the flexible remainder: `$700 × 0.40 = $280`. Forty percent is not a recommendation. It only records this person's choice after the protected parts of the month are funded.
+In this example, everyday fun gets 40% of the flexible remainder: `$700 × 0.40 = $280`. Forty percent is not a recommendation. It only records this household's choice after the protected parts of the month are funded.
 
 The budget also reconciles from the top: `$2,950 + $250 + $700 + $350 + $250 + $280 + $180 + $150 + $90 = $5,200`.
 
