@@ -1037,6 +1037,21 @@
     "bytes": 1954552
   },
   {
+    "publicPath": "/blog/how-to-match-amazon-charges-to-orders.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/c5a37cb9d483d698dc38d741dd80b3dad7c4dc88a766f7ee4f00029200a56f09.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "c5a37cb9d483d698dc38d741dd80b3dad7c4dc88a766f7ee4f00029200a56f09",
+    "bytes": 228174,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/dd174977b167f8808aefdfe22564b26df47b5caaf71f07b53682ccecb1658040.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "dd174977b167f8808aefdfe22564b26df47b5caaf71f07b53682ccecb1658040",
+      "bytes": 2701369
+    }
+  },
+  {
     "publicPath": "/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f6f0c90779bfb0b6ac7614dc3e9d7f02f495e303c9906b07c4c04f70414f9d13.png",
     "width": 1672,
