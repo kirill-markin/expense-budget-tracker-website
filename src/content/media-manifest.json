@@ -1124,6 +1124,21 @@
     "bytes": 2191527
   },
   {
+    "publicPath": "/blog/how-to-track-annual-travel-credits.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/83629fb11991c50c32dae59e2b3d4d574c3902f31051235d4ff37bf33c5889b5.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "83629fb11991c50c32dae59e2b3d4d574c3902f31051235d4ff37bf33c5889b5",
+    "bytes": 147606,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/78f15c6ef57add8bcddcba3487c56b7de9900ff851e1ab1093e01c7407719021.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "78f15c6ef57add8bcddcba3487c56b7de9900ff851e1ab1093e01c7407719021",
+      "bytes": 2309524
+    }
+  },
+  {
     "publicPath": "/blog/how-to-track-classroom-supply-reimbursements.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/8a9efaf82449efde67ba0e5e2e7d4db8685998e9d37faa352bb7595709ee6063.webp",
     "width": 1536,
