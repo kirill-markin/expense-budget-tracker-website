@@ -493,6 +493,21 @@
     }
   },
   {
+    "publicPath": "/blog/how-to-budget-for-annual-bills-when-starting-late.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/3ef258b2184130ff9c8d6fb090ca42f65d6d42a4fce74a8687fa37e7c1c48265.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3ef258b2184130ff9c8d6fb090ca42f65d6d42a4fce74a8687fa37e7c1c48265",
+    "bytes": 178890,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/e878d861fd56f9a788158177e7691ca325a0b8317e4d0a0978ef0a862e867083.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "e878d861fd56f9a788158177e7691ca325a0b8317e4d0a0978ef0a862e867083",
+      "bytes": 2403071
+    }
+  },
+  {
     "publicPath": "/blog/how-to-budget-for-back-to-school.jpg",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/c4f25d4ba909c102d5cb5d7ee4fb10ebcf47197ca97f0aed24b6336082cc1f1c.jpg",
     "width": 1672,
