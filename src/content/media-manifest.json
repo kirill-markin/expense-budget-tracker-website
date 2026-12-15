@@ -344,6 +344,21 @@
     "bytes": 2266104
   },
   {
+    "publicPath": "/blog/how-to-budget-as-a-couple-on-different-paydays.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/89be9bfaf00d11e907be37d8977e9496135379b7eab1f6b931427cc46c6925fe.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "89be9bfaf00d11e907be37d8977e9496135379b7eab1f6b931427cc46c6925fe",
+    "bytes": 177692,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/6f7696bbaf013db1baa902b0ac1cdab2668477d7b230cf438159083a74346b0c.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6f7696bbaf013db1baa902b0ac1cdab2668477d7b230cf438159083a74346b0c",
+      "bytes": 2446607
+    }
+  },
+  {
     "publicPath": "/blog/how-to-budget-as-a-single-parent.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/d8ef885de7c27c064fda0c6db9ddc5d2dc45a781201d4861beee5cb9519889a2.png",
     "width": 1672,
