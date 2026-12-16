@@ -104,6 +104,21 @@
     "bytes": 2635995
   },
   {
+    "publicPath": "/blog/credit-card-refund-after-statement-closes.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/e9384fc45f4b92f49a6ab79c0011da28ce911a741cd3b170c316acd878e70119.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e9384fc45f4b92f49a6ab79c0011da28ce911a741cd3b170c316acd878e70119",
+    "bytes": 277698,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/3128a797d498f1be7b23533271516c9b342792c33165bbf6713873896c1a3bb1.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "3128a797d498f1be7b23533271516c9b342792c33165bbf6713873896c1a3bb1",
+      "bytes": 2840255
+    }
+  },
+  {
     "publicPath": "/blog/do-bank-transfers-count-as-expenses.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/c16d634b157878ff6eebddc5c1167acdab4ce6119c1ff647d4dffcf8cefb3662.png",
     "width": 1672,
