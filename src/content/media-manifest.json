@@ -1004,6 +1004,21 @@
     }
   },
   {
+    "publicPath": "/blog/how-to-export-ynab-data.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/35a72bc7010ca8c4c2869d5dd3f7a74c58156217739bfad54dadc9e24e69ed0a.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "35a72bc7010ca8c4c2869d5dd3f7a74c58156217739bfad54dadc9e24e69ed0a",
+    "bytes": 196976,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/c813766ba18eb7304a53a5a653c06ca4efd3eb1024d3e2f6999e8875434638e3.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "c813766ba18eb7304a53a5a653c06ca4efd3eb1024d3e2f6999e8875434638e3",
+      "bytes": 2576241
+    }
+  },
+  {
     "publicPath": "/blog/how-to-export-your-quicken-budget.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/b3c65a9b29344b26a6a2aac891d31cec14793d5a84b0d960fcca71942535249a.webp",
     "width": 1536,
