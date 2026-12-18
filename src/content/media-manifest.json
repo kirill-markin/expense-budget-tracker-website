@@ -1268,6 +1268,21 @@
     "bytes": 2136989
   },
   {
+    "publicPath": "/blog/how-to-track-foreign-atm-withdrawals.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/dfc898187393e1a09480f8c05d23c29dae6c96707a65f4f61a980fb7c75281cf.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "dfc898187393e1a09480f8c05d23c29dae6c96707a65f4f61a980fb7c75281cf",
+    "bytes": 187710,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/272088ed597e7eefc3fbe814136164dbf6b628b7c84d497fd1a184927d41b0f0.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "272088ed597e7eefc3fbe814136164dbf6b628b7c84d497fd1a184927d41b0f0",
+      "bytes": 2528700
+    }
+  },
+  {
     "publicPath": "/blog/how-to-track-gift-cards-in-your-budget.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/ea2e1afa634299f4a4c496d217c11944d29f19063e951bc1558fd5ce72a83fa6.png",
     "width": 1536,
