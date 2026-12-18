@@ -579,6 +579,21 @@
     "bytes": 2065522
   },
   {
+    "publicPath": "/blog/how-to-budget-for-eating-out.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/644e4b9b0baded0c94a43e7bef26e2836d15f054eb19e3d4788934d57aae8cd0.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "644e4b9b0baded0c94a43e7bef26e2836d15f054eb19e3d4788934d57aae8cd0",
+    "bytes": 275226,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/4c5a2eb000c278300cd68e7cd981ecf718fd188ba3cba6268bde72c8b17c31fa.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "4c5a2eb000c278300cd68e7cd981ecf718fd188ba3cba6268bde72c8b17c31fa",
+      "bytes": 2964431
+    }
+  },
+  {
     "publicPath": "/blog/how-to-budget-for-funeral-costs.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/fbff9e7b6645ee8a7f297804fd01a411f33b055811fb2bcf529fce68c71e83d6.png",
     "width": 1672,
