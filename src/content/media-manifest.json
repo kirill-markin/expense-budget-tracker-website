@@ -1244,6 +1244,21 @@
     }
   },
   {
+    "publicPath": "/blog/how-to-track-authorized-user-spending.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f3130f769a2d90e77afdc1d18f71a51d9222a711ec9e487deb51fda86616f782.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f3130f769a2d90e77afdc1d18f71a51d9222a711ec9e487deb51fda86616f782",
+    "bytes": 215072,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/058034e9c797c9e849c691efebae3579555e5cd9eb4cd87e6bc19c23566e8d46.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "058034e9c797c9e849c691efebae3579555e5cd9eb4cd87e6bc19c23566e8d46",
+      "bytes": 2686256
+    }
+  },
+  {
     "publicPath": "/blog/how-to-track-classroom-supply-reimbursements.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/8a9efaf82449efde67ba0e5e2e7d4db8685998e9d37faa352bb7595709ee6063.webp",
     "width": 1536,
