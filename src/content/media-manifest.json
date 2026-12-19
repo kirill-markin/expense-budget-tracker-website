@@ -64,6 +64,21 @@
     "bytes": 495324
   },
   {
+    "publicPath": "/blog/can-you-use-quicken-without-a-subscription.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/ae891c75c17318710e8482f6b457bd46677cdcfe71082a6b27436f21afef2cac.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ae891c75c17318710e8482f6b457bd46677cdcfe71082a6b27436f21afef2cac",
+    "bytes": 372470,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/923494c7dc5aee9718734f9b9f60a5d3e456971461042a71783be443d6a87b5c.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "923494c7dc5aee9718734f9b9f60a5d3e456971461042a71783be443d6a87b5c",
+      "bytes": 3278187
+    }
+  },
+  {
     "publicPath": "/blog/cancel-utility-budget-billing.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/eef236662be1d1d734e794bea5f6b47f3e1c5f38eee4d175382553e84bd11ae2.png",
     "width": 1536,
