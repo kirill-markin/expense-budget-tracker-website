@@ -1079,6 +1079,21 @@
     }
   },
   {
+    "publicPath": "/blog/how-to-find-quarterly-and-yearly-recurring-charges.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/bc0a4e24f07af0329b368aa0d77656e7110e2a2ddea98786f727f30f3eff4e0f.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "bc0a4e24f07af0329b368aa0d77656e7110e2a2ddea98786f727f30f3eff4e0f",
+    "bytes": 325784,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/343d8b07318012a13c351732a1779a12e8ba1fa2760f0fd4f1697767b985c67b.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "343d8b07318012a13c351732a1779a12e8ba1fa2760f0fd4f1697767b985c67b",
+      "bytes": 3017469
+    }
+  },
+  {
     "publicPath": "/blog/how-to-fix-reversed-credit-card-transactions-in-a-csv-import.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/fc84f5e7e30dabf12d92c49361e9ee91189965e415a320d5f981c4999436cb65.webp",
     "width": 1536,
