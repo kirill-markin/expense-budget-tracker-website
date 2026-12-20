@@ -1026,6 +1026,21 @@
     }
   },
   {
+    "publicPath": "/blog/how-to-combine-wechat-alipay-and-bank-statements.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/4ec38350353dafdf0fb8bc7201766470ef7cc69c356fca571880bc1ddd80ea7c.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4ec38350353dafdf0fb8bc7201766470ef7cc69c356fca571880bc1ddd80ea7c",
+    "bytes": 250852,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/9216f8470bc83436ab64ba891d037b5857f7b3a6ac51d4e63f0c46e319f17e01.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9216f8470bc83436ab64ba891d037b5857f7b3a6ac51d4e63f0c46e319f17e01",
+      "bytes": 2731282
+    }
+  },
+  {
     "publicPath": "/blog/how-to-do-a-monthly-budget-review.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/5456c0e7eefe2f80402a7a1b5bf3c6a2f5d9666edc35bf3cdba325177eb8fd80.png",
     "width": 1672,
