@@ -1226,6 +1226,21 @@
     "bytes": 2064339
   },
   {
+    "publicPath": "/blog/how-to-reconcile-a-bank-transfer-in-transit.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/603b7d7a0aeeccdfdb780bd81e0e1fd3f3ffea674d99f5a6d6b10b3c4eb7edd4.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "603b7d7a0aeeccdfdb780bd81e0e1fd3f3ffea674d99f5a6d6b10b3c4eb7edd4",
+    "bytes": 428338,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/1749631dcfc397dd25302225dd31106da620ae769230de6188e0cfacb0d3bf6a.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "1749631dcfc397dd25302225dd31106da620ae769230de6188e0cfacb0d3bf6a",
+      "bytes": 3364010
+    }
+  },
+  {
     "publicPath": "/blog/how-to-save-for-a-house-down-payment-while-renting.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/0c88cfbcb4a6435706649b42605c97550dd35b1cae37feca68685cad2ce85eb1.png",
     "width": 1672,
