@@ -214,6 +214,21 @@
     "bytes": 2082256
   },
   {
+    "publicPath": "/blog/how-much-have-i-spent-on-doordash.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/038200a092fe7d053cb4dc0fd2d4b9b2a8fa4c1c729404b1876060d2ee4cc546.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "038200a092fe7d053cb4dc0fd2d4b9b2a8fa4c1c729404b1876060d2ee4cc546",
+    "bytes": 224470,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/e36f2b3b103e934e9c5d4aad8a2a5e16b73ad9ca2511381ba3c0cdcd295c4007.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "e36f2b3b103e934e9c5d4aad8a2a5e16b73ad9ca2511381ba3c0cdcd295c4007",
+      "bytes": 2700451
+    }
+  },
+  {
     "publicPath": "/blog/how-much-house-can-i-afford.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/ace5a6974a38817b9aabeba2e4e4f3f393a62fd45cf20dd5172f2eaf3f45359f.png",
     "width": 1672,
