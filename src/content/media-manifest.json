@@ -300,6 +300,21 @@
     "bytes": 1916148
   },
   {
+    "publicPath": "/blog/how-much-to-spend-on-a-bike.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f9fa8880d2733a7afb145db4686a2314157a021eed9550bf2d34c1429c00638a.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f9fa8880d2733a7afb145db4686a2314157a021eed9550bf2d34c1429c00638a",
+    "bytes": 185000,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/6bbeccec501f48ea10915da3fb01a6039221b28c8177af07f6e3dab2194ec004.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6bbeccec501f48ea10915da3fb01a6039221b28c8177af07f6e3dab2194ec004",
+      "bytes": 2361085
+    }
+  },
+  {
     "publicPath": "/blog/how-to-avoid-overdraft-fees.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/4e83f0d7cf499efa111f4f6e15d8a535c50d4292db54fe6f881c017021371624.png",
     "width": 1672,
