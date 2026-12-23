@@ -1200,6 +1200,21 @@
     }
   },
   {
+    "publicPath": "/blog/how-to-import-quicken-into-gnucash.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/06bd1294d3c05367f312e25bca59872609fcb6ff463842b0eaa83fdd6b894f63.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "06bd1294d3c05367f312e25bca59872609fcb6ff463842b0eaa83fdd6b894f63",
+    "bytes": 99496,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/07045dcd9115b159823981209771a73830b952515bdff6158a4f13d3a28c5fbb.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "07045dcd9115b159823981209771a73830b952515bdff6158a4f13d3a28c5fbb",
+      "bytes": 1955528
+    }
+  },
+  {
     "publicPath": "/blog/how-to-lower-monthly-bills.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/9f5bfbc073d18ccf7d2b8d0a9f86a50949d3752de0773c142c8b0041b8d3e5f8.png",
     "width": 1672,
