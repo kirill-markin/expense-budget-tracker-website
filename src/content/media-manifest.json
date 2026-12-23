@@ -1139,6 +1139,21 @@
     }
   },
   {
+    "publicPath": "/blog/how-to-find-my-subscriptions.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/1f5593b16041bf2f19726cbe78de787f031f681f811d8de7004738871dc39bcf.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "1f5593b16041bf2f19726cbe78de787f031f681f811d8de7004738871dc39bcf",
+    "bytes": 189028,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/b015c7629e202952f14d09ca6acc67c31b2611aa6a26ff0955ce7ec878b2debe.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "b015c7629e202952f14d09ca6acc67c31b2611aa6a26ff0955ce7ec878b2debe",
+      "bytes": 2573437
+    }
+  },
+  {
     "publicPath": "/blog/how-to-find-quarterly-and-yearly-recurring-charges.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/bc0a4e24f07af0329b368aa0d77656e7110e2a2ddea98786f727f30f3eff4e0f.webp",
     "width": 1536,
