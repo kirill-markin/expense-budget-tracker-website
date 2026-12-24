@@ -24,6 +24,21 @@
     "bytes": 3178452
   },
   {
+    "publicPath": "/blog/average-allowance-by-age-in-the-us.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/269d49f16557806af5c1bd7a4aee4509e51435d9fc1943b7b7ef2cc49c7c7485.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "269d49f16557806af5c1bd7a4aee4509e51435d9fc1943b7b7ef2cc49c7c7485",
+    "bytes": 212198,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/1742d9ae84a3f192a8a37f64808f30f3d6904fdf38d87409560bebcdc710b115.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "1742d9ae84a3f192a8a37f64808f30f3d6904fdf38d87409560bebcdc710b115",
+      "bytes": 2585953
+    }
+  },
+  {
     "publicPath": "/blog/balance-transfer-fee-decision.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/c6a7d8523a3e8a0bd9812077d699f6e44e973938494687b8bded6fde581194d2.png",
     "width": 1536,
