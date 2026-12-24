@@ -158,6 +158,21 @@
     "bytes": 2694914
   },
   {
+    "publicPath": "/blog/five-paycheck-months-2027.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/ba645a33804f2a9dcece4bcbd28645943be730c8538834f9c352d4d9d9ff62b6.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ba645a33804f2a9dcece4bcbd28645943be730c8538834f9c352d4d9d9ff62b6",
+    "bytes": 201780,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/36343cfdc5f3bbf5035d276dda78bae1b308d35cdb6f144f244b8eeb6966387b.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "36343cfdc5f3bbf5035d276dda78bae1b308d35cdb6f144f244b8eeb6966387b",
+      "bytes": 2602016
+    }
+  },
+  {
     "publicPath": "/blog/fix-duplicate-budget-transactions.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/b89d3be9413bfb93ab60d792290ec92deb92414a8f906d1e14c18af7b59264d5.png",
     "width": 1536,
