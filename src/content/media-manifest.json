@@ -1362,6 +1362,21 @@
     "bytes": 2082801
   },
   {
+    "publicPath": "/blog/how-to-split-direct-deposit-for-bills.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/d4bbdac35f3f0a044d6fc76ae26ace6569c841eaa39b9d2fd0cff544023d8805.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d4bbdac35f3f0a044d6fc76ae26ace6569c841eaa39b9d2fd0cff544023d8805",
+    "bytes": 158242,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/e688d3fcc6ae682c7ab0b83a019b90b5df1fd8676d833dd031e96885b805df99.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "e688d3fcc6ae682c7ab0b83a019b90b5df1fd8676d833dd031e96885b805df99",
+      "bytes": 2307127
+    }
+  },
+  {
     "publicPath": "/blog/how-to-split-expenses-with-your-partner.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/ef1318cd9e45a8de7923bd4c4dc7b77c394eecbaad044b93964a7807486cab5e.png",
     "width": 1400,
