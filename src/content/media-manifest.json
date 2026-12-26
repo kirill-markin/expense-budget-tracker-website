@@ -1377,6 +1377,21 @@
     "bytes": 2082801
   },
   {
+    "publicPath": "/blog/how-to-split-apple-com-bill-charges.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/489a88c98372fc2a5328309678ba4ecbe87f0cc6d47ba64a82626f8bb943eb85.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "489a88c98372fc2a5328309678ba4ecbe87f0cc6d47ba64a82626f8bb943eb85",
+    "bytes": 299366,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/d3b9dacf9c9be40f6c54068269ed5fca1fb00b20ad2a79c101b05e1dd1af50f7.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "d3b9dacf9c9be40f6c54068269ed5fca1fb00b20ad2a79c101b05e1dd1af50f7",
+      "bytes": 2976237
+    }
+  },
+  {
     "publicPath": "/blog/how-to-split-direct-deposit-for-bills.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/d4bbdac35f3f0a044d6fc76ae26ace6569c841eaa39b9d2fd0cff544023d8805.webp",
     "width": 1536,
