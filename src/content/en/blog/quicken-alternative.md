@@ -2,7 +2,7 @@
 title: "Quicken Alternatives: Free Windows Picks and How to Move Your Data"
 description: "Compare free Quicken alternatives for Windows by use case, then see which tools accept QIF or CSV and how to test your migration before switching."
 date: "2026-03-17"
-updated: "2026-12-12"
+updated: "2026-12-27"
 image: "/blog/quicken-alternatives-migration-readers.png"
 keywords:
   - "quicken alternatives"
@@ -142,6 +142,17 @@ Make the decision reversible even when the destination's import command is not. 
 9. **Run in parallel before expanding.** Keep the Quicken file as the reference while you test another period. Add accounts one at a time; leave investments, tax, attachments, and bill workflows in Quicken until their replacements are proven.
 
 For multi-currency finances, include one real cross-currency transfer in the pilot. Check both native amounts, both account balances, fees, and the reporting-currency result. The [multi-currency budgeting guide](/blog/multi-currency-budgeting-for-expats/) shows the ledger model in detail.
+
+### Worked example for a Quicken checking account in GnuCash
+
+In this synthetic USD checking account, the May 31, 2026 balance is **$1,250.00**. June activity consists of payroll (+$900.00 on June 3), groceries (−$62.40 on June 13), and utilities (−$137.60 on June 26).
+
+1. **Export June from Quicken Classic for Windows.** Open **File → File Export → QIF File**, choose **Checking**, set **Include Transactions in Dates** to June 1–30, 2026, and select only **Transactions** under **Include in Export**. [Quicken's Windows export instructions](https://info.quicken.com/win/export-data-from-quicken)
+2. **Import into a new GnuCash book.** Choose **File → Import → Import QIF**. Enter **Checking** as the source account name if prompted, map it to an empty USD Bank account such as `Assets:Checking`, confirm USD as the QIF currency, and apply the import. [GnuCash's QIF import guide](https://code.gnucash.org/docs/C/gnucash-manual/import-qif.html)
+3. **Check the opening balance once.** Use the Quicken register balance just before the export interval. The June-only test import brought in $700.00 of net activity. If the import is missing the opening entry, add a May 31 deposit of $1,250.00 from `Equity:Opening Balances`. If the import includes an opening entry, verify its amount and correct that entry if needed. [GnuCash's register guide](https://code.gnucash.org/docs/C/gnucash-guide/txns-registers1.html)
+4. **Compare the registers.** Check the dates and amounts of the **three June transactions** against Quicken, counting the opening entry separately. The June 30 closing balance should be **$1,950.00**.
+
+The synthetic QIF was tested with GnuCash 5.16 on Linux. Use 5.11 or later for this pilot. [GnuCash 5.11 fixed a QIF import bug in 5.10.](https://github.com/Gnucash/gnucash/releases/tag/5.11)
 
 ## The practical shortlist
 
