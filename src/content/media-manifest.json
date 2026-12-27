@@ -157,6 +157,21 @@
     "bytes": 2288689
   },
   {
+    "publicPath": "/blog/do-i-spend-more-on-payday.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/b8e598bd5d33e8b2f0b7c70fcb73a3f97df5b5cb22ffbff3e9ce8073a0552362.webp",
+    "width": 1672,
+    "height": 940,
+    "sha256": "b8e598bd5d33e8b2f0b7c70fcb73a3f97df5b5cb22ffbff3e9ce8073a0552362",
+    "bytes": 200904,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/dc4b1711e20a3deaeed1e7a8dd7c6a085d0943f446158eda8738a93a9a5b60e1.png",
+      "width": 1672,
+      "height": 940,
+      "sha256": "dc4b1711e20a3deaeed1e7a8dd7c6a085d0943f446158eda8738a93a9a5b60e1",
+      "bytes": 2595799
+    }
+  },
+  {
     "publicPath": "/blog/everydollar-alternative.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/83afa2a486a000e6e86e5ea6675a41982aefee83c4f8e1f0563f81f6113e9ef3.png",
     "width": 1536,
