@@ -242,6 +242,21 @@
     "bytes": 2455434
   },
   {
+    "publicPath": "/blog/high-electric-bill-after-estimated-readings.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/42893e55baa4abce816c987a0700dc53d0d0948bfec6123d2a0a71c295e952a6.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "42893e55baa4abce816c987a0700dc53d0d0948bfec6123d2a0a71c295e952a6",
+    "bytes": 231404,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/a9ecf7d5a3877fdeb86cdd4ec87a2c9de16f3beafc8ae7549a5397b43bb039eb.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "a9ecf7d5a3877fdeb86cdd4ec87a2c9de16f3beafc8ae7549a5397b43bb039eb",
+      "bytes": 2739705
+    }
+  },
+  {
     "publicPath": "/blog/hotel-holds-budget.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/5dba14b4287e90e6f0f7304844aab7590767dbbbfe91d3144157ca6d491a26b3.png",
     "width": 1536,
