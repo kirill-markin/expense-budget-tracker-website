@@ -188,6 +188,21 @@
     "bytes": 2694914
   },
   {
+    "publicPath": "/blog/fitnessstudio-zweimal-im-monat-abgebucht.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/19b18f89c2c765e13c66cfab2d0c424cb72fe645accaec60099ddf752788dec6.webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "19b18f89c2c765e13c66cfab2d0c424cb72fe645accaec60099ddf752788dec6",
+    "bytes": 185170,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/9877cec3fb2902355e324426175430b89166fc366c2f8b152411bd2968ceb6fc.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9877cec3fb2902355e324426175430b89166fc366c2f8b152411bd2968ceb6fc",
+      "bytes": 2428837
+    }
+  },
+  {
     "publicPath": "/blog/five-paycheck-months-2027.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/ba645a33804f2a9dcece4bcbd28645943be730c8538834f9c352d4d9d9ff62b6.webp",
     "width": 1536,
