@@ -1367,6 +1367,21 @@
     }
   },
   {
+    "publicPath": "/blog/how-to-match-batched-expense-reimbursements.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/17c692bb2ae497387fba9843bd5fd768a4a448318e819d0a158f7bdc533ec920.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "17c692bb2ae497387fba9843bd5fd768a4a448318e819d0a158f7bdc533ec920",
+    "bytes": 442996,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/26b703741704c27db6ff12defec1bd1d6539104a3e10cad6cb7483b6884a93db.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "26b703741704c27db6ff12defec1bd1d6539104a3e10cad6cb7483b6884a93db",
+      "bytes": 3558317
+    }
+  },
+  {
     "publicPath": "/blog/how-to-pay-for-a-car-repair-without-an-emergency-fund.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f6f0c90779bfb0b6ac7614dc3e9d7f02f495e303c9906b07c4c04f70414f9d13.png",
     "width": 1672,
