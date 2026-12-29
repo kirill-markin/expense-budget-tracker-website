@@ -1,5 +1,20 @@
 [
   {
+    "publicPath": "/blog/200-dollar-classroom-budget.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/6d6c4f3b2170236bfec3f0034daaadd75125ef6a976fd54fe7e5b1ff236727fa.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6d6c4f3b2170236bfec3f0034daaadd75125ef6a976fd54fe7e5b1ff236727fa",
+    "bytes": 151726,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/664050b781879bb4387587ce2e9c832933733c532c2b7c1154bfa3d3cedba297.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "664050b781879bb4387587ce2e9c832933733c532c2b7c1154bfa3d3cedba297",
+      "bytes": 2288636
+    }
+  },
+  {
     "publicPath": "/blog/actual-budget-alternative.jpg",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/6edbbf122b4b8f0b01f17ed5c2a38c38a05cfab2c92b1677b9c044b42030ffc7.jpg",
     "width": 1000,
