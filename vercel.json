@@ -3,7 +3,7 @@
   "framework": "nextjs",
   "routes": [
     {
-      "src": "^/(?:(?:es|ru|uk|fa|zh|ar|he|de|fr|id|it|ja|ko|pl|pt-br|tr|vi|zh-hant)/)?support/$",
+      "src": "^/(?:(?:es|ru|uk|fa|zh|ar|he|de|fr|id|it|ja|ko|pl|pt-br|tr|vi|zh-hant)/)?(?:support|privacy|terms)/$",
       "caseSensitive": true,
       "methods": ["POST"],
       "dest": "/api/support-method-not-allowed/"
