@@ -1868,6 +1868,21 @@
     "bytes": 2324779
   },
   {
+    "publicPath": "/blog/why-did-e-zpass-charge-me-35.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/b49cd1fba279b3b862826c0bcb128439c7791344ef439f9263a2bff85084bab7.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b49cd1fba279b3b862826c0bcb128439c7791344ef439f9263a2bff85084bab7",
+    "bytes": 154116,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/2550cd3ed18b44ef29724c518c78be7ff88d8fed39805e8c3769b86e3c7ecdb2.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "2550cd3ed18b44ef29724c518c78be7ff88d8fed39805e8c3769b86e3c7ecdb2",
+      "bytes": 2333234
+    }
+  },
+  {
     "publicPath": "/blog/why-pet-insurance-paid-nothing.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/5d5155b414d0ffcfbf1d3f4a776076caa14c8b311b543821e284d561af6a49d0.webp",
     "width": 1536,
