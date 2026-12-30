@@ -28,8 +28,8 @@
     "media:migrate": "tsx scripts/migrateMedia.ts"
   },
   "dependencies": {
-    "@sentry/core": "11.29.0",
-    "@sentry/nextjs": "11.29.0",
+    "@sentry/core": "11.30.0",
+    "@sentry/nextjs": "11.30.0",
     "gray-matter": "^4.0.3",
     "next": "16.5.3",
     "react": "^19.3.1",
@@ -50,7 +50,7 @@
     "postcss": "^8.5.35",
     "sharp": "0.35.6",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "typescript": "^6.0.3"
   },
   "engines": {
