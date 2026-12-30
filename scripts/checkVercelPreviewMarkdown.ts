@@ -41,6 +41,8 @@ const MARKDOWN: Variant = { accept: "text/markdown", mediaType: "text/markdown",
 const EXPLICIT_MARKDOWN: Variant = { accept: "text/html", mediaType: "text/markdown", vary: [] };
 
 const FRENCH_SUPPORT_PATH = "/fr/support";
+const PRIVACY_PATH = "/privacy";
+const TERMS_PATH = "/terms";
 
 const ROUTES = [
   {
@@ -62,6 +64,20 @@ const ROUTES = [
     markdownPath: `${FRENCH_SUPPORT_PATH}.md`,
     html: /<h1\b[^>]*>\s*Assistance\s*<\/h1>/i,
     markdown: /^# Assistance\r?\n\r?\n## \S/,
+    order: [HTML, MARKDOWN],
+  },
+  {
+    path: `${PRIVACY_PATH}/`,
+    markdownPath: `${PRIVACY_PATH}.md`,
+    html: /<h1\b[^>]*>\s*Privacy Policy\s*<\/h1>/i,
+    markdown: /^# Privacy Policy\r?\n\r?\n[^\r\n]+\r?\n\r?\n## \S/,
+    order: [HTML, MARKDOWN],
+  },
+  {
+    path: `${TERMS_PATH}/`,
+    markdownPath: `${TERMS_PATH}.md`,
+    html: /<h1\b[^>]*>\s*Terms of Service\s*<\/h1>/i,
+    markdown: /^# Terms of Service\r?\n\r?\n[^\r\n]+\r?\n\r?\n## \S/,
     order: [HTML, MARKDOWN],
   },
 ] as const;
@@ -278,7 +294,11 @@ export async function checkVercelPreviewMarkdown(): Promise<void> {
     }
     console.log(`Verified HTML and Markdown negotiation for ${route.path} and explicit Markdown at ${route.markdownPath}.`);
   }
-  for (const path of [FRENCH_SUPPORT_PATH, "/support"]) {
+  for (const path of [
+    FRENCH_SUPPORT_PATH, "/support",
+    PRIVACY_PATH, `/fr${PRIVACY_PATH}`,
+    TERMS_PATH, `/fr${TERMS_PATH}`,
+  ]) {
     const canonicalPath = `${path}/`;
     const canonicalUrl = `${origin}${canonicalPath}`;
     await requestPreviewBody(origin, secret, "POST", path, "text/html", (response, label) => {
