@@ -1732,6 +1732,21 @@
     "bytes": 2124635
   },
   {
+    "publicPath": "/blog/kosten-in-der-elternzeit-aufteilen.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/40f8941151b8335f67edee4c7d3c17cb0da6d69cdc1ed524f071e9813181c511.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "40f8941151b8335f67edee4c7d3c17cb0da6d69cdc1ed524f071e9813181c511",
+    "bytes": 193578,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/bd78921453c66aca8ce914b2bc61811343d0d4cb3adce41d60eceacce20a9867.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "bd78921453c66aca8ce914b2bc61811343d0d4cb3adce41d60eceacce20a9867",
+      "bytes": 2609974
+    }
+  },
+  {
     "publicPath": "/blog/mint-alternative-open-source-budget-tracker-you-can-self-host.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/8d6b101652b4bfb5549411d4c71ceabe4f3f2b438bd8f7c2dd6a459f7c729e86.png",
     "width": 1672,
