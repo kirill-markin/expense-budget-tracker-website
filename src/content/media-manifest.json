@@ -117,6 +117,21 @@
     "bytes": 3030412
   },
   {
+    "publicPath": "/blog/chuck-e-cheese-birthday-party-no-shows.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/2936c50e76f254e9b1b262ddd1f1ec635c0d321c5c900ee5ab3004cecf481d2b.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "2936c50e76f254e9b1b262ddd1f1ec635c0d321c5c900ee5ab3004cecf481d2b",
+    "bytes": 178068,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/e65024c1eafd5516a725169a0ff2abe93e4bca65e0b31841647b6cf36e2269b0.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "e65024c1eafd5516a725169a0ff2abe93e4bca65e0b31841647b6cf36e2269b0",
+      "bytes": 2657059
+    }
+  },
+  {
     "publicPath": "/blog/claude-expense-tracker-mcp-connector.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/9f3e0e6d74dff4d19bf2670ccbb4c78b9117ef180fbe48f6d7fcebc0287994da.png",
     "width": 1672,
