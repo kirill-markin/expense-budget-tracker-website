@@ -311,6 +311,21 @@
     "bytes": 2088198
   },
   {
+    "publicPath": "/blog/how-much-did-i-spend-on-steam-this-year.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/0bd2c32f0f50dd94514b62e210d3b8fc398d47108e454e10bd0a62fcd42acc78.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0bd2c32f0f50dd94514b62e210d3b8fc398d47108e454e10bd0a62fcd42acc78",
+    "bytes": 200348,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f147347392ebed1fe4651b14fd40585e64ee495352accc72069d500f0ef65666.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f147347392ebed1fe4651b14fd40585e64ee495352accc72069d500f0ef65666",
+      "bytes": 2456507
+    }
+  },
+  {
     "publicPath": "/blog/how-much-emergency-fund-should-i-have.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/909d09a5391cc6da16d6dd1652ba660b017698a517127131b7f64c960d4e47f2.png",
     "width": 1672,
