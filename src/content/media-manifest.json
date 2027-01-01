@@ -1905,6 +1905,21 @@
     "bytes": 113111
   },
   {
+    "publicPath": "/blog/stay-to-play-hotel-buyout.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/3c1320f9b364fb660afdf016f864c2aabe035425bc3ba7d9b186f9be0104a721.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3c1320f9b364fb660afdf016f864c2aabe035425bc3ba7d9b186f9be0104a721",
+    "bytes": 175744,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/6a7752e46a729ca09acec866aacbf1b6b14c866f6cac25f056e361cbdbd57859.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6a7752e46a729ca09acec866aacbf1b6b14c866f6cac25f056e361cbdbd57859",
+      "bytes": 2341600
+    }
+  },
+  {
     "publicPath": "/blog/wedding-guest-budget.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f59d604ef18709051f2e295ab8e10e5eef9122a09ab2911326b4c4779c2c1bc8.png",
     "width": 1536,
