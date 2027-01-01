@@ -1943,6 +1943,21 @@
     }
   },
   {
+    "publicPath": "/blog/why-is-my-costco-executive-reward-so-low.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/b6193c9eb273a1e69dceb3a10578cdde8d3bc3f689e8a7880317f09785ca0a8f.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b6193c9eb273a1e69dceb3a10578cdde8d3bc3f689e8a7880317f09785ca0a8f",
+    "bytes": 216768,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/79da8307ca92ff511d7f08c265b0cacabaf1f0a3af31021976f4eca623a5c812.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "79da8307ca92ff511d7f08c265b0cacabaf1f0a3af31021976f4eca623a5c812",
+      "bytes": 2661752
+    }
+  },
+  {
     "publicPath": "/blog/why-pet-insurance-paid-nothing.webp",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/5d5155b414d0ffcfbf1d3f4a776076caa14c8b311b543821e284d561af6a49d0.webp",
     "width": 1536,
