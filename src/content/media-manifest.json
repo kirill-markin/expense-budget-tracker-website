@@ -1792,6 +1792,21 @@
     }
   },
   {
+    "publicPath": "/blog/lohnt-sich-die-jahreskarte-im-zoo-leipzig.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/f08b6e60aa78c8be903351c93a502a831fb42d0d69b413423279ac86b9624976.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f08b6e60aa78c8be903351c93a502a831fb42d0d69b413423279ac86b9624976",
+    "bytes": 243152,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/ee35c7187a223e480d6bfefb3eda948f600df2937cc21196637b283e08792b55.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "ee35c7187a223e480d6bfefb3eda948f600df2937cc21196637b283e08792b55",
+      "bytes": 2690194
+    }
+  },
+  {
     "publicPath": "/blog/mint-alternative-open-source-budget-tracker-you-can-self-host.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/8d6b101652b4bfb5549411d4c71ceabe4f3f2b438bd8f7c2dd6a459f7c729e86.png",
     "width": 1672,
