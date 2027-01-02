@@ -1746,6 +1746,21 @@
     "bytes": 338458
   },
   {
+    "publicPath": "/blog/hp-instant-ink-extra-pages.webp",
+    "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/449fb17f78005fdda080c3ab69c6201c520fb617b1dd2904bc03921994f8d524.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "449fb17f78005fdda080c3ab69c6201c520fb617b1dd2904bc03921994f8d524",
+    "bytes": 268166,
+    "original": {
+      "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/e6987d52ea59b62bb22814942b06efbb3511cb66447ba12e1b1ea94e4690aa8a.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "e6987d52ea59b62bb22814942b06efbb3511cb66447ba12e1b1ea94e4690aa8a",
+      "bytes": 2745537
+    }
+  },
+  {
     "publicPath": "/blog/hurricane-preparedness-budget.png",
     "url": "https://kisawtnsjrjeautf.public.blob.vercel-storage.com/marketing/74f600d79dd495d890ce1b493aafb494e9a35f792d481030940a296034528810.png",
     "width": 1672,
