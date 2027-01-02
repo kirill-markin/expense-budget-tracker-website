@@ -2,7 +2,7 @@
 title: "Claude Code Expense Tracker: Connect, Import, and Reconcile"
 description: "Connect Claude Code to Nentaf with one link, preview and approve statement imports, reconcile balances, and update a budget without bank linking."
 date: "2026-03-05"
-updated: "2026-09-11"
+updated: "2027-01-02"
 image: "/blog/how-to-track-expenses-and-manage-your-budget-with-claude-code-v2.png"
 keywords:
   - "Claude Code expense tracker"
@@ -16,6 +16,12 @@ keywords:
 A four-row statement can reconcile to `€0.00` and still leave your budget wrong. Classify a €54.20 supermarket purchase as Travel instead of Groceries and the account balance stays perfect, while the category report is off by €54.20.
 
 A useful Claude Code expense tracker needs two checks, not one: the stored movements must explain the bank balance, and the stored categories must match the reviewed statement. Claude Code can do the file parsing, calculations, and API calls. You choose the account and categories, inspect the proposed records, and approve the exact writes.
+
+## Choose a Claude workflow
+
+- **See balances and transactions from linked US bank accounts.** [Claude's built-in Personal Finance](https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude) uses Plaid for read-only access. It's rolling out to eligible US users on personal Pro, Max, and Ultra plans. Claude Code has no access to those linked accounts.
+- **Ask about an existing Nentaf ledger.** Use [Nentaf's MCP connector](/blog/claude-expense-tracker-mcp-connector/) to ask Claude about your spending and budgets in the web or desktop app.
+- **Import and reconcile an exported CSV without linking a bank.** Use Claude Code with the Nentaf Agent API. Follow the setup below to preview and approve the import.
 
 Nentaf does not keep a native bank connection or offer a statement-upload flow for this setup. Export the statement yourself, place it somewhere Claude Code is allowed to read, and send only the approved records through the managed Agent API. If avoiding persistent bank access is your main requirement, [Budget App Without Bank Linking](/blog/budget-app-without-bank-linking/) covers the broader trade-offs.
 
@@ -48,9 +54,9 @@ The [app-scoped agent link](https://app.nentaf.com/api/agent) returns the live d
 
 The same email flow handles signup and login. Once you provide the 8-digit code, Claude Code receives a long-lived `ApiKey`. Approve a specific storage location, such as a secrets file excluded from source control. Never put the key in `CLAUDE.md` or commit it to a repository. [AI Agent Setup](/docs/agent-setup/) documents the underlying authentication and workspace sequence.
 
-## Don't mix up the Agent API and MCP setups
+## Two ways to connect Claude to Nentaf
 
-“Claude expense tracker” can refer to two different integrations. This article uses Claude Code in a terminal with the Agent API. Claude and Claude Desktop can instead use the hosted remote MCP connector.
+This article uses Claude Code in a terminal with Nentaf's Agent API. Claude on the web and Claude Desktop can use Nentaf's hosted MCP connector.
 
 | | Claude Code with Agent API | Claude or Claude Desktop with MCP |
 |---|---|---|
